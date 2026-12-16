@@ -4,34 +4,1836 @@
   "pages_fetched": [
     {
       "url": "https://www.superserve.ai/pricing/",
-      "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      "file": "page_1.html",
+      "bytes": 79710
     }
   ],
-  "docs_saved": [
+  "docs_saved": [],
+  "chunks_downloaded": [
     {
-      "url": "https://www.superserve.ai/index.md",
-      "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      "url": "https://www.superserve.ai/_next/static/chunks/0ltjxtyoh0x19.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0ltjxtyoh0x19.js",
+      "bytes": 44414
     },
     {
-      "url": "https://docs.superserve.ai/llms.txt",
-      "file": "providers\\superserve\\docs\\llms.txt",
-      "bytes": 33241
+      "url": "https://www.superserve.ai/_next/static/chunks/0m_p1bxtorv5i.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0m_p1bxtorv5i.js",
+      "bytes": 226355
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/0_nljn.ybysuf.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0_nljn.ybysuf.js",
+      "bytes": 150499
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/turbopack-0158-cg~5a6u6.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_turbopack-0158-cg_5a6u6.js",
+      "bytes": 11041
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/10qazsn0.3pal.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_10qazsn0.3pal.js",
+      "bytes": 21056
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/0w33zlj2msh8h.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0w33zlj2msh8h.js",
+      "bytes": 31188
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/105.0s2_03bfh.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_105.0s2_03bfh.js",
+      "bytes": 26951
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/0oj_lmqi7kyy7.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0oj_lmqi7kyy7.js",
+      "bytes": 5697
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/005x6uu9isvse.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_005x6uu9isvse.js",
+      "bytes": 54646
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/11kujkk3u.98m.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_11kujkk3u.98m.js",
+      "bytes": 191727
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/0b9jf8thygxfh.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0b9jf8thygxfh.js",
+      "bytes": 8690
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/0q8e7n8_59hhj.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0q8e7n8_59hhj.js",
+      "bytes": 427723
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/0sftgycyv.0z0.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0sftgycyv.0z0.js",
+      "bytes": 134485
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_03_yq9q893hmn.js",
+      "bytes": 112594
+    },
+    {
+      "url": "https://www.superserve.ai/_next/static/chunks/0zaia6i55l01..js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd",
+      "file": "_next_static_chunks_0zaia6i55l01..js",
+      "bytes": 24944
+    },
+    {
+      "url": "https://patches.ahrefs.com/a33796ef-cd7f-4a9a-95b6-f20520dd17c9.js",
+      "file": "a33796ef-cd7f-4a9a-95b6-f20520dd17c9.js",
+      "bytes": 8694
     }
   ],
-  "chunks_downloaded": [],
   "match_counts": {
-    "pricing": 0,
-    "specs": 0,
-    "limits": 0,
-    "card_kyc_auth": 0,
-    "api_endpoints": 0
+    "pricing": 106,
+    "specs": 107,
+    "limits": 83,
+    "card_kyc_auth": 41,
+    "api_endpoints": 7
   },
   "extracted_matches": {
-    "pricing": [],
-    "specs": [],
-    "limits": [],
-    "card_kyc_auth": [],
-    "api_endpoints": []
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Pricing | Superserve - Sandboxes for AI agents Docs Pricing Blog 530 Login Login Book a demo Book a demo Pricing Start free, no card required. Then pay for usage. Developer $20 / month Includes $20 of usage Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ U"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "rserve - Sandboxes for AI agents Docs Pricing Blog 530 Login Login Book a demo Book a demo Pricing Start free, no card required. Then pay for usage. Developer $20 / month Includes $20 of usage Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reloa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5",
+        "snippet": "ge Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$2",
+        "snippet": "ndividuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurren"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ncurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$250",
+        "snippet": "nlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCPU and 64 GiB memory pe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$250",
+        "snippet": "to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCPU and 64 GiB memory per sandbox ✓ Extra usag"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "vCPU and 64 GiB memory per sandbox ✓ Extra usage billed at the end of each billing period ✓ Priority Slack and email support, first response to P1 issues within 24 hours Start for free Start for free Enterprise Custom Volume pricing available Estimate your usage cost BYOC, dedicated hardware, and custom requirements ✓ Deploy in your own VPC on AWS, GCP, or Azure"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "memory per sandbox ✓ Extra usage billed at the end of each billing period ✓ Priority Slack and email support, first response to P1 issues within 24 hours Start for free Start for free Enterprise Custom Volume pricing available Estimate your usage cost BYOC, dedicated hardware, and custom requirements ✓ Deploy in your own VPC on AWS, GCP, or Azure (early partner"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "zure (early partners) ✓ Dedicated hardware ✓ Custom concurrency and sandbox sizes ✓ Dedicated support Book a demo Book a demo Pay by the second Usage rates The same rates on every plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ]"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "ted hardware ✓ Custom concurrency and sandbox sizes ✓ Dedicated support Book a demo Book a demo Pay by the second Usage rates The same rates on every plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Per second",
+        "snippet": "andbox sizes ✓ Dedicated support Book a demo Book a demo Pay by the second Usage rates The same rates on every plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Stor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0504",
+        "snippet": "The same rates on every plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour One template, just the diffs. Sandboxes"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0162",
+        "snippet": "Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour One template, just the diffs. Sandboxes start from a shared templat"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000108",
+        "snippet": "/ hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour One template, just the diffs. Sandboxes start from a shared template, do their work, and pause with their changes saved. You pay for the template once, plus each sandbox’s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "ing jobs Always-on agents Shared template Monthly usage totals Estimate usage cost 02 Your estimate A clear picture of what you’ll spend. Describe your workload to see a suggested plan, monthly cost, and the assumptions behind it. Compute: $ 0.0504 /vCPU-hour · Memory: $ 0.0162 /GiB-hour · Storage: $ 0.000108 /GiB-hour retained. Estimates exclude taxes, network,"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "{var h=null;try{var l=w.localStorage,p=JSON.parse(l.getItem(\"lv:vp:\"+\"lv_pub_485eih83ywbas69wts86hjs9\")||\"[]\"),q=(location.pathname||\"/\").replace(/\\/{2,}/g,\"/\").replace(/(.)\\/+$/,\"$1\");if(p.indexOf(q)>=0){w.__lvHeld=1;h=d.createElement(\"style\");h.textContent=\"html{opacity:0!important}\";d.head.appendChild(h)}}catch(e){}w.__lvReveal=function(){if(h&&h.parentNode"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "zation\",\"name\":\"Superserve\"},\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"USD\",\"lowPrice\":\"20\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Developer\",\"description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Relo"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "rve\"},\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"USD\",\"lowPrice\":\"20\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Developer\",\"description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your ba"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "pe\":\"AggregateOffer\",\"priceCurrency\":\"USD\",\"lowPrice\":\"20\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Developer\",\"description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2,"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "trial",
+        "snippet": ",\"priceCurrency\":\"USD\",\"lowPrice\":\"20\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Developer\",\"description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2, and email support is"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$5",
+        "snippet": ", including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2, and email support is included.\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"20\",\"priceCurr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "ree with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2, and email support is included.\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"referenceQuantity\":{"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$250",
+        "snippet": "uantitativeValue\",\"value\":1,\"unitCode\":\"MON\"}},\"availability\":\"https://schema.org/InStock\",\"url\":\"https://www.superserve.ai/pricing/\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"$250 a month, including $250 of usage. Up to 2,000 concurrent sandboxes, unlimited runtime, each up to 16 vCPU / 64 GiB memory, extra usage billed at the end of each billing period, an"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$250",
+        "snippet": "\":1,\"unitCode\":\"MON\"}},\"availability\":\"https://schema.org/InStock\",\"url\":\"https://www.superserve.ai/pricing/\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"$250 a month, including $250 of usage. Up to 2,000 concurrent sandboxes, unlimited runtime, each up to 16 vCPU / 64 GiB memory, extra usage billed at the end of each billing period, and priority Slack and ema"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "}]}}\"]) self.__next_f.push([1,\"0:{\"P\":null,\"c\":[\"\",\"pricing\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"pricing\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",16],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0ymgmva6esue2.css?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd\",\"precedence\":\"next\",\"crossOrigin\":\"$und"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "ed\"}],[\"$\",\"script\",\"script-5\",{\"src\":\"/_next/static/chunks/11kujkk3u.98m.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd\",\"async\":true,\"nonce\":\"$undefined\"}]],\"$L2\"]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"main\",null,{\"children\":[[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"$5\"}}],[\"$\",\"$L6\",null,{}]]}],[[\"$\",\"script\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$5",
+        "snippet": "ized\":\"$undefined\"}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"main\",null,{\"children\":[[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"$5\"}}],[\"$\",\"$L6\",null,{}]]}],[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/0b9jf8thygxfh.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd\",\"async\":true,\"nonce\":\"$undefined\"}],\"$L7\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$10",
+        "snippet": "\"$\",\"script\",\"script-2\",{\"src\":\"/_next/static/chunks/0sftgycyv.0z0.js?dpl=dpl_5Aj5C9Hz8qgFFFeN8K4KqLmJTfJd\",\"async\":true,\"nonce\":\"$undefined\"}] 9:[\"$\",\"$Lf\",null,{\"children\":[\"$\",\"$10\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@11\"}]}] 12:[] a:\"$W12\" b:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L13\",null,{\"children\":\"$L14\"}],[\"$\",\"div\",null,{\"hidden\":true,\"ch"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "z8qgFFFeN8K4KqLmJTfJd\",\"async\":true,\"nonce\":\"$undefined\"}] 9:[\"$\",\"$Lf\",null,{\"children\":[\"$\",\"$10\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@11\"}]}] 12:[] a:\"$W12\" b:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L13\",null,{\"children\":\"$L14\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L15\",null,{\"children\":[\"$\",\"$10\",null,{\"name\":\"Next.Metadata\",\"childr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$10",
+        "snippet": "ren\":\"$@11\"}]}] 12:[] a:\"$W12\" b:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L13\",null,{\"children\":\"$L14\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L15\",null,{\"children\":[\"$\",\"$10\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L16\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}] d:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chu"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "ark\"] 11:null \"]) self.__next_f.push([1,\"16:[[\"$\",\"title\",\"0\",{\"children\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"ap"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": ",{\"children\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"application-name\",\"content\":\"Superserve\"}],[\"$\",\"link\",\"3\",{\"re"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "trial",
+        "snippet": "ildren\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"application-name\",\"content\":\"Superserve\"}],[\"$\",\"link\",\"3\",{\"rel\":\"au"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "uperserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"application-name\",\"content\":\"Superserve\"}],[\"$\",\"link\",\"3\",{\"rel\":\"author\",\"href\":\"http"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$250",
+        "snippet": "for AI agents\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"application-name\",\"content\":\"Superserve\"}],[\"$\",\"link\",\"3\",{\"rel\":\"author\",\"href\":\"https://www.superserve.ai\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "-translucent\"}],[\"$\",\"meta\",\"14\",{\"property\":\"og:title\",\"content\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"16\",{\"property"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "ent\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"16\",{\"property\":\"og:url\",\"content\":\"https://www.superserve.ai/pricing/\"}],["
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "trial",
+        "snippet": "\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"16\",{\"property\":\"og:url\",\"content\":\"https://www.superserve.ai/pricing/\"}],[\"$\",\"m"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "e - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"16\",{\"property\":\"og:url\",\"content\":\"https://www.superserve.ai/pricing/\"}],[\"$\",\"meta\",\"17\",{\"proper"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$250",
+        "snippet": "agents\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"16\",{\"property\":\"og:url\",\"content\":\"https://www.superserve.ai/pricing/\"}],[\"$\",\"meta\",\"17\",{\"property\":\"og:site_name\",\"co"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "erserve_ai\"}],[\"$\",\"meta\",\"24\",{\"name\":\"twitter:title\",\"content\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"25\",{\"name\":\"twitter:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"26\",{\"name\":\"t"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "nt\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"25\",{\"name\":\"twitter:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"26\",{\"name\":\"twitter:image\",\"content\":\"https://www.superserve.ai/cover.png\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "trial",
+        "snippet": "Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"25\",{\"name\":\"twitter:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"26\",{\"name\":\"twitter:image\",\"content\":\"https://www.superserve.ai/cover.png\"}],[\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "- Sandboxes for AI agents\"}],[\"$\",\"meta\",\"25\",{\"name\":\"twitter:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"26\",{\"name\":\"twitter:image\",\"content\":\"https://www.superserve.ai/cover.png\"}],[\"$\",\"meta\",\"27\",{\"na"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$250",
+        "snippet": "gents\"}],[\"$\",\"meta\",\"25\",{\"name\":\"twitter:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"26\",{\"name\":\"twitter:image\",\"content\":\"https://www.superserve.ai/cover.png\"}],[\"$\",\"meta\",\"27\",{\"name\":\"twitter:image:alt"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "lStorage,p=JSON.parse(l.getItem(\\\\\"lv:vp:\\\\\"+\\\\\"lv_pub_485eih83ywbas69wts86hjs9\\\\\")||\\\\\"[]\\\\\"),q=(location.pathname||\\\\\"/\\\\\").replace(/\\\\\\\\/{2,}/g,\\\\\"/\\\\\").replace(/(.)\\\\\\\\/+$/,\\\\\"$1\\\\\");if(p.indexOf(q)\\u003e=0){w.__lvHeld=1;h=d.createElement(\\\\\"style\\\\\");h.textContent=\\\\\"html{opacity:0!important}\\\\\";d.head.appendChild(h)}}catch(e){}w.__lvReveal=function(){if("
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$10",
+        "snippet": "gtag('config', 'G-TN9L8M8QE3');\\ \"}],[\"$\",\"body\",null,{\"className\":\"text-body overflow-x-hidden bg-background font-sans\",\"children\":[[\"$\",\"$L1a\",null,{\"children\":[[\"$\",\"$10\",null,{\"children\":[\"$\",\"$L1b\",null,{}]}],[\"$\",\"$L1c\",null,{}],[\"$\",\"div\",null,{\"className\":\"relative flex min-h-dvh flex-col\",\"children\":[[\"$\",\"$L1d\",null,{\"starsCount\":530}],[\"$\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0_nljn.ybysuf.js",
+        "match": "$1",
+        "snippet": "===n.length-1?e:`${e}/${t}`,\"\"))}function o(e,t){let r=e.includes(\"/@\"),n=t.includes(\"/@\");return r&&!n?-1:!r&&n?1:e.localeCompare(t)}function c(e){return e.replace(/\\.rsc($|\\?)/,\"$1\")}},91463,(e,t,r)=>{\"use strict\";Object.defineProperty(r,\"__esModule\",{value:!0});var n={INTERCEPTION_ROUTE_MARKERS:function(){return u},extractInterceptionRouteInformation:functi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "per second",
+        "snippet": "this.lastEventRateLimited||e||this.instance.capture(\"$$client_ingestion_warning\",{$$client_ingestion_warning_message:\"posthog-js client rate limited. Config is set to \"+n+\" events per second and \"+r+\" events burst limit.\"},{skip_client_rate_limiting:!0}),this.lastEventRateLimited=l,null==(s=this.instance.persistence)||s.set_property(ii,a),{isRateLimited:l,remainingTok"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "$1",
+        "snippet": "=1;t>s;s++)i[s-1]=arguments[s];return function(t,s){void 0===s&&(s=0);for(var r=[],n=t.split(\"\\n\"),o=s;n.length>o;o++){var a=n[o];if(1024>=a.length){var l=tr.test(a)?a.replace(tr,\"$1\"):a;if(!l.match(/\\S*Error: /)){for(var u of i){var c=u(l,e);if(c){r.push(c);break}}if(r.length>=50)break}}}if(!r.length)return[];var h=Array.from(r);return h.reverse(),h.slice(0,5"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0b9jf8thygxfh.js",
+        "match": "$1",
+        "snippet": "?c:[c]])});e.s([\"default\",0,(e,n)=>{let a=(0,t.forwardRef)(({className:a,...o},l)=>(0,t.createElement)(s,{ref:l,iconNode:n,className:r(`lucide-${i(e).replace(/([a-z0-9])([A-Z])/g,\"$1-$2\").toLowerCase()}`,`lucide-${e}`,a),...o}));return a.displayName=i(e),a}],56420)},76368,e=>{\"use strict\";e.s([\"default\",0,function(...e){return e.filter(Boolean).join(\" \")}])},8"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0b9jf8thygxfh.js",
+        "match": "$2",
+        "snippet": "[c]])});e.s([\"default\",0,(e,n)=>{let a=(0,t.forwardRef)(({className:a,...o},l)=>(0,t.createElement)(s,{ref:l,iconNode:n,className:r(`lucide-${i(e).replace(/([a-z0-9])([A-Z])/g,\"$1-$2\").toLowerCase()}`,`lucide-${e}`,a),...o}));return a.displayName=i(e),a}],56420)},76368,e=>{\"use strict\";e.s([\"default\",0,function(...e){return e.filter(Boolean).join(\" \")}])},8765"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "credit",
+        "snippet": "e\",cidrv6:\"IPv6 range\",base64:\"base64-encoded string\",base64url:\"base64url-encoded string\",json_string:\"JSON string\",e164:\"E.164 number\",currency_code:\"currency code\",credit_card:\"credit card number\",iban:\"IBAN\",jwt:\"JWT\",template_literal:\"input\"},n={nan:\"NaN\"};function r(t,i){return\"number\"!==t||\"number\"!=typeof i||Number.isFinite(i)?n[t]??t:String(i)}return n=>{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "credit",
+        "snippet": "AC\",cidrv4:\"interval IPv4\",cidrv6:\"interval IPv6\",base64:\"șir codat base64\",base64url:\"șir codat base64url\",json_string:\"șir JSON\",e164:\"număr E.164\",credit_card:\"număr de card de credit\",currency_code:\"cod valutar\",iban:\"IBAN\",jwt:\"JWT\",template_literal:\"intrare\"},n={nan:\"NaN\",string:\"șir\",number:\"număr\",boolean:\"boolean\",function:\"funcție\",array:\"matrice\",object"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "moryGiB)})??\"Enterprise\",u=t.storageGroups?m_(t.storageGroups)?.monthlyCost??null:null,l=n+r+(u??0),d=\"Enterprise\"===s?null:mk[s].monthlyFee,c=null===d?null:Math.max(0,l-d);return{plan:s,compute:n,memory:r,storage:u,usage:l,sandboxHours:i?null:a,monthlyFee:d,includedUsage:d,additionalUsage:c,monthlyTotal:null===d?null:d+c,concurrencyIsAssumed:i?null===i.peakConc"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "eEventListener(\"hashchange\",t)},[N]);let U=null!==b&&i.trim()!==c,j=U?null:b?.analysis,D=U?null:b?.estimate,O=j?.storageGroups?m_(j.storageGroups):null,Z=j?.status===\"contact\"||D?.plan===\"Enterprise\";async function A(t){if(t.preventDefault(),x)return;_(!0),I(null),y(null),S(!1);let n=new AbortController;z.current=n;let a=setTimeout(()=>n.abort(),55e3),s=i.trim()"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "t-display text-2xl text-ink\",children:\"Working out the details…\"}),(0,s.jsx)(\"p\",{className:\"mt-3 text-sm leading-relaxed text-ink-muted\",children:\"Sizing your sandboxes, checking plan limits, and calculating usage.\"})]}):Z?(0,s.jsxs)(\"div\",{className:\"py-6\",children:[(0,s.jsxs)(\"div\",{className:\"border border-brand/40 bg-brand/5 p-5 md:p-6\",children:[(0,s.jsx)("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "iv\",{className:\"border border-brand/40 bg-brand/5 p-5 md:p-6\",children:[(0,s.jsx)(\"p\",{className:\"font-mono text-[11px] tracking-[0.14em] text-brand uppercase\",children:\"Suggested plan\"}),(0,s.jsx)(\"h3\",{className:\"mt-2 font-display text-3xl font-medium text-ink md:text-4xl\",children:\"Enterprise\"}),(0,s.jsx)(\"p\",{className:\"mt-3 text-sm text-ink-muted\",children:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "className:\"mb-8 border border-brand/40 bg-brand/5 p-5 md:p-6\",children:[(0,s.jsx)(\"p\",{className:\"font-mono text-[11px] tracking-[0.14em] text-brand uppercase\",children:\"Suggested plan\"}),(0,s.jsx)(\"h3\",{className:\"mt-2 font-display text-3xl font-medium text-ink md:text-4xl\",children:D.plan}),(0,s.jsxs)(\"p\",{className:\"mt-3 text-sm text-ink-muted\",children:[mz(D"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "text-[11px] tracking-[0.14em] text-brand uppercase\",children:\"Suggested plan\"}),(0,s.jsx)(\"h3\",{className:\"mt-2 font-display text-3xl font-medium text-ink md:text-4xl\",children:D.plan}),(0,s.jsxs)(\"p\",{className:\"mt-3 text-sm text-ink-muted\",children:[mz(D.monthlyFee),\" / month · Includes\",\" \",mz(D.includedUsage),\" of usage\"]}),(0,s.jsx)(\"p\",{className:\"mt-3 te"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "ncludes\",\" \",mz(D.includedUsage),\" of usage\"]}),(0,s.jsx)(\"p\",{className:\"mt-3 text-xs leading-relaxed text-ink-muted\",children:j?.aggregateUsage&&D.planIsProvisional?\"Provisional plan: confirm per-sandbox sizes and peak active concurrency below. Usage is calculated directly from your resource-hour totals.\":D.concurrencyIsAssumed?\"Based on your sandbox sizes and"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "sage is calculated directly from your resource-hour totals.\":D.concurrencyIsAssumed?\"Based on your sandbox sizes and estimated concurrency. Confirm peak concurrency below to check plan fit.\":\"Based on your sandbox sizes and concurrency.\"})]}),(0,s.jsx)(\"p\",{className:\"text-sm text-ink-muted\",children:null===D.storage?\"Monthly compute & memory · storage pending\":"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "xt-6xl\",children:mz(D.monthlyTotal)}),(0,s.jsx)(\"p\",{className:\"mt-3 text-xs leading-relaxed text-ink-muted\",children:j?.aggregateUsage&&D.planIsProvisional?\"Assumes the suggested plan fits your sandboxes. Includes the plan fee and estimated additional usage.\":\"Includes your plan fee and estimated additional usage.\"}),(0,s.jsx)(\"dl\",{className:\"mt-8 divide-y div"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "0,s.jsx)(\"p\",{className:\"mt-3 text-xs leading-relaxed text-ink-muted\",children:j?.aggregateUsage&&D.planIsProvisional?\"Assumes the suggested plan fits your sandboxes. Includes the plan fee and estimated additional usage.\":\"Includes your plan fee and estimated additional usage.\"}),(0,s.jsx)(\"dl\",{className:\"mt-8 divide-y divide-dashed divide-border border-y borde"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "t-ink-muted\",children:j?.aggregateUsage&&D.planIsProvisional?\"Assumes the suggested plan fits your sandboxes. Includes the plan fee and estimated additional usage.\":\"Includes your plan fee and estimated additional usage.\"}),(0,s.jsx)(\"dl\",{className:\"mt-8 divide-y divide-dashed divide-border border-y border-dashed border-border text-sm\",children:[[\"Compute\",D.co"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "rder border-y border-dashed border-border text-sm\",children:[[\"Compute\",D.compute],[\"Memory\",D.memory],...null===D.storage?[]:[[\"Storage\",D.storage]],[\"Total usage\",D.usage],[`${D.plan} plan / month`,D.monthlyFee],[\"Usage covered by plan\",-Math.min(D.includedUsage,D.usage)],[\"Additional usage\",D.additionalUsage]].map(([t,i])=>(0,s.jsxs)(\"div\",{className:\"flex it"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "order-y border-dashed border-border text-sm\",children:[[\"Compute\",D.compute],[\"Memory\",D.memory],...null===D.storage?[]:[[\"Storage\",D.storage]],[\"Total usage\",D.usage],[`${D.plan} plan / month`,D.monthlyFee],[\"Usage covered by plan\",-Math.min(D.includedUsage,D.usage)],[\"Additional usage\",D.additionalUsage]].map(([t,i])=>(0,s.jsxs)(\"div\",{className:\"flex items-ba"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "ildren:[[\"Compute\",D.compute],[\"Memory\",D.memory],...null===D.storage?[]:[[\"Storage\",D.storage]],[\"Total usage\",D.usage],[`${D.plan} plan / month`,D.monthlyFee],[\"Usage covered by plan\",-Math.min(D.includedUsage,D.usage)],[\"Additional usage\",D.additionalUsage]].map(([t,i])=>(0,s.jsxs)(\"div\",{className:\"flex items-baseline justify-between gap-4 py-3\",children:[(0"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "ldren:mz(Number(i))})]},t))}),(0,s.jsx)(\"p\",{className:\"mt-4 text-xs leading-relaxed text-ink-faint\",children:\"Included usage offsets usage charges; it doesn’t reduce your monthly plan fee. Extra usage is shown as spend, not credit purchase increments.\"})]}):j?.storageGroups?(0,s.jsxs)(\"div\",{className:\"py-6\",children:[(0,s.jsx)(\"p\",{className:\"text-sm text-ink-"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "credit",
+        "snippet": "className:\"mt-4 text-xs leading-relaxed text-ink-faint\",children:\"Included usage offsets usage charges; it doesn’t reduce your monthly plan fee. Extra usage is shown as spend, not credit purchase increments.\"})]}):j?.storageGroups?(0,s.jsxs)(\"div\",{className:\"py-6\",children:[(0,s.jsx)(\"p\",{className:\"text-sm text-ink-muted\",children:\"Estimated monthly storage usag"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "lar-nums\",children:O?.monthlyCost!=null?mz(O.monthlyCost):\"Storage pending\"}),(0,s.jsx)(\"p\",{className:\"mt-3 text-xs leading-relaxed text-ink-muted\",children:\"Storage usage before plan credits. Add CPU, memory, and runtime to estimate the full monthly bill.\"})]}):(0,s.jsxs)(\"div\",{className:\"flex flex-1 flex-col justify-center py-12\",children:[(0,s.jsx)(p,{\"aria"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "escription has changed. Estimate again to update the numbers.\":j?.status===\"clarify\"?\"Add the missing details to get a useful estimate.\":\"Describe your workload to see a suggested plan, monthly cost, and the assumptions behind it.\"})]}),!x&&!Z&&j?.storageGroups&&(0,s.jsx)(\"p\",{className:\"mt-5 text-sm leading-relaxed text-ink-muted\",children:O?(0,s.jsxs)(s.Fragme"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "med&&(0,s.jsx)(\"p\",{className:\"mt-4 text-sm leading-relaxed text-ink-muted\",children:j.aggregateUsage?\"Peak active concurrency is approximate or unknown. Confirm it below to check plan fit. Paused sandboxes are excluded from active compute and concurrency; their retained disks still count toward storage.\":\"Peak concurrency wasn’t specified. Plan fit uses average"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "Plan",
+        "snippet": "t below to check plan fit. Paused sandboxes are excluded from active compute and concurrency; their retained disks still count toward storage.\":\"Peak concurrency wasn’t specified. Plan fit uses average simultaneous usage as a lower bound. Add your peak concurrency to confirm the right plan.\"})]}),(0,s.jsxs)(\"details\",{className:\"group border border-border p-5\",c"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "ed disks still count toward storage.\":\"Peak concurrency wasn’t specified. Plan fit uses average simultaneous usage as a lower bound. Add your peak concurrency to confirm the right plan.\"})]}),(0,s.jsxs)(\"details\",{className:\"group border border-border p-5\",children:[(0,s.jsx)(\"summary\",{className:\"cursor-pointer text-sm font-medium text-ink\",children:\"Review or"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "}),(0,s.jsx)(\"p\",{className:\"mt-2 text-xs leading-relaxed text-ink-faint\",children:j.aggregateUsage?\"Monthly totals calculate directly. Optional per-sandbox sizes help confirm the plan. Changes recalculate instantly.\":\"Changes recalculate instantly. Runs are normalized to an average 730-hour month.\"}),j.aggregateUsage&&(0,s.jsxs)(\"fieldset\",{className:\"mt-5\",chi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$0.0504",
+        "snippet": "s:s,estimate:mS(s)}),S(!0),!0})(i,n.key,t)},n.key))})]},t.name))]})]})})]})]})};var mT=t.i(27454),mC=t.i(76368);let mL=[{label:\"Compute\",color:\"text-info\",unit:\"vCPU\",rates:{hour:\"$0.0504\",second:\"$0.000014\"},note:\"Per-second billing. Pay only while sandboxes are running.\"},{label:\"Memory\",color:\"text-info\",unit:\"GiB\",rates:{hour:\"$0.0162\",second:\"$0.0000045\"},note"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$0.000014",
+        "snippet": ")}),S(!0),!0})(i,n.key,t)},n.key))})]},t.name))]})]})})]})]})};var mT=t.i(27454),mC=t.i(76368);let mL=[{label:\"Compute\",color:\"text-info\",unit:\"vCPU\",rates:{hour:\"$0.0504\",second:\"$0.000014\"},note:\"Per-second billing. Pay only while sandboxes are running.\"},{label:\"Memory\",color:\"text-info\",unit:\"GiB\",rates:{hour:\"$0.0162\",second:\"$0.0000045\"},note:\"Allocated memory,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$0.0162",
+        "snippet": "\",unit:\"vCPU\",rates:{hour:\"$0.0504\",second:\"$0.000014\"},note:\"Per-second billing. Pay only while sandboxes are running.\"},{label:\"Memory\",color:\"text-info\",unit:\"GiB\",rates:{hour:\"$0.0162\",second:\"$0.0000045\"},note:\"Allocated memory, billed per second of active runtime.\"},{label:\"Storage\",color:\"text-ecosystem\",unit:\"GiB\",rates:{hour:\"$0.000108\",second:\"$0.00000003"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$0.0000045",
+        "snippet": "es:{hour:\"$0.0504\",second:\"$0.000014\"},note:\"Per-second billing. Pay only while sandboxes are running.\"},{label:\"Memory\",color:\"text-info\",unit:\"GiB\",rates:{hour:\"$0.0162\",second:\"$0.0000045\"},note:\"Allocated memory, billed per second of active runtime.\"},{label:\"Storage\",color:\"text-ecosystem\",unit:\"GiB\",rates:{hour:\"$0.000108\",second:\"$0.00000003\"},note:\"Shared temp"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "per second",
+        "snippet": "\"Per-second billing. Pay only while sandboxes are running.\"},{label:\"Memory\",color:\"text-info\",unit:\"GiB\",rates:{hour:\"$0.0162\",second:\"$0.0000045\"},note:\"Allocated memory, billed per second of active runtime.\"},{label:\"Storage\",color:\"text-ecosystem\",unit:\"GiB\",rates:{hour:\"$0.000108\",second:\"$0.00000003\"},note:\"Shared template once, plus retained sandbox diffs. Bill"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$0.000108",
+        "snippet": "nit:\"GiB\",rates:{hour:\"$0.0162\",second:\"$0.0000045\"},note:\"Allocated memory, billed per second of active runtime.\"},{label:\"Storage\",color:\"text-ecosystem\",unit:\"GiB\",rates:{hour:\"$0.000108\",second:\"$0.00000003\"},note:\"Shared template once, plus retained sandbox diffs. Billed while stored.\"}],mR=\"https://console.superserve.ai/auth/signup\",mB=[{name:\"Developer\",color:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$0.00000003",
+        "snippet": "ur:\"$0.0162\",second:\"$0.0000045\"},note:\"Allocated memory, billed per second of active runtime.\"},{label:\"Storage\",color:\"text-ecosystem\",unit:\"GiB\",rates:{hour:\"$0.000108\",second:\"$0.00000003\"},note:\"Shared template once, plus retained sandbox diffs. Billed while stored.\"}],mR=\"https://console.superserve.ai/auth/signup\",mB=[{name:\"Developer\",color:\"text-info\",price:{am"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$20",
+        "snippet": "e:\"Shared template once, plus retained sandbox diffs. Billed while stored.\"}],mR=\"https://console.superserve.ai/auth/signup\",mB=[{name:\"Developer\",color:\"text-info\",price:{amount:\"$20\",suffix:\"/ month\",note:\"Includes $20 of usage\"},description:\"For individuals and small projects\",features:[\"Up to 100 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 4 vCPU and 1"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$20",
+        "snippet": "d sandbox diffs. Billed while stored.\"}],mR=\"https://console.superserve.ai/auth/signup\",mB=[{name:\"Developer\",color:\"text-info\",price:{amount:\"$20\",suffix:\"/ month\",note:\"Includes $20 of usage\"},description:\"For individuals and small projects\",features:[\"Up to 100 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 4 vCPU and 16 GiB memory per sandbox\",\"Auto Reloa"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$5",
+        "snippet": "ge\"},description:\"For individuals and small projects\",features:[\"Up to 100 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 4 vCPU and 16 GiB memory per sandbox\",\"Auto Reload adds $5 when your balance drops under $2\",\"Email support\"],cta:{label:\"Start for free\",href:`${mR}?offer=developer`,eventName:\"pricing_plan_developer_clicked\"}},{name:\"Pro\",color:\"text-br"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$2",
+        "snippet": "and small projects\",features:[\"Up to 100 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 4 vCPU and 16 GiB memory per sandbox\",\"Auto Reload adds $5 when your balance drops under $2\",\"Email support\"],cta:{label:\"Start for free\",href:`${mR}?offer=developer`,eventName:\"pricing_plan_developer_clicked\"}},{name:\"Pro\",color:\"text-brand\",price:{amount:\"$250\",suffix:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "free",
+        "snippet": "oncurrent sandboxes\",\"Unlimited runtime\",\"Up to 4 vCPU and 16 GiB memory per sandbox\",\"Auto Reload adds $5 when your balance drops under $2\",\"Email support\"],cta:{label:\"Start for free\",href:`${mR}?offer=developer`,eventName:\"pricing_plan_developer_clicked\"}},{name:\"Pro\",color:\"text-brand\",price:{amount:\"$250\",suffix:\"/ month\",note:\"Includes $250 of usage\"},desc"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$250",
+        "snippet": "rops under $2\",\"Email support\"],cta:{label:\"Start for free\",href:`${mR}?offer=developer`,eventName:\"pricing_plan_developer_clicked\"}},{name:\"Pro\",color:\"text-brand\",price:{amount:\"$250\",suffix:\"/ month\",note:\"Includes $250 of usage\"},description:\"For teams running in production\",features:[\"Up to 2,000 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 16 vCPU and"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "$250",
+        "snippet": "abel:\"Start for free\",href:`${mR}?offer=developer`,eventName:\"pricing_plan_developer_clicked\"}},{name:\"Pro\",color:\"text-brand\",price:{amount:\"$250\",suffix:\"/ month\",note:\"Includes $250 of usage\"},description:\"For teams running in production\",features:[\"Up to 2,000 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 16 vCPU and 64 GiB memory per sandbox\",\"Extra usag"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "free",
+        "snippet": "B memory per sandbox\",\"Extra usage billed at the end of each billing period\",\"Priority Slack and email support, first response to P1 issues within 24 hours\"],cta:{label:\"Start for free\",href:`${mR}?offer=pro_monthly`,eventName:\"pricing_plan_pro_clicked\"},featured:!0},{name:\"Enterprise\",color:\"text-ecosystem\",price:{amount:\"Custom\",note:\"Volume pricing available\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "free",
+        "snippet": ":[(0,s.jsx)(\"h1\",{className:\"font-display text-display font-medium text-ink\",children:\"Pricing\"}),(0,s.jsx)(\"p\",{className:\"mt-5 max-w-xl text-lead text-ink-muted\",children:\"Start free, no card required. Then pay for usage.\"})]})}),(0,s.jsx)(l.motion.div,{...t.item(1),className:\"mt-12 grid grid-cols-1 gap-px border border-border bg-border md:grid-cols-3\",childre"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": "lg:px-12\",children:[(0,s.jsxs)(l.motion.div,{...t.item(0),children:[(0,s.jsx)(m.default,{label:\"Pay by the second\",accent:\"info\",title:\"Usage rates\",lead:\"The same rates on every plan. Included usage on every plan is spent at these rates.\"}),(0,s.jsx)(\"div\",{className:\"mt-10 flex shrink-0 items-center md:justify-end\",children:mJ.map((t,r)=>(0,s.jsxs)(\"button\",{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "plan",
+        "snippet": ")(l.motion.div,{...t.item(0),children:[(0,s.jsx)(m.default,{label:\"Pay by the second\",accent:\"info\",title:\"Usage rates\",lead:\"The same rates on every plan. Included usage on every plan is spent at these rates.\"}),(0,s.jsx)(\"div\",{className:\"mt-10 flex shrink-0 items-center md:justify-end\",children:mJ.map((t,r)=>(0,s.jsxs)(\"button\",{type:\"button\",\"aria-pressed\":i"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$1",
+        "snippet": "return 8!==i(function(){},\"length\",{value:8}).length}),h=String(String).split(\"String\"),p=t.exports=function(t,n,a){\"Symbol(\"===s(o(n),0,7)&&(n=\"[\"+c(o(n),/^Symbol\\(([^)]*)\\).*$/,\"$1\")+\"]\"),a&&a.getter&&(n=\"get \"+n),a&&a.setter&&(n=\"set \"+n),(!ut(t,\"name\")||e&&t.name!==n)&&(u?i(t,\"name\",{value:n,configurable:!0}):t.name=n),l&&a&&ut(a,\"arity\")&&t.length!==a.ari"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$1",
+        "snippet": "\\ufeff\",Li=b(\"\".replace),Ui=RegExp(\"^[\"+Mi+\"]+\"),Ni=RegExp(\"(^|[^\"+Mi+\"])[\"+Mi+\"]+$\"),Ci=function(t){return function(e){var r=Wr(j(e));return 1&t&&(r=Li(r,Ui,\"\")),2&t&&(r=Li(r,Ni,\"$1\")),r}},_i={start:Ci(1),end:Ci(2),trim:Ci(3)},Fi=Oe.f,Bi=Rt.f,Di=Ct.f,zi=_i.trim,Wi=\"Number\",qi=i[Wi],Hi=qi.prototype,$i=i.TypeError,Ki=b(\"\".slice),Gi=b(\"\".charCodeAt),Vi=Ue(Wi,!qi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$0",
+        "snippet": "d 0===n[l-1]?bc(s,1):n[l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$0",
+        "snippet": "l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$0",
+        "snippet": "===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[functi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$0",
+        "snippet": "==/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[function(t,r){var n=j(this),o=P(t)?void 0:Q(t,Rc);return o?f(o,t,n,r):f(e,Wr(n),t,r)},function(t,o){var i=kt(this),a=Wr(t);if(\"string\"==typeof o&&-1===Ic(o,n)&&-1===Ic(o,\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$1",
+        "snippet": "^Symbol\\((.*)\\)[^)]+$/,Rh=b(\"\".replace),Ph=b(\"\".slice);so(mh,\"description\",{configurable:!0,get:function(){var t=Eh(this);if(ut(bh,t))return\"\";var e=Oh(t),r=Sh?Ph(e,7,-1):Rh(e,xh,\"$1\");return\"\"===r?void 0:r}}),Ce({global:!0,constructor:!0,forced:!0},{Symbol:wh})}bl(\"hasInstance\"),bl(\"isConcatSpreadable\"),bl(\"iterator\"),bl(\"match\"),bl(\"matchAll\"),bl(\"replace\"),"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$1",
+        "snippet": "=!1,p=!1,v=!1;for(t=Wr(t),e||(s.scheme=\"\",s.username=\"\",s.password=\"\",s.host=null,s.port=null,s.path=[],s.query=null,s.fragment=null,s.cannotBeABaseURL=!1,t=Pd(t,Hd,\"\"),t=Pd(t,$d,\"$1\")),t=Pd(t,Kd,\"\"),n=Wn(t);f<=n.length;){switch(o=n[f],c){case ng:if(!o||!Sd(Nd,o)){if(e)return Md;c=ig;continue}l+=Id(o),c=og;break;case og:if(o&&(Sd(Cd,o)||\"+\"===o||\"-\"===o||\".\"=="
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "y for usage. Developer $20 / month Includes $20 of usage Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of u"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "Developer $20 / month Includes $20 of usage Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estima"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "eloper $20 / month Includes $20 of usage Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "ree Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCPU and 64 GiB memory per sandbox ✓ Extra usage billed at the end of each billing period ✓ Priority Slack and email support, first response to P1 issues within 24 hours Start for free"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCPU and 64 GiB memory per sandbox ✓ Extra usage billed at the end of each billing period ✓ Priority Slack and email support, first response to P1 issues within 24 hours Start for free Start for"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCPU and 64 GiB memory per sandbox ✓ Extra usage billed at the end of each billing period ✓ Priority Slack and email support, first response to P1 issues within 24 hours Start for free Start for free En"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "ted support Book a demo Book a demo Pay by the second Usage rates The same rates on every plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Sha"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "on every plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / h"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour On"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour One template, just th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "cond Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour One template, just the diffs. Sandboxes start from a shared template, do their wor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "te [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour One template, just the diffs. Sandboxes start from a shared template, do their work, and"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "ndboxes start from a shared template, do their work, and pause with their changes saved. You pay for the template once, plus each sandbox’s retained changes—not its full allocated disk. Compute stops billing when paused; storage is billed for as long as you keep it. Estimate Estimate your cost Tell us what you’re building. Get a monthly estimate with a clear bre"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "their work, and pause with their changes saved. You pay for the template once, plus each sandbox’s retained changes—not its full allocated disk. Compute stops billing when paused; storage is billed for as long as you keep it. Estimate Estimate your cost Tell us what you’re building. Get a monthly estimate with a clear breakdown of the numbers behind it. 01 Describe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "et a monthly estimate with a clear breakdown of the numbers behind it. 01 Describe your workload What will your sandboxes do? Include run frequency, duration, and sizes—or monthly vCPU-hours and GiB-hours. For storage, include shared template size, retained sandbox count, and average changed data per sandbox. Leave out secrets and customer data. Your submission"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "timate with a clear breakdown of the numbers behind it. 01 Describe your workload What will your sandboxes do? Include run frequency, duration, and sizes—or monthly vCPU-hours and GiB-hours. For storage, include shared template size, retained sandbox count, and average changed data per sandbox. Leave out secrets and customer data. Your submission and visit cont"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "lear breakdown of the numbers behind it. 01 Describe your workload What will your sandboxes do? Include run frequency, duration, and sizes—or monthly vCPU-hours and GiB-hours. For storage, include shared template size, retained sandbox count, and average changed data per sandbox. Leave out secrets and customer data. Your submission and visit context may be reviewed"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "e usage cost 02 Your estimate A clear picture of what you’ll spend. Describe your workload to see a suggested plan, monthly cost, and the assumptions behind it. Compute: $ 0.0504 /vCPU-hour · Memory: $ 0.0162 /GiB-hour · Storage: $ 0.000108 /GiB-hour retained. Estimates exclude taxes, network, and external model API charges. Missing storage details are marked as"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "02 Your estimate A clear picture of what you’ll spend. Describe your workload to see a suggested plan, monthly cost, and the assumptions behind it. Compute: $ 0.0504 /vCPU-hour · Memory: $ 0.0162 /GiB-hour · Storage: $ 0.000108 /GiB-hour retained. Estimates exclude taxes, network, and external model API charges. Missing storage details are marked as pending. Actu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "A clear picture of what you’ll spend. Describe your workload to see a suggested plan, monthly cost, and the assumptions behind it. Compute: $ 0.0504 /vCPU-hour · Memory: $ 0.0162 /GiB-hour · Storage: $ 0.000108 /GiB-hour retained. Estimates exclude taxes, network, and external model API charges. Missing storage details are marked as pending. Actual usage may va"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "ture of what you’ll spend. Describe your workload to see a suggested plan, monthly cost, and the assumptions behind it. Compute: $ 0.0504 /vCPU-hour · Memory: $ 0.0162 /GiB-hour · Storage: $ 0.000108 /GiB-hour retained. Estimates exclude taxes, network, and external model API charges. Missing storage details are marked as pending. Actual usage may vary. Superserve"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "pend. Describe your workload to see a suggested plan, monthly cost, and the assumptions behind it. Compute: $ 0.0504 /vCPU-hour · Memory: $ 0.0162 /GiB-hour · Storage: $ 0.000108 /GiB-hour retained. Estimates exclude taxes, network, and external model API charges. Missing storage details are marked as pending. Actual usage may vary. Superserve Virtual machines"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "d it. Compute: $ 0.0504 /vCPU-hour · Memory: $ 0.0162 /GiB-hour · Storage: $ 0.000108 /GiB-hour retained. Estimates exclude taxes, network, and external model API charges. Missing storage details are marked as pending. Actual usage may vary. Superserve Virtual machines for long-running agents. Backed by Y Combinator. Product Pricing Blog Trust center Book a demo De"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "persistent",
+        "snippet": "@id\":\"https://www.superserve.ai/#webapp\",\"name\":\"Superserve\",\"description\":\"Virtual machines for long-running agents. Build and run complex applications in isolated sandboxes with persistent storage and programmable networking.\",\"url\":\"https://www.superserve.ai/\",\"image\":\"https://www.superserve.ai/cover.png\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSyste"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "://www.superserve.ai/#webapp\",\"name\":\"Superserve\",\"description\":\"Virtual machines for long-running agents. Build and run complex applications in isolated sandboxes with persistent storage and programmable networking.\",\"url\":\"https://www.superserve.ai/\",\"image\":\"https://www.superserve.ai/cover.png\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Any\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "persistent",
+        "snippet": "/schema.org\",\"@type\":\"Product\",\"name\":\"Superserve Sandboxes\",\"description\":\"Virtual machines for long-running agents. Build and run complex applications in isolated sandboxes with persistent storage and programmable networking.\",\"image\":\"https://www.superserve.ai/cover.png\",\"brand\":{\"@type\":\"Organization\",\"name\":\"Superserve\"},\"offers\":{\"@type\":\"AggregateOffer\",\"priceC"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "\",\"@type\":\"Product\",\"name\":\"Superserve Sandboxes\",\"description\":\"Virtual machines for long-running agents. Build and run complex applications in isolated sandboxes with persistent storage and programmable networking.\",\"image\":\"https://www.superserve.ai/cover.png\",\"brand\":{\"@type\":\"Organization\",\"name\":\"Superserve\"},\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": ":\"Developer\",\"description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2, and email support is included.\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceS"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "r\",\"description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2, and email support is included.\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecificat"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2, and email support is included.\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"p"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": "www.superserve.ai/pricing/\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"$250 a month, including $250 of usage. Up to 2,000 concurrent sandboxes, unlimited runtime, each up to 16 vCPU / 64 GiB memory, extra usage billed at the end of each billing period, and priority Slack and email support with a 24-hour first response for P1 issues.\",\"price\":\"250\",\"priceCurre"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "erve.ai/pricing/\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"$250 a month, including $250 of usage. Up to 2,000 concurrent sandboxes, unlimited runtime, each up to 16 vCPU / 64 GiB memory, extra usage billed at the end of each billing period, and priority Slack and email support with a 24-hour first response for P1 issues.\",\"price\":\"250\",\"priceCurrency\":\"USD"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": ".ai/pricing/\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"$250 a month, including $250 of usage. Up to 2,000 concurrent sandboxes, unlimited runtime, each up to 16 vCPU / 64 GiB memory, extra usage billed at the end of each billing period, and priority Slack and email support with a 24-hour first response for P1 issues.\",\"price\":\"250\",\"priceCurrency\":\"USD\",\"pric"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "persistent",
+        "snippet": "\",\"5\",{\"rel\":\"manifest\",\"href\":\"https://www.superserve.ai/manifest.json\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"meta\",\"6\",{\"name\":\"keywords\",\"content\":\"AI sandbox,cloud sandbox for AI,persistent sandbox,long-running agents,virtual machines for AI agents,microVM,sandbox API,pause resume sandbox,code interpreter API,coding agent infrastructure,TypeScript sandbox SDK,AI infr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "persistent",
+        "snippet": "w.superserve.ai/#webapp\\\\\",\\\\\"name\\\\\":\\\\\"Superserve\\\\\",\\\\\"description\\\\\":\\\\\"Virtual machines for long-running agents. Build and run complex applications in isolated sandboxes with persistent storage and programmable networking.\\\\\",\\\\\"url\\\\\":\\\\\"https://www.superserve.ai/\\\\\",\\\\\"image\\\\\":\\\\\"https://www.superserve.ai/cover.png\\\\\",\\\\\"applicationCategory\\\\\":\\\\\"DeveloperAppl"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "e.ai/#webapp\\\\\",\\\\\"name\\\\\":\\\\\"Superserve\\\\\",\\\\\"description\\\\\":\\\\\"Virtual machines for long-running agents. Build and run complex applications in isolated sandboxes with persistent storage and programmable networking.\\\\\",\\\\\"url\\\\\":\\\\\"https://www.superserve.ai/\\\\\",\\\\\"image\\\\\":\\\\\"https://www.superserve.ai/cover.png\\\\\",\\\\\"applicationCategory\\\\\":\\\\\"DeveloperApplication\\"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Persistent",
+        "snippet": "\",null,{\"unoptimized\":true,\"src\":\"https://www.sota2.com/recognition/assets/2026-11-10-e3-100/superserve-maintain-agent-sessions-number-one.svg\",\"alt\":\"Superserve — #1 for Maintain Persistent Agent Sessions for AI agents, SOTA2 November 10, 2026 ranking\",\"width\":96,\"height\":96,\"loading\":\"lazy\",\"className\":\"block size-24\"}]}],[\"$\",\"a\",\"https://www.sota2.com/recognition/"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "Persistent",
+        "snippet": "nt-sessions_2026-11-10-e3-100\",src:\"https://www.sota2.com/recognition/assets/2026-11-10-e3-100/superserve-maintain-agent-sessions-number-one.svg\",alt:\"Superserve — #1 for Maintain Persistent Agent Sessions for AI agents, SOTA2 November 10, 2026 ranking\"},{href:\"https://www.sota2.com/rankings/industries/agent-native/execute-code-in-sandboxes/editions/2026-11-10-e3-100?"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "persistent",
+        "snippet": "edin.com/company/super-serve-ai\",icon:\"linkedin\"}],copyright:`\\xa9 ${new Date().getFullYear()} Superserve Inc.`},careers:{headline:\"Join Superserve\",subheadline:\"Help us build the persistent sandbox runtime for AI.\",cta:\"View Open Roles\",ctaLink:\"https://superserve.notion.site/careers-superserve\"}};var d=e.i(7670),f=e.i(19056);function p(...e){return(0,f.twMerge)((0,d"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_105.0s2_03bfh.js",
+        "match": "cpu",
+        "snippet": "y\":ew()}],\"scale-z\":[{\"scale-z\":ew()}],\"scale-3d\":[\"scale-3d\"],skew:[{skew:ev()}],\"skew-x\":[{\"skew-x\":ev()}],\"skew-y\":[{\"skew-y\":ev()}],transform:[{transform:[Z,D,\"\",\"none\",\"gpu\",\"cpu\"]}],\"transform-origin\":[{origin:v()}],\"transform-style\":[{transform:[\"3d\",\"flat\"]}],translate:[{translate:ey()}],\"translate-x\":[{\"translate-x\":ey()}],\"translate-y\":[{\"translate-y\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "memory",
+        "snippet": "i&&iR(r,sd(i)),r}function sm(){try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){return}}var sy=[\"cookie\",\"localstorage\",\"localstorage+cookie\",\"sessionstorage\",\"memory\"];class sb{constructor(e,t){this.qt=e,this.props={},this.mr=!1,this.yr=(e=>{var t=\"\";return e.token&&(t=e.token.replace(/\\+/g,\"PL\").replace(/\\//g,\"SL\").replace(/=/g,\"EQ\")),e.persi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "memory",
+        "snippet": "removeItem(e),iV.q(e,i)}catch(e){iG.D(e)}}})),n=e.persistence.toLowerCase();return\"localstorage\"===n&&iG.R()?iG:\"localstorage+cookie\"===n&&r.R()?r:\"sessionstorage\"===n&&iZ.R()?iZ:\"memory\"===n?iK:\"cookie\"===n?iV:r.R()?r:iV}wr(e){var t=null!=e?e:this.qt.feature_flag_cache_ttl_ms;if(!t||0>=t)return!1;var i=this.props[t9];return!i||\"number\"!=typeof i||Date.now()-i>t}p"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "memory",
+        "snippet": "outMs(){return this._sessionTimeoutMs}onSessionId(e){return j(this.ui)&&(this.ui=[]),this.ui.push(e),this.di&&e(this.di,this.ci),()=>{this.ui=this.ui.filter(t=>t!==e)}}yi(){return\"memory\"!==this.qt.persistence&&!this.ni._r&&iZ.R()}xi(e){e!==this.ci&&(this.ci=e,this.yi()&&iZ.N(this.gi,e))}Si(){return this.ci?this.ci:this.yi()?iZ.F(this.gi):null}bi(e,t,i){e===this.d"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "memory",
+        "snippet": ".compression=i.disable_compression?void 0:sO.GZipJS;var r,n,o=this.Hi();this.persistence=new sb(this.config,o),this.sessionPersistence=\"sessionStorage\"===this.config.persistence||\"memory\"===this.config.persistence?this.persistence:new sb(v({},this.config,{persistence:\"sessionStorage\"}),o);var a=v({},this.persistence.props),l=v({},this.sessionPersistence.props);thi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "memory",
+        "snippet": "config,rX(e));var i,s,r,n,o,a,l,u,c,h,d=this.Hi();null==(i=this.persistence)||i.update_config(this.config,t,d),this.sessionPersistence=\"sessionStorage\"===this.config.persistence||\"memory\"===this.config.persistence?this.persistence:new sb(v({},this.config,{persistence:\"sessionStorage\"}),d);var _=this.Di(this.config.debug);Y(_)&&(this.config.debug=_),Y(this.config.d"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "rprise\",u=t.storageGroups?m_(t.storageGroups)?.monthlyCost??null:null,l=n+r+(u??0),d=\"Enterprise\"===s?null:mk[s].monthlyFee,c=null===d?null:Math.max(0,l-d);return{plan:s,compute:n,memory:r,storage:u,usage:l,sandboxHours:i?null:a,monthlyFee:d,includedUsage:d,additionalUsage:c,monthlyTotal:null===d?null:d+c,concurrencyIsAssumed:i?null===i.peakConcurrency||i.peakConc"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": "=t.storageGroups?m_(t.storageGroups)?.monthlyCost??null:null,l=n+r+(u??0),d=\"Enterprise\"===s?null:mk[s].monthlyFee,c=null===d?null:Math.max(0,l-d);return{plan:s,compute:n,memory:r,storage:u,usage:l,sandboxHours:i?null:a,monthlyFee:d,includedUsage:d,additionalUsage:c,monthlyTotal:null===d?null:d+c,concurrencyIsAssumed:i?null===i.peakConcurrency||i.peakConcurrencyIsA"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "l:\"CI runners\",description:\"We run 3,000 CI jobs per month. Each job starts a fresh sandbox from the same runner template, runs builds and tests for 12 minutes using 2 vCPUs and 4 GiB RAM, then deletes the sandbox and its disk. Up to 20 jobs run at once. We keep the shared runner template all month; its size and the changed data per job haven’t been measured ye"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "RAM",
+        "snippet": "I runners\",description:\"We run 3,000 CI jobs per month. Each job starts a fresh sandbox from the same runner template, runs builds and tests for 12 minutes using 2 vCPUs and 4 GiB RAM, then deletes the sandbox and its disk. Up to 20 jobs run at once. We keep the shared runner template all month; its size and the changed data per job haven’t been measured yet.\"}"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "disk",
+        "snippet": "I jobs per month. Each job starts a fresh sandbox from the same runner template, runs builds and tests for 12 minutes using 2 vCPUs and 4 GiB RAM, then deletes the sandbox and its disk. Up to 20 jobs run at once. We keep the shared runner template all month; its size and the changed data per job haven’t been measured yet.\"},{id:\"coding-agents\",label:\"Coding agen"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "aven’t been measured yet.\"},{id:\"coding-agents\",label:\"Coding agents\",description:\"We run 100 coding-agent sandboxes a day for 30 minutes each, every day. Each needs 2 vCPUs and 4 GiB of memory. Up to 10 run at once.\"},{id:\"browser-automation\",label:\"Browser automation\",description:\"We run 500 browser automation jobs every weekday, each in its own sandbox for 5"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "been measured yet.\"},{id:\"coding-agents\",label:\"Coding agents\",description:\"We run 100 coding-agent sandboxes a day for 30 minutes each, every day. Each needs 2 vCPUs and 4 GiB of memory. Up to 10 run at once.\"},{id:\"browser-automation\",label:\"Browser automation\",description:\"We run 500 browser automation jobs every weekday, each in its own sandbox for 5 minutes."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": ",{id:\"browser-automation\",label:\"Browser automation\",description:\"We run 500 browser automation jobs every weekday, each in its own sandbox for 5 minutes. Each needs 2 vCPUs and 4 GiB of memory. We allow up to 20 concurrent jobs.\"},{id:\"preview-environments\",label:\"Preview environments\",description:\"We create 100 pull-request preview environments per month, eac"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "rowser-automation\",label:\"Browser automation\",description:\"We run 500 browser automation jobs every weekday, each in its own sandbox for 5 minutes. Each needs 2 vCPUs and 4 GiB of memory. We allow up to 20 concurrent jobs.\"},{id:\"preview-environments\",label:\"Preview environments\",description:\"We create 100 pull-request preview environments per month, each in its o"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "jobs.\"},{id:\"preview-environments\",label:\"Preview environments\",description:\"We create 100 pull-request preview environments per month, each in its own sandbox with 2 vCPUs and 4 GiB RAM. Each environment runs for 2 hours total across a 3-day review period and stays paused between reviews. We delete its disk after those 3 days. Up to 5 environments run at once"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "RAM",
+        "snippet": "s.\"},{id:\"preview-environments\",label:\"Preview environments\",description:\"We create 100 pull-request preview environments per month, each in its own sandbox with 2 vCPUs and 4 GiB RAM. Each environment runs for 2 hours total across a 3-day review period and stays paused between reviews. We delete its disk after those 3 days. Up to 5 environments run at once. Th"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "disk",
+        "snippet": "per month, each in its own sandbox with 2 vCPUs and 4 GiB RAM. Each environment runs for 2 hours total across a 3-day review period and stays paused between reviews. We delete its disk after those 3 days. Up to 5 environments run at once. They share one application template that we keep all month. We haven’t measured template or changed-data sizes yet.\"},{id:\"da"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "essing-jobs\",label:\"Data-processing jobs\",description:\"We run 1,000 data-processing jobs per month. Each starts a fresh sandbox, processes files for 15 minutes using 4 vCPUs and 8 GiB RAM, then exports results and deletes its disk. Up to 10 jobs run at once. All jobs use the same template, kept all month. Template size and changed data per job are not measured"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "RAM",
+        "snippet": "ng-jobs\",label:\"Data-processing jobs\",description:\"We run 1,000 data-processing jobs per month. Each starts a fresh sandbox, processes files for 15 minutes using 4 vCPUs and 8 GiB RAM, then exports results and deletes its disk. Up to 10 jobs run at once. All jobs use the same template, kept all month. Template size and changed data per job are not measured yet."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "disk",
+        "snippet": "ription:\"We run 1,000 data-processing jobs per month. Each starts a fresh sandbox, processes files for 15 minutes using 4 vCPUs and 8 GiB RAM, then exports results and deletes its disk. Up to 10 jobs run at once. All jobs use the same template, kept all month. Template size and changed data per job are not measured yet. Estimate the sandbox costs; external stora"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": "disk. Up to 10 jobs run at once. All jobs use the same template, kept all month. Template size and changed data per job are not measured yet. Estimate the sandbox costs; external storage and data-transfer costs are separate.\"},{id:\"always-on-agents\",label:\"Always-on agents\",description:\"We keep 3 agent sandboxes running 24/7. Each needs 1 vCPU and 2 GiB of memory."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "vCPU",
+        "snippet": "x costs; external storage and data-transfer costs are separate.\"},{id:\"always-on-agents\",label:\"Always-on agents\",description:\"We keep 3 agent sandboxes running 24/7. Each needs 1 vCPU and 2 GiB of memory.\"},{id:\"shared-template\",label:\"Shared template\",description:\"We start 100 sandboxes per month, all from the same template containing our code and dependencies"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "ternal storage and data-transfer costs are separate.\"},{id:\"always-on-agents\",label:\"Always-on agents\",description:\"We keep 3 agent sandboxes running 24/7. Each needs 1 vCPU and 2 GiB of memory.\"},{id:\"shared-template\",label:\"Shared template\",description:\"We start 100 sandboxes per month, all from the same template containing our code and dependencies. Each run"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "storage and data-transfer costs are separate.\"},{id:\"always-on-agents\",label:\"Always-on agents\",description:\"We keep 3 agent sandboxes running 24/7. Each needs 1 vCPU and 2 GiB of memory.\"},{id:\"shared-template\",label:\"Shared template\",description:\"We start 100 sandboxes per month, all from the same template containing our code and dependencies. Each runs a task f"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "ed template\",description:\"We start 100 sandboxes per month, all from the same template containing our code and dependencies. Each runs a task for 30–60 minutes using 2 vCPUs and 4 GiB RAM, then pauses with its work saved. We keep each disk for 7 days from creation, including time paused, then delete it. The shared template stays stored all month. Up to 10 sandb"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "RAM",
+        "snippet": "emplate\",description:\"We start 100 sandboxes per month, all from the same template containing our code and dependencies. Each runs a task for 30–60 minutes using 2 vCPUs and 4 GiB RAM, then pauses with its work saved. We keep each disk for 7 days from creation, including time paused, then delete it. The shared template stays stored all month. Up to 10 sandboxes"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "disk",
+        "snippet": "nth, all from the same template containing our code and dependencies. Each runs a task for 30–60 minutes using 2 vCPUs and 4 GiB RAM, then pauses with its work saved. We keep each disk for 7 days from creation, including time paused, then delete it. The shared template stays stored all month. Up to 10 sandboxes run at once. We haven’t measured the template size"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "vCPU",
+        "snippet": "es run at once. We haven’t measured the template size or how much data each sandbox changes yet.\"},{id:\"monthly-usage-totals\",label:\"Monthly usage totals\",description:\"We use 285k vCPU-hours and 570k GiB-hours per month, with a few hundred active sandboxes and a few thousand paused.\"}];var mj=t.i(68871);let mD=[{key:\"templateGiB\",label:\"Shared template (GiB)\",st"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "aven’t measured the template size or how much data each sandbox changes yet.\"},{id:\"monthly-usage-totals\",label:\"Monthly usage totals\",description:\"We use 285k vCPU-hours and 570k GiB-hours per month, with a few hundred active sandboxes and a few thousand paused.\"}];var mj=t.i(68871);let mD=[{key:\"templateGiB\",label:\"Shared template (GiB)\",step:\"any\"},{key:\"ret"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "85k vCPU-hours and 570k GiB-hours per month, with a few hundred active sandboxes and a few thousand paused.\"}];var mj=t.i(68871);let mD=[{key:\"templateGiB\",label:\"Shared template (GiB)\",step:\"any\"},{key:\"retainedSandboxes\",label:\"Retained sandboxes\",step:\"1\"},{key:\"changedGiB\",label:\"Diff per sandbox (GiB)\",step:\"any\"},{key:\"allocatedGiB\",label:\"Allocated disk"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "8871);let mD=[{key:\"templateGiB\",label:\"Shared template (GiB)\",step:\"any\"},{key:\"retainedSandboxes\",label:\"Retained sandboxes\",step:\"1\"},{key:\"changedGiB\",label:\"Diff per sandbox (GiB)\",step:\"any\"},{key:\"allocatedGiB\",label:\"Allocated disk per sandbox (GiB)\",step:\"any\"},{key:\"templateHours\",label:\"Template hours / month\",step:\"any\"},{key:\"hoursPerSandbox\",label"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "disk",
+        "snippet": "(GiB)\",step:\"any\"},{key:\"retainedSandboxes\",label:\"Retained sandboxes\",step:\"1\"},{key:\"changedGiB\",label:\"Diff per sandbox (GiB)\",step:\"any\"},{key:\"allocatedGiB\",label:\"Allocated disk per sandbox (GiB)\",step:\"any\"},{key:\"templateHours\",label:\"Template hours / month\",step:\"any\"},{key:\"hoursPerSandbox\",label:\"Retained hours / sandbox / month\",step:\"any\"}],mO=[{ke"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "},{key:\"retainedSandboxes\",label:\"Retained sandboxes\",step:\"1\"},{key:\"changedGiB\",label:\"Diff per sandbox (GiB)\",step:\"any\"},{key:\"allocatedGiB\",label:\"Allocated disk per sandbox (GiB)\",step:\"any\"},{key:\"templateHours\",label:\"Template hours / month\",step:\"any\"},{key:\"hoursPerSandbox\",label:\"Retained hours / sandbox / month\",step:\"any\"}],mO=[{key:\"vcpuHours\",lab"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "vCPU",
+        "snippet": "tep:\"any\"},{key:\"templateHours\",label:\"Template hours / month\",step:\"any\"},{key:\"hoursPerSandbox\",label:\"Retained hours / sandbox / month\",step:\"any\"}],mO=[{key:\"vcpuHours\",label:\"vCPU-hours / month\",min:0,step:\"any\"},{key:\"memoryGiBHours\",label:\"GiB-hours / month\",min:0,step:\"any\"},{key:\"peakConcurrency\",label:\"Peak active sandboxes\",min:0,step:\"1\"},{key:\"maxVc"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": ":\"any\"},{key:\"hoursPerSandbox\",label:\"Retained hours / sandbox / month\",step:\"any\"}],mO=[{key:\"vcpuHours\",label:\"vCPU-hours / month\",min:0,step:\"any\"},{key:\"memoryGiBHours\",label:\"GiB-hours / month\",min:0,step:\"any\"},{key:\"peakConcurrency\",label:\"Peak active sandboxes\",min:0,step:\"1\"},{key:\"maxVcpus\",label:\"Max vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"maxMemo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "n:0,step:\"any\"},{key:\"peakConcurrency\",label:\"Peak active sandboxes\",min:0,step:\"1\"},{key:\"maxVcpus\",label:\"Max vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"maxMemoryGiB\",label:\"Max memory / sandbox (GiB)\",min:.25,step:\"any\"},{key:\"maxStorageGiB\",label:\"Max disk / sandbox (GiB)\",min:0,step:\"any\"}],mZ=[{key:\"monthlyRuns\",label:\"Runs / month\",min:0,step:\"any\"},{key:\"m"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "ey:\"peakConcurrency\",label:\"Peak active sandboxes\",min:0,step:\"1\"},{key:\"maxVcpus\",label:\"Max vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"maxMemoryGiB\",label:\"Max memory / sandbox (GiB)\",min:.25,step:\"any\"},{key:\"maxStorageGiB\",label:\"Max disk / sandbox (GiB)\",min:0,step:\"any\"}],mZ=[{key:\"monthlyRuns\",label:\"Runs / month\",min:0,step:\"any\"},{key:\"minutesPerRun\",l"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "disk",
+        "snippet": "tep:\"1\"},{key:\"maxVcpus\",label:\"Max vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"maxMemoryGiB\",label:\"Max memory / sandbox (GiB)\",min:.25,step:\"any\"},{key:\"maxStorageGiB\",label:\"Max disk / sandbox (GiB)\",min:0,step:\"any\"}],mZ=[{key:\"monthlyRuns\",label:\"Runs / month\",min:0,step:\"any\"},{key:\"minutesPerRun\",label:\"Minutes / run\",min:.001,step:\"any\"},{key:\"vcpus\",labe"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "axVcpus\",label:\"Max vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"maxMemoryGiB\",label:\"Max memory / sandbox (GiB)\",min:.25,step:\"any\"},{key:\"maxStorageGiB\",label:\"Max disk / sandbox (GiB)\",min:0,step:\"any\"}],mZ=[{key:\"monthlyRuns\",label:\"Runs / month\",min:0,step:\"any\"},{key:\"minutesPerRun\",label:\"Minutes / run\",min:.001,step:\"any\"},{key:\"vcpus\",label:\"vCPUs / sand"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "Memory",
+        "snippet": "l:\"Runs / month\",min:0,step:\"any\"},{key:\"minutesPerRun\",label:\"Minutes / run\",min:.001,step:\"any\"},{key:\"vcpus\",label:\"vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"memoryGiB\",label:\"Memory / sandbox (GiB)\",min:.25,step:\"any\"},{key:\"storageGiB\",label:\"Disk / sandbox (GiB)\",min:0,step:\"any\"},{key:\"peakConcurrency\",label:\"Peak concurrency\",min:0,step:\"1\"}],mA=t=>null=="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "in:0,step:\"any\"},{key:\"minutesPerRun\",label:\"Minutes / run\",min:.001,step:\"any\"},{key:\"vcpus\",label:\"vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"memoryGiB\",label:\"Memory / sandbox (GiB)\",min:.25,step:\"any\"},{key:\"storageGiB\",label:\"Disk / sandbox (GiB)\",min:0,step:\"any\"},{key:\"peakConcurrency\",label:\"Peak concurrency\",min:0,step:\"1\"}],mA=t=>null===t?\"\":String(Nu"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "Disk",
+        "snippet": "s / run\",min:.001,step:\"any\"},{key:\"vcpus\",label:\"vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"memoryGiB\",label:\"Memory / sandbox (GiB)\",min:.25,step:\"any\"},{key:\"storageGiB\",label:\"Disk / sandbox (GiB)\",min:0,step:\"any\"},{key:\"peakConcurrency\",label:\"Peak concurrency\",min:0,step:\"1\"}],mA=t=>null===t?\"\":String(Number(t.toFixed(t>0&&t<1?4:2))),mP=t=>{let i,n,r,a,o,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "1,step:\"any\"},{key:\"vcpus\",label:\"vCPUs / sandbox\",min:.25,step:\"any\"},{key:\"memoryGiB\",label:\"Memory / sandbox (GiB)\",min:.25,step:\"any\"},{key:\"storageGiB\",label:\"Disk / sandbox (GiB)\",min:0,step:\"any\"},{key:\"peakConcurrency\",label:\"Peak concurrency\",min:0,step:\"1\"}],mA=t=>null===t?\"\":String(Number(t.toFixed(t>0&&t<1?4:2))),mP=t=>{let i,n,r,a,o,l=(0,u.c)(17),{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "ength:4e3,disabled:x,value:i,onChange:t=>{n(t.target.value),I(null)},placeholder:\"We run 100 coding agents a day, each in a sandbox for around 30 minutes. Each needs 2 vCPUs and 4 GiB of memory, with up to 10 running at once…\",\"aria-describedby\":\"workload-hint\",className:\"w-full resize-y border border-border-strong bg-surface px-4 py-4 text-base leading-relaxed"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "e3,disabled:x,value:i,onChange:t=>{n(t.target.value),I(null)},placeholder:\"We run 100 coding agents a day, each in a sandbox for around 30 minutes. Each needs 2 vCPUs and 4 GiB of memory, with up to 10 running at once…\",\"aria-describedby\":\"workload-hint\",className:\"w-full resize-y border border-border-strong bg-surface px-4 py-4 text-base leading-relaxed text-ink"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "vCPU",
+        "snippet": "-3 flex justify-between gap-4 text-xs leading-relaxed text-ink-faint\",children:[(0,s.jsxs)(\"p\",{id:\"workload-hint\",children:[\"Include run frequency, duration, and sizes—or monthly vCPU-hours and GiB-hours. For storage, include shared template size, retained sandbox count, and average changed data per sandbox. Leave out secrets and customer data. Your submission"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "-between gap-4 text-xs leading-relaxed text-ink-faint\",children:[(0,s.jsxs)(\"p\",{id:\"workload-hint\",children:[\"Include run frequency, duration, and sizes—or monthly vCPU-hours and GiB-hours. For storage, include shared template size, retained sandbox count, and average changed data per sandbox. Leave out secrets and customer data. Your submission and visit cont"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": "text-xs leading-relaxed text-ink-faint\",children:[(0,s.jsxs)(\"p\",{id:\"workload-hint\",children:[\"Include run frequency, duration, and sizes—or monthly vCPU-hours and GiB-hours. For storage, include shared template size, retained sandbox count, and average changed data per sandbox. Leave out secrets and customer data. Your submission and visit context may be reviewed"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": "urrency. Confirm peak concurrency below to check plan fit.\":\"Based on your sandbox sizes and concurrency.\"})]}),(0,s.jsx)(\"p\",{className:\"text-sm text-ink-muted\",children:null===D.storage?\"Monthly compute & memory · storage pending\":\"Estimated monthly cost · including storage\"}),(0,s.jsx)(\"p\",{className:\"mt-5 font-display text-5xl leading-none font-medium tracking-"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "rrency below to check plan fit.\":\"Based on your sandbox sizes and concurrency.\"})]}),(0,s.jsx)(\"p\",{className:\"text-sm text-ink-muted\",children:null===D.storage?\"Monthly compute & memory · storage pending\":\"Estimated monthly cost · including storage\"}),(0,s.jsx)(\"p\",{className:\"mt-5 font-display text-5xl leading-none font-medium tracking-tighter break-words text-b"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": "low to check plan fit.\":\"Based on your sandbox sizes and concurrency.\"})]}),(0,s.jsx)(\"p\",{className:\"text-sm text-ink-muted\",children:null===D.storage?\"Monthly compute & memory · storage pending\":\"Estimated monthly cost · including storage\"}),(0,s.jsx)(\"p\",{className:\"mt-5 font-display text-5xl leading-none font-medium tracking-tighter break-words text-brand tabul"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": "and concurrency.\"})]}),(0,s.jsx)(\"p\",{className:\"text-sm text-ink-muted\",children:null===D.storage?\"Monthly compute & memory · storage pending\":\"Estimated monthly cost · including storage\"}),(0,s.jsx)(\"p\",{className:\"mt-5 font-display text-5xl leading-none font-medium tracking-tighter break-words text-brand tabular-nums md:text-6xl\",children:mz(D.monthlyTotal)}),(0"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "Memory",
+        "snippet": "estimated additional usage.\"}),(0,s.jsx)(\"dl\",{className:\"mt-8 divide-y divide-dashed divide-border border-y border-dashed border-border text-sm\",children:[[\"Compute\",D.compute],[\"Memory\",D.memory],...null===D.storage?[]:[[\"Storage\",D.storage]],[\"Total usage\",D.usage],[`${D.plan} plan / month`,D.monthlyFee],[\"Usage covered by plan\",-Math.min(D.includedUsage,D.usag"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "additional usage.\"}),(0,s.jsx)(\"dl\",{className:\"mt-8 divide-y divide-dashed divide-border border-y border-dashed border-border text-sm\",children:[[\"Compute\",D.compute],[\"Memory\",D.memory],...null===D.storage?[]:[[\"Storage\",D.storage]],[\"Total usage\",D.usage],[`${D.plan} plan / month`,D.monthlyFee],[\"Usage covered by plan\",-Math.min(D.includedUsage,D.usage)],[\"Addi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": ",(0,s.jsx)(\"dl\",{className:\"mt-8 divide-y divide-dashed divide-border border-y border-dashed border-border text-sm\",children:[[\"Compute\",D.compute],[\"Memory\",D.memory],...null===D.storage?[]:[[\"Storage\",D.storage]],[\"Total usage\",D.usage],[`${D.plan} plan / month`,D.monthlyFee],[\"Usage covered by plan\",-Math.min(D.includedUsage,D.usage)],[\"Additional usage\",D.addit"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "Storage",
+        "snippet": "\",{className:\"mt-8 divide-y divide-dashed divide-border border-y border-dashed border-border text-sm\",children:[[\"Compute\",D.compute],[\"Memory\",D.memory],...null===D.storage?[]:[[\"Storage\",D.storage]],[\"Total usage\",D.usage],[`${D.plan} plan / month`,D.monthlyFee],[\"Usage covered by plan\",-Math.min(D.includedUsage,D.usage)],[\"Additional usage\",D.additionalUsage]].m"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": "e:\"mt-8 divide-y divide-dashed divide-border border-y border-dashed border-border text-sm\",children:[[\"Compute\",D.compute],[\"Memory\",D.memory],...null===D.storage?[]:[[\"Storage\",D.storage]],[\"Total usage\",D.usage],[`${D.plan} plan / month`,D.monthlyFee],[\"Usage covered by plan\",-Math.min(D.includedUsage,D.usage)],[\"Additional usage\",D.additionalUsage]].map(([t,i])="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": ", not credit purchase increments.\"})]}):j?.storageGroups?(0,s.jsxs)(\"div\",{className:\"py-6\",children:[(0,s.jsx)(\"p\",{className:\"text-sm text-ink-muted\",children:\"Estimated monthly storage usage\"}),(0,s.jsx)(\"p\",{className:\"mt-5 font-display text-5xl font-medium tracking-tighter text-brand tabular-nums\",children:O?.monthlyCost!=null?mz(O.monthlyCost):\"Storage pendin"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "Storage",
+        "snippet": "onthly storage usage\"}),(0,s.jsx)(\"p\",{className:\"mt-5 font-display text-5xl font-medium tracking-tighter text-brand tabular-nums\",children:O?.monthlyCost!=null?mz(O.monthlyCost):\"Storage pending\"}),(0,s.jsx)(\"p\",{className:\"mt-3 text-xs leading-relaxed text-ink-muted\",children:\"Storage usage before plan credits. Add CPU, memory, and runtime to estimate the full mo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "Storage",
+        "snippet": "ghter text-brand tabular-nums\",children:O?.monthlyCost!=null?mz(O.monthlyCost):\"Storage pending\"}),(0,s.jsx)(\"p\",{className:\"mt-3 text-xs leading-relaxed text-ink-muted\",children:\"Storage usage before plan credits. Add CPU, memory, and runtime to estimate the full monthly bill.\"})]}):(0,s.jsxs)(\"div\",{className:\"flex flex-1 flex-col justify-center py-12\",children:["
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "CPU",
+        "snippet": ":O?.monthlyCost!=null?mz(O.monthlyCost):\"Storage pending\"}),(0,s.jsx)(\"p\",{className:\"mt-3 text-xs leading-relaxed text-ink-muted\",children:\"Storage usage before plan credits. Add CPU, memory, and runtime to estimate the full monthly bill.\"})]}):(0,s.jsxs)(\"div\",{className:\"flex flex-1 flex-col justify-center py-12\",children:[(0,s.jsx)(p,{\"aria-hidden\":!0,class"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "memory",
+        "snippet": "onthlyCost!=null?mz(O.monthlyCost):\"Storage pending\"}),(0,s.jsx)(\"p\",{className:\"mt-3 text-xs leading-relaxed text-ink-muted\",children:\"Storage usage before plan credits. Add CPU, memory, and runtime to estimate the full monthly bill.\"})]}):(0,s.jsxs)(\"div\",{className:\"flex flex-1 flex-col justify-center py-12\",children:[(0,s.jsx)(p,{\"aria-hidden\":!0,className:\"mb"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "storage",
+        "snippet": "&&(0,s.jsx)(\"p\",{className:\"mt-5 text-sm leading-relaxed text-ink-muted\",children:O?(0,s.jsxs)(s.Fragment,{children:[(0,s.jsx)(\"span\",{className:\"text-ink\",children:\"Copy-on-write storage:\"}),\" \",mN(O.templateGiB),\" GiB of shared templates +\",\" \",mN(O.diffGiB),\" GiB of sandbox diffs.\",null!==O.allocatedGiB&&(0,s.jsxs)(s.Fragment,{children:[\" \",mN(O.totalGiB),\" GiB"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "t-sm leading-relaxed text-ink-muted\",children:O?(0,s.jsxs)(s.Fragment,{children:[(0,s.jsx)(\"span\",{className:\"text-ink\",children:\"Copy-on-write storage:\"}),\" \",mN(O.templateGiB),\" GiB of shared templates +\",\" \",mN(O.diffGiB),\" GiB of sandbox diffs.\",null!==O.allocatedGiB&&(0,s.jsxs)(s.Fragment,{children:[\" \",mN(O.totalGiB),\" GiB versus\",\" \",mN(O.allocatedGiB),\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "GiB",
+        "snippet": "?(0,s.jsxs)(s.Fragment,{children:[(0,s.jsx)(\"span\",{className:\"text-ink\",children:\"Copy-on-write storage:\"}),\" \",mN(O.templateGiB),\" GiB of shared templates +\",\" \",mN(O.diffGiB),\" GiB of sandbox diffs.\",null!==O.allocatedGiB&&(0,s.jsxs)(s.Fragment,{children:[\" \",mN(O.totalGiB),\" GiB versus\",\" \",mN(O.allocatedGiB),\" GiB at full disk allocation.\"]})]}):\"Complete"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "gb",
+        "snippet": "h||(self.fetch=hb,self.Headers=tb,self.Request=ub,self.Response=cb);var pb=Object.getOwnPropertySymbols,vb=Object.prototype.hasOwnProperty,db=Object.prototype.propertyIsEnumerable,gb=function(){try{if(!Object.assign)return!1;var t=new String(\"abc\");if(t[5]=\"de\",\"5\"===Object.getOwnPropertyNames(t)[0])return!1;for(var e={},r=0;r<10;r++)e[\"_\"+String.fromCharCode("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "gb",
+        "snippet": "nts.length;i++){for(var a in r=Object(arguments[i]))vb.call(r,a)&&(o[a]=r[a]);if(pb){n=pb(r);for(var u=0;u<n.length;u++)db.call(r,n[u])&&(o[n[u]]=r[n[u]])}}return o};Object.assign=gb}();"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "demo Pricing Start free, no card required. Then pay for usage. Developer $20 / month Includes $20 of usage Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Mos"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCPU and 64 GiB memory per sandbox ✓ Extra usage billed at the end of each billing period ✓ Priority Slack and email support, first respon"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "pause",
+        "snippet": "] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour One template, just the diffs. Sandboxes start from a shared template, do their work, and pause with their changes saved. You pay for the template once, plus each sandbox’s retained changes—not its full allocated disk. Compute stops billing when paused; storage is billed for"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "20\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Developer\",\"description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2, and email support is included.\",\"price\":\"20\",\"priceCurrency\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "ilability\":\"https://schema.org/InStock\",\"url\":\"https://www.superserve.ai/pricing/\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"$250 a month, including $250 of usage. Up to 2,000 concurrent sandboxes, unlimited runtime, each up to 16 vCPU / 64 GiB memory, extra usage billed at the end of each billing period, and priority Slack and email support with a 24-hour first r"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "pause",
+        "snippet": "ndefined\"}],[\"$\",\"meta\",\"6\",{\"name\":\"keywords\",\"content\":\"AI sandbox,cloud sandbox for AI,persistent sandbox,long-running agents,virtual machines for AI agents,microVM,sandbox API,pause resume sandbox,code interpreter API,coding agent infrastructure,TypeScript sandbox SDK,AI infrastructure,Superserve\"}],[\"$\",\"meta\",\"7\",{\"name\":\"creator\",\"content\":\"Superserve\"}],["
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "Pause",
+        "snippet": "\"OS\",Menu:\"ContextMenu\",Apps:\"ContextMenu\",Scroll:\"ScrollLock\",MozPrintableKey:\"Unidentified\"},nn={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowUp\",39:\"ArrowRight\",40:\"ArrowDown\",45:\"Insert\",46:\"Delete\",112:\"F1\",113:\"F2\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "pause",
+        "snippet": "screenError gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "suspend",
+        "snippet": "ut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel\".split(\" \");function rt(e,t){n7.set(e,t),e9(t,[e])}re.push(\"scrollEnd\");var rn=0;func"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "pause",
+        "snippet": "update focusout keydown keypress keyup mousedown\".split(\" \"));var sY=\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),sG=new Set(\"beforetoggle cancel close invalid load scroll scroll"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "suspend",
+        "snippet": "\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),sG=new Set(\"beforetoggle cancel close invalid load scroll scrollend toggle\".split(\" \").concat(sY));function sJ(e,t){t=0!=(4&t);for(var"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "pause",
+        "snippet": "\"dragend\":case\"dragstart\":case\"drop\":case\"focusin\":case\"focusout\":case\"input\":case\"invalid\":case\"keydown\":case\"keypress\":case\"keyup\":case\"mousedown\":case\"mouseup\":case\"paste\":case\"pause\":case\"play\":case\"pointercancel\":case\"pointerdown\":case\"pointerup\":case\"ratechange\":case\"reset\":case\"seeked\":case\"submit\":case\"toggle\":case\"touchcancel\":case\"touchend\":case\"touchst"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0_nljn.ybysuf.js",
+        "match": "MAX_LENGTH",
+        "snippet": "ACHE_REVALIDATED_TAGS_HEADER:function(){return S},NEXT_CACHE_REVALIDATE_TAG_TOKEN_HEADER:function(){return P},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return C},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return m},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:func"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0_nljn.ybysuf.js",
+        "match": "MAX_ITEMS",
+        "snippet": "nction(){return P},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return C},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return m},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:function(){return g},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return c},NEXT_META_SUFFIX:fun"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0_nljn.ybysuf.js",
+        "match": "MAX_LENGTH",
+        "snippet": "D:function(){return C},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return m},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:function(){return g},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return c},NEXT_META_SUFFIX:function(){return v},NEXT_NAV_DEPLOYMENT_ID_HEADER"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0_nljn.ybysuf.js",
+        "match": "MAX_RECONNECTIONS",
+        "snippet": "E_HEADER:function(){return l},UNSTABLE_REVALIDATE_RENAME_ERROR:function(){return en},WEBPACK_LAYERS:function(){return ef},WEBPACK_RESOURCE_QUERIES:function(){return ed},WEB_SOCKET_MAX_RECONNECTIONS:function(){return ec}};for(var a in n)Object.defineProperty(r,a,{enumerable:!0,get:n[a]});let l=\"text/plain\",u=\"text/html; charset=utf-8\",i=\"application/json; charset=utf-8\",o=\"nx"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_bytes",
+        "snippet": "n e&&null!=e.detail&&\"object\"==typeof e.detail&&\"reason\"in e.detail)return e.detail.reason}catch(e){}return e}}var tv=\"$message\",tf=\"$timestamp\",tm=new Set([tv,tf]),ty={enabled:!0,max_bytes:32768};function tb(e){var t;return e?{enabled:null!=(t=e.enabled)?t:ty.enabled,max_bytes:function(e,t){if(!W(e)||e===1/0||e===-1/0)return t;var i=Math.floor(e);return 0>i?t:i}(e.m"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_bytes",
+        "snippet": "n}catch(e){}return e}}var tv=\"$message\",tf=\"$timestamp\",tm=new Set([tv,tf]),ty={enabled:!0,max_bytes:32768};function tb(e){var t;return e?{enabled:null!=(t=e.enabled)?t:ty.enabled,max_bytes:function(e,t){if(!W(e)||e===1/0||e===-1/0)return t;var i=Math.floor(e);return 0>i?t:i}(e.max_bytes,ty.max_bytes)}:v({},ty)}class tE{constructor(e){this.Yt=[],this.Xt=0,this.qt=tb("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_bytes",
+        "snippet": "s:32768};function tb(e){var t;return e?{enabled:null!=(t=e.enabled)?t:ty.enabled,max_bytes:function(e,t){if(!W(e)||e===1/0||e===-1/0)return t;var i=Math.floor(e);return 0>i?t:i}(e.max_bytes,ty.max_bytes)}:v({},ty)}class tE{constructor(e){this.Yt=[],this.Xt=0,this.qt=tb(e)}setConfig(e){this.qt=tb(e),this.er()}add(e){var t=function(e){var t=function(e){var t=new WeakSe"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_bytes",
+        "snippet": "tion tb(e){var t;return e?{enabled:null!=(t=e.enabled)?t:ty.enabled,max_bytes:function(e,t){if(!W(e)||e===1/0||e===-1/0)return t;var i=Math.floor(e);return 0>i?t:i}(e.max_bytes,ty.max_bytes)}:v({},ty)}class tE{constructor(e){this.Yt=[],this.Xt=0,this.qt=tb(e)}setConfig(e){this.qt=tb(e),this.er()}add(e){var t=function(e){var t=function(e){var t=new WeakSet;try{return"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_bytes",
+        "snippet": "){if(\"u\">typeof TextEncoder)return(new TextEncoder).encode(e).length;for(var t=encodeURIComponent(e),i=0,s=0;t.length>s;s++)\"%\"===t[s]?(i+=1,s+=2):i+=1;return i}(t.json);i>this.qt.max_bytes||(this.Yt.push({step:t.step,bytes:i}),this.Xt+=i,this.er())}}getAttachable(){return this.Yt.map(e=>e.step)}clear(){this.Yt=[],this.Xt=0}size(){return this.Yt.length}er(){for(;this"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_bytes",
+        "snippet": "ush({step:t.step,bytes:i}),this.Xt+=i,this.er())}}getAttachable(){return this.Yt.map(e=>e.step)}clear(){this.Yt=[],this.Xt=0}size(){return this.Yt.length}er(){for(;this.Xt>this.qt.max_bytes&&this.Yt.length>0;){var e=this.Yt.shift();e&&(this.Xt-=e.bytes)}}}var tx=function(e,i){var{debugEnabled:s}=void 0===i?{}:i,r={k(i){if(t&&(p.DEBUG||h.POSTHOG_DEBUG||s)&&!j(t.consol"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_scroll",
+        "snippet": "1?et(o/n,0,1,tw):1,d=n>1?et(a/n,0,1,tw):1,p=l>1?et(u/l,0,1,tw):1,_=l>1?et(c/l,0,1,tw):1;s=iR(s,{$prev_pageview_last_scroll:o,$prev_pageview_last_scroll_percentage:h,$prev_pageview_max_scroll:a,$prev_pageview_max_scroll_percentage:d,$prev_pageview_last_content:u,$prev_pageview_last_content_percentage:p,$prev_pageview_max_content:c,$prev_pageview_max_content_percentage:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_scroll_percentage",
+        "snippet": "a/n,0,1,tw):1,p=l>1?et(u/l,0,1,tw):1,_=l>1?et(c/l,0,1,tw):1;s=iR(s,{$prev_pageview_last_scroll:o,$prev_pageview_last_scroll_percentage:h,$prev_pageview_max_scroll:a,$prev_pageview_max_scroll_percentage:d,$prev_pageview_last_content:u,$prev_pageview_last_content_percentage:p,$prev_pageview_max_content:c,$prev_pageview_max_content_percentage:_})}}return i.pathname&&(s.$prev_pagevi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_content",
+        "snippet": "w_last_scroll_percentage:h,$prev_pageview_max_scroll:a,$prev_pageview_max_scroll_percentage:d,$prev_pageview_last_content:u,$prev_pageview_last_content_percentage:p,$prev_pageview_max_content:c,$prev_pageview_max_content_percentage:_})}}return i.pathname&&(s.$prev_pageview_pathname=i.pathname),i.timestamp&&(s.$prev_pageview_duration=(e.getTime()-i.timestamp.getTime())/"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_content_percentage",
+        "snippet": "rev_pageview_max_scroll:a,$prev_pageview_max_scroll_percentage:d,$prev_pageview_last_content:u,$prev_pageview_last_content_percentage:p,$prev_pageview_max_content:c,$prev_pageview_max_content_percentage:_})}}return i.pathname&&(s.$prev_pageview_pathname=i.pathname),i.timestamp&&(s.$prev_pageview_duration=(e.getTime()-i.timestamp.getTime())/1e3),s}}var i9={[tT]:{exposure:\"hidden\"}"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "quota",
+        "snippet": "his.serverLimits={},this.lastEventRateLimited=!1,this.checkForLimiting=e=>{var t=e.text;if(t&&t.length)try{(JSON.parse(t).quota_limited||[]).forEach(e=>{sR.info((e||\"events\")+\" is quota limited.\"),this.serverLimits[e]=(new Date).getTime()+6e4})}catch(e){return void sR.warn('could not rate limit - continuing. Error: \"'+(null==e?void 0:e.message)+'\"',{text:t})}},th"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "limit",
+        "snippet": "ON.parse(t).quota_limited||[]).forEach(e=>{sR.info((e||\"events\")+\" is quota limited.\"),this.serverLimits[e]=(new Date).getTime()+6e4})}catch(e){return void sR.warn('could not rate limit - continuing. Error: \"'+(null==e?void 0:e.message)+'\"',{text:t})}},this.instance=e,this.lastEventRateLimited=this.clientRateLimitContext(!0).isRateLimited}get captureEventsPerSeco"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "limit",
+        "snippet": ".instance.capture(\"$$client_ingestion_warning\",{$$client_ingestion_warning_message:\"posthog-js client rate limited. Config is set to \"+n+\" events per second and \"+r+\" events burst limit.\"},{skip_client_rate_limiting:!0}),this.lastEventRateLimited=l,null==(s=this.instance.persistence)||s.set_property(ii,a),{isRateLimited:l,remainingTokens:a.tokens}}isServerRateLim"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "tType:r,body:n,estimatedSize:a}=null!=s?s:{},u=new Headers;iT(e.headers,function(e,t){u.append(t,e)}),r&&u.append(\"Content-Type\",r);var c=null;if(l){var h=new l;c={signal:h.signal,timeout:setTimeout(()=>h.abort(),e.timeout)}}o(i,v({method:(null==e?void 0:e.method)||\"GET\",headers:u,keepalive:\"POST\"===e.method&&52428.8>(a||0),body:n,signal:null==(t=c)?void 0:t.signal"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "l!=s?s:{},u=new Headers;iT(e.headers,function(e,t){u.append(t,e)}),r&&u.append(\"Content-Type\",r);var c=null;if(l){var h=new l;c={signal:h.signal,timeout:setTimeout(()=>h.abort(),e.timeout)}}o(i,v({method:(null==e?void 0:e.method)||\"GET\",headers:u,keepalive:\"POST\"===e.method&&52428.8>(a||0),body:n,signal:null==(t=c)?void 0:t.signal},e.fetchOptions)).then(t=>t.text()"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "son=JSON.parse(i)}catch(e){tw.error(e)}null==e.callback||e.callback(s)})).catch(t=>{tw.error(t),null==e.callback||e.callback({statusCode:0,error:t})}).finally(()=>c?clearTimeout(c.timeout):null)}}),a&&ru.push({transport:\"XHR\",method(e){var t=new a,{url:i,encodedBody:s}=ro(e);t.open(e.method||\"GET\",i,!0);var{contentType:r,body:n}=null!=s?s:{};iT(e.headers,function(e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "dedBody:s}=ro(e);t.open(e.method||\"GET\",i,!0);var{contentType:r,body:n}=null!=s?s:{};iT(e.headers,function(e,i){t.setRequestHeader(i,e)}),r&&t.setRequestHeader(\"Content-Type\",r),e.timeout&&(t.timeout=e.timeout),e.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(4===t.readyState){var i={statusCode:t.status,text:t.responseText};if(200===t.st"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "o(e);t.open(e.method||\"GET\",i,!0);var{contentType:r,body:n}=null!=s?s:{};iT(e.headers,function(e,i){t.setRequestHeader(i,e)}),r&&t.setRequestHeader(\"Content-Type\",r),e.timeout&&(t.timeout=e.timeout),e.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(4===t.readyState){var i={statusCode:t.status,text:t.responseText};if(200===t.status)try{i.j"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "n(e.method||\"GET\",i,!0);var{contentType:r,body:n}=null!=s?s:{};iT(e.headers,function(e,i){t.setRequestHeader(i,e)}),r&&t.setRequestHeader(\"Content-Type\",r),e.timeout&&(t.timeout=e.timeout),e.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(4===t.readyState){var i={statusCode:t.status,text:t.responseText};if(200===t.status)try{i.json=JSON.p"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_length",
+        "snippet": "null,opt_out_capturing_cookie_prefix:null,opt_in_site_apps:!1,property_denylist:[],respect_dnt:!1,sanitize_properties:null,request_headers:{},request_batching:!0,properties_string_max_length:65535,mask_all_element_attributes:!1,mask_all_text:!1,mask_personal_data_properties:!1,custom_personal_data_properties:[],advanced_disable_flags:!1,advanced_disable_decide:!1,adva"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "sable_xhr_credentials,this.config.__preview_disable_beacon&&(e.disableTransport=[\"sendBeacon\"]),e.fetchOptions=e.fetchOptions||this.config.fetch_options,(e=>{var t,i,s,r=v({},e);r.timeout=r.timeout||6e4,r.url=rl(r.url,r.compression);var n=null!=(t=r.transport)?t:\"fetch\",o=ru.filter(e=>!r.disableTransport||!e.transport||!r.disableTransport.includes(e.transport)),a=n"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "credentials,this.config.__preview_disable_beacon&&(e.disableTransport=[\"sendBeacon\"]),e.fetchOptions=e.fetchOptions||this.config.fetch_options,(e=>{var t,i,s,r=v({},e);r.timeout=r.timeout||6e4,r.url=rl(r.url,r.compression);var n=null!=(t=r.transport)?t:\"fetch\",o=ru.filter(e=>!r.disableTransport||!e.transport||!r.disableTransport.includes(e.transport)),a=null!=(i=nu"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_length",
+        "snippet": ".$set)&&(p.$set=null==i?void 0:i.$set);var _,g,f,m=this.tn(null==i?void 0:i.$set_once,e!==ik,e===iS);if(m&&(p.$set_once=m),null!=i&&i._noTruncate||(r=this.config.properties_string_max_length,n=p,o=e=>H(e)?e.slice(0,r):e,a=new Set,p=function e(t,i){var s;return t!==Object(t)?o?o(t):t:a.has(t)?void 0:(a.add(t),N(t)?(s=[],iP(t,t=>{s.push(e(t))})):(s={},iT(t,(t,i)=>{a.has"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "_flags?\"&only_evaluate_survey_feature_flags=true\":\"\"));this.Xn=!0,this._instance._send_request({method:\"POST\",url:n,data:r,compression:this.qt.disable_compression?void 0:sO.Base64,timeout:this.qt.feature_flag_request_timeout_ms,callback:e=>{var t,i,s,n=!0;if(200===e.statusCode&&(this.ts||(this.$anon_distinct_id=void 0),n=!1),this.Xn=!1,!r.disable_flags||this.ts){th"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "ode&&(this.ts||(this.$anon_distinct_id=void 0),n=!1),this.Xn=!1,!r.disable_flags||this.ts){this.rs=!n;var o=[];e.error?e.error instanceof Error?o.push(\"AbortError\"===e.error.name?\"timeout\":\"connection_error\"):o.push(\"unknown_error\"):200!==e.statusCode&&o.push(\"api_error_\"+e.statusCode),null!=(t=e.json)&&t.errorsWhileComputingFlags&&o.push(\"errors_while_computing_fl"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "quota",
+        "snippet": "(i=e.json)||null==(i=i.quotaLimited)||!i.includes(\"feature_flags\"));(l&&o.push(\"quota_limited\"),null==(s=this.ni)||s.register({[t7]:o}),l)?nW.warn(\"You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.\"):(r.disable_flags||this.re"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "limit",
+        "snippet": "son)||null==(i=i.quotaLimited)||!i.includes(\"feature_flags\"));(l&&o.push(\"quota_limited\"),null==(s=this.ni)||s.register({[t7]:o}),l)?nW.warn(\"You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.\"):(r.disable_flags||this.received"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "quota",
+        "snippet": ");(l&&o.push(\"quota_limited\"),null==(s=this.ni)||s.register({[t7]:o}),l)?nW.warn(\"You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.\"):(r.disable_flags||this.receivedFeatureFlags(null!=(a=e.json)?a:{},n,{partialResponse:!!this"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "()),this._instance._send_request({method:\"POST\",url:this._instance.requestRouter.endpointFor(\"flags\",\"/flags/?v=2\"),data:s,compression:this.qt.disable_compression?void 0:sO.Base64,timeout:this.qt.feature_flag_request_timeout_ms,callback(i){var s,r=null==(s=i.json)?void 0:s.featureFlagPayloads;t((null==r?void 0:r[e])||void 0)}})}isFeatureEnabled(e,t){if(void 0===t&&"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "timeout",
+        "snippet": "typeof Promise&&(this.Uo=new Promise(e=>{i=e})),this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/surveys/?token=\"+this.qt.token),method:\"GET\",timeout:this.qt.surveys_request_timeout_ms,callback:t=>{this.Uo=null;var s=t.statusCode;if(200!==s||!t.json){var r=\"Surveys API could not be loaded, status: \"+s;r$.error(r);var n={isLoade"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_value",
+        "snippet": "itals_delayed_flush_ms:void 0)||5e3}get useAttribution(){var e=D(this.oo)?this.oo.web_vitals_attribution:void 0;return null!=e&&e}get no(){var e=D(this.oo)&&W(this.oo.__web_vitals_max_value)?this.oo.__web_vitals_max_value:9e5;return e>0&&6e4>=e?9e5:e}get isEnabled(){var e=null==n?void 0:n.protocol;if(\"http:\"!==e&&\"https:\"!==e)return nS.info(\"Web Vitals are disabled o"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "max_value",
+        "snippet": "5e3}get useAttribution(){var e=D(this.oo)?this.oo.web_vitals_attribution:void 0;return null!=e&&e}get no(){var e=D(this.oo)&&W(this.oo.__web_vitals_max_value)?this.oo.__web_vitals_max_value:9e5;return e>0&&6e4>=e?9e5:e}get isEnabled(){var e=null==n?void 0:n.protocol;if(\"http:\"!==e&&\"https:\"!==e)return nS.info(\"Web Vitals are disabled on non-http/https protocols\"),!1;"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "\"==typeof t?`\"${t}\"`:`${t}`}function el(t){return Object.keys(t).filter(i=>void 0!==t[i]._zod.optin&&\"optional\"===t[i]._zod.optout)}let ed={safeint:[Number.MIN_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},ec={int64:[BigInt(\"-922337"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "MAX_VALUE",
+        "snippet": "afeint:[Number.MIN_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},ec={int64:[BigInt(\"-9223372036854775808\"),BigInt(\"9223372036854775807\")],uint64:[BigInt(0),BigInt(\"18446744073709551615\")]};function em(t,i){let n=t._zod.def,r="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "MAX_VALUE",
+        "snippet": "N_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},ec={int64:[BigInt(\"-9223372036854775808\"),BigInt(\"9223372036854775807\")],uint64:[BigInt(0),BigInt(\"18446744073709551615\")]};function em(t,i){let n=t._zod.def,r=n.checks;if(r&&r."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": ".push({expected:r,format:i.format,code:\"invalid_type\",continue:!1,input:u,inst:t});if(!Number.isSafeInteger(u))return void(u>0?s.issues.push({input:u,code:\"too_big\",maximum:Number.MAX_SAFE_INTEGER,note:\"Integers must be within the safe integer range.\",inst:t,origin:r,inclusive:!0,continue:!i.abort}):s.issues.push({input:u,code:\"too_small\",minimum:Number.MIN_SAFE_INTEGER,not"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_size",
+        "snippet": "Counter=l,d=t,c=i,m=n,f=r,c.definite=!1,a=aZ(c,m),p=aZ(c,aE),v=aP(c),d.write(`const ${v} = ${p}(${a}, ${f});`),d.write(`if (${v} === INVALID) return INVALID;`),v}}let aC=new Set([\"max_size\",\"min_size\",\"size_equals\",\"max_length\",\"min_length\",\"length_equals\"]);function aL(t,i,n,r){let a=aZ(i,ej),o=aP(i);return t.write(`const ${o} = typeof ${n} === \"string\" && ${r} ? $"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_length",
+        "snippet": "=!1,a=aZ(c,m),p=aZ(c,aE),v=aP(c),d.write(`const ${v} = ${p}(${a}, ${f});`),d.write(`if (${v} === INVALID) return INVALID;`),v}}let aC=new Set([\"max_size\",\"min_size\",\"size_equals\",\"max_length\",\"min_length\",\"length_equals\"]);function aL(t,i,n,r){let a=aZ(i,ej),o=aP(i);return t.write(`const ${o} = typeof ${n} === \"string\" && ${r} ? ${a}(${n}) : ${n}.length;`),o}function"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_length",
+        "snippet": ");break;case\"min_length\":{let n=aR(r.minimum,\"min_length\"),a=aL(t,i,o,`${o}.length >= ${n} && ${o}.length < ${2*r.minimum}`);t.write(`if (${a} < ${n}) return INVALID;`);break}case\"max_length\":{let n=aR(r.maximum,\"max_length\"),a=aL(t,i,o,`${o}.length > ${n}`);t.write(`if (${a} > ${n}) return INVALID;`);break}case\"length_equals\":{let n=aR(r.length,\"length_equals\"),a=aL("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_length",
+        "snippet": "R(r.minimum,\"min_length\"),a=aL(t,i,o,`${o}.length >= ${n} && ${o}.length < ${2*r.minimum}`);t.write(`if (${a} < ${n}) return INVALID;`);break}case\"max_length\":{let n=aR(r.maximum,\"max_length\"),a=aL(t,i,o,`${o}.length > ${n}`);t.write(`if (${a} > ${n}) return INVALID;`);break}case\"length_equals\":{let n=aR(r.length,\"length_equals\"),a=aL(t,i,o,`${o}.length >= ${n} && ${o"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_size",
+        "snippet": "{o}.length <= ${2*r.length}`);t.write(`if (${a} !== ${n}) return INVALID;`);break}case\"min_size\":t.write(`if (${o}.size < ${aR(r.minimum,\"min_size\")}) return INVALID;`);break;case\"max_size\":t.write(`if (${o}.size > ${aR(r.maximum,\"max_size\")}) return INVALID;`);break;case\"size_equals\":t.write(`if (${o}.size !== ${aR(r.size,\"size_equals\")}) return INVALID;`);break;ca"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_size",
+        "snippet": "${n}) return INVALID;`);break}case\"min_size\":t.write(`if (${o}.size < ${aR(r.minimum,\"min_size\")}) return INVALID;`);break;case\"max_size\":t.write(`if (${o}.size > ${aR(r.maximum,\"max_size\")}) return INVALID;`);break;case\"size_equals\":t.write(`if (${o}.size !== ${aR(r.size,\"size_equals\")}) return INVALID;`);break;case\"string_format\":o=aG(t,i,r,o);break;case\"custom\":"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_size",
+        "snippet": "n oK(0,t)}function o0(t){return oX(0,t)}function o4(t){return oH(0,t)}function o6(t,i){return new iR({check:\"multiple_of\",...eo(i),value:t})}function o1(t,i){return new iJ({check:\"max_size\",...eo(i),maximum:t})}function o2(t,i){return new iF({check:\"min_size\",...eo(i),minimum:t})}function o9(t,i){return new iV({check:\"size_equals\",...eo(i),size:t})}function o3(t,i){"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_length",
+        "snippet": "}function o2(t,i){return new iF({check:\"min_size\",...eo(i),minimum:t})}function o9(t,i){return new iV({check:\"size_equals\",...eo(i),size:t})}function o3(t,i){return new iG({check:\"max_length\",...eo(i),maximum:t})}function o5(t,i){return new iW({check:\"min_length\",...eo(i),minimum:t})}function o7(t,i){return new iK({check:\"length_equals\",...eo(i),length:t})}function o8"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_length",
+        "snippet": "eMinimum\",i.value),less_than:(t,i)=>s5(t,i.inclusive?\"maximum\":\"exclusiveMaximum\",i.value),multiple_of:(t,i)=>s8(t,i.value),number_format:ua(ed),bigint_format:ua(ec),min_length:un,max_length:ur,length_equals:(t,i)=>s7(t,i.length),min_size:un,max_size:ur,size_equals:(t,i)=>s7(t,i.size),string_format:(t,i)=>{ui(t,i.format),i.pattern&&ue(t,i.pattern),(\"base64\"===i.format"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "max_size",
+        "snippet": ":\"exclusiveMaximum\",i.value),multiple_of:(t,i)=>s8(t,i.value),number_format:ua(ed),bigint_format:ua(ec),min_length:un,max_length:ur,length_equals:(t,i)=>s7(t,i.length),min_size:un,max_size:ur,size_equals:(t,i)=>s7(t,i.size),string_format:(t,i)=>{ui(t,i.format),i.pattern&&ue(t,i.pattern),(\"base64\"===i.format||\"base64url\"===i.format)&&(t.contentEncoding=i.format),(i.l"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "concurrent",
+        "snippet": "Browser automation\",description:\"We run 500 browser automation jobs every weekday, each in its own sandbox for 5 minutes. Each needs 2 vCPUs and 4 GiB of memory. We allow up to 20 concurrent jobs.\"},{id:\"preview-environments\",label:\"Preview environments\",description:\"We create 100 pull-request preview environments per month, each in its own sandbox with 2 vCPUs and 4"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "transfer",
+        "snippet": "obs run at once. All jobs use the same template, kept all month. Template size and changed data per job are not measured yet. Estimate the sandbox costs; external storage and data-transfer costs are separate.\"},{id:\"always-on-agents\",label:\"Always-on agents\",description:\"We keep 3 agent sandboxes running 24/7. Each needs 1 vCPU and 2 GiB of memory.\"},{id:\"shared-tem"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "concurrent",
+        "snippet": "p\",mB=[{name:\"Developer\",color:\"text-info\",price:{amount:\"$20\",suffix:\"/ month\",note:\"Includes $20 of usage\"},description:\"For individuals and small projects\",features:[\"Up to 100 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 4 vCPU and 16 GiB memory per sandbox\",\"Auto Reload adds $5 when your balance drops under $2\",\"Email support\"],cta:{label:\"Start for free\",hre"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "concurrent",
+        "snippet": "clicked\"}},{name:\"Pro\",color:\"text-brand\",price:{amount:\"$250\",suffix:\"/ month\",note:\"Includes $250 of usage\"},description:\"For teams running in production\",features:[\"Up to 2,000 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 16 vCPU and 64 GiB memory per sandbox\",\"Extra usage billed at the end of each billing period\",\"Priority Slack and email support, first respon"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "pause",
+        "snippet": "nk-muted\",children:[(0,s.jsx)(\"strong\",{className:\"font-medium text-ink\",children:\"One template, just the diffs.\"}),\" \",\"Sandboxes start from a shared template, do their work, and pause with their changes saved. You pay for the template once, plus each sandbox’s retained changes—not its full allocated disk. Compute stops billing when paused; storage is billed for"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "pause",
+        "snippet": "\"reverse\"===o?\"alternate\":\"normal\"};h&&(d.pseudoElement=h);let m=t.animate(u,d);return tb.value&&m.finished.finally(()=>{tQ.waapi--}),m}(e,i,s,l,n),!1===l.autoplay&&this.animation.pause(),this.animation.onfinish=()=>{if(this.finishedTime=this.time,!n){let t=tZ(s,this.options,o,this.speed);this.updateMotionValue&&this.updateMotionValue(t),tz(e,i,t),this.animation."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "pause",
+        "snippet": "e,i,t),this.animation.cancel()}a?.(),this.notifyFinished()}}play(){this.isStopped||(this.manualStartTime=null,this.animation.play(),\"finished\"===this.state&&this.updateFinished())}pause(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "pause",
+        "snippet": "ancel()}a?.(),this.notifyFinished()}}play(){this.isStopped||(this.manualStartTime=null,this.animation.play(),\"finished\"===this.state&&this.updateFinished())}pause(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\"idle\"!==t&&\"finished\"!="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "idle",
+        "snippet": "(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\"idle\"!==t&&\"finished\"!==t&&(this.updateMotionValue?this.updateMotionValue():this.commitStyles(),this.isPseudoElement||this.cancel())}commitStyles(){let t=this.options?.element;!this.is"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "pause",
+        "snippet": "mber(this.animation.currentTime)||0)}set time(t){let e=null!==this.finishedTime;this.manualStartTime=null,this.finishedTime=null,this.animation.currentTime=tN(t),e&&this.animation.pause()}get speed(){return this.animation.playbackRate}set speed(t){t<0&&(this.finishedTime=null),this.animation.playbackRate=t}get state(){return null!==this.finishedTime?\"finished\":th"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "limit",
+        "snippet": "function({duration:t=800,bounce:e=.3,velocity:i=0,mass:s=1}){let n,r;(0,U.warning)(t<=(0,B.secondsToMilliseconds)(10),\"Spring duration must be 10 seconds or less\",\"spring-duration-limit\");let o=1-e;o=(0,O.clamp)(.05,1,o),t=(0,O.clamp)(.01,10,(0,B.millisecondsToSeconds)(t)),o<1?(n=e=>{let s=e*o,n=s*t;return .001-(s-i)/tf(e,o)*Math.exp(-n)},r=e=>{let s=e*o*t,r=Math"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "idle",
+        "snippet": "ames:tG,spring:tx};function tK(t){\"string\"==typeof t.type&&(t.type=tH[t.type])}var tY=t.i(79294);let tX=t=>t/100;class tq extends tY.WithPromise{constructor(t){super(),this.state=\"idle\",this.startTime=null,this.isStopped=!1,this.currentTime=0,this.holdTime=null,this.playbackSpeed=1,this.delayState={done:!1,value:void 0},this.stop=()=>{let{motionValue:t}=this.opt"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "idle",
+        "snippet": "his.playbackSpeed=1,this.delayState={done:!1,value:void 0},this.stop=()=>{let{motionValue:t}=this.options;t&&t.updatedAt!==j.time.now()&&this.tick(j.time.now()),this.isStopped=!0,\"idle\"!==this.state&&(this.teardown(),this.options.onStop?.())},N.activeAnimations.mainThread++,this.options=t,this.initAnimation(),this.play(),!1===t.autoplay&&this.pause()}initAnimati"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "pause",
+        "snippet": ".isStopped=!0,\"idle\"!==this.state&&(this.teardown(),this.options.onStop?.())},N.activeAnimations.mainThread++,this.options=t,this.initAnimation(),this.play(),!1===t.autoplay&&this.pause()}initAnimation(){let{options:t}=this;tK(t);let{type:e=tG,repeat:i=0,repeatDelay:s=0,repeatType:n,velocity:r=0}=t,{keyframes:o}=t,a=e||tG;a!==tG&&\"number\"!=typeof o[0]&&(this.mixK"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "pause",
+        "snippet": ":this.startTime||(this.startTime=e??i),\"finished\"===this.state&&this.speed<0&&(this.startTime+=this.calculatedDuration),this.holdTime=null,this.state=\"running\",this.driver.start()}pause(){this.state=\"paused\",this.updateTime(j.time.now()),this.holdTime=this.currentTime}complete(){\"running\"!==this.state&&this.play(),this.state=\"finished\",this.holdTime=null}finish()"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "idle",
+        "snippet": "down(),this.state=\"finished\",this.options.onComplete?.()}cancel(){this.holdTime=null,this.startTime=0,this.tick(0),this.teardown(),this.options.onCancel?.()}teardown(){this.state=\"idle\",this.stopDriver(),this.startTime=this.holdTime=null,N.activeAnimations.mainThread--}stopDriver(){this.driver&&(this.driver.stop(),this.driver=void 0)}sample(t){return this.startT"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "pause",
+        "snippet": "animation.startTime}attachTimeline(t){return this._animation?this.stopTimeline=this.animation.attachTimeline(t):this.pendingTimeline=t,()=>this.stop()}play(){this.animation.play()}pause(){this.animation.pause()}complete(){this.animation.complete()}cancel(){this._animation&&this.animation.cancel(),this.keyframeResolver?.cancel()}}var ee=t.i(57788);let ei={type:\"sp"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0sftgycyv.0z0.js",
+        "match": "pause",
+        "snippet": "achTimeline(t){return this._animation?this.stopTimeline=this.animation.attachTimeline(t):this.pendingTimeline=t,()=>this.stop()}play(){this.animation.play()}pause(){this.animation.pause()}complete(){this.animation.complete()}cancel(){this._animation&&this.animation.cancel(),this.keyframeResolver?.cancel()}}var ee=t.i(57788);let ei={type:\"spring\",stiffness:500,dam"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "MAX_VALUE",
+        "snippet": "tion(){Ti(e)})?Io(Object(r),this,Yi):r};Yi.prototype=Hi,Vi&&(Hi.constructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\")"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "tructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\"),o=0;n.length>o;o++)ut(e,r=n[o])&&!ut(t,r)&&Di(t,r,Bi(e,r))}(Yn[Wi],qi),Ce("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "});var Zi=Math.abs;Ce({target:\"Number\",stat:!0},{isSafeInteger:function(t){return Qi(t)&&Zi(t)<=9007199254740991}}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MAX_SAFE_INTEGER:9007199254740991}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MIN_SAFE_INTEGER:-9007199254740991});var ta=_i.trim,ea=b(\"\".charAt),ra=i.parseFloat,na=i.Symbol,"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "no card",
+        "snippet": "Pricing | Superserve - Sandboxes for AI agents Docs Pricing Blog 530 Login Login Book a demo Book a demo Pricing Start free, no card required. Then pay for usage. Developer $20 / month Includes $20 of usage Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "e cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCPU and 64 GiB memory per sandbox ✓ Extra usage billed at the end of each billing period ✓ Priority Slack and email support, first response to P1 issues within 24 hours Start for free Start for free Enterprise Custom Volume pricing available Estimate your usage"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "demo Book a demo Pay by the second Usage rates The same rates on every plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, pl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "shared template, do their work, and pause with their changes saved. You pay for the template once, plus each sandbox’s retained changes—not its full allocated disk. Compute stops billing when paused; storage is billed for as long as you keep it. Estimate Estimate your cost Tell us what you’re building. Get a monthly estimate with a clear breakdown of the numbers b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "sage may vary. Superserve Virtual machines for long-running agents. Backed by Y Combinator. Product Pricing Blog Trust center Book a demo Developers Docs CLI MCP SDK Status Social GitHub X LinkedIn © 2026 Superserve Inc. Privacy Terms"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "\"Organization\",\"@id\":\"https://www.superserve.ai/#organization\",\"name\":\"Superserve\",\"url\":\"https://www.superserve.ai\",\"logo\":\"https://www.superserve.ai/icon.png\",\"sameAs\":[\"https://github.com/superserve-ai\",\"https://x.com/superserve\"]},{\"@type\":\"WebSite\",\"@id\":\"https://www.superserve.ai/#website\",\"name\":\"Superserve\",\"url\":\"https://www.superserve.ai/\",\"publisher\":{\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "no card",
+        "snippet": "Currency\":\"USD\",\"lowPrice\":\"20\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Developer\",\"description\":\"$20 a month, including $20 of usage. Start free with a limited trial, no card required. Up to 100 concurrent sandboxes, unlimited runtime, each up to 4 vCPU / 16 GiB memory. Auto Reload adds $5 when your balance drops under $2, and email support is included"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "description\":\"$250 a month, including $250 of usage. Up to 2,000 concurrent sandboxes, unlimited runtime, each up to 16 vCPU / 64 GiB memory, extra usage billed at the end of each billing period, and priority Slack and email support with a 24-hour first response for P1 issues.\",\"price\":\"250\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecificatio"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "e\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}] \"]) self.__next_f.push([1,\"14:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#141414\"}]] \"]) self.__next_f.push([1,\"17:I[27201,[\"/_next/static/chunks/10qazsn0.3pal.js?dpl=dpl_5Aj5C9"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "no card",
+        "snippet": "11:null \"]) self.__next_f.push([1,\"16:[[\"$\",\"title\",\"0\",{\"children\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"application"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "no card",
+        "snippet": "lucent\"}],[\"$\",\"meta\",\"14\",{\"property\":\"og:title\",\"content\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"16\",{\"property\":\"og:url"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "no card",
+        "snippet": "e_ai\"}],[\"$\",\"meta\",\"24\",{\"name\":\"twitter:title\",\"content\":\"Pricing | Superserve - Sandboxes for AI agents\"}],[\"$\",\"meta\",\"25\",{\"name\":\"twitter:description\",\"content\":\"Start free, no card required: your first sandbox runs on a limited free trial. Developer at $20/month and Pro at $250/month, each with matching usage included.\"}],[\"$\",\"meta\",\"26\",{\"name\":\"twitter:im"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "w.superserve.ai/#organization\\\\\",\\\\\"name\\\\\":\\\\\"Superserve\\\\\",\\\\\"url\\\\\":\\\\\"https://www.superserve.ai\\\\\",\\\\\"logo\\\\\":\\\\\"https://www.superserve.ai/icon.png\\\\\",\\\\\"sameAs\\\\\":[\\\\\"https://github.com/superserve-ai\\\\\",\\\\\"https://x.com/superserve\\\\\"]},{\\\\\"@type\\\\\":\\\\\"WebSite\\\\\",\\\\\"@id\\\\\":\\\\\"https://www.superserve.ai/#website\\\\\",\\\\\"name\\\\\":\\\\\"Superserve\\\\\",\\\\\"url\\\\\":\\\\\"https:"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "mcp\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\",\"className\":\"w-fit text-base text-ink-muted transition-colors hover:text-ink\",\"children\":\"MCP\"}],[\"$\",\"a\",\"SDK\",{\"href\":\"https://github.com/superserve-ai/superserve\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\",\"className\":\"w-fit text-base text-ink-muted transition-colors hover:text-ink\",\"children\":\"SDK\"}],[\"$\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "aria-label\":\"Social\",\"className\":\"flex flex-col gap-3\",\"children\":[[\"$\",\"p\",null,{\"className\":\"mb-3 font-mono text-label text-ink-faint uppercase\",\"children\":\"Social\"}],[[\"$\",\"a\",\"GitHub\",{\"href\":\"https://github.com/superserve-ai/superserve\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\",\"className\":\"w-fit text-base text-ink-muted transition-colors hover:text-ink\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "ssName\":\"flex flex-col gap-3\",\"children\":[[\"$\",\"p\",null,{\"className\":\"mb-3 font-mono text-label text-ink-faint uppercase\",\"children\":\"Social\"}],[[\"$\",\"a\",\"GitHub\",{\"href\":\"https://github.com/superserve-ai/superserve\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\",\"className\":\"w-fit text-base text-ink-muted transition-colors hover:text-ink\",\"children\":\"GitHub\"}],[\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "ttps://github.com/superserve-ai/superserve\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\",\"className\":\"w-fit text-base text-ink-muted transition-colors hover:text-ink\",\"children\":\"GitHub\"}],[\"$\",\"a\",\"X\",{\"href\":\"https://x.com/superserve_ai\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\",\"className\":\"w-fit text-base text-ink-muted transition-colors hover:text-ink\",\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "github",
+        "snippet": "href:\"https://docs.superserve.ai/\"},{label:\"CLI\",href:\"https://docs.superserve.ai/cli\"},{label:\"MCP\",href:\"https://docs.superserve.ai/integrations/mcp\"},{label:\"SDK\",href:\"https://github.com/superserve-ai/superserve\"},{label:\"Status\",href:\"https://status.superserve.ai\"}]}],socials:[{name:\"GitHub\",href:\"https://github.com/superserve-ai/superserve\",icon:\"github\"},{n"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "GitHub",
+        "snippet": "ps://docs.superserve.ai/integrations/mcp\"},{label:\"SDK\",href:\"https://github.com/superserve-ai/superserve\"},{label:\"Status\",href:\"https://status.superserve.ai\"}]}],socials:[{name:\"GitHub\",href:\"https://github.com/superserve-ai/superserve\",icon:\"github\"},{name:\"X\",href:\"https://x.com/superserve_ai\",icon:\"x\"},{name:\"LinkedIn\",href:\"https://www.linkedin.com/company/s"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "github",
+        "snippet": "i/integrations/mcp\"},{label:\"SDK\",href:\"https://github.com/superserve-ai/superserve\"},{label:\"Status\",href:\"https://status.superserve.ai\"}]}],socials:[{name:\"GitHub\",href:\"https://github.com/superserve-ai/superserve\",icon:\"github\"},{name:\"X\",href:\"https://x.com/superserve_ai\",icon:\"x\"},{name:\"LinkedIn\",href:\"https://www.linkedin.com/company/super-serve-ai\",icon:\"l"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "github",
+        "snippet": "ps://github.com/superserve-ai/superserve\"},{label:\"Status\",href:\"https://status.superserve.ai\"}]}],socials:[{name:\"GitHub\",href:\"https://github.com/superserve-ai/superserve\",icon:\"github\"},{name:\"X\",href:\"https://x.com/superserve_ai\",icon:\"x\"},{name:\"LinkedIn\",href:\"https://www.linkedin.com/company/super-serve-ai\",icon:\"linkedin\"}],copyright:`\\xa9 ${new Date().get"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "GitHub",
+        "snippet": "ren:e.label},e.href)}),O[9]=R,O[10]=v):v=O[10],O[11]!==v?(w=(0,t.jsx)(\"nav\",{className:\"hidden flex-1 items-center gap-7 px-6 lg:flex\",children:v}),O[11]=v,O[12]=w):w=O[12];let D=`GitHub, ${T??\"unknown\"} stars`;O[13]===Symbol.for(\"react.memo_cache_sentinel\")?(x=(0,t.jsx)(o.FaGithub,{className:\"h-4 w-4\"}),O[13]=x):x=O[13];let V=T??\"-\";O[14]!==V?(_=(0,t.jsx)(\"span\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "github",
+        "snippet": ",{className:\"h-4 w-4\"}),O[13]=x):x=O[13];let V=T??\"-\";O[14]!==V?(_=(0,t.jsx)(\"span\",{children:V}),O[14]=V,O[15]=_):_=O[15],O[16]!==D||O[17]!==_?(k=(0,t.jsxs)(n.Link,{href:\"https://github.com/superserve-ai/superserve\",target:\"_blank\",rel:\"noopener noreferrer\",\"aria-label\":D,className:\"hidden items-center gap-1.5 border-l border-border-strong px-5 font-mono text-xs"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "github",
+        "snippet": "children:e.label},e.href)),(0,t.jsxs)(\"div\",{className:\"mt-2 flex flex-wrap items-center gap-3 border-t border-dashed border-border pt-4\",children:[(0,t.jsx)(n.Link,{href:\"https://github.com/superserve-ai/superserve\",target:\"_blank\",rel:\"noopener noreferrer\",className:\"flex h-10 w-10 items-center justify-center border border-dashed border-border text-ink-muted tra"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0w33zlj2msh8h.js",
+        "match": "device",
+        "snippet": "9),l=e.r(43476),u=a._(e.r(71645)),s=i._(e.r(98879)),c=e.r(42732);function f(){return[(0,l.jsx)(\"meta\",{charSet:\"utf-8\"},\"charset\"),(0,l.jsx)(\"meta\",{name:\"viewport\",content:\"width=device-width\"},\"viewport\")]}function d(e,t){return\"string\"==typeof t||\"number\"==typeof t?e:t.type===u.default.Fragment?e.concat(u.default.Children.toArray(t.props.children).reduce((e,t)="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "region",
+        "snippet": "=(e=this.instance.config.ui_host)?void 0:e.replace(/\\/$/,\"\");return t||(t=this.apiHost.replace(\".\"+rP,\".posthog.com\")),\"https://app.posthog.com\"===t?\"https://us.posthog.com\":t}get region(){return this.Ii[this.apiHost]||(this.Ii[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?\"us\":/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "us-assets",
+        "snippet": "iHost.replace(\".\"+rP,\".posthog.com\")),\"https://app.posthog.com\"===t?\"https://us.posthog.com\":t}get region(){return this.Ii[this.apiHost]||(this.Ii[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?\"us\":/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?\"eu\":rk),this.Ii[this.apiHost]}Ti(e){var t=this.instance.config._"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "eu-assets",
+        "snippet": "ps://us.posthog.com\":t}get region(){return this.Ii[this.apiHost]||(this.Ii[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?\"us\":/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?\"eu\":rk),this.Ii[this.apiHost]}Ti(e){var t=this.instance.config.__preview_external_dependency_versioned_paths;if(\"string\"==typeof t&&rT.t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "region",
+        "snippet": "if(void 0===t&&(t=\"\"),t&&(t=\"/\"===t[0]?t:\"/\"+t),\"ui\"===e)return this.uiHost+t;if(\"flags\"===e)return this.flagsApiHost+t;if(\"assets\"===e){var i=this.Ti(t);if(i)return\"\"+i+t}if(this.region===rk)return this.apiHost+t;var s=rP+t;switch(e){case\"assets\":return\"https://\"+this.region+\"-assets.\"+s;case\"api\":return\"https://\"+this.region+\".\"+s}}}var r$=tS(\"[Surveys]\"),rF=\"se"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "region",
+        "snippet": "=e)return this.flagsApiHost+t;if(\"assets\"===e){var i=this.Ti(t);if(i)return\"\"+i+t}if(this.region===rk)return this.apiHost+t;var s=rP+t;switch(e){case\"assets\":return\"https://\"+this.region+\"-assets.\"+s;case\"api\":return\"https://\"+this.region+\".\"+s}}}var r$=tS(\"[Surveys]\"),rF=\"seenSurvey_\",rI=[sx.Popover,sx.Widget,sx.API],rO={ignoreConditions:!1,ignoreDelay:!1,display"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "region",
+        "snippet": "=this.Ti(t);if(i)return\"\"+i+t}if(this.region===rk)return this.apiHost+t;var s=rP+t;switch(e){case\"assets\":return\"https://\"+this.region+\"-assets.\"+s;case\"api\":return\"https://\"+this.region+\".\"+s}}}var r$=tS(\"[Surveys]\"),rF=\"seenSurvey_\",rI=[sx.Popover,sx.Widget,sx.API],rO={ignoreConditions:!1,ignoreDelay:!1,displayType:sk.Popover},rC=tS(\"[PostHog ExternalIntegration"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "device",
+        "snippet": "(e){for(var t=0;eZ.length>t;t++){var[i,s]=eZ[t],r=i.exec(e),n=r&&(q(s)?s(r,e):s);if(n)return n}return[\"\",\"\"]}(c);return iR(iO({$os:m,$os_version:y,$browser:eX(c,navigator.vendor),$device:eQ(c),$device_type:(u={userAgentDataPlatform:null==(s=navigator)||null==(s=s.userAgentData)?void 0:s.platform,maxTouchPoints:null==(r=navigator)?void 0:r.maxTouchPoints,screenWidt"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "region",
+        "snippet": "ssionRecording.sdkDebugProperties),h.$sdk_debug_retry_queue_size=null==(l=this.zi)?void 0:l.length}catch(e){h.$sdk_debug_error_capturing_properties=String(e)}if(this.requestRouter.region===rk&&(h.$lib_custom_api_host=this.config.api_host),_=e!==ix||a?e!==iw||a?this.pageViewManager.doEvent():this.pageViewManager.doPageLeave(s):this.pageViewManager.doPageView(s,o),h"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "billing",
+        "snippet": "ster({[t7]:o}),l)?nW.warn(\"You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.\"):(r.disable_flags||this.receivedFeatureFlags(null!=(a=e.json)?a:{},n,{partialResponse:!!this.qt.advanced_only_evaluate_survey_feature_flags}),this.ts"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "region",
+        "snippet": "(e,this.instance):nV.warn(\"No toolbar load function found\")}loadToolbar(e){var i,s=!(null==r||!r.getElementById(il));if(!t||s)return!1;var n=\"custom\"===this.instance.requestRouter.region&&this.instance.config.advanced_disable_toolbar_metrics,o=v({token:this.instance.config.token},e,{apiURL:this.instance.requestRouter.endpointFor(\"ui\")},n?{instrument:!1}:{});return"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "credit card",
+        "snippet": "e\",cidrv6:\"IPv6 range\",base64:\"base64-encoded string\",base64url:\"base64url-encoded string\",json_string:\"JSON string\",e164:\"E.164 number\",currency_code:\"currency code\",credit_card:\"credit card number\",iban:\"IBAN\",jwt:\"JWT\",template_literal:\"input\"},n={nan:\"NaN\"};function r(t,i){return\"number\"!==t||\"number\"!=typeof i||Number.isFinite(i)?n[t]??t:String(i)}return n=>{switc"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "billing",
+        "snippet": "key))})]},t.name))]})]})})]})]})};var mT=t.i(27454),mC=t.i(76368);let mL=[{label:\"Compute\",color:\"text-info\",unit:\"vCPU\",rates:{hour:\"$0.0504\",second:\"$0.000014\"},note:\"Per-second billing. Pay only while sandboxes are running.\"},{label:\"Memory\",color:\"text-info\",unit:\"GiB\",rates:{hour:\"$0.0162\",second:\"$0.0000045\"},note:\"Allocated memory, billed per second of activ"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "billing",
+        "snippet": "teams running in production\",features:[\"Up to 2,000 concurrent sandboxes\",\"Unlimited runtime\",\"Up to 16 vCPU and 64 GiB memory per sandbox\",\"Extra usage billed at the end of each billing period\",\"Priority Slack and email support, first response to P1 issues within 24 hours\"],cta:{label:\"Start for free\",href:`${mR}?offer=pro_monthly`,eventName:\"pricing_plan_pro_cli"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "no card",
+        "snippet": ".jsx)(\"h1\",{className:\"font-display text-display font-medium text-ink\",children:\"Pricing\"}),(0,s.jsx)(\"p\",{className:\"mt-5 max-w-xl text-lead text-ink-muted\",children:\"Start free, no card required. Then pay for usage.\"})]})}),(0,s.jsx)(l.motion.div,{...t.item(1),className:\"mt-12 grid grid-cols-1 gap-px border border-border bg-border md:grid-cols-3\",children:mB.map("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "github",
+        "snippet": "e-js_shared__\",r=t.exports=i[e]||et(e,{});(r.versions||(r.versions=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))}"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "github",
+        "snippet": "=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))},at=b({}.hasOwnProperty),ut=Object.hasOwn||function(t,e){return at"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/_next_static_chunks_10qazsn0.3pal.js",
+        "match": "/v1/script",
+        "snippet": "i.endpoint?o.endpoint=i.endpoint:i.basePath&&(o.endpoint=l(`${i.basePath}/insights`)),{beforeSend:i.beforeSend,src:(n=i).scriptSrc?l(n.scriptSrc):s()?\"https://va.vercel-scripts.com/v1/script.debug.js\":n.basePath?l(`${n.basePath}/insights/script.js`):\"/_vercel/insights/script.js\",dataset:o}}(e,t);if(window.va||(window.va=function(...e){window.vaq||(window.vaq=[]),windo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "/api/web_experiments/",
+        "snippet": "ments&&!i)return e([]);var s=this._instance.get_property(\"$web_experiments\");if(s&&!t)return e(s);this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/web_experiments/?token=\"+this.qt.token),method:\"GET\",callback:t=>e(200===t.statusCode&&t.json&&t.json.experiments||[])})}Gn(e,t,i){var s=i.filter(t=>t.id===e);s&&s.length>0&&(n0.zn(\"Previewing web"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "/api/early_access_features/",
+        "snippet": "id 0===t&&(t=!1);var s=this.os(tX),r=i?\"&\"+i.map(e=>\"stage=\"+e).join(\"&\"):\"\";if(s&&!t)return e(s);this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/early_access_features/?token=\"+this.qt.token+r),method:\"GET\",callback:t=>{var i,s;if(t.json){var r=t.json.earlyAccessFeatures;return null==(i=this.ni)||i.unregister(tX),null==(s=this.ni)||s.register({[t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "/api/product_tours/",
+        "snippet": "o)||t){var i=this.ni;if(i){var s=i.props[t8];if(N(s)&&!t)return this.Mo=s,void e(s,{isLoaded:!0})}this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/product_tours/?token=\"+this._instance.config.token),method:\"GET\",callback:t=>{var s=t.statusCode;if(200!==s||!t.json){var r=\"Product Tours API could not be loaded, status: \"+s;return nC.error(r)"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "/api/surveys/",
+        "snippet": ">{var{surveys:i,context:s}=t;return e(i,s)}):(\"u\">typeof Promise&&(this.Uo=new Promise(e=>{i=e})),this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/surveys/?token=\"+this.qt.token),method:\"GET\",timeout:this.qt.surveys_request_timeout_ms,callback:t=>{this.Uo=null;var s=t.statusCode;if(200!==s||!t.json){var r=\"Surveys API could not be lo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11kujkk3u.98m.js",
+        "match": "/v1/logs",
+        "snippet": "=p.LIB_NAME,s=p.LIB_VERSION,{resourceLogs:[{resource:{attributes:e3(o)},scopeLogs:[{scope:{name:i,version:s},logRecords:t}]}]}),l=this._instance.requestRouter.endpointFor(\"api\",\"/i/v1/logs\")+\"?token=\"+encodeURIComponent(this._instance.config.token);this._instance.Bi({method:\"POST\",url:l,data:a,compression:\"best-available\",batchKey:\"logs\",transport:e})}}ha(){var e,t;"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0q8e7n8_59hhj.js",
+        "match": "/api/estimate-usage/",
+        "snippet": "n A(t){if(t.preventDefault(),x)return;_(!0),I(null),y(null),S(!1);let n=new AbortController;z.current=n;let a=setTimeout(()=>n.abort(),55e3),s=i.trim();f(s);try{let t=await fetch(\"/api/estimate-usage/\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({description:s,context:{...function(t){let i;try{let t=\"superserve_calculator_session\";i=sessionSto"
+      }
+    ]
   },
-  "plain_text_excerpt": []
+  "plain_text_excerpt": [
+    {
+      "url": "https://www.superserve.ai/pricing/",
+      "text": "Pricing | Superserve - Sandboxes for AI agents Docs Pricing Blog 530 Login Login Book a demo Book a demo Pricing Start free, no card required. Then pay for usage. Developer $20 / month Includes $20 of usage Estimate your usage cost For individuals and small projects ✓ Up to 100 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 4 vCPU and 16 GiB memory per sandbox ✓ Auto Reload adds $5 when your balance drops under $2 ✓ Email support Start for free Start for free Most popular Pro $250 / month Includes $250 of usage Estimate your usage cost For teams running in production ✓ Up to 2,000 concurrent sandboxes ✓ Unlimited runtime ✓ Up to 16 vCPU and 64 GiB memory per sandbox ✓ Extra usage billed at the end of each billing period ✓ Priority Slack and email support, first response to P1 issues within 24 hours Start for free Start for free Enterprise Custom Volume pricing available Estimate your usage cost BYOC, dedicated hardware, and custom requirements ✓ Deploy in your own VPC on AWS, GCP, or Azure (early partners) ✓ Dedicated hardware ✓ Custom concurrency and sandbox sizes ✓ Dedicated support Book a demo Book a demo Pay by the second Usage rates The same rates on every plan. Included usage on every plan is spent at these rates. Per hour Per second Compute [ vCPU ] Per-second billing. Pay only while sandboxes are running. $0.0504 / hour Memory [ GiB ] Allocated memory, billed per second of active runtime. $0.0162 / hour Storage [ GiB ] Shared template once, plus retained sandbox diffs. Billed while stored. $0.000108 / hour One template, just the diffs. Sandboxes start from a shared template, do their work, and pause with their changes saved. You pay for the template once, plus each sandbox’s retained changes—not its full allocated disk. Compute stops billing when paused; storage is billed for as long as you keep it. Estimate Estimate your cost Tell us what you’re building. Get a monthly estimate with a clear breakdown of the numbers behind it. 01 Describe your workload What will your sandboxes do? Include run frequency, duration, and sizes—or monthly vCPU-hours and GiB-hours. For storage, include shared template size, retained sandbox count, and average changed data per sandbox. Leave out secrets and customer data. Your submission and visit context may be reviewed by our team. See our privacy policy . 0 / 4000 Email (optional) Company (optional) Try an example CI runners Coding agents Browser automation Preview environments Data-processing jobs Always-on agents Shared template Monthly usage totals Estimate usage cost 02 Your estimate A clear picture of what you’ll spend. Describe your workload to see a suggested plan, monthly cost, and the assumptions behind it. Compute: $ 0.0504 /vCPU-hour · Memory: $ 0.0162 /GiB-hour · Storage: $ 0.000108 /GiB-hour retained. Estimates exclude taxes, network, and external model API charges. Missing storage details are marked as pending. Actual usage may vary. Superserve Virtual machines for long-running agents. Backed by Y Combinator. Product Pricing Blog Trust center Book a demo Developers Docs CLI MCP SDK Status Social GitHub X LinkedIn © 2026 Superserve Inc. Privacy Terms"
+    }
+  ]
 }

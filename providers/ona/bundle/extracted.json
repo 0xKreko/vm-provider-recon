@@ -1,0 +1,1104 @@
+{
+  "provider": "Ona (formerly Gitpod)",
+  "slug": "ona",
+  "pages_fetched": [
+    {
+      "url": "https://ona.com/pricing",
+      "file": "page_1.html",
+      "bytes": 97197
+    },
+    {
+      "url": "https://ona.com/",
+      "file": "page_2.html",
+      "bytes": 316535
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://ona.com/docs/llms.txt",
+      "file": "providers\\ona\\docs\\docs_llms.txt",
+      "bytes": 99419
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://ona.com/_next/static/chunks/0pqt~8bl3ukh4.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0pqt_8bl3ukh4.js",
+      "bytes": 44414
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/0p_79oi.6x17j.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0p_79oi.6x17j.js",
+      "bytes": 144901
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/0m_p1bxtorv5i.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0m_p1bxtorv5i.js",
+      "bytes": 226355
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/turbopack-006566r6t5rba.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_turbopack-006566r6t5rba.js",
+      "bytes": 11041
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/15r280s3k5xs2.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_15r280s3k5xs2.js",
+      "bytes": 3617
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/0d3shmwh5_nmn.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0d3shmwh5_nmn.js",
+      "bytes": 54646
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/0c8u.z8nhvyvy.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0c8u.z8nhvyvy.js",
+      "bytes": 25959
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/0nv2wclzukgjr.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0nv2wclzukgjr.js",
+      "bytes": 37732
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/11dziw4mwt69d.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_11dziw4mwt69d.js",
+      "bytes": 64552
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/0m7mq1e.v9q5m.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0m7mq1e.v9q5m.js",
+      "bytes": 513986
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/05o.~9u-t56v9.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_05o._9u-t56v9.js",
+      "bytes": 127484
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/14rgiinq1dyia.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_14rgiinq1dyia.js",
+      "bytes": 5160
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/0p~~ra-7sa-h7.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0p_ra-7sa-h7.js",
+      "bytes": 32703
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_03_yq9q893hmn.js",
+      "bytes": 112594
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/09yidyf76-e96.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_09yidyf76-e96.js",
+      "bytes": 30358
+    },
+    {
+      "url": "https://ona.com/_next/static/chunks/0_8t.s55olte3.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk",
+      "file": "_next_static_chunks_0_8t.s55olte3.js",
+      "bytes": 19305
+    }
+  ],
+  "match_counts": {
+    "pricing": 44,
+    "specs": 10,
+    "limits": 96,
+    "card_kyc_auth": 41,
+    "api_endpoints": 3
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "he browser, and also works on your phone.\"}},{\"@type\":\"Question\",\"name\":\"How does Ona pricing work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ona offers Core plans starting from $20/month and custom Enterprise solutions. Pricing is based on usage with flexible billing options.\"}},{\"@type\":\"Question\",\"name\":\"What development environments does Ona support?\",\"ac"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\",\"sales\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"(frontend)\",{\"children\":[\"contact\",{\"children\":[\"sales\",{\"children\":[\"__PAGE__\",{}]}]}]}]},\"$undefined\",\"$undefined\",16],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/15r280s3k5xs2.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"Yjc0NTNiMzktOWYzMC00MTgwLWI1Z"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"/_next/static/chunks/0d3shmwh5_nmn.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"Yjc0NTNiMzktOWYzMC00MTgwLWI1ZDItZTI4NjE2YmM5MGY4\"}]],\"$L2\"]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0w8l2sozst9zq.css?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"precedence\":\"next\",\"crossOrigin\":\"$und"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"/_next/static/chunks/05o.~9u-t56v9.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"Yjc0NTNiMzktOWYzMC00MTgwLWI1ZDItZTI4NjE2YmM5MGY4\"}]],\"$L3\"]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$8",
+        "snippet": "t/static/chunks/0p~~ra-7sa-h7.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"Yjc0NTNiMzktOWYzMC00MTgwLWI1ZDItZTI4NjE2YmM5MGY4\"}]],[\"$\",\"$L7\",null,{\"children\":[\"$\",\"$8\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@9\"}]}]]}],{},null,false,null]},null,false,\"$@a\"]},null,false,\"$@a\"]},null,false,null]},null,false,null],[\"$\",\"$1\",\"h\",{\"children\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"children\":[\"$\",\"$8\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@9\"}]}]]}],{},null,false,null]},null,false,\"$@a\"]},null,false,\"$@a\"]},null,false,null]},null,false,null],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$Lb\",null,{\"children\":\"$Lc\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$Ld\",null,{\"children\":[\"$\",\"$8\",null,{\"name\":\"Next.Metadata\",\"children\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$8",
+        "snippet": ",null,false,null]},null,false,null],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$Lb\",null,{\"children\":\"$Lc\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$Ld\",null,{\"children\":[\"$\",\"$8\",null,{\"name\":\"Next.Metadata\",\"children\":\"$Le\"}]}]}],null]}],false]],\"m\":\"$undefined\",\"G\":[\"$f\",[]],\"S\":false,\"h\":null,\"s\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$und"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$11",
+        "snippet": "og:site_name\",\"content\":\"Ona\"}],[\"$\",\"script\",null,{\"nonce\":\"Yjc0NTNiMzktOWYzMC00MTgwLWI1ZDItZTI4NjE2YmM5MGY4\",\"suppressHydrationWarning\":true,\"dangerouslySetInnerHTML\":{\"__html\":\"$11\"}}],[\"$\",\"link\",null,{\"rel\":\"preload\",\"href\":\"/fonts/ABCDiatype-Regular.woff2\",\"as\":\"font\",\"type\":\"font/woff2\",\"crossOrigin\":\"anonymous\"}],[\"$\",\"link\",null,{\"rel\":\"preload\",\"href\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$3",
+        "snippet": "WebSite\\\\\",\\\\\"name\\\\\":\\\\\"Ona\\\\\",\\\\\"url\\\\\":\\\\\"https://ona.com\\\\\"}\"}}]],[\"$\",\"$L15\",null,{}],[\"$\",\"$L16\",null,{}],[\"$\",\"$L17\",null,{}],[\"$\",\"$L18\",null,{}],[\"$\",\"$L19\",null,{\"menu\":\"$3:props:children:5:props:menu\",\"children\":\"$undefined\"}],[\"$\",\"$L21\",null,{\"text\":\"Ona is now part of OpenAI\",\"href\":\"/stories/ona-joins-openai\",\"icon\":\"$undefined\",\"image\":\"/images"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$13",
+        "snippet": "defined\" 1b:[\"$\",\"$L21\",null,{\"text\":\"Ona is now part of OpenAI\",\"href\":\"/stories/ona-joins-openai\",\"icon\":\"$undefined\",\"image\":\"/images/ai-providers/chatgpt.svg\",\"excludedPaths\":\"$13:props:children:6:props:excludedPaths\",\"liveOverride\":\"$undefined\",\"postEventOverride\":\"$undefined\"}] 1c:[\"$\",\"$L22\",null,{\"children\":[[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"childre"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "\"2\",{\"name\":\"author\",\"content\":\"Ona Team\"}],[\"$\",\"link\",\"3\",{\"rel\":\"manifest\",\"href\":\"/site.webmanifest\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"meta\",\"4\",{\"name\":\"keywords\",\"content\":\"$2a\"}],[\"$\",\"meta\",\"5\",{\"name\":\"creator\",\"content\":\"Ona\"}],[\"$\",\"meta\",\"6\",{\"name\":\"publisher\",\"content\":\"Ona\"}],[\"$\",\"meta\",\"7\",{\"name\":\"robots\",\"content\":\"index, follow\"}],[\"$\",\"me"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_79oi.6x17j.js",
+        "match": "$1",
+        "snippet": "===n.length-1?e:`${e}/${t}`,\"\"))}function o(e,t){let r=e.includes(\"/@\"),n=t.includes(\"/@\");return r&&!n?-1:!r&&n?1:e.localeCompare(t)}function c(e){return e.replace(/\\.rsc($|\\?)/,\"$1\")}},91463,(e,t,r)=>{\"use strict\";Object.defineProperty(r,\"__esModule\",{value:!0});var n={INTERCEPTION_ROUTE_MARKERS:function(){return u},extractInterceptionRouteInformation:functi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0nv2wclzukgjr.js",
+        "match": "PLAN",
+        "snippet": "hase3:\"#7BC96A\",phase4:\"#6BB5E0\",textMuted:\"#999999\",pipeFill:\"#FFFFFF\",pipeFillOpacity:.08,pipeStroke:\"#444444\",dashStroke:\"#3A3A3A\"},o='\"ABC Diatype\", system-ui, sans-serif',s=[\"PLAN\",\"CODE\",\"REVIEW\",\"TEST\",\"DEPLOY\"];function a(e){return e<.5?2*e*e:-1+(4-2*e)*e}function l(e,t,r){return{id:e,x:t,baseY:150+(Math.random()-.5)*30,color:[r.accent,r.phase2,r.phase3,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0nv2wclzukgjr.js",
+        "match": "free",
+        "snippet": "(0),y=(0,r.useRef)(0),b=(0,r.useRef)(0),C=(0,r.useMemo)(()=>s.map((e,t)=>60+880/(s.length-1)*t),[]),_=C[Math.floor(s.length/2)],j=(0,r.useRef)(_),k=(0,r.useRef)(0),E=(0,r.useRef)(\"free-flow\"),L=(0,r.useRef)(0),I=(0,r.useRef)(!1),M=(0,r.useRef)(_),P=(0,r.useRef)([]),[A,$]=(0,r.useState)({cinchX:_,cinchAmount:0,items:[],isHovering:!1});(0,r.useEffect)(()=>{let e=["
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0nv2wclzukgjr.js",
+        "match": "free",
+        "snippet": ");return Math.max(80,Math.min(920,(e-r.left)/r.width*1e3))},[_]),N=(0,r.useCallback)(e=>{I.current=!0,M.current=S(e.clientX)},[S]),T=(0,r.useCallback)(()=>{I.current=!1,E.current=\"free-flow\",L.current=performance.now()},[]);(0,r.useEffect)(()=>{if(L.current=performance.now(),window.matchMedia(\"(prefers-reduced-motion: reduce)\").matches)return void $({cinchX:_,ci"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0nv2wclzukgjr.js",
+        "match": "free",
+        "snippet": ",cinchAmount:0,items:P.current,isHovering:!1});let e=()=>{var t,r;let n=performance.now(),i=n-L.current,o=0,s=j.current;if(I.current)s=M.current,o=.75;else{s=_;let e=E.current;if(\"free-flow\"===e)o=0,i>=800&&(E.current=\"cinching\",L.current=n);else if(\"cinching\"===e){let e=Math.min(i/600,1);o=.75*a(e),e>=1&&(E.current=\"holding\",L.current=n)}else if(\"holding\"===e)o"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0nv2wclzukgjr.js",
+        "match": "free",
+        "snippet": "t=\"holding\",L.current=n)}else if(\"holding\"===e)o=.75,i>=3500&&(E.current=\"releasing\",L.current=n);else if(\"releasing\"===e){let e=Math.min(i/450,1);o=(1-a(e))*.75,e>=1&&(E.current=\"free-flow\",L.current=n)}}t=j.current,j.current=t+(s-t)*.12,r=k.current,k.current=r+(o-r)*.12;let c=j.current,u=k.current;n-b.current>300&&P.current.length<60&&(b.current=n,y.current++,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "$20",
+        "snippet": "s sandboxed for high-autonomy, runs full VS Code in the browser, and also works on your phone.\"},{question:\"How does Ona pricing work?\",answer:\"Ona offers Core plans starting from $20/month and custom Enterprise solutions. Pricing is based on usage with flexible billing options.\"},{question:\"What development environments does Ona support?\",answer:\"Ona supports"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "$1",
+        "snippet": "\";for(let i=0;i<e.length;i++){let r=e[i].toString(16);r.length<2&&(r=\"0\"+r),t+=r}return t};function V(e){return Uint8Array.from(e.replace(/^0x/,\"\").replace(/([\\da-fA-F]{2}) ?/g,\"0x$1 \").replace(/ +$/,\"\").split(\" \")).buffer}var j={exports:{}},W=T?j.exports:(T=1,o=/^(?=((?:[a-zA-Z0-9+\\-.]+:)?))\\1(?=((?:\\/\\/[^\\/?#]*)?))\\2(?=((?:(?:[^?#\\/]*\\/)*[^;?#\\/]*)?))\\3((?:;"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "$1",
+        "snippet": "ted(\"audio/mpeg\"),mp3:t.isTypeSupported('audio/mp4; codecs=\"mp3\"'),ac3:t.isTypeSupported('audio/mp4; codecs=\"ac-3\"')}}function ew(e){return e.replace(/^.+codecs=[\"']?([^\"']+).*$/,\"$1\")}let eM={supported:!0,configurations:[],decodingInfoResults:[{supported:!0,powerEfficient:!0,smooth:!0}]};function eO(e,t){return{supported:!1,configurations:t,decodingInfoResult"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "tier",
+        "snippet": "[e]}))}),e},{})),L,e,b,I),{codecSet:a,videoRanges:n,minFramerate:l,minBitrate:o,minIndex:h,preferHDR:u}=s;D=h,d=a,L=u?n[n.length-1]:n[0],R=l,e=Math.max(e,o),this.log(`picked start tier ${eV(s)}`)}else d=null==T?void 0:T.codecSet,L=null==T?void 0:T.videoRange;let _=m?m.duration:g?g.duration:0,P=this.bwEstimator.getEstimateTTFB()/1e3,C=[];for(let o=r;o>=t;o--){let"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "$1",
+        "snippet": "m=null==f?void 0:f.levelCodec;u||(u=i[e]={buffer:void 0,listeners:[],codec:n,supplemental:d,container:o,levelCodec:l,metadata:h,id:a});let p=eP(g,m),v=null==p?void 0:p.replace(r$,\"$1\"),y=eP(n,l),E=null==(s=y)?void 0:s.replace(r$,\"$1\");y&&p&&v!==E&&(\"audio\"===e.slice(0,5)&&(y=e_(y,this.appendSource)),this.log(`switching codec ${g} to ${y}`),y!==(u.pendingCodec|"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "$1",
+        "snippet": "oid 0,listeners:[],codec:n,supplemental:d,container:o,levelCodec:l,metadata:h,id:a});let p=eP(g,m),v=null==p?void 0:p.replace(r$,\"$1\"),y=eP(n,l),E=null==(s=y)?void 0:s.replace(r$,\"$1\");y&&p&&v!==E&&(\"audio\"===e.slice(0,5)&&(y=e_(y,this.appendSource)),this.log(`switching codec ${g} to ${y}`),y!==(u.pendingCodec||u.codec)&&(u.pendingCodec=y),u.container=o,this.a"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "$1",
+        "snippet": "urn(0,r.measureViewportBox)(t,e)}build(t,e,i){W(t,e,i.transformTemplate)}scrapeMotionValuesFromProps(t,e,i){return G(t,e,i)}}var X=t.i(3973);let K=t=>t.replace(/([a-z])([A-Z])/gu,\"$1-$2\").toLowerCase();t.s([\"camelToDash\",0,K],64600);var q=t.i(65091);let Z={offset:\"stroke-dashoffset\",array:\"stroke-dasharray\"},_={offset:\"strokeDashoffset\",array:\"strokeDasharray\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "$2",
+        "snippet": "(0,r.measureViewportBox)(t,e)}build(t,e,i){W(t,e,i.transformTemplate)}scrapeMotionValuesFromProps(t,e,i){return G(t,e,i)}}var X=t.i(3973);let K=t=>t.replace(/([a-z])([A-Z])/gu,\"$1-$2\").toLowerCase();t.s([\"camelToDash\",0,K],64600);var q=t.i(65091);let Z={offset:\"stroke-dashoffset\",array:\"stroke-dasharray\"},_={offset:\"strokeDashoffset\",array:\"strokeDasharray\"};f"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$1",
+        "snippet": "return 8!==i(function(){},\"length\",{value:8}).length}),h=String(String).split(\"String\"),p=t.exports=function(t,n,a){\"Symbol(\"===s(o(n),0,7)&&(n=\"[\"+c(o(n),/^Symbol\\(([^)]*)\\).*$/,\"$1\")+\"]\"),a&&a.getter&&(n=\"get \"+n),a&&a.setter&&(n=\"set \"+n),(!ut(t,\"name\")||e&&t.name!==n)&&(u?i(t,\"name\",{value:n,configurable:!0}):t.name=n),l&&a&&ut(a,\"arity\")&&t.length!==a.ari"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$1",
+        "snippet": "\\ufeff\",Li=b(\"\".replace),Ui=RegExp(\"^[\"+Mi+\"]+\"),Ni=RegExp(\"(^|[^\"+Mi+\"])[\"+Mi+\"]+$\"),Ci=function(t){return function(e){var r=Wr(j(e));return 1&t&&(r=Li(r,Ui,\"\")),2&t&&(r=Li(r,Ni,\"$1\")),r}},_i={start:Ci(1),end:Ci(2),trim:Ci(3)},Fi=Oe.f,Bi=Rt.f,Di=Ct.f,zi=_i.trim,Wi=\"Number\",qi=i[Wi],Hi=qi.prototype,$i=i.TypeError,Ki=b(\"\".slice),Gi=b(\"\".charCodeAt),Vi=Ue(Wi,!qi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$0",
+        "snippet": "d 0===n[l-1]?bc(s,1):n[l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$0",
+        "snippet": "l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$0",
+        "snippet": "===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[functi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$0",
+        "snippet": "==/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[function(t,r){var n=j(this),o=P(t)?void 0:Q(t,Rc);return o?f(o,t,n,r):f(e,Wr(n),t,r)},function(t,o){var i=kt(this),a=Wr(t);if(\"string\"==typeof o&&-1===Ic(o,n)&&-1===Ic(o,\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$1",
+        "snippet": "^Symbol\\((.*)\\)[^)]+$/,Rh=b(\"\".replace),Ph=b(\"\".slice);so(mh,\"description\",{configurable:!0,get:function(){var t=Eh(this);if(ut(bh,t))return\"\";var e=Oh(t),r=Sh?Ph(e,7,-1):Rh(e,xh,\"$1\");return\"\"===r?void 0:r}}),Ce({global:!0,constructor:!0,forced:!0},{Symbol:wh})}bl(\"hasInstance\"),bl(\"isConcatSpreadable\"),bl(\"iterator\"),bl(\"match\"),bl(\"matchAll\"),bl(\"replace\"),"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "$1",
+        "snippet": "=!1,p=!1,v=!1;for(t=Wr(t),e||(s.scheme=\"\",s.username=\"\",s.password=\"\",s.host=null,s.port=null,s.path=[],s.query=null,s.fragment=null,s.cannotBeABaseURL=!1,t=Pd(t,Hd,\"\"),t=Pd(t,$d,\"$1\")),t=Pd(t,Kd,\"\"),n=Wn(t);f<=n.length;){switch(o=n[f],c){case ng:if(!o||!Sd(Nd,o)){if(e)return Md;c=ig;continue}l+=Id(o),c=og;break;case og:if(o&&(Sd(Cd,o)||\"+\"===o||\"-\"===o||\".\"=="
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1",
+        "snippet": "image\"] \"]) self.__next_f.push([1,\"0:{\"P\":null,\"c\":[\"\",\"\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"(frontend)\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",16],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/15r280s3k5xs2.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"YmExMGIwY2EtZDdlZS00Yjg1LWJhZ"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1",
+        "snippet": "\"/_next/static/chunks/0d3shmwh5_nmn.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"YmExMGIwY2EtZDdlZS00Yjg1LWJhZGItYzZmYTJmZTA0MmNi\"}]],\"$L2\"]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0w8l2sozst9zq.css?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"precedence\":\"next\",\"crossOrigin\":\"$und"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1",
+        "snippet": "\"/_next/static/chunks/05o.~9u-t56v9.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"YmExMGIwY2EtZDdlZS00Yjg1LWJhZGItYzZmYTJmZTA0MmNi\"}]],\"$L3\"]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[\"$L4\",[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/0_8t.s55olte3.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"YmExMGIwY2EtZDdlZS00Yjg"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$6",
+        "snippet": "t/static/chunks/0_8t.s55olte3.js?dpl=dpl_J5EmEsBMvAhnhaHWrjyrqYXeq5Gk\",\"async\":true,\"nonce\":\"YmExMGIwY2EtZDdlZS00Yjg1LWJhZGItYzZmYTJmZTA0MmNi\"}]],[\"$\",\"$L5\",null,{\"children\":[\"$\",\"$6\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@7\"}]}]]}],{},null,false,null]},null,false,null]},null,false,null],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L8\",null,{\"children\":\"$L"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1",
+        "snippet": "YzZmYTJmZTA0MmNi\"}]],[\"$\",\"$L5\",null,{\"children\":[\"$\",\"$6\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@7\"}]}]]}],{},null,false,null]},null,false,null]},null,false,null],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L8\",null,{\"children\":\"$L9\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$La\",null,{\"children\":[\"$\",\"$6\",null,{\"name\":\"Next.Metadata\",\"children\":"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$6",
+        "snippet": ",null,false,null]},null,false,null],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L8\",null,{\"children\":\"$L9\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$La\",null,{\"children\":[\"$\",\"$6\",null,{\"name\":\"Next.Metadata\",\"children\":\"$Lb\"}]}]}],null]}],false]],\"m\":\"$undefined\",\"G\":[\"$c\",[]],\"S\":false,\"h\":null,\"s\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$und"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$3",
+        "snippet": "WebSite\\\\\",\\\\\"name\\\\\":\\\\\"Ona\\\\\",\\\\\"url\\\\\":\\\\\"https://ona.com\\\\\"}\"}}]],[\"$\",\"$L29\",null,{}],[\"$\",\"$L2a\",null,{}],[\"$\",\"$L2b\",null,{}],[\"$\",\"$L2c\",null,{}],[\"$\",\"$L2d\",null,{\"menu\":\"$3:props:children:5:props:menu\",\"children\":\"$undefined\"}],[\"$\",\"$L35\",null,{\"text\":\"Ona is now part of OpenAI\",\"href\":\"/stories/ona-joins-openai\",\"icon\":\"$undefined\",\"image\":\"/images"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$11",
+        "snippet": "defined\" 2f:[\"$\",\"$L35\",null,{\"text\":\"Ona is now part of OpenAI\",\"href\":\"/stories/ona-joins-openai\",\"icon\":\"$undefined\",\"image\":\"/images/ai-providers/chatgpt.svg\",\"excludedPaths\":\"$11:props:children:6:props:excludedPaths\",\"liveOverride\":\"$undefined\",\"postEventOverride\":\"$undefined\"}] 30:[\"$\",\"$L36\",null,{\"children\":[[\"$\",\"$Lf\",null,{\"parallelRouterKey\":\"childre"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0_8t.s55olte3.js",
+        "match": "Free",
+        "snippet": "ay 2026\",title:\"The first Background Agents Virtual Summit\",subtitle:\"The engineers, leaders, and vendors building the future of autonomous software development. Two days. Online. Free.\",primaryCta:\"View recordings\",secondaryCta:\"Event details\",postEvent:{title:\"Background Agents Summit recordings\",subtitle:\"Talks from Stripe, Uber, Harvey, Cloudflare, Genentech"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0_8t.s55olte3.js",
+        "match": "Free",
+        "snippet": "emand.\",primaryCta:\"View recordings\"}},eventsHero:{eyebrow:\"Featured event\",countdownLabel:\"days to go\",title:\"Background Agents\\nVirtual Summit\",subtitle:\"6–7 May 2026 · Online · Free\",primaryCta:\"View recordings\",secondaryCta:\"Event details\",postEvent:{subtitle:\"6–7 May 2026 · Recordings available\",primaryCta:\"View recordings\"}},image:{src:\"/images/content/san"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Ephemeral",
+        "snippet": "n in Contact sales Menu Talk to us Scale engineering instantly: Ona Agents handle tasks securely to completion, no hand-holding required. One-click, always compliant environments: Ephemeral, policy-enforced, and identical across every developer and Ona Agent. Seamless integrations: Connect to your repos, tools, and enterprise stack in seconds. Flexible deployment: Ru"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "I', 'FR','GR','HR','HU','IE','IT','LT','LU','LV','MT', 'NL','PL','PT','RO','SE','SI','SK', 'IS','LI','NO', 'GB','CH' ], }); {\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Ona\",\"url\":\"https://ona.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "I', 'FR','GR','HR','HU','IE','IT','LT','LU','LV','MT', 'NL','PL','PT','RO','SE','SI','SK', 'IS','LI','NO', 'GB','CH' ], }); \"]) self.__next_f.push([1,\"2:[\"$\",\"html\",null,{\"lang\":\"en\",\"suppressHydrationWarning\":true,\"children\":[[\"$\",\"head\",null,{\"ch"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Ephemeral",
+        "snippet": "ing instantly: Ona Agents handle tasks securely to completion, no hand-holding required.\"},{\"icon\":\"icn-consistent-setups\",\"description\":\"One-click, always compliant environments: Ephemeral, policy-enforced, and identical across every developer and Ona Agent.\"},{\"icon\":\"icn-true-dev-exp\",\"description\":\"Seamless integrations: Connect to your repos, tools, and enterpri"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "persistent",
+        "snippet": "t(),e.mediaKeysSession=e.decryptdata=e.licenseXhr=void 0;let s=this.mediaKeySessions.indexOf(e);s>-1&&this.mediaKeySessions.splice(s,1);let{drmSystemOptions:o}=this.config;return(\"persistent-license\"===o.sessionType||null!=(r=o.sessionTypes)&&r.some(e=>\"persistent-license\"===e)?new Promise((e,i)=>{self.setTimeout(()=>i(Error(\"MediaKeySession.remove() timeout\")),8e3),t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "persistent",
+        "snippet": "eySessions.indexOf(e);s>-1&&this.mediaKeySessions.splice(s,1);let{drmSystemOptions:o}=this.config;return(\"persistent-license\"===o.sessionType||null!=(r=o.sessionTypes)&&r.some(e=>\"persistent-license\"===e)?new Promise((e,i)=>{self.setTimeout(()=>i(Error(\"MediaKeySession.remove() timeout\")),8e3),t.remove().then(e)}):Promise.resolve()).catch(e=>{var t;this.log(`Could not"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "Memory",
+        "snippet": "ODE_PAINT-ON\")}ccTR(){this.logger.log(2,\"TR\"),this.setMode(\"MODE_TEXT\")}ccRTD(){this.logger.log(2,\"RTD\"),this.setMode(\"MODE_TEXT\")}ccEDM(){this.logger.log(2,\"EDM - Erase Displayed Memory\"),this.displayedMemory.reset(),this.outputDataUpdate(!0)}ccCR(){this.logger.log(2,\"CR - Carriage Return\"),this.writeScreen.rollUp(),this.outputDataUpdate(!0)}ccENM(){this.logger.l"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "Memory",
+        "snippet": "this.outputDataUpdate(!0)}ccCR(){this.logger.log(2,\"CR - Carriage Return\"),this.writeScreen.rollUp(),this.outputDataUpdate(!0)}ccENM(){this.logger.log(2,\"ENM - Erase Non-displayed Memory\"),this.nonDisplayedMemory.reset()}ccEOC(){if(this.logger.log(2,\"EOC - End Of Caption\"),\"MODE_POP-ON\"===this.mode){let e=this.displayedMemory;this.displayedMemory=this.nonDisplayed"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "gb",
+        "snippet": "h||(self.fetch=hb,self.Headers=tb,self.Request=ub,self.Response=cb);var pb=Object.getOwnPropertySymbols,vb=Object.prototype.hasOwnProperty,db=Object.prototype.propertyIsEnumerable,gb=function(){try{if(!Object.assign)return!1;var t=new String(\"abc\");if(t[5]=\"de\",\"5\"===Object.getOwnPropertyNames(t)[0])return!1;for(var e={},r=0;r<10;r++)e[\"_\"+String.fromCharCode("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "gb",
+        "snippet": "nts.length;i++){for(var a in r=Object(arguments[i]))vb.call(r,a)&&(o[a]=r[a]);if(pb){n=pb(r);for(var u=0;u<n.length;u++)db.call(r,n[u])&&(o[n[u]]=r[n[u]])}}return o};Object.assign=gb}();"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "chunks/_next_static_chunks_0p_79oi.6x17j.js",
+        "match": "MAX_LENGTH",
+        "snippet": "ACHE_REVALIDATED_TAGS_HEADER:function(){return P},NEXT_CACHE_REVALIDATE_TAG_TOKEN_HEADER:function(){return S},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return C},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return m},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:func"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_79oi.6x17j.js",
+        "match": "MAX_ITEMS",
+        "snippet": "nction(){return S},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return C},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return m},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:function(){return g},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return c},NEXT_META_SUFFIX:fun"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_79oi.6x17j.js",
+        "match": "MAX_LENGTH",
+        "snippet": "D:function(){return C},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return m},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:function(){return g},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return c},NEXT_META_SUFFIX:function(){return E},NEXT_NAV_DEPLOYMENT_ID_HEADER"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_79oi.6x17j.js",
+        "match": "MAX_RECONNECTIONS",
+        "snippet": "E_HEADER:function(){return l},UNSTABLE_REVALIDATE_RENAME_ERROR:function(){return en},WEBPACK_LAYERS:function(){return ef},WEBPACK_RESOURCE_QUERIES:function(){return ed},WEB_SOCKET_MAX_RECONNECTIONS:function(){return ec}};for(var a in n)Object.defineProperty(r,a,{enumerable:!0,get:n[a]});let l=\"text/plain\",u=\"text/html; charset=utf-8\",i=\"application/json; charset=utf-8\",o=\"nx"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "Pause",
+        "snippet": "\"OS\",Menu:\"ContextMenu\",Apps:\"ContextMenu\",Scroll:\"ScrollLock\",MozPrintableKey:\"Unidentified\"},nn={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowUp\",39:\"ArrowRight\",40:\"ArrowDown\",45:\"Insert\",46:\"Delete\",112:\"F1\",113:\"F2\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "pause",
+        "snippet": "screenError gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "suspend",
+        "snippet": "ut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel\".split(\" \");function rt(e,t){n7.set(e,t),e9(t,[e])}re.push(\"scrollEnd\");var rn=0;func"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "pause",
+        "snippet": "update focusout keydown keypress keyup mousedown\".split(\" \"));var sY=\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),sG=new Set(\"beforetoggle cancel close invalid load scroll scroll"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "suspend",
+        "snippet": "\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),sG=new Set(\"beforetoggle cancel close invalid load scroll scrollend toggle\".split(\" \").concat(sY));function sJ(e,t){t=0!=(4&t);for(var"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m_p1bxtorv5i.js",
+        "match": "pause",
+        "snippet": "\"dragend\":case\"dragstart\":case\"drop\":case\"focusin\":case\"focusout\":case\"input\":case\"invalid\":case\"keydown\":case\"keypress\":case\"keyup\":case\"mousedown\":case\"mouseup\":case\"paste\":case\"pause\":case\"play\":case\"pointercancel\":case\"pointerdown\":case\"pointerup\":case\"ratechange\":case\"reset\":case\"seeked\":case\"submit\":case\"toggle\":case\"touchcancel\":case\"touchend\":case\"touchst"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "e=>{\"use strict\";let t,i=Number.isFinite||function(e){return\"number\"==typeof e&&isFinite(e)},r=Number.isSafeInteger||function(e){return\"number\"==typeof e&&Math.abs(e)<=s},s=Number.MAX_SAFE_INTEGER||0x1fffffffffffff,a=((v={}).NETWORK_ERROR=\"networkError\",v.MEDIA_ERROR=\"mediaError\",v.KEY_SYSTEM_ERROR=\"keySystemError\",v.MUX_ERROR=\"muxError\",v.OTHER_ERROR=\"otherError\",v),n=((y="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_AUTO_LEVEL_UPDATED",
+        "snippet": "tadata\",E.FRAG_PARSED=\"hlsFragParsed\",E.FRAG_BUFFERED=\"hlsFragBuffered\",E.FRAG_CHANGED=\"hlsFragChanged\",E.FPS_DROP=\"hlsFpsDrop\",E.FPS_DROP_LEVEL_CAPPING=\"hlsFpsDropLevelCapping\",E.MAX_AUTO_LEVEL_UPDATED=\"hlsMaxAutoLevelUpdated\",E.ERROR=\"hlsError\",E.DESTROYING=\"hlsDestroying\",E.KEY_LOADING=\"hlsKeyLoading\",E.KEY_LOADED=\"hlsKeyLoaded\",E.LIVE_BACK_BUFFER_REACHED=\"hlsLiveBackBufferRea"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "BANDWIDTH",
+        "snippet": "his.id=e.id||0,this.name=e.name,this.width=e.width||0,this.height=e.height||0,this.frameRate=e.attrs.optionalFloat(\"FRAME-RATE\",0),this._avgBitrate=e.attrs.decimalInteger(\"AVERAGE-BANDWIDTH\"),this.audioCodec=e.audioCodec,this.videoCodec=e.videoCodec,this.codecSet=[e.videoCodec,e.audioCodec].filter(e=>!!e).map(e=>e.substring(0,4)).join(\",\"),\"supplemental\"in e){var t;t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "ails){case n.FRAG_LOAD_TIMEOUT:case n.KEY_LOAD_TIMEOUT:case n.LEVEL_LOAD_TIMEOUT:case n.MANIFEST_LOAD_TIMEOUT:return!0}return!1}function e3(e,t){let i=e4(t);return e.default[`${i?\"timeout\":\"error\"}Retry`]}function e5(e,t){return Math.min((\"linear\"===e.backoff?1:Math.pow(2,t))*e.retryDelayMs,e.maxRetryDelayMs)}function e8(e){return w(w({},e),{errorRetry:null,timeout"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "p)if(e.tagList.some(e=>\"GAP\"===e[0]))return void h(tc(e));else e.gap=!1;let d=this.loader=s?new s(r):new l(r),u=tu(e);e.loader=d;let c=e8(r.fragLoadPolicy.default),f={loadPolicy:c,timeout:c.maxLoadTimeMs,maxRetry:0,retryDelay:0,maxRetryDelay:0,highWaterMark:\"initSegment\"===e.sn?1/0:131072};e.stats=d.stats;let g={onSuccess:(t,i,r,s)=>{this.resetLoader(e,d);let a=t.d"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "Timeout",
+        "snippet": "ror:Error(\"Aborted\"),networkDetails:r,stats:t}))},onTimeout:(t,i,r)=>{this.resetLoader(e,d),h(new tf({type:a.NETWORK_ERROR,details:n.FRAG_LOAD_TIMEOUT,fatal:!1,frag:e,error:Error(`Timeout after ${f.timeout}ms`),networkDetails:r,stats:t}))}};t&&(g.onProgress=(i,r,s,a)=>t({frag:e,part:null,payload:s,networkDetails:a})),d.load(u,f,g)})}loadPart(e,t,i){this.abort();let"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "\"),networkDetails:r,stats:t}))},onTimeout:(t,i,r)=>{this.resetLoader(e,d),h(new tf({type:a.NETWORK_ERROR,details:n.FRAG_LOAD_TIMEOUT,fatal:!1,frag:e,error:Error(`Timeout after ${f.timeout}ms`),networkDetails:r,stats:t}))}};t&&(g.onProgress=(i,r,s,a)=>t({frag:e,part:null,payload:s,networkDetails:a})),d.load(u,f,g)})}loadPart(e,t,i){this.abort();let r=this.config,s=r"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "his.loader&&this.loader.destroy(),e.gap||t.gap)return void h(tc(e,t));let d=this.loader=s?new s(r):new l(r),u=tu(e,t);e.loader=d;let c=e8(r.fragLoadPolicy.default),f={loadPolicy:c,timeout:c.maxLoadTimeMs,maxRetry:0,retryDelay:0,maxRetryDelay:0,highWaterMark:131072};t.stats=d.stats,d.load(u,f,{onSuccess:(r,s,a,n)=>{this.resetLoader(e,d),this.updateStatsFromPart(e,t)"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "Timeout",
+        "snippet": "or(\"Aborted\"),networkDetails:s,stats:i}))},onTimeout:(i,r,s)=>{this.resetLoader(e,d),h(new tf({type:a.NETWORK_ERROR,details:n.FRAG_LOAD_TIMEOUT,fatal:!1,frag:e,part:t,error:Error(`Timeout after ${f.timeout}ms`),networkDetails:s,stats:i}))}})})}updateStatsFromPart(e,t){let i=e.stats,r=t.stats,s=r.total;if(i.loaded+=r.loaded,s){let r=Math.round(e.duration/t.duration)"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "orkDetails:s,stats:i}))},onTimeout:(i,r,s)=>{this.resetLoader(e,d),h(new tf({type:a.NETWORK_ERROR,details:n.FRAG_LOAD_TIMEOUT,fatal:!1,frag:e,part:t,error:Error(`Timeout after ${f.timeout}ms`),networkDetails:s,stats:i}))}})})}updateStatsFromPart(e,t){let i=e.stats,r=t.stats,s=r.total;if(i.loaded+=r.loaded,s){let r=Math.round(e.duration/t.duration),a=Math.min(Math.r"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "f e&&(e=tR.parseAttrList(e,t)),C(this,e)}get clientAttrs(){return Object.keys(this).filter(e=>\"X-\"===e.substring(0,2))}decimalInteger(e){let t=parseInt(this[e],10);return t>Number.MAX_SAFE_INTEGER?1/0:t}hexadecimalInteger(e){if(this[e]){let t=(this[e]||\"0x\").slice(2),i=new Uint8Array((t=(1&t.length?\"0\":\"\")+t).length/2);for(let e=0;e<t.length/2;e++)i[e]=parseInt(t.slice(2*e,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "0\":\"\")+t).length/2);for(let e=0;e<t.length/2;e++)i[e]=parseInt(t.slice(2*e,2*e+2),16);return i}return null}hexadecimalIntegerAsNumber(e){let t=parseInt(this[e],16);return t>Number.MAX_SAFE_INTEGER?1/0:t}decimalFloatingPoint(e){return parseFloat(this[e])}optionalFloat(e,t){let i=this[e];return i?parseFloat(i):t}enumeratedString(e){return this[e]}enumeratedStringList(e,t){let"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "e.length){let t=new Uint8Array(16);t.set(e,16-e.length),e=t}this.keyId=e}}if(!this.keyId||16!==this.keyId.byteLength){let e=tV[this.uri];if(!e){let t=Object.keys(tV).length%Number.MAX_SAFE_INTEGER;new DataView((e=new Uint8Array(16)).buffer,12,4).setUint32(0,t),tV[this.uri]=e}this.keyId=e}return this}}let tW=/#EXT-X-STREAM-INF:([^\\r\\n]*)(?:[\\r\\n](?:#[^\\r\\n]*)?)*([^\\r\\n]+)|#E"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "BANDWIDTH",
+        "snippet": "et:null,variableList:null,hasVariableRefs:tE.test(e)},a=[];for(tW.lastIndex=0;null!=(r=tW.exec(e));)if(r[1]){let e=new tR(r[1],s),n=tT(s,r[2]),l={attrs:e,bitrate:e.decimalInteger(\"BANDWIDTH\")||e.decimalInteger(\"AVERAGE-BANDWIDTH\"),name:e.NAME,url:tz.resolve(n,t)},o=e.decimalResolution(\"RESOLUTION\");o&&(l.width=o.width,l.height=o.height),t1(e.CODECS,l);let h=e[\"SUPPLE"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "BANDWIDTH",
+        "snippet": "fs:tE.test(e)},a=[];for(tW.lastIndex=0;null!=(r=tW.exec(e));)if(r[1]){let e=new tR(r[1],s),n=tT(s,r[2]),l={attrs:e,bitrate:e.decimalInteger(\"BANDWIDTH\")||e.decimalInteger(\"AVERAGE-BANDWIDTH\"),name:e.NAME,url:tz.resolve(n,t)},o=e.decimalResolution(\"RESOLUTION\");o&&(l.width=o.width,l.height=o.height),t1(e.CODECS,l);let h=e[\"SUPPLEMENTAL-CODECS\"];h&&(l.supplemental={},t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "IDLE",
+        "snippet": "&&o&&ic((o-l)/1e3-(r.start-i.start),e)}let ip=function(e){let t=\"\",i=e.length;for(let r=0;r<i;r++)t+=`[${e.start(r).toFixed(3)}-${e.end(r).toFixed(3)}]`;return t},iv=\"STOPPED\",iy=\"IDLE\",iE=\"KEY_LOADING\",iT=\"FRAG_LOADING\",iS=\"FRAG_LOADING_WAITING_RETRY\",iA=\"WAITING_TRACK\",iL=\"PARSING\",iR=\"PARSED\",ib=\"ENDED\",iI=\"ERROR\",ik=\"WAITING_INIT_PTS\",iD=\"WAITING_LEVEL\";clas"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "s+=er(e.subarray(d,d+1)),d+=1,a=ea(e,12),n=ea(e,16),o=ea(e,20),h=ea(e,24),d=28}else if(1===t){d+=4,a=ea(e,d);let t=ea(e,d+=4),n=ea(e,d+=4);for(d+=4,r(l=0x100000000*t+n)||(l=Number.MAX_SAFE_INTEGER,N.warn(\"Presentation time exceeds safe integer limit and wrapped to max safe integer in parsing emsg box\")),o=ea(e,d),d+=4,h=ea(e,d),d+=4;\"\\0\"!==er(e.subarray(d,d+1));)i+=er(e.sub"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "limit",
+        "snippet": "=ea(e,24),d=28}else if(1===t){d+=4,a=ea(e,d);let t=ea(e,d+=4),n=ea(e,d+=4);for(d+=4,r(l=0x100000000*t+n)||(l=Number.MAX_SAFE_INTEGER,N.warn(\"Presentation time exceeds safe integer limit and wrapped to max safe integer in parsing emsg box\")),o=ea(e,d),d+=4,h=ea(e,d),d+=4;\"\\0\"!==er(e.subarray(d,d+1));)i+=er(e.subarray(d,d+1)),d+=1;for(i+=er(e.subarray(d,d+1)),d+=1;"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "tificateUrl(e);return r?(this.log(`Fetching server certificate for \"${e}\"`),new Promise((s,l)=>{let o={responseType:\"arraybuffer\",url:r},h=t.certLoadPolicy.default,d={loadPolicy:h,timeout:h.maxLoadTimeMs,maxRetry:0,retryDelay:0,maxRetryDelay:0};i.load(o,d,{onSuccess:(e,t,i,r)=>{s(e.data)},onError:(t,i,s,h)=>{l(new sA({type:a.KEY_SYSTEM_ERROR,details:n.KEY_SYSTEM_SE"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "eturn(\"persistent-license\"===o.sessionType||null!=(r=o.sessionTypes)&&r.some(e=>\"persistent-license\"===e)?new Promise((e,i)=>{self.setTimeout(()=>i(Error(\"MediaKeySession.remove() timeout\")),8e3),t.remove().then(e)}):Promise.resolve()).catch(e=>{var t;this.log(`Could not remove session: ${e}`),null==(t=this.hls)||t.trigger(l.ERROR,{type:a.OTHER_ERROR,details:n.KEY_"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "LIMIT",
+        "snippet": "this.setDateRange(e)}setDateRange(e){this.dateRange=e,this.resumeOffset=e.attr.optionalFloat(\"X-RESUME-OFFSET\",this.resumeOffset),this.playoutLimit=e.attr.optionalFloat(\"X-PLAYOUT-LIMIT\",this.playoutLimit),this.restrictions=e.attr.enumeratedStringList(\"X-RESTRICT\",this.restrictions),this.snapOptions=e.attr.enumeratedStringList(\"X-SNAP\",this.snapOptions)}reset(){v"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "i.searchParams.set(\"_HLS_start_offset\",\"\"+t);let s=this.hls.config,a=new s.loader(s),o={responseType:\"json\",url:i.href},h=s.interstitialAssetListLoadPolicy.default,d={loadPolicy:h,timeout:h.maxLoadTimeMs,maxRetry:0,retryDelay:0,maxRetryDelay:0};return a.load(o,d,{onSuccess:(t,i,r,s)=>{let a=t.data;if(!Array.isArray(null==a?void 0:a.ASSETS)){let t=this.assignAssetLi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "Timeout",
+        "snippet": "T-LIST: HTTP status ${t.code} ${t.text} (${i.url})`),i.url,s,r);this.hls.trigger(l.ERROR,a)},onTimeout:(t,i,r)=>{let s=this.assignAssetListError(e,n.ASSET_LIST_LOAD_TIMEOUT,Error(`Timeout loading X-ASSET-LIST (${i.url})`),i.url,t,r);this.hls.trigger(l.ERROR,s)}}),this.hls.trigger(l.ASSET_LIST_LOADING,{event:e}),a}assignAssetListError(e,t,i,r,s,n){return e.error=i,{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "gth\",{maxTimeToFirstByteMs:d,maxLoadTimeMs:u}=t.loadPolicy;this.context=e,this.config=t,this.callbacks=r,this.request=this.fetchSetup(e,l),self.clearTimeout(this.requestTimeout),t.timeout=d&&i(d)?d:u,this.requestTimeout=self.setTimeout(()=>{this.callbacks&&(this.abortInternal(),this.callbacks.onTimeout(n,e,this.response))},t.timeout),(rP(this.request)?this.request."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "arTimeout(this.requestTimeout),t.timeout=d&&i(d)?d:u,this.requestTimeout=self.setTimeout(()=>{this.callbacks&&(this.abortInternal(),this.callbacks.onTimeout(n,e,this.response))},t.timeout),(rP(this.request)?this.request.then(self.fetch):self.fetch(this.request)).then(r=>{var s;this.response=this.loader=r;let a=Math.max(self.performance.now(),n.loading.start);if(sel"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "self.fetch):self.fetch(this.request)).then(r=>{var s;this.response=this.loader=r;let a=Math.max(self.performance.now(),n.loading.start);if(self.clearTimeout(this.requestTimeout),t.timeout=u,this.requestTimeout=self.setTimeout(()=>{this.callbacks&&(this.abortInternal(),this.callbacks.onTimeout(n,e,this.response))},u-(a-n.loading.start)),!r.ok){let{status:e,statusTex"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "rangeEnd-1)),e.onreadystatechange=this.readystatechange.bind(this),e.onprogress=this.loadprogress.bind(this),e.responseType=t.responseType,self.clearTimeout(this.requestTimeout),r.timeout=a&&i(a)?a:n,this.requestTimeout=self.setTimeout(this.loadtimeout.bind(this),r.timeout),e.send()}readystatechange(){let{context:e,loader:t,stats:i}=this;if(!e||!t)return;let r=t.re"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "oadprogress.bind(this),e.responseType=t.responseType,self.clearTimeout(this.requestTimeout),r.timeout=a&&i(a)?a:n,this.requestTimeout=self.setTimeout(this.loadtimeout.bind(this),r.timeout),e.send()}readystatechange(){let{context:e,loader:t,stats:i}=this;if(!e||!t)return;let r=t.readyState,s=this.config;if(!i.aborted&&r>=2&&(0===i.loading.first&&(i.loading.first=Mat"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "er:t,stats:i}=this;if(!e||!t)return;let r=t.readyState,s=this.config;if(!i.aborted&&r>=2&&(0===i.loading.first&&(i.loading.first=Math.max(self.performance.now(),i.loading.start),s.timeout!==s.loadPolicy.maxLoadTimeMs&&(self.clearTimeout(this.requestTimeout),s.timeout=s.loadPolicy.maxLoadTimeMs,this.requestTimeout=self.setTimeout(this.loadtimeout.bind(this),s.loadPo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "ed&&r>=2&&(0===i.loading.first&&(i.loading.first=Math.max(self.performance.now(),i.loading.start),s.timeout!==s.loadPolicy.maxLoadTimeMs&&(self.clearTimeout(this.requestTimeout),s.timeout=s.loadPolicy.maxLoadTimeMs,this.requestTimeout=self.setTimeout(this.loadtimeout.bind(this),s.loadPolicy.maxLoadTimeMs-(i.loading.first-i.loading.start)))),4===r)){var a,n,l;self.c"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "or({code:r,text:t.statusText},e,t,i))}}loadtimeout(){if(!this.config)return;let e=this.config.loadPolicy.timeoutRetry;if(e6(e,this.stats.retry,!0))this.retry(e);else{var t;N.warn(`timeout while loading ${null==(t=this.context)?void 0:t.url}`);let e=this.callbacks;e&&(this.abortInternal(),e.onTimeout(this.stats,this.context,this.loader))}}retry(e){let{context:t,stat"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "Timeout",
+        "snippet": "tInternal(),e.onTimeout(this.stats,this.context,this.loader))}}retry(e){let{context:t,stats:i}=this;this.retryDelay=e5(e,i.retry),i.retry++,N.warn(`${status?\"HTTP Status \"+status:\"Timeout\"} while loading ${null==t?void 0:t.url}, retrying ${i.retry}/${e.maxNumRetry} in ${this.retryDelay}ms`),this.abortInternal(),this.loader=null,self.clearTimeout(this.retryTimeout),"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_AUTO_LEVEL_UPDATED",
+        "snippet": "D,this.onFragBuffered,this),e.on(l.LEVEL_SWITCHING,this.onLevelSwitching,this),e.on(l.LEVEL_LOADED,this.onLevelLoaded,this),e.on(l.LEVELS_UPDATED,this.onLevelsUpdated,this),e.on(l.MAX_AUTO_LEVEL_UPDATED,this.onMaxAutoLevelUpdated,this),e.on(l.ERROR,this.onError,this)}unregisterListeners(){let{hls:e}=this;e&&(e.off(l.MANIFEST_LOADING,this.onManifestLoading,this),e.off(l.FRAG_LOADI"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_AUTO_LEVEL_UPDATED",
+        "snippet": "is.onFragBuffered,this),e.off(l.LEVEL_SWITCHING,this.onLevelSwitching,this),e.off(l.LEVEL_LOADED,this.onLevelLoaded,this),e.off(l.LEVELS_UPDATED,this.onLevelsUpdated,this),e.off(l.MAX_AUTO_LEVEL_UPDATED,this.onMaxAutoLevelUpdated,this),e.off(l.ERROR,this.onError,this))}destroy(){this.unregisterListeners(),this.clearTimer(),this.hls=this._abandonRulesCheck=this.supportedCache=null"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "transfer",
+        "snippet": "urceBuffer track info\");return}if(this.log(`attachTransferred: (bufferCodecEventsTotal ${this.bufferCodecEventsTotal}) required tracks: ${eV(i,(e,t)=>\"initSegment\"===e?void 0:t)}; transfer tracks: ${eV(r,(e,t)=>\"initSegment\"===e?void 0:t)}}`),!G(r,i)){t.mediaSource=null,t.tracks=void 0;let s=e.currentTime,a=this.details,n=Math.max(s,(null==a?void 0:a.fragments[0].st"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "quota",
+        "snippet": "rceBufferName:o,frag:d,part:u,chunkMeta:c,error:e,err:e,fatal:!1},r=null==(t=this.media)?void 0:t.error;if(e.code===DOMException.QUOTA_EXCEEDED_ERR||\"QuotaExceededError\"==e.name||\"quota\"in e)i.details=n.BUFFER_FULL_ERROR;else if(e.code===DOMException.INVALID_STATE_ERR&&this.mediaSourceOpenOrEnded&&!r)i.errorAction=e9(!0);else if(e.name===rG&&0===this.sourceBuffer"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "IDLE",
+        "snippet": "reak}case iS:{var e;let t=performance.now(),i=this.retryDate;if(!i||t>=i||null!=(e=this.media)&&e.seeking){let{levels:e,trackId:t}=this;this.log(\"RetryDate reached, switch back to IDLE state\"),this.resetStartWhenNotLoaded((null==e?void 0:e[t])||null),this.state=iy}break}case ik:{let e=this.waitingData;if(e){let{frag:t,part:i,cache:r,complete:s}=e,a=this.mainAnch"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "hwayId),t.searchParams.set(\"_HLS_throughput\",\"\"+e)}let s={responseType:\"json\",url:t.href},a=i.steeringManifestLoadPolicy.default,n=a.errorRetry||a.timeoutRetry||{},o={loadPolicy:a,timeout:a.maxLoadTimeMs,maxRetry:n.maxNumRetry||0,retryDelay:n.retryDelayMs||0,maxRetryDelay:n.maxRetryDelayMs||0};this.log(`Requesting steering manifest: ${t}`),this.loader.load(s,o,{onS"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "TTL",
+        "snippet": "fest: \"${t}\"`);let a=e.data;if((null==a?void 0:a.VERSION)!==1)return void this.log(`Steering VERSION ${a.VERSION} not supported!`);this.updated=performance.now(),this.timeToLoad=a.TTL;let{\"RELOAD-URI\":n,\"PATHWAY-CLONES\":o,\"PATHWAY-PRIORITY\":h}=a;if(n)try{this.uri=new self.URL(n,t).href}catch(e){this.enabled=!1,this.log(`Failed to parse Steering Manifest RELOAD-"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "Timeout",
+        "snippet": "nseHeader(\"Retry-After\");t&&(s=1e3*parseFloat(t))}this.log(`Steering manifest ${t.url} rate limited`);return}this.scheduleRefresh(this.uri||t.url,s)},onTimeout:(e,t,i)=>{this.log(`Timeout loading steering manifest (${t.url})`),this.scheduleRefresh(this.uri||t.url)}})}scheduleRefresh(e,t=1e3*this.timeToLoad){this.clearTimeout(),this.reloadTimer=self.setTimeout(()=>{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "pause",
+        "snippet": "imeupdate=null,this.onScheduleUpdate=null}onDestroying(){let e=this.primaryMedia||this.media;e&&this.removeMediaListeners(e)}removeMediaListeners(e){sT(e,\"play\",this.onPlay),sT(e,\"pause\",this.onPause),sT(e,\"seeking\",this.onSeeking),sT(e,\"timeupdate\",this.onTimeupdate)}onMediaAttaching(e,t){let i=this.media=t.media;sE(i,\"seeking\",this.onSeeking),sE(i,\"timeupdate\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "pause",
+        "snippet": "e,\"timeupdate\",this.onTimeupdate)}onMediaAttaching(e,t){let i=this.media=t.media;sE(i,\"seeking\",this.onSeeking),sE(i,\"timeupdate\",this.onTimeupdate),sE(i,\"play\",this.onPlay),sE(i,\"pause\",this.onPause)}onMediaAttached(e,t){let i=this.effectivePlayingItem,r=this.detachedData;if(this.detachedData=null,null===i)this.checkStart();else if(!r){this.clearScheduleState();"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_VALUE",
+        "snippet": "null==e?void 0:e.interstitial)===h&&(o+=e.assetItem.startOffset+e[l])}}else o+=(\"bufferedPos\"===n?r():e[n])-i.start;return o}return 0},r=()=>{let t=e.bufferedPos;return t===Number.MAX_VALUE?s(\"primary\"):Math.max(t,0)},s=t=>{var i,r;return null!=(i=e.primaryDetails)&&i.live?e.primaryDetails.edge:(null==(r=e.schedule)?void 0:r.durations[t])||0},a=(r,s)=>{var a,n;let l="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "transfer",
+        "snippet": "r===this.primaryMedia){if(this.bufferingAsset=null,(!t||this.isInterstitial(t)&&!t.event.appendInPlace)&&t&&r){this.detachedData={media:r};return}let i=e.transferMedia();this.log(`transfer MediaSource from ${e} ${eV(i)}`),this.detachedData=i}else t&&r&&(this.shouldPlay||(this.shouldPlay=!r.paused))}transferMediaTo(e,t){var i,r;let s;if(e.media===t)return;let a=null,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_VALUE",
+        "snippet": ".isInterstitial(i)){let e=this.timelinePos;this.bufferedPos=e,this.checkBuffer()}}onBufferedToEnd(e){if(!this.schedule)return;let t=this.schedule.events;if(this.bufferedPos<Number.MAX_VALUE&&t){for(let e=0;e<t.length;e++){let r=t[e];if(r.cue.post){var i;let e=this.schedule.findEventIndex(r.identifier),t=null==(i=this.schedule.items)?void 0:i[e];this.isInterstitial(t)"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_VALUE",
+        "snippet": "identifier),t=null==(i=this.schedule.items)?void 0:i[e];this.isInterstitial(t)&&this.eventItemsMatch(t,this.bufferingItem)&&this.bufferedToItem(t,0);break}}this.bufferedPos=Number.MAX_VALUE}}onMediaEnded(e){let t=this.playingItem;if(!this.playingLastItem&&t){let e=this.findItemIndex(t);this.setSchedulePosition(e+1)}else this.shouldPlay=!1}updateItem(e,t){var i;let r="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_VALUE",
+        "snippet": "t,i,r,s){let a=new e(t,i,\"\");try{a.value=r,s&&(a.type=s)}catch(n){a=new e(t,i,eV(s?w({type:s},r):r))}return a}let aO=(()=>{let e=aw();try{e&&new e(0,1/0,\"\")}catch(e){return Number.MAX_VALUE}return 1/0})();class aF{constructor(e){this.hls=void 0,this.id3Track=null,this.media=null,this.dateRangeCuesAppended={},this.removeCues=!0,this.assetCue=void 0,this.onEventCueEnte"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "MAX_AUTO_LEVEL_UPDATED",
+        "snippet": "(e,{levels:t}){this._levels=t}checkMaxAutoUpdated(){let{autoLevelCapping:e,maxAutoLevel:t,maxHdcpLevel:i}=this.hls;this._maxAutoLevel!==t&&(this._maxAutoLevel=t,this.hls.trigger(l.MAX_AUTO_LEVEL_UPDATED,{autoLevelCapping:e,levels:this.levels,maxAutoLevel:t,minAutoLevel:this.hls.minAutoLevel,maxHdcpLevel:i}))}}function aN(e){let t={};e.forEach(e=>{let i=e.groupId||\"\";e.id=t[i]=t[i"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "urn t.keyLoader=e.loader=r,e.keyLoadPromise=new Promise((s,a)=>{let l={keyInfo:e,frag:t,responseType:\"arraybuffer\",url:e.decryptdata.uri},o=i.keyLoadPolicy.default,h={loadPolicy:o,timeout:o.maxLoadTimeMs,maxRetry:0,retryDelay:0,maxRetryDelay:0};r.load(l,h,{onSuccess:(e,t,i,r)=>{let{frag:l,keyInfo:o,url:h}=i;if(!l.decryptdata||o!==this.keyUriToKeyInfo[h])return a(th"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": ".8*i);r=C({},r,{maxTimeToFirstByteMs:Math.min(t,r.maxTimeToFirstByteMs),maxLoadTimeMs:Math.min(t,r.maxTimeToFirstByteMs)})}}}let n=r.errorRetry||r.timeoutRetry||{},l={loadPolicy:r,timeout:r.maxLoadTimeMs,maxRetry:n.maxNumRetry||0,retryDelay:n.retryDelayMs||0,maxRetryDelay:n.maxRetryDelayMs||0};a.load(e,l,{onSuccess:(e,t,i,r)=>{let s=this.getInternalLoader(i);this.r"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "timeout",
+        "snippet": "FEST_PARSING_ERROR,fatal:t.type===A,url:e.url,err:i,error:i,reason:i.message,response:e,context:t,networkDetails:r,stats:s})}handleNetworkError(e,t,i=!1,r,s){let o=`A network ${i?\"timeout\":\"error\"+(r?\" (status \"+r.code+\")\":\"\")} occurred while loading ${e.type}`;e.type===L?o+=`: ${e.level} id: ${e.id}`:(e.type===R||e.type===b)&&(o+=` id: ${e.id} group-id: \"${e.group"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "TimeOut",
+        "snippet": "n\" must be greater than \"liveSyncDuration\"');let r=function e(t){return t&&\"object\"==typeof t?Array.isArray(t)?t.map(e):Object.keys(t).reduce((i,r)=>(i[r]=e(t[r]),i),{}):t}(e),s=[\"TimeOut\",\"MaxRetry\",\"RetryDelay\",\"MaxRetryTimeout\"];return[\"manifest\",\"level\",\"frag\"].forEach(e=>{let a=`${\"level\"===e?\"playlist\":e}LoadPolicy`,n=void 0===t[a],l=[];s.forEach(i=>{let s=`$"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "TimeOut",
+        "snippet": "evel\"===e?\"playlist\":e}LoadPolicy`,n=void 0===t[a],l=[];s.forEach(i=>{let s=`${e}Loading${i}`,o=t[s];if(void 0!==o&&n){l.push(s);let e=r[a].default;switch(t[a]={default:e},i){case\"TimeOut\":e.maxLoadTimeMs=o,e.maxTimeToFirstByteMs=o;break;case\"MaxRetry\":e.errorRetry.maxNumRetry=o,e.timeoutRetry.maxNumRetry=o;break;case\"RetryDelay\":e.errorRetry.retryDelayMs=o,e.timeo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "pause",
+        "snippet": "abled||(this.logger.log(\"resume buffering\"),this.networkControllers.forEach(e=>{e.resumeBuffering&&e.resumeBuffering()}))}pauseBuffering(){this.bufferingEnabled&&(this.logger.log(\"pause buffering\"),this.networkControllers.forEach(e=>{e.pauseBuffering&&e.pauseBuffering()}))}get inFlightFragments(){let e={[I]:this.streamController.inFlightFrag};return this.audioStr"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "pause",
+        "snippet": "pe:\"on-demand\"}})})}));return()=>{aQ&&n&&n.default.destroyMonitor(a),r?.current&&r.current.destroy()}},[t]),(0,aX.useEffect)(()=>{let e=s.current;e&&o&&(n?e.play().catch(()=>{}):e.pause())},[n,o]),(0,aq.jsx)(\"div\",{ref:a,className:\"absolute inset-0\",children:(0,aq.jsx)(\"video\",{className:\"absolute inset-0 object-cover h-full w-full\",muted:!0,playsInline:!0,loop:i"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "Pause",
+        "snippet": "(0,t.jsx)(\"button\",{className:(0,d.default)(\"flex items-center flex-shrink-0 w-3 h-3 cursor-pointer\",\"black\"===y?\"text-black\":\"text-white\",h.default.button),type:\"button\",title:m?\"Pause\":\"Play\",onClick:()=>{p.current&&(m?p.current.pause():p.current.play())},children:m?(0,t.jsx)(i.default,{}):(0,t.jsx)(r.default,{})}),A&&L&&(0,t.jsx)(\"button\",{className:(0,d.defau"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "pause",
+        "snippet": "tems-center flex-shrink-0 w-3 h-3 cursor-pointer\",\"black\"===y?\"text-black\":\"text-white\",h.default.button),type:\"button\",title:m?\"Pause\":\"Play\",onClick:()=>{p.current&&(m?p.current.pause():p.current.play())},children:m?(0,t.jsx)(i.default,{}):(0,t.jsx)(r.default,{})}),A&&L&&(0,t.jsx)(\"button\",{className:(0,d.default)(\"flex items-center flex-shrink-0 w-4.5 h-4.5 cu"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "pause",
+        "snippet": "\"200px 0px\"});return e.observe(er.current),()=>{e.disconnect()}},[i,N]),(0,u.useEffect)(()=>{et.current&&N&&(i&&h&&G?et.current.play().then(()=>{}).catch(()=>{}):!i&&h&&et.current.pause())},[i,h,N,G]);let es=(0,u.useRef)(!1);(0,u.useEffect)(()=>{if(I>0&&O&&!es.current){es.current=!0;let e=requestAnimationFrame(()=>Y(!0)),t=setTimeout(()=>{Y(!1)},1e3*I);return()=>"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "pause",
+        "snippet": "url:l,loop:o}),!E&&(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(\"button\",{className:\"absolute cursor-pointer text-white h-full w-full inset-0\",onClick:()=>{et.current&&(O?et.current.pause():(w||M(!0),U(!0),et.current.play(),T&&!i&&(0,y.trackEvent)(\"video_clicked\",{video_title:T,mux_asset_id:S,has_poster:!!n,autoplay:i,plays_inline:s})))},onMouseMove:()=>{ei.current"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "limit",
+        "snippet": "s:s,damping:n}}else{let i=function({duration:t=800,bounce:e=.3,velocity:i=0,mass:s=1}){let n,r;(0,G.warning)(t<=W(10),\"Spring duration must be 10 seconds or less\",\"spring-duration-limit\");let a=1-e;a=(0,U.clamp)(.05,1,a),t=(0,U.clamp)(.01,10,$(t)),a<1?(n=e=>{let s=e*a,n=s*t;return .001-(s-i)/tb(e,a)*Math.exp(-n)},r=e=>{let s=e*a*t,r=Math.pow(a,2)*Math.pow(e,2)*t,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "idle",
+        "snippet": "d=new Promise(t=>{this.resolve=t})}notifyFinished(){this.resolve()}then(t,e){return this.finished.then(t,e)}}let tJ=t=>t/100;class tQ extends t_{constructor(t){super(),this.state=\"idle\",this.startTime=null,this.isStopped=!1,this.currentTime=0,this.holdTime=null,this.playbackSpeed=1,this.stop=()=>{let{motionValue:t}=this.options;t&&t.updatedAt!==H.time.now()&&thi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "idle",
+        "snippet": "this.currentTime=0,this.holdTime=null,this.playbackSpeed=1,this.stop=()=>{let{motionValue:t}=this.options;t&&t.updatedAt!==H.time.now()&&this.tick(H.time.now()),this.isStopped=!0,\"idle\"!==this.state&&(this.teardown(),this.options.onStop?.())},z.mainThread++,this.options=t,this.initAnimation(),this.play(),!1===t.autoplay&&this.pause()}initAnimation(){let{options:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "pause",
+        "snippet": ".time.now()),this.isStopped=!0,\"idle\"!==this.state&&(this.teardown(),this.options.onStop?.())},z.mainThread++,this.options=t,this.initAnimation(),this.play(),!1===t.autoplay&&this.pause()}initAnimation(){let{options:t}=this;tZ(t);let{type:e=tY,repeat:i=0,repeatDelay:s=0,repeatType:n,velocity:r=0}=t,{keyframes:a}=t,o=e||tY;o!==tY&&\"number\"!=typeof a[0]&&(this.mixK"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "pause",
+        "snippet": ":this.startTime||(this.startTime=e??i),\"finished\"===this.state&&this.speed<0&&(this.startTime+=this.calculatedDuration),this.holdTime=null,this.state=\"running\",this.driver.start()}pause(){this.state=\"paused\",this.updateTime(H.time.now()),this.holdTime=this.currentTime}complete(){\"running\"!==this.state&&this.play(),this.state=\"finished\",this.holdTime=null}finish()"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "idle",
+        "snippet": "down(),this.state=\"finished\",this.options.onComplete?.()}cancel(){this.holdTime=null,this.startTime=0,this.tick(0),this.teardown(),this.options.onCancel?.()}teardown(){this.state=\"idle\",this.stopDriver(),this.startTime=this.holdTime=null,z.mainThread--}stopDriver(){this.driver&&(this.driver.stop(),this.driver=void 0)}sample(t){return this.startTime=0,this.tick(t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "pause",
+        "snippet": "=a?\"alternate\":\"normal\"};u&&(d.pseudoElement=u);let m=t.animate(h,d);return t5.statsBuffer.value&&m.finished.finally(()=>{z.waapi--}),m}(e,i,s,l,n),!1===l.autoplay&&this.animation.pause(),this.animation.onfinish=()=>{if(this.finishedTime=this.time,!n){let t=tK(s,this.options,a,this.speed);this.updateMotionValue?this.updateMotionValue(t):i.startsWith(\"--\")?e.style"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "pause",
+        "snippet": "le.setProperty(i,t):e.style[i]=t,this.animation.cancel()}o?.(),this.notifyFinished()}}play(){this.isStopped||(this.animation.play(),\"finished\"===this.state&&this.updateFinished())}pause(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "pause",
+        "snippet": "tyle[i]=t,this.animation.cancel()}o?.(),this.notifyFinished()}}play(){this.isStopped||(this.animation.play(),\"finished\"===this.state&&this.updateFinished())}pause(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\"idle\"!==t&&\"finished\"!="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "idle",
+        "snippet": "(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\"idle\"!==t&&\"finished\"!==t&&(this.updateMotionValue?this.updateMotionValue():this.commitStyles(),this.isPseudoElement||this.cancel())}commitStyles(){this.isPseudoElement||this.animation"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "pause",
+        "snippet": "animation.startTime}attachTimeline(t){return this._animation?this.stopTimeline=this.animation.attachTimeline(t):this.pendingTimeline=t,()=>this.stop()}play(){this.animation.play()}pause(){this.animation.pause()}complete(){this.animation.complete()}cancel(){this._animation&&this.animation.cancel(),this.keyframeResolver?.cancel()}}let ea=t=>null!==t;var eo=t.i(5778"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "pause",
+        "snippet": "achTimeline(t){return this._animation?this.stopTimeline=this.animation.attachTimeline(t):this.pendingTimeline=t,()=>this.stop()}play(){this.animation.play()}pause(){this.animation.pause()}complete(){this.animation.complete()}cancel(){this._animation&&this.animation.cancel(),this.keyframeResolver?.cancel()}}let ea=t=>null!==t;var eo=t.i(57788);let el={type:\"spring"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_05o._9u-t56v9.js",
+        "match": "pause",
+        "snippet": "s.visualElement,t),i.start(ec(t,i,0,e,this.visualElement,!1))}stopAnimation(){eN(t=>this.getAxisMotionValue(t).stop())}pauseAnimation(){eN(t=>this.getAxisMotionValue(t).animation?.pause())}getAnimationState(t){return this.getAxisMotionValue(t).animation?.state}getAxisMotionValue(t){let e=`_drag${t.toUpperCase()}`,i=this.visualElement.getProps();return i[e]||this."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "p,media:m,clientLogos:g,spreadsheet:x,defaultMessage:v}){let f=(0,l.generateSpacing)(p.top,p.bottom),[w,C]=(0,s.useState)([{label:\"Full name\",name:\"name\",placeholder:\"Name\",state:\"idle\",type:\"text\",required:!0,validation:{required:!0,pattern:/^[\\p{L}\\p{M}\\d\\s'-]+$/u,requiredMessage:\"Please enter your full name\",errorMessage:\"Please enter a valid name\"}},{label:\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "ern:/^[\\p{L}\\p{M}\\d\\s'-]+$/u,requiredMessage:\"Please enter your full name\",errorMessage:\"Please enter a valid name\"}},{label:\"Work e-mail\",name:\"email\",placeholder:\"E-mail\",state:\"idle\",type:\"email\",required:!0,validation:{required:!0,pattern:/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$/,requiredMessage:\"Please enter your work email address\",errorMessage:\"P"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "$/,requiredMessage:\"Please enter your work email address\",errorMessage:\"Please enter a valid email address\"}},{label:\"Company website\",name:\"company\",placeholder:\"acme.org\",state:\"idle\",type:\"text\",required:!0,validation:{required:!0,pattern:/^(https?:\\/\\/)?[a-zA-Z0-9][a-zA-Z0-9-._]*[a-zA-Z0-9]*\\.[a-zA-Z]{2,}(\\/.*)?$/,requiredMessage:\"Please enter your company w"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": ",value:\"51-100\"},{label:\"101-250\",value:\"101-250\"},{label:\"251-500\",value:\"251-500\"},{label:\"501-1000\",value:\"501-1000\"},{label:\"1001+\",value:\"1001+\"}],placeholder:\"Select\",state:\"idle\",type:\"select\",required:!0,value:\"Select\",validation:{required:!0,requiredMessage:\"Please select the number of engineers\"}},{label:\"Phone number\",name:\"phone-number\",placeholder:\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "red:!0,value:\"Select\",validation:{required:!0,requiredMessage:\"Please select the number of engineers\"}},{label:\"Phone number\",name:\"phone-number\",placeholder:\"Phone number\",state:\"idle\",type:\"tel\",validation:{required:!0,pattern:/^\\+?[1-9]\\d{1,14}$/,requiredMessage:\"Please enter your phone number\",errorMessage:\"Please enter a valid phone number (e.g., +123456789"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "bel:\"Google Cloud Platform (GCP)\",value:\"Google Cloud Platform (GCP)\"},{label:\"Microsoft Azure\",value:\"Microsoft Azure\"},{label:\"Other\",value:\"Other\"}],placeholder:\"Select\",state:\"idle\",type:\"select\",required:!0,value:\"Select\",validation:{required:!0,requiredMessage:\"Please select your cloud infrastructure\"}},{label:\"How can we help you?\",name:\"message\",placehol"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "\"Select\",validation:{required:!0,requiredMessage:\"Please select your cloud infrastructure\"}},{label:\"How can we help you?\",name:\"message\",placeholder:\"How can we help you?\",state:\"idle\",type:\"textarea\",required:!0,value:v||void 0,validation:{required:!0,requiredMessage:\"Please tell us how we can help you\"}},{label:\"How did you hear about Ona?\",name:\"howDidYouHea"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": ":{required:!0,requiredMessage:\"Please tell us how we can help you\"}},{label:\"How did you hear about Ona?\",name:\"howDidYouHear\",placeholder:\"e.g. LinkedIn, colleague, event\",state:\"idle\",type:\"text\",required:!1,validation:{required:!1}}]),[k,M]=(0,s.useState)(\"idle\");async function j(){if((0,t.validate)(w,C)){M(\"loading\");let e={};w.forEach(r=>{r.value&&(e[r.name"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "did you hear about Ona?\",name:\"howDidYouHear\",placeholder:\"e.g. LinkedIn, colleague, event\",state:\"idle\",type:\"text\",required:!1,validation:{required:!1}}]),[k,M]=(0,s.useState)(\"idle\");async function j(){if((0,t.validate)(w,C)){M(\"loading\");let e={};w.forEach(r=>{r.value&&(e[r.name]=r.value)});try{let e=w.find(e=>\"name\"===e.name),r=w.find(e=>\"email\"===e.name),"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "ed-lg md:rounded-xl items-center\",h.default.form),onSubmit:e=>{e.preventDefault(),j()},children:[(0,r.jsx)(\"legend\",{className:\"text-l text-center mb-10 md:mb-15 w-full\",children:\"idle\"===k||\"loading\"===k?(0,r.jsx)(\"p\",{children:\"Fill out the form below and our team will get in touch.\"}):\"success\"===k?(0,r.jsxs)(\"p\",{className:\"pt-10 -mb-5 md:-mb-10\",children:[\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "idle",
+        "snippet": "mb-5 md:-mb-10\",children:[\"Thank you.\",(0,r.jsx)(\"br\",{}),\"We'll be in touch soon\"]}):\"error\"===k?(0,r.jsx)(\"p\",{children:\"Oops, something went wrong. Please try again.\"}):null}),\"idle\"===k||\"loading\"===k||\"error\"===k?(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(\"div\",{className:`grid grid-cols-1 md:grid-cols-2 gap-1.5 md:gap-2.5 w-full ${\"loading\"===k?\"pointer-ev"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "MAX_VALUE",
+        "snippet": "tion(){Ti(e)})?Io(Object(r),this,Yi):r};Yi.prototype=Hi,Vi&&(Hi.constructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\")"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "tructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\"),o=0;n.length>o;o++)ut(e,r=n[o])&&!ut(t,r)&&Di(t,r,Bi(e,r))}(Yn[Wi],qi),Ce("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "});var Zi=Math.abs;Ce({target:\"Number\",stat:!0},{isSafeInteger:function(t){return Qi(t)&&Zi(t)<=9007199254740991}}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MAX_SAFE_INTEGER:9007199254740991}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MIN_SAFE_INTEGER:-9007199254740991});var ta=_i.trim,ea=b(\"\".charAt),ra=i.parseFloat,na=i.Symbol,"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "nts Automations Environments Governance Use cases Developer productivity AI code review Code migration CVE remediation Standardization Beyond coding Compare Ona Claude Code Cursor GitHub Copilot Devin Factory Resources Blog Docs Changelog Events Newsletter Templates Videos Guides Company About Careers Media Contact © 2026 Ona Status Security Imprint Terms of servi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "region",
+        "snippet": "ad_personalization: 'denied', analytics_storage: 'denied', personalization_storage: 'denied', wait_for_update: 500, region: [ 'AT','BE','BG','CY','CZ','DE','DK','EE','ES','FI', 'FR','GR','HR','HU','IE','IT','LT','LU','LV','MT', 'NL','PL','PT','RO',"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "ct\",\"url\":\"https://ona.com/favicon-32x32.png\",\"width\":32,\"height\":32},\"description\":\"Your mission control for software projects & software engineering agents. Keep momentum on any device with sandboxed dev environments in our cloud or your VPC.\",\"foundingDate\":\"2020\",\"sameAs\":[\"https://github.com/gitpod-io\",\"https://x.com/ona_hq\",\"https://www.linkedin.com/company/"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "or software projects & software engineering agents. Keep momentum on any device with sandboxed dev environments in our cloud or your VPC.\",\"foundingDate\":\"2020\",\"sameAs\":[\"https://github.com/gitpod-io\",\"https://x.com/ona_hq\",\"https://www.linkedin.com/company/ona-hq\",\"https://www.youtube.com/@ona_hq\"],\"contactPoint\":[{\"@type\":\"ContactPoint\",\"areaServed\":\"Worldwide\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "lication\",\"operatingSystem\":[\"Web Browser\",\"Linux\",\"macOS\",\"Windows\"],\"description\":\"Your mission control for software projects & software engineering agents. Keep momentum on any device with sandboxed dev environments in our cloud or your VPC.\",\"url\":\"https://ona.com\",\"screenshot\":\"https://ona.com/og-image.jpg\",\"softwareVersion\":\"2.0\",\"author\":{\"@type\":\"Organizat"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "na pricing work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ona offers Core plans starting from $20/month and custom Enterprise solutions. Pricing is based on usage with flexible billing options.\"}},{\"@type\":\"Question\",\"name\":\"What development environments does Ona support?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ona supports VS Code, Vim, and other popular ID"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "nments does Ona support?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ona supports VS Code, Vim, and other popular IDEs like JetBrains IDEs, Cursor and Windsurf. It integrates with GitHub, GitLab, and provides browser-based and desktop IDE options with full feature parity.\"}},{\"@type\":\"Question\",\"name\":\"Is Ona secure for enterprise use?\",\"acceptedAnswer\":{\"@type\":\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "help with development tasks.\"}},{\"@type\":\"Question\",\"name\":\"Does Ona integrate with popular development tools?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, Ona integrates with GitHub, GitLab, MongoDB, AWS, Redis, and all of your favorite services & tools and supports popular IDEs like VS Code, JetBrains IDEs, Cursor, and Windsurf.\"}}]} {\"@context\":\"https://sch"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "://ona.com/favicon-32x32.png\\\\\",\\\\\"width\\\\\":32,\\\\\"height\\\\\":32},\\\\\"description\\\\\":\\\\\"Your mission control for software projects & software engineering agents. Keep momentum on any device with sandboxed dev environments in our cloud or your VPC.\\\\\",\\\\\"foundingDate\\\\\":\\\\\"2020\\\\\",\\\\\"sameAs\\\\\":[\\\\\"https://github.com/gitpod-io\\\\\",\\\\\"https://x.com/ona_hq\\\\\",\\\\\"https://w"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "ects & software engineering agents. Keep momentum on any device with sandboxed dev environments in our cloud or your VPC.\\\\\",\\\\\"foundingDate\\\\\":\\\\\"2020\\\\\",\\\\\"sameAs\\\\\":[\\\\\"https://github.com/gitpod-io\\\\\",\\\\\"https://x.com/ona_hq\\\\\",\\\\\"https://www.linkedin.com/company/ona-hq\\\\\",\\\\\"https://www.youtube.com/@ona_hq\\\\\"],\\\\\"contactPoint\\\\\":[{\\\\\"@type\\\\\":\\\\\"ContactPoint\\\\"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "em\\\\\":[\\\\\"Web Browser\\\\\",\\\\\"Linux\\\\\",\\\\\"macOS\\\\\",\\\\\"Windows\\\\\"],\\\\\"description\\\\\":\\\\\"Your mission control for software projects & software engineering agents. Keep momentum on any device with sandboxed dev environments in our cloud or your VPC.\\\\\",\\\\\"url\\\\\":\\\\\"https://ona.com\\\\\",\\\\\"screenshot\\\\\":\\\\\"https://ona.com/og-image.jpg\\\\\",\\\\\"softwareVersion\\\\\":\\\\\"2.0\\\\\",\\\\"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "\"$L25\",null,{}] 1e:[\"$\",\"$L26\",null,{}] 1f:[\"$\",\"$L27\",null,{}] 20:[\"$\",\"$L28\",null,{}] c:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#ffffff\",\"media\":\"(prefers-color-scheme: light)\"}],[\"$\",\"meta\",\"3\",{\"name\":\"theme-color\",\"content\":\"#0A0"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "owser-based VS Code,desktop IDE,bank-grade guardrails,fine-grained policies,audit trails,organizational permissions,enterprise-grade integrations,compliance,GDPR,SOC 2,Fortune 500,GitHub,GitLab,MongoDB,VS Code,Vim,Copilot,AWS,Redis,Cursor,Claude Code,Windsurf,Amazon Bedrock,trusted by developers,Ona Agents,Ona Environments,Ona Guardrails,enterprise customers,softw"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": ",Redis,Cursor,Claude Code,Windsurf,Amazon Bedrock,trusted by developers,Ona Agents,Ona Environments,Ona Guardrails,enterprise customers,software conductor,development momentum,any device,seamless transition,professional development,code exploration,software documentation,development lifecycle\"]) self.__next_f.push([1,\"e:[[\"$\",\"title\",\"0\",{\"children\":\"Contact sales"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "title\",\"content\":\"Ona\"}],[\"$\",\"meta\",\"20\",{\"name\":\"twitter:description\",\"content\":\"Your mission control for software projects and software engineering agents. Keep momentum on any device with sandboxed dev environments in our cloud or your VPC.\"}],[\"$\",\"meta\",\"21\",{\"name\":\"twitter:image\",\"content\":\"https://ona.com/ona-og-image.jpg?v=1\"}],[\"$\",\"link\",\"22\",{\"rel\":\"s"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0c8u.z8nhvyvy.js",
+        "match": "device",
+        "snippet": "9),a=e.r(43476),s=l._(e.r(71645)),u=i._(e.r(98879)),c=e.r(42732);function d(){return[(0,a.jsx)(\"meta\",{charSet:\"utf-8\"},\"charset\"),(0,a.jsx)(\"meta\",{name:\"viewport\",content:\"width=device-width\"},\"viewport\")]}function f(e,t){return\"string\"==typeof t||\"number\"==typeof t?e:t.type===s.default.Fragment?e.concat(s.default.Children.toArray(t.props.children).reduce((e,t)="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0nv2wclzukgjr.js",
+        "match": "github",
+        "snippet": "&&!e)return s();let i=(e=e||{}).random??e.rng?.()??function(){if(!t){if(\"u\"<typeof crypto||!crypto.getRandomValues)throw Error(\"crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported\");t=crypto.getRandomValues.bind(crypto)}return t(a)}();if(i.length<16)throw Error(\"Random bytes length must be >= 16\");if(i[6]=15&i[6"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "GitHub",
+        "snippet": "bel:\"Beyond coding\",href:\"/cases/beyond-coding\"}]},{label:\"Compare Ona\",children:[{label:\"Claude Code\",href:\"/compare/claude-code\"},{label:\"Cursor\",href:\"/compare/cursor\"},{label:\"GitHub Copilot\",href:\"/compare/github-copilot\"},{label:\"Devin\",href:\"/compare/devin\"},{label:\"Factory\",href:\"/compare/factory\"}]},{label:\"Resources\",children:[{label:\"Blog\",href:\"/storie"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "github",
+        "snippet": "s/beyond-coding\"}]},{label:\"Compare Ona\",children:[{label:\"Claude Code\",href:\"/compare/claude-code\"},{label:\"Cursor\",href:\"/compare/cursor\"},{label:\"GitHub Copilot\",href:\"/compare/github-copilot\"},{label:\"Devin\",href:\"/compare/devin\"},{label:\"Factory\",href:\"/compare/factory\"}]},{label:\"Resources\",children:[{label:\"Blog\",href:\"/stories\"},{label:\"Docs\",href:\"/docs\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "Github",
+        "snippet": "d:col-span-20 lg:col-span-4 mt-8 md:mt-12 order-5 lg:order-3 flex gap-x-4 lg:justify-end\",n.default[\"footer-menu\"]),children:[(0,t.jsx)(\"li\",{children:(0,t.jsx)(\"a\",{\"aria-label\":\"Github\",href:\"https://github.com/gitpod-io\",target:\"_blank\",rel:\"noopener noreferrer\",className:(0,i.default)(\"flex flex-col opacity-60 hover:opacity-100 transition-opacity duration-200"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "github",
+        "snippet": "pan-4 mt-8 md:mt-12 order-5 lg:order-3 flex gap-x-4 lg:justify-end\",n.default[\"footer-menu\"]),children:[(0,t.jsx)(\"li\",{children:(0,t.jsx)(\"a\",{\"aria-label\":\"Github\",href:\"https://github.com/gitpod-io\",target:\"_blank\",rel:\"noopener noreferrer\",className:(0,i.default)(\"flex flex-col opacity-60 hover:opacity-100 transition-opacity duration-200 focus-visible:outline-"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "billing",
+        "snippet": "Site and under our terms with you. They include, for example, cookies that enable you to log into secure areas of our Site or (on other sites) use a shopping cart or make use of e-billing services\"})]}),(0,t.jsxs)(\"div\",{className:\"flex flex-col gap-y-3.5\",children:[(0,t.jsxs)(\"label\",{className:\"cursor-pointer text-body-110 flex items-center gap-x-2.5 md:gap-x-3\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "region",
+        "snippet": "// gtag and dataLayer are initialized in the synchronous inline // consent script in layout.tsx — no consent defaults here to // avoid overriding the region-scoped defaults. gtag('js', new Date()); gtag('config', '${e}', { page_path: window.location.pathname, }); `}})]})},\"G"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "billing",
+        "snippet": "your phone.\"},{question:\"How does Ona pricing work?\",answer:\"Ona offers Core plans starting from $20/month and custom Enterprise solutions. Pricing is based on usage with flexible billing options.\"},{question:\"What development environments does Ona support?\",answer:\"Ona supports VS Code, Vim, and other popular IDEs like JetBrains IDEs, Cursor and Windsurf. It integ"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "GitHub",
+        "snippet": ",{question:\"What development environments does Ona support?\",answer:\"Ona supports VS Code, Vim, and other popular IDEs like JetBrains IDEs, Cursor and Windsurf. It integrates with GitHub, GitLab, and provides browser-based and desktop IDE options with full feature parity.\"},{question:\"Is Ona secure for enterprise use?\",answer:\"Yes, Ona provides bank-grade security"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "GitHub",
+        "snippet": "ntelligent code suggestions, and ambient agents that help with development tasks.\"},{question:\"Does Ona integrate with popular development tools?\",answer:\"Yes, Ona integrates with GitHub, GitLab, MongoDB, AWS, Redis, and all of your favorite services & tools and supports popular IDEs like VS Code, JetBrains IDEs, Cursor, and Windsurf.\"}];e.s([\"FAQStructuredData\",0"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "region",
+        "snippet": "mber.\");u=e,this.hasBeenReset=!0}})),Object.defineProperty(this,\"text\",r({},l,{get:function(){return c},set:function(e){c=\"\"+e,this.hasBeenReset=!0}})),Object.defineProperty(this,\"region\",r({},l,{get:function(){return f},set:function(e){f=e,this.hasBeenReset=!0}})),Object.defineProperty(this,\"vertical\",r({},l,{get:function(){return g},set:function(t){let r=i(e,t);"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "region",
+        "snippet": "slice(0,3))throw Error(\"Malformed time stamp (time stamps must be separated by '-->'): \"+l);e=e.slice(3),h(),t.endTime=o(),h(),r=e,s=new s5,s8(r,function(e,t){let r;switch(e){case\"region\":for(let r=i.length-1;r>=0;r--)if(i[r].id===t){s.set(e,i[r].region);break}break;case\"vertical\":s.alt(e,t,[\"rl\",\"lr\"]);break;case\"line\":r=t.split(\",\"),s.integer(e,r[0]),s.percent(e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "region",
+        "snippet": "eparated by '-->'): \"+l);e=e.slice(3),h(),t.endTime=o(),h(),r=e,s=new s5,s8(r,function(e,t){let r;switch(e){case\"region\":for(let r=i.length-1;r>=0;r--)if(i[r].id===t){s.set(e,i[r].region);break}break;case\"vertical\":s.alt(e,t,[\"rl\",\"lr\"]);break;case\"line\":r=t.split(\",\"),s.integer(e,r[0]),s.percent(e,r[0])&&s.set(\"snapToLines\",!1),s.alt(e,r[0],[\"auto\"]),2===r.length"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "region",
+        "snippet": "ositionAlign\",r[1],[\"start\",s9,\"end\",\"line-left\",\"line-right\",\"auto\"]);break;case\"size\":s.percent(e,t);break;case\"align\":s.alt(e,t,[\"start\",s9,\"end\",\"left\",\"right\"])}},/:/,/\\s/),t.region=s.get(\"region\",null),t.vertical=s.get(\"vertical\",\"\"),\"auto\"===(a=s.get(\"line\",\"auto\"))&&-1===s6.line&&(a=-1),t.line=a,t.lineAlign=s.get(\"lineAlign\",\"start\"),t.snapToLines=s.get(\"s"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "region",
+        "snippet": "r[1],[\"start\",s9,\"end\",\"line-left\",\"line-right\",\"auto\"]);break;case\"size\":s.percent(e,t);break;case\"align\":s.alt(e,t,[\"start\",s9,\"end\",\"left\",\"right\"])}},/:/,/\\s/),t.region=s.get(\"region\",null),t.vertical=s.get(\"vertical\",\"\"),\"auto\"===(a=s.get(\"line\",\"auto\"))&&-1===s6.line&&(a=-1),t.line=a,t.lineAlign=s.get(\"lineAlign\",\"start\"),t.snapToLines=s.get(\"snapToLines\",!0"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "region",
+        "snippet": "ckRate:0},s=Object.keys(r).reduce((e,t)=>(e[t]=i.getAttribute(`ttp:${t}`)||r[t],e),{}),a=\"preserve\"!==i.getAttribute(\"xml:space\"),n=ac(au(i,\"styling\",\"style\")),l=ac(au(i,\"layout\",\"region\")),o=au(i,\"body\",\"[begin]\");return[].map.call(o,e=>{var i,r,o;let h,d,u,c=function e(t,i){return[].slice.call(t.childNodes).reduce((t,r,s)=>{var a;return\"br\"===r.nodeName&&s?t+\"\\n"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0m7mq1e.v9q5m.js",
+        "match": "region",
+        "snippet": ".getAttribute(\"end\"),s);if(null===f)throw ag(e);if(null===m){if(null===g)throw ag(e);m=f+g}let p=new s2(f-t,m-t,c);p.id=as(p.startTime,p.endTime,p.text);let v=(i=l[e.getAttribute(\"region\")],r=n[e.getAttribute(\"style\")],o=n,h=\"http://www.w3.org/ns/ttml#styling\",d=null,(u=null!=i&&i.hasAttribute(\"style\")?i.getAttribute(\"style\"):null)&&o.hasOwnProperty(u)&&(d=o[u]),["
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "github",
+        "snippet": "e-js_shared__\",r=t.exports=i[e]||et(e,{});(r.versions||(r.versions=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))}"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_03_yq9q893hmn.js",
+        "match": "github",
+        "snippet": "=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))},at=b({}.hasOwnProperty),ut=Object.hasOwn||function(t,e){return at"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "device",
+        "snippet": "he direction. Ona runs the execution. Continuously and autonomously. Background agents Task in, pull request out. Ona executes end-to-end in the background. Keep momentum from any device. See how agents work → Automations Agent fleets at scale. Triggered across your codebase with repeatable workflows that run on PRs, schedules, or webhooks. Explore automations → C"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Verify",
+        "snippet": "at are already reviewed. Automatically resolve CVEs → Modernize code with agent fleets → Review pull requests with AI → What customers can achieve with Ona. Fix bugs from Linear → Verify merged changes → Summarize CI failures → Triage Sentry errors → Patch vulnerable deps → Draft release notes → Pick up backlog work → Migrate deprecated APIs → Explore all template"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "device",
+        "snippet": "text-[16px] text-grey-800 mt-3 lg:mt-4 leading-[1.35] tracking-[-0.012em]\",\"children\":\"Task in, pull request out. Ona executes end-to-end in the background. Keep momentum from any device.\"}],\"$L16\"]}],\"$L17\"]}],\"$L18\",\"$L19\",\"$L1a\"]}]]}]}],\"$L1b\",\"$L1c\",\"$L1d\",\"$L1e\",\"$L1f\",\"$L20\",\"$L21\",\"$L22\",\"$L23\",\"$L24\",\"$L25\",\"$L26\",\"$L27\"] \"]) self.__next_f.push([1,\"3:[\"$\","
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "verify",
+        "snippet": "ansition-all duration-200 group-hover:translate-x-0.5 group-hover:opacity-100 group-focus-visible:translate-x-0.5 group-focus-visible:opacity-100\",\"children\":\"→\"}]]}]}],[\"$\",\"li\",\"verify-merged\",{\"className\":\"flex flex-1 items-center border-grey-500 [&:not(:first-child)]:border-t\",\"children\":[\"$\",\"$L3d\",null,{\"href\":\"/templates/post-merge-verifier\",\"preloadDelay\":"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "Verify",
+        "snippet": "\"}]]}]}],[\"$\",\"span\",null,{\"className\":\"min-w-0 flex-1 text-[0.9375rem] leading-[1.25] tracking-[-0.011em] text-grey-900 transition-colors group-hover:text-onyx-black\",\"children\":\"Verify merged changes\"}],\"$L58\"]}]}],\"$L59\",\"$L5a\",\"$L5b\",\"$L5c\",\"$L5d\",\"$L5e\"]}],\"$L5f\"]}]]}]]}]}]}] \"]) self.__next_f.push([1,\"4a:[\"$\",\"img\",null,{\"src\":\"/images/guide/logos/uber.svg\","
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "device",
+        "snippet": "group-hover:translate-x-0.5 group-focus-visible:translate-x-0.5\",\"children\":\"→\"}]]}]}] 9:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#ffffff\",\"media\":\"(prefers-color-scheme: light)\"}],[\"$\",\"meta\",\"3\",{\"name\":\"theme-color\",\"content\":\"#0A0"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/_next_static_chunks_0nv2wclzukgjr.js",
+        "match": "/api/collect-data",
+        "snippet": ",t)=>{await h(e,t);let n=(()=>{let e=r.default.get(\"ajs_anonymous_id\");if(!e){e=c();let t=(0,o.getCookieConfig)();r.default.set(\"ajs_anonymous_id\",e,t)}return e})(),i=await fetch(\"/api/collect-data\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({anonymousId:n,eventName:e,props:t})});if(!i.ok)throw Error(`Functional event submission failed wit"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_11dziw4mwt69d.js",
+        "match": "/v1/script",
+        "snippet": "(window.vaq=window.vaq||[]).push(e)}),e.beforeSend&&(null==(t=window.va)||t.call(window,\"beforeSend\",e.beforeSend));let a=e.scriptSrc?e.scriptSrc:n()?\"https://va.vercel-scripts.com/v1/script.debug.js\":e.basePath?`${e.basePath}/insights/script.js`:\"/_vercel/insights/script.js\";if(document.head.querySelector(`script[src*=\"${a}\"]`))return;let i=document.createElement(\"sc"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_0p_ra-7sa-h7.js",
+        "match": "/api/submit-form",
+        "snippet": "alue||\"Not provided\"} How did you hear about Ona: ${i?.value||\"Not provided\"} Message: ${n?.value||\"No message provided\"} `};(await fetch(\"/api/submit-form\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify(o)})).ok||console.error(\"Failed to send email notification\")}M(\"success\")}catch(e){console.error(\"F"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://ona.com/pricing",
+      "text": "Contact sales · Ona Part of OpenAI Platform Use cases Resources Blog Docs Sign in Contact sales Menu Talk to us Scale engineering instantly: Ona Agents handle tasks securely to completion, no hand-holding required. One-click, always compliant environments: Ephemeral, policy-enforced, and identical across every developer and Ona Agent. Seamless integrations: Connect to your repos, tools, and enterprise stack in seconds. Flexible deployment: Run Ona in our cloud or your VPC, whatever your compliance requires. Fill out the form below and our team will get in touch. Full name * Work e-mail * Company website * Total numbers of engineers * Select 1-10 11-50 51-100 101-250 251-500 501-1000 1001+ Phone number Cloud infrastructure * Select Amazon Web Services (AWS) Google Cloud Platform (GCP) Microsoft Azure Other How can we help you? * How did you hear about Ona? By submitting this, I confirm that I have read and understood the Privacy Policy Submit Platform Background agents Automations Environments Governance Use cases Developer productivity AI code review Code migration CVE remediation Standardization Beyond coding Compare Ona Claude Code Cursor GitHub Copilot Devin Factory Resources Blog Docs Changelog Events Newsletter Templates Videos Guides Company About Careers Media Contact © 2026 Ona Status Security Imprint Terms of service Terms of use Privacy policy Cookie policy Cookie preferences Ask AI about Ona This website uses cookies to enhance the user experience. Read our cookie policy for more info. Customise Accept"
+    },
+    {
+      "url": "https://ona.com/",
+      "text": "Ona · Run background agents Part of OpenAI Platform Use cases Resources Blog Docs Sign in Contact sales Menu The Enterprise software factory Run background agents in the cloud. Orchestrated, governed, secured at the kernel. Contact sales 1 x 00:00 00:00 Shipping with Ona Since 2025 Since 2024 Since 2026 Since 2024 Since 2023 Since 2024 The AI engineering workforce. Set the direction. Ona runs the execution. Continuously and autonomously. Background agents Task in, pull request out. Ona executes end-to-end in the background. Keep momentum from any device. See how agents work → Automations Agent fleets at scale. Triggered across your codebase with repeatable workflows that run on PRs, schedules, or webhooks. Explore automations → Connected environments More than a sandbox. Each agent gets a full cloud environment with your tools, network access, and permissions. Explore environments → Runtime AI security Runs in your VPC with complete network control. Audit trails, scoped credentials, and kernel-level policy enforcement. Learn about runtime AI security → Put agents to work across your SDLC. With every execution governed. Give every agent a secure workspace Empower your entire organization with a secure way to delegate work to agents on their own powerful machines. Move agents off developer laptops → Enforce kernel-level security controls → Run agents in sandboxed environments → Standardize agent execution Give teams one governed way to run Ona, Codex, and other agents with policies, permissions, network access, and runtime controls. Standardize agent access across teams → Extend agents beyond coding → Hand off work to background agents → Offload work to background agents Assign work to agents running in the cloud, operating around the clock, returning pull requests that are already reviewed. Automatically resolve CVEs → Modernize code with agent fleets → Review pull requests with AI → What customers can achieve with Ona. Fix bugs from Linear → Verify merged changes → Summarize CI failures → Triage Sentry errors → Patch vulnerable deps → Draft release notes → Pick up backlog work → Migrate deprecated APIs → Explore all templates → Now available on demand Background Agents Summit recordings Talks from Stripe, Uber, Harvey, Cloudflare, Genentech, Tessl, Incident.io, and more. Watch all sessions on demand. View recordings Speakers included Stripe Alistair Gray H Harvey Joey Wang Uber Nikhil Ramakrishnan incident.io Lawrence Jones View all sessions… Top 100 global company “ 90-95% of migration work is done by Ona Automations. We just have to do the final push commands. ” Read the full story → 4x productivity increase 83% of PRs co-authored by Ona 400+ Python repos modernized in 6 months Featured content An engineering leader's guide to background agents This guide breaks down what leading companies built, what it cost them, and how Ona delivers the same five primitives in a managed platform. Stripe Ramp Spotify Uber Harvey OpenAI Read the guide → Enterprise-ready. Compliant, certified, and trusted by Fortune 500 companies. SOC 2 Fortune 500 Recent highlights from our blog Ona is joining OpenAI Our life's work just got bigger. Johannes Landgraf • June 11, 2026 AI The last year of localhost The companies winning with background agents didn't start with better models. They standardized their development environments years ago — and now those environments run agents at scale. Johannes Landgraf • February 13, 2026 AI How Claude Code escapes its own denylist and sandbox The adversary can reason now, and our security tools weren't built for that. Leonardo Di Donato • March 3, 2026 Security Move agents off laptops, into the cloud Delegate work to cloud agents today, with environments and guardrails handled Contact sales Platform Background agents Automations Environments Governance Use cases Developer productivity AI code review Code migration CVE remediation Standardization Beyond coding Compare Ona Claude Code Cursor GitHub Copilot Devin F"
+    }
+  ]
+}

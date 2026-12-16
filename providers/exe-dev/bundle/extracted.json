@@ -1,0 +1,758 @@
+{
+  "provider": "exe.dev",
+  "slug": "exe-dev",
+  "pages_fetched": [
+    {
+      "url": "https://exe.dev/",
+      "file": "page_1.html",
+      "bytes": 36114
+    },
+    {
+      "url": "https://exe.dev/pricing",
+      "file": "page_2.html",
+      "bytes": 31648
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://exe.dev/llms.txt",
+      "file": "providers\\exe-dev\\docs\\llms.txt",
+      "bytes": 14676
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://exe.dev/static/ht/theme.js",
+      "file": "static_ht_theme.js",
+      "bytes": 396
+    },
+    {
+      "url": "https://exe.dev/static/ht/site.js",
+      "file": "static_ht_site.js",
+      "bytes": 11261
+    },
+    {
+      "url": "https://exe.dev/static/ht/home.js",
+      "file": "static_ht_home.js",
+      "bytes": 20887
+    },
+    {
+      "url": "https://exe.dev/static/ht/pricing.js",
+      "file": "static_ht_pricing.js",
+      "bytes": 5707
+    }
+  ],
+  "match_counts": {
+    "pricing": 23,
+    "specs": 85,
+    "limits": 24,
+    "card_kyc_auth": 5,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "exe.dev Product Pricing Blog Docs Uses Log in ssh exe.dev Copied Try free with ChatGPT More Try free with ChatGPT A Private Computer for Your Agents. Change your software as easily as you change your mind. Try free with ChatGPT ssh exe.dev Copied It’s J"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ocs Uses Log in ssh exe.dev Copied Try free with ChatGPT More Try free with ChatGPT A Private Computer for Your Agents. Change your software as easily as you change your mind. Try free with ChatGPT ssh exe.dev Copied It’s Just a Computer. Actually, it’s lots of computers. Buy CPU and RAM, get as many VMs as you need. SSH in, and you’ve got root. Only pay for the"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "’s Just a Computer. Actually, it’s lots of computers. Buy CPU and RAM, get as many VMs as you need. SSH in, and you’ve got root. Only pay for the resources you need. Pool Personal plan Reserved 2 vCPU · 4 GiB + New VM It’s Prod for Your Agents. Build tools for your team and your customers. The same platform that keeps internal apps private helps consumer apps go"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "the agent on your VM can add events to your calendar and send emails as you. See our Privacy Notice for how exe.dev handles Google data. VMs Friends Don’t Make Agents Use AWS. Try free with ChatGPT ssh exe.dev Copied We’re a small team based in the Bay Area that builds internet infrastructure designed for developers. Docs About Pricing Security Blog Uses Downloa"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "plan",
+        "snippet": "// paintings between the sections open their wash as they come up the screen. The screens are pictures of the product: // their machines and what they use are made up; the Pool's plan, size and price are Personal's from the billing catalog // (the page's data-* on #ui-pool), so they say what Pricing says. import { painting } from '/static/ht/painting.js'; cons"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "plan",
+        "snippet": "r, w, h, seed); el.style.backgroundSize = `${w}px ${h}px`; el.style.backgroundRepeat = 'no-repeat'; } /* ---------- 1 · one pool, as many machines as you need ---------- A plan reserves CPU and RAM (Personal at its smallest, as Pricing opens on) and the machines share it: making another doesn't carve off a slice or change the price, it just joins. Eac"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "free",
+        "snippet": "+ v.cpu, 0), f = want > POOL.cpu * 0.9 ? (POOL.cpu * 0.9) / want : 1; vms.forEach((v) => { if (v !== growing) v.seg.style.flexGrow = String(v.cpu * f); }); bar.querySelector('.free').style.flexGrow = String(Math.max(0, POOL.cpu - want * f)); const ram = Math.min(POOL.ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); document.getElementById('pool-used').tex"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "free",
+        "snippet": "g.className = 'seg hatch'; seg.style.setProperty('--a', `${v.a}deg`); seg.style.setProperty('--hc', v.c); seg.style.flexGrow = '0'; bar.insertBefore(seg, bar.querySelector('.free')); v.seg = seg; if (i < 3) { // the first three listed, the rest counted const li = document.createElement('li'); if (fresh && !still) li.className = 'is-new';"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "Pricing - exe.dev Product Pricing Blog Docs Uses Log in ssh exe.dev Copied Try free with ChatGPT More Try free with ChatGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "v Product Pricing Blog Docs Uses Log in ssh exe.dev Copied Try free with ChatGPT More Try free with ChatGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memor"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$15",
+        "snippet": "T More Try free with ChatGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesy"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$35",
+        "snippet": "g Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandw"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$75",
+        "snippet": "mall apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$155",
+        "snippet": "r 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$315",
+        "snippet": "ize, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$75",
+        "snippet": "$155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your first 3 months Includes 2 vCPUs + 4 GiB to use across your pools More pool resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.1"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.105",
+        "snippet": "$75 $ Intro price $ 37.50 / month for your first 3 months Includes 2 vCPUs + 4 GiB to use across your pools More pool resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any region 100 GiB of filesystem usage 100 GiB of network bandwidth Unlimited users; SSO Choose Work Enterprise"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "and resources Unlimited users; SSO AWS / GCP VPC support Dedicated support Contact us Compare plans in detail Apply for the Startup Program Friends Don’t Make Agents Use AWS. Try free with ChatGPT ssh exe.dev Copied We’re a small team based in the Bay Area that builds internet infrastructure designed for developers. Docs About Pricing Security Blog Uses Downloa"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "plan",
+        "snippet": "// exe.dev Pricing, the 2026 design: each plan's control. Personal's pool sizes set its price, its capacity and what it // includes; Work's slider prices pool resources past what it includes, by the hour or the month; on a pho"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "plan",
+        "snippet": "es set its price, its capacity and what it // includes; Work's slider prices pool resources past what it includes, by the hour or the month; on a phone, Compare // plans shows one plan at a time. Every number comes from the page, which has the billing catalog's. const fmt = (n) => n.toLocaleString('en-US'); const still = matchMedia('(prefers-reduced-motion: red"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "plan",
+        "snippet": "1, ArrowUp: -1 }[e.key]; if (!d) return; e.preventDefault(); pick((i + d + steps.length) % steps.length, true); }); }); } // Work: pool resources past the plan's allowance, in whole pool units; Hourly or Monthly changes only how they're priced, // never the plan's price above const work = document.querySelector('[data-work-additional]');"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "plan",
+        "snippet": "th) % steps.length, true); }); }); } // Work: pool resources past the plan's allowance, in whole pool units; Hourly or Monthly changes only how they're priced, // never the plan's price above const work = document.querySelector('[data-work-additional]'); if (work) { const est = JSON.parse(work.dataset.workAdditional); const slider = work.querySelector"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "plan",
+        "snippet": "per = b.dataset.period; options.forEach((o) => o.setAttribute('aria-pressed', String(o === b))); render(); }); } render(); } // Compare plans on a phone: one plan at a time const table = document.querySelector('.p-cmp'); const tabs = [...document.querySelectorAll('.p-switch [role=\"tab\"]')]; for (const t of tabs) { t.addEventListener('clic"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "puter for Your Agents. Change your software as easily as you change your mind. Try free with ChatGPT ssh exe.dev Copied It’s Just a Computer. Actually, it’s lots of computers. Buy CPU and RAM, get as many VMs as you need. SSH in, and you’ve got root. Only pay for the resources you need. Pool Personal plan Reserved 2 vCPU · 4 GiB + New VM It’s Prod for Your Agen"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "r Your Agents. Change your software as easily as you change your mind. Try free with ChatGPT ssh exe.dev Copied It’s Just a Computer. Actually, it’s lots of computers. Buy CPU and RAM, get as many VMs as you need. SSH in, and you’ve got root. Only pay for the resources you need. Pool Personal plan Reserved 2 vCPU · 4 GiB + New VM It’s Prod for Your Agents. Buil"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "er. Actually, it’s lots of computers. Buy CPU and RAM, get as many VMs as you need. SSH in, and you’ve got root. Only pay for the resources you need. Pool Personal plan Reserved 2 vCPU · 4 GiB + New VM It’s Prod for Your Agents. Build tools for your team and your customers. The same platform that keeps internal apps private helps consumer apps go global. We hand"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "lly, it’s lots of computers. Buy CPU and RAM, get as many VMs as you need. SSH in, and you’ve got root. Only pay for the resources you need. Pool Personal plan Reserved 2 vCPU · 4 GiB + New VM It’s Prod for Your Agents. Build tools for your team and your customers. The same platform that keeps internal apps private helps consumer apps go global. We handle auth"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "eam and your customers. The same platform that keeps internal apps private helps consumer apps go global. We handle auth and manage your secrets for you. Your computers have fast, persistent, and replicated storage. Deploy in regions around the world. Sharing Secrets Disk kilo-kiwi You logged in GET exe.dev TLS · checks login encrypted kilo-kiwi your app :8000 Private"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "same platform that keeps internal apps private helps consumer apps go global. We handle auth and manage your secrets for you. Your computers have fast, persistent, and replicated storage. Deploy in regions around the world. Sharing Secrets Disk kilo-kiwi You logged in GET exe.dev TLS · checks login encrypted kilo-kiwi your app :8000 Private Public https://kilo-kiw"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Disk",
+        "snippet": "r apps go global. We handle auth and manage your secrets for you. Your computers have fast, persistent, and replicated storage. Deploy in regions around the world. Sharing Secrets Disk kilo-kiwi You logged in GET exe.dev TLS · checks login encrypted kilo-kiwi your app :8000 Private Public https://kilo-kiwi.exe.xyz kilo-kiwi holds no key POST LLM gateway adds you"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "key POST LLM gateway adds your key key Anthropic or OpenAI, xAI… integration llm (default) attached to auto:all providers openai, anthropic, fireworks, xai, deepgram kilo-kiwi 9.4 GB $ df -h / Filesystem Size Used Avail Use% /dev/vda 25G 9.4G 16G 38% / · 25 GB NVMe NVMe Persistent Replicated Don’t Settle for Sandboxes. Our computers are real servers, we keep t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "lm (default) attached to auto:all providers openai, anthropic, fireworks, xai, deepgram kilo-kiwi 9.4 GB $ df -h / Filesystem Size Used Avail Use% /dev/vda 25G 9.4G 16G 38% / · 25 GB NVMe NVMe Persistent Replicated Don’t Settle for Sandboxes. Our computers are real servers, we keep them running for you. VMs start fast and fork fast. Your agents get their own V"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "(default) attached to auto:all providers openai, anthropic, fireworks, xai, deepgram kilo-kiwi 9.4 GB $ df -h / Filesystem Size Used Avail Use% /dev/vda 25G 9.4G 16G 38% / · 25 GB NVMe NVMe Persistent Replicated Don’t Settle for Sandboxes. Our computers are real servers, we keep them running for you. VMs start fast and fork fast. Your agents get their own VMs. W"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "ult) attached to auto:all providers openai, anthropic, fireworks, xai, deepgram kilo-kiwi 9.4 GB $ df -h / Filesystem Size Used Avail Use% /dev/vda 25G 9.4G 16G 38% / · 25 GB NVMe NVMe Persistent Replicated Don’t Settle for Sandboxes. Our computers are real servers, we keep them running for you. VMs start fast and fork fast. Your agents get their own VMs. Works"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "attached to auto:all providers openai, anthropic, fireworks, xai, deepgram kilo-kiwi 9.4 GB $ df -h / Filesystem Size Used Avail Use% /dev/vda 25G 9.4G 16G 38% / · 25 GB NVMe NVMe Persistent Replicated Don’t Settle for Sandboxes. Our computers are real servers, we keep them running for you. VMs start fast and fork fast. Your agents get their own VMs. Works with your G"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "CPU",
+        "snippet": "; el.style.backgroundSize = `${w}px ${h}px`; el.style.backgroundRepeat = 'no-repeat'; } /* ---------- 1 · one pool, as many machines as you need ---------- A plan reserves CPU and RAM (Personal at its smallest, as Pricing opens on) and the machines share it: making another doesn't carve off a slice or change the price, it just joins. Each machine's h"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "RAM",
+        "snippet": "tyle.backgroundSize = `${w}px ${h}px`; el.style.backgroundRepeat = 'no-repeat'; } /* ---------- 1 · one pool, as many machines as you need ---------- A plan reserves CPU and RAM (Personal at its smallest, as Pricing opens on) and the machines share it: making another doesn't carve off a slice or change the price, it just joins. Each machine's hatch in"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "rve off a slice or change the price, it just joins. Each machine's hatch in the bar is what it is using now. */ const poolCard = document.getElementById('ui-pool'); const POOL = { cpu: +poolCard.dataset.cpus || 2, ram: +poolCard.dataset.ram || 4, vms: +poolCard.dataset.vms || 50, price: `$${poolCard.dataset.price || 15} / mo` }; poolCard.style.setProperty('--ti"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "e, it just joins. Each machine's hatch in the bar is what it is using now. */ const poolCard = document.getElementById('ui-pool'); const POOL = { cpu: +poolCard.dataset.cpus || 2, ram: +poolCard.dataset.ram || 4, vms: +poolCard.dataset.vms || 50, price: `$${poolCard.dataset.price || 15} / mo` }; poolCard.style.setProperty('--ticks', String(POOL.cpu * 4)); const"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "machine's hatch in the bar is what it is using now. */ const poolCard = document.getElementById('ui-pool'); const POOL = { cpu: +poolCard.dataset.cpus || 2, ram: +poolCard.dataset.ram || 4, vms: +poolCard.dataset.vms || 50, price: `$${poolCard.dataset.price || 15} / mo` }; poolCard.style.setProperty('--ticks', String(POOL.cpu * 4)); const ANGLES = [135, 45, 90,"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "t.cpus || 2, ram: +poolCard.dataset.ram || 4, vms: +poolCard.dataset.vms || 50, price: `$${poolCard.dataset.price || 15} / mo` }; poolCard.style.setProperty('--ticks', String(POOL.cpu * 4)); const ANGLES = [135, 45, 90, 0, 112, 68, 158, 22]; // each machine its own hatch, like the key to an engraving const HUES = ['#FFCE98', '#BFDFC7', '#CFE5EE', '#FFF7D6', '"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "ace(/\\.0$/, ''); /* the totals; past what the pool holds, everyone's share shrinks to fit (they share it) */ function poolText(growing) { const want = vms.reduce((t, v) => t + v.cpu, 0), f = want > POOL.cpu * 0.9 ? (POOL.cpu * 0.9) / want : 1; vms.forEach((v) => { if (v !== growing) v.seg.style.flexGrow = String(v.cpu * f); }); bar.querySelector('.free')."
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "otals; past what the pool holds, everyone's share shrinks to fit (they share it) */ function poolText(growing) { const want = vms.reduce((t, v) => t + v.cpu, 0), f = want > POOL.cpu * 0.9 ? (POOL.cpu * 0.9) / want : 1; vms.forEach((v) => { if (v !== growing) v.seg.style.flexGrow = String(v.cpu * f); }); bar.querySelector('.free').style.flexGrow = String(M"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "he pool holds, everyone's share shrinks to fit (they share it) */ function poolText(growing) { const want = vms.reduce((t, v) => t + v.cpu, 0), f = want > POOL.cpu * 0.9 ? (POOL.cpu * 0.9) / want : 1; vms.forEach((v) => { if (v !== growing) v.seg.style.flexGrow = String(v.cpu * f); }); bar.querySelector('.free').style.flexGrow = String(Math.max(0, POOL.cp"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "const want = vms.reduce((t, v) => t + v.cpu, 0), f = want > POOL.cpu * 0.9 ? (POOL.cpu * 0.9) / want : 1; vms.forEach((v) => { if (v !== growing) v.seg.style.flexGrow = String(v.cpu * f); }); bar.querySelector('.free').style.flexGrow = String(Math.max(0, POOL.cpu - want * f)); const ram = Math.min(POOL.ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); doc"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "pu * 0.9) / want : 1; vms.forEach((v) => { if (v !== growing) v.seg.style.flexGrow = String(v.cpu * f); }); bar.querySelector('.free').style.flexGrow = String(Math.max(0, POOL.cpu - want * f)); const ram = Math.min(POOL.ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCP"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "s.forEach((v) => { if (v !== growing) v.seg.style.flexGrow = String(v.cpu * f); }); bar.querySelector('.free').style.flexGrow = String(Math.max(0, POOL.cpu - want * f)); const ram = Math.min(POOL.ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getE"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "f (v !== growing) v.seg.style.flexGrow = String(v.cpu * f); }); bar.querySelector('.free').style.flexGrow = String(Math.max(0, POOL.cpu - want * f)); const ram = Math.min(POOL.ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getElementById('pool-ram"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "= String(v.cpu * f); }); bar.querySelector('.free').style.flexGrow = String(Math.max(0, POOL.cpu - want * f)); const ram = Math.min(POOL.ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getElementById('pool-ram').textContent = `${one(ram)} of ${POO"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "POOL.cpu - want * f)); const ram = Math.min(POOL.ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getElementById('pool-ram').textContent = `${one(ram)} of ${POOL.ram} GiB`; document.getElementById('vm-count').textContent = `${vms.length} of ${POOL.v"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "vCPU",
+        "snippet": "cpu - want * f)); const ram = Math.min(POOL.ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getElementById('pool-ram').textContent = `${one(ram)} of ${POOL.ram} GiB`; document.getElementById('vm-count').textContent = `${vms.length} of ${POOL.vms} VM"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "ram * 0.9, vms.reduce((t, v) => t + v.ram, 0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getElementById('pool-ram').textContent = `${one(ram)} of ${POOL.ram} GiB`; document.getElementById('vm-count').textContent = `${vms.length} of ${POOL.vms} VMs · ${POOL.price}`; newBtn.disabled = vms.l"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": ") => t + v.ram, 0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getElementById('pool-ram').textContent = `${one(ram)} of ${POOL.ram} GiB`; document.getElementById('vm-count').textContent = `${vms.length} of ${POOL.vms} VMs · ${POOL.price}`; newBtn.disabled = vms.length >= POOL.vms; const"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "0)); document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getElementById('pool-ram').textContent = `${one(ram)} of ${POOL.ram} GiB`; document.getElementById('vm-count').textContent = `${vms.length} of ${POOL.vms} VMs · ${POOL.price}`; newBtn.disabled = vms.length >= POOL.vms; const more = vms.lengt"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "GiB",
+        "snippet": "document.getElementById('pool-used').textContent = `${one(want * f)} of ${POOL.cpu} vCPU in use`; document.getElementById('pool-ram').textContent = `${one(ram)} of ${POOL.ram} GiB`; document.getElementById('vm-count').textContent = `${vms.length} of ${POOL.vms} VMs · ${POOL.price}`; newBtn.disabled = vms.length >= POOL.vms; const more = vms.length - 3"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "g, v.a, v.c, barW, h, v.seed); if (v.sw) shade(v.sw, v.a, v.c, barW, h, v.seed); }; function addVm(fresh) { const i = vms.length, share = USE[i] ?? 0.02 + ((i * 37) % 10) / 120, cpu = share * POOL.cpu; const v = { name: vmName(i), cpu, ram: cpu * (POOL.ram / POOL.cpu), a: ANGLES[i % ANGLES.length], c: HUES[i % HUES.length], seed: 7 + i * 13 }; vms.push(v)"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "h, v.seed); if (v.sw) shade(v.sw, v.a, v.c, barW, h, v.seed); }; function addVm(fresh) { const i = vms.length, share = USE[i] ?? 0.02 + ((i * 37) % 10) / 120, cpu = share * POOL.cpu; const v = { name: vmName(i), cpu, ram: cpu * (POOL.ram / POOL.cpu), a: ANGLES[i % ANGLES.length], c: HUES[i % HUES.length], seed: 7 + i * 13 }; vms.push(v); const seg = doc"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "a, v.c, barW, h, v.seed); }; function addVm(fresh) { const i = vms.length, share = USE[i] ?? 0.02 + ((i * 37) % 10) / 120, cpu = share * POOL.cpu; const v = { name: vmName(i), cpu, ram: cpu * (POOL.ram / POOL.cpu), a: ANGLES[i % ANGLES.length], c: HUES[i % HUES.length], seed: 7 + i * 13 }; vms.push(v); const seg = document.createElement('span'); seg.c"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "c, barW, h, v.seed); }; function addVm(fresh) { const i = vms.length, share = USE[i] ?? 0.02 + ((i * 37) % 10) / 120, cpu = share * POOL.cpu; const v = { name: vmName(i), cpu, ram: cpu * (POOL.ram / POOL.cpu), a: ANGLES[i % ANGLES.length], c: HUES[i % HUES.length], seed: 7 + i * 13 }; vms.push(v); const seg = document.createElement('span'); seg.classN"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "rW, h, v.seed); }; function addVm(fresh) { const i = vms.length, share = USE[i] ?? 0.02 + ((i * 37) % 10) / 120, cpu = share * POOL.cpu; const v = { name: vmName(i), cpu, ram: cpu * (POOL.ram / POOL.cpu), a: ANGLES[i % ANGLES.length], c: HUES[i % HUES.length], seed: 7 + i * 13 }; vms.push(v); const seg = document.createElement('span'); seg.className ="
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "ram",
+        "snippet": "d); }; function addVm(fresh) { const i = vms.length, share = USE[i] ?? 0.02 + ((i * 37) % 10) / 120, cpu = share * POOL.cpu; const v = { name: vmName(i), cpu, ram: cpu * (POOL.ram / POOL.cpu), a: ANGLES[i % ANGLES.length], c: HUES[i % HUES.length], seed: 7 + i * 13 }; vms.push(v); const seg = document.createElement('span'); seg.className = 'seg hatch'"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "tion addVm(fresh) { const i = vms.length, share = USE[i] ?? 0.02 + ((i * 37) % 10) / 120, cpu = share * POOL.cpu; const v = { name: vmName(i), cpu, ram: cpu * (POOL.ram / POOL.cpu), a: ANGLES[i % ANGLES.length], c: HUES[i % HUES.length], seed: 7 + i * 13 }; vms.push(v); const seg = document.createElement('span'); seg.className = 'seg hatch'; seg.sty"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "= 'is-new'; li.innerHTML = `<i class=\"sw hatch\" style=\"--a:${v.a}deg;--hc:${v.c}\"></i><span class=\"vm-name\">${v.name}<span>.exe.xyz</span></span><span class=\"vm-size\">${one(v.cpu)} vCPU</span><button class=\"ui-d-btn\" type=\"button\">ssh</button>`; li.querySelector('button').addEventListener('click', () => { poolStory.stop(); sshInto(v.name); }); list"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "vCPU",
+        "snippet": "-new'; li.innerHTML = `<i class=\"sw hatch\" style=\"--a:${v.a}deg;--hc:${v.c}\"></i><span class=\"vm-name\">${v.name}<span>.exe.xyz</span></span><span class=\"vm-size\">${one(v.cpu)} vCPU</span><button class=\"ui-d-btn\" type=\"button\">ssh</button>`; li.querySelector('button').addEventListener('click', () => { poolStory.stop(); sshInto(v.name); }); list.insert"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "} shadeVm(v); const f = poolText(fresh && !still ? v : null); if (fresh && !still) requestAnimationFrame(() => requestAnimationFrame(() => { seg.style.flexGrow = String(v.cpu * f); })); else seg.style.flexGrow = String(v.cpu * f); return v; } function resetPool() { vms.forEach((v) => v.seg.remove()); vms = []; list.querySelectorAll('li:not(.mor"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "cpu",
+        "snippet": "ill ? v : null); if (fresh && !still) requestAnimationFrame(() => requestAnimationFrame(() => { seg.style.flexGrow = String(v.cpu * f); })); else seg.style.flexGrow = String(v.cpu * f); return v; } function resetPool() { vms.forEach((v) => v.seg.remove()); vms = []; list.querySelectorAll('li:not(.more)').forEach((li) => li.remove()); poolTerm.innerH"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "(bar.clientWidth) + 8; if (w <= barW) return; barW = w; vms.forEach(shadeVm); } sizeHatch(); resetPool(); /* ---------- 2 · what exe looks after: who gets in, the keys, the disk ---------- */ const prod = document.getElementById('ui-prod'); const req = document.getElementById('req'); const tabs = [...prod.querySelectorAll('.ui-d-tab')], panes = [...prod.q"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "Disk",
+        "snippet": "rySelector('span').textContent = 'adds your key'; await send(e1); if (!alive()) return; ping(gw, 'key added'); await sleep(300); if (!alive()) return; await send(e2); } /* Disk: a write lands on kilo-kiwi's disk, and the machine says so itself (df); then what the disk is, one at a time. No replicas on screen: keeping copies is exe's job, not yours (Jo"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "dds your key'; await send(e1); if (!alive()) return; ping(gw, 'key added'); await sleep(300); if (!alive()) return; await send(e2); } /* Disk: a write lands on kilo-kiwi's disk, and the machine says so itself (df); then what the disk is, one at a time. No replicas on screen: keeping copies is exe's job, not yours (Josh, Oct 28) */ const df = document."
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "ping(gw, 'key added'); await sleep(300); if (!alive()) return; await send(e2); } /* Disk: a write lands on kilo-kiwi's disk, and the machine says so itself (df); then what the disk is, one at a time. No replicas on screen: keeping copies is exe's job, not yours (Josh, Oct 28) */ const df = document.getElementById('df'), diskBar = paneOf('disk').querySelec"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "hen what the disk is, one at a time. No replicas on screen: keeping copies is exe's job, not yours (Josh, Oct 28) */ const df = document.getElementById('df'), diskBar = paneOf('disk').querySelector('.disk-use .hatch'); const dfLines = (used, avail, pct) => `<span class=\"p\">$</span> df -h /\\n<span class=\"k\"><span class=\"df-fs\">Filesystem </span>Size Used Av"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "ne at a time. No replicas on screen: keeping copies is exe's job, not yours (Josh, Oct 28) */ const df = document.getElementById('df'), diskBar = paneOf('disk').querySelector('.disk-use .hatch'); const dfLines = (used, avail, pct) => `<span class=\"p\">$</span> df -h /\\n<span class=\"k\"><span class=\"df-fs\">Filesystem </span>Size Used Avail Use%</span>\\n<span"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "Avail Use%</span>\\n<span class=\"df-fs\">/dev/vda </span> 25G${used.padStart(6)}${avail.padStart(7)}${pct.padStart(6)}`; async function runDisk(alive) { const pane = paneOf('disk'), tags = [...pane.querySelectorAll('.tags li')]; diskBar.style.transition = 'none'; diskBar.style.flexBasis = '30%'; void diskBar.offsetWidth; diskBar.style.transition = '';"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "ion = 'none'; diskBar.style.flexBasis = '30%'; void diskBar.offsetWidth; diskBar.style.transition = ''; tags.forEach((t) => t.classList.remove('on')); document.getElementById('disk-used').textContent = '7.5 GB'; df.innerHTML = ''; await sleep(150); if (!alive()) return; diskBar.style.flexBasis = '38%'; document.getElementById('disk-used').textContent"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "GB",
+        "snippet": "xBasis = '30%'; void diskBar.offsetWidth; diskBar.style.transition = ''; tags.forEach((t) => t.classList.remove('on')); document.getElementById('disk-used').textContent = '7.5 GB'; df.innerHTML = ''; await sleep(150); if (!alive()) return; diskBar.style.flexBasis = '38%'; document.getElementById('disk-used').textContent = '9.4 GB'; await sleep(90"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "nt.getElementById('disk-used').textContent = '7.5 GB'; df.innerHTML = ''; await sleep(150); if (!alive()) return; diskBar.style.flexBasis = '38%'; document.getElementById('disk-used').textContent = '9.4 GB'; await sleep(900); if (!alive()) return; if (!(await typeCmd(df, '', 'df -h /', alive))) return; await sleep(320); if (!alive()) return; df.i"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "GB",
+        "snippet": "textContent = '7.5 GB'; df.innerHTML = ''; await sleep(150); if (!alive()) return; diskBar.style.flexBasis = '38%'; document.getElementById('disk-used').textContent = '9.4 GB'; await sleep(900); if (!alive()) return; if (!(await typeCmd(df, '', 'df -h /', alive))) return; await sleep(320); if (!alive()) return; df.innerHTML = dfLines('9.4G', '1"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "nerHTML = dfLines('9.4G', '16G', '38%'); for (const t of tags) { await sleep(420); if (!alive()) return; t.classList.add('on'); } } const RUN = { share: runShare, keys: runKeys, disk: runDisk }; const prodStory = story(prod, async (alive) => { vis = 'private'; for (const n of ['share', 'keys', 'disk']) { showPane(n); await sleep(320); if (!alive())"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "('on'); } } const RUN = { share: runShare, keys: runKeys, disk: runDisk }; const prodStory = story(prod, async (alive) => { vis = 'private'; for (const n of ['share', 'keys', 'disk']) { showPane(n); await sleep(320); if (!alive()) return; await RUN[n](alive); if (!alive()) return; await sleep(1500); if (!alive()) return; } showPane('share"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "disk",
+        "snippet": "torAll('[data-vis]').forEach((b) => b.addEventListener('click', () => { prodStory.stop(); vis = b.dataset.vis; runShare(() => true); })); setVis('private'); reqLines(true); // the disk's bar, hatched by hand like the pool's, as wide as its track (and again if the track grows) let diskW = 0; function sizeDiskHatch() { const track = diskBar.parentElement, w = Ma"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "Uses Log in ssh exe.dev Copied Try free with ChatGPT More Try free with ChatGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 6"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "Log in ssh exe.dev Copied Try free with ChatGPT More Try free with ChatGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "with ChatGPT More Try free with ChatGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 G"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "h ChatGPT More Try free with ChatGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of f"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "atGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of n"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "T Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "lopers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Wor"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "rs and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For t"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regula"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "emory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / mo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "y Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "B memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your first 3 months Includes"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "s, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your first 3 months Includes 2 vCPUs + 4 GiB to use acro"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "m usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your first 3 months Includes 2 vCPUs + 4 GiB to use across your pools More pool resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any regio"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your first 3 months Includes 2 vCPUs + 4 GiB to use across your pools More pool resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any region 100 GiB of filesystem usage 100 GiB of network bandwidth Un"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "ms and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your first 3 months Includes 2 vCPUs + 4 GiB to use across your pools More pool resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any region 100 GiB of filesystem usage 100 GiB of network bandwidth Unlimited"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "e across your pools More pool resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any region 100 GiB of filesystem usage 100 GiB of network bandwidth Unlimited users; SSO Choose Work Enterprise For larger fleets and custom requirements. Custom Custom resource limits Dedicated har"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "l resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any region 100 GiB of filesystem usage 100 GiB of network bandwidth Unlimited users; SSO Choose Work Enterprise For larger fleets and custom requirements. Custom Custom resource limits Dedicated hardware and resources Unlimite"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "GiB",
+        "snippet": "=== i)); b.tabIndex = j === i ? 0 : -1; }); if (focus) steps[i].focus(); count(price, p.monthlyUSD); capacity.textContent = `${fmt(p.cpus)} vCPUs / ${fmt(p.memoryGB)} GiB memory`; for (const [metric, value] of [['vms', p.vms], ['disk', p.diskGB], ['bandwidth', p.bandwidthGB]]) { const el = card.querySelector(`[data-scale-metric=\"${metric}"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "memory",
+        "snippet": "i)); b.tabIndex = j === i ? 0 : -1; }); if (focus) steps[i].focus(); count(price, p.monthlyUSD); capacity.textContent = `${fmt(p.cpus)} vCPUs / ${fmt(p.memoryGB)} GiB memory`; for (const [metric, value] of [['vms', p.vms], ['disk', p.diskGB], ['bandwidth', p.bandwidthGB]]) { const el = card.querySelector(`[data-scale-metric=\"${metric}\"]`);"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "disk",
+        "snippet": "i].focus(); count(price, p.monthlyUSD); capacity.textContent = `${fmt(p.cpus)} vCPUs / ${fmt(p.memoryGB)} GiB memory`; for (const [metric, value] of [['vms', p.vms], ['disk', p.diskGB], ['bandwidth', p.bandwidthGB]]) { const el = card.querySelector(`[data-scale-metric=\"${metric}\"]`); if (el) el.textContent = fmt(value); } if (cta)"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "memory",
+        "snippet": "hour'; const render = () => { const i = Math.max(0, Math.min(Number(slider.value) || 0, est.points.length - 1)); const cpus = est.points[i], units = cpus / est.unitCpus, memory = units * est.unitMemoryGiB; size.textContent = `${fmt(cpus)} vCPUs / ${fmt(memory)} GiB memory`; amount.textContent = periods[per].amount(units); period.textContent ="
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "memory",
+        "snippet": "|| 0, est.points.length - 1)); const cpus = est.points[i], units = cpus / est.unitCpus, memory = units * est.unitMemoryGiB; size.textContent = `${fmt(cpus)} vCPUs / ${fmt(memory)} GiB memory`; amount.textContent = periods[per].amount(units); period.textContent = periods[per].label; slider.setAttribute('aria-valuetext', `Add ${fmt(cpus)} vCPUs"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "GiB",
+        "snippet": "t.points.length - 1)); const cpus = est.points[i], units = cpus / est.unitCpus, memory = units * est.unitMemoryGiB; size.textContent = `${fmt(cpus)} vCPUs / ${fmt(memory)} GiB memory`; amount.textContent = periods[per].amount(units); period.textContent = periods[per].label; slider.setAttribute('aria-valuetext', `Add ${fmt(cpus)} vCPUs + ${fm"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "memory",
+        "snippet": "ints.length - 1)); const cpus = est.points[i], units = cpus / est.unitCpus, memory = units * est.unitMemoryGiB; size.textContent = `${fmt(cpus)} vCPUs / ${fmt(memory)} GiB memory`; amount.textContent = periods[per].amount(units); period.textContent = periods[per].label; slider.setAttribute('aria-valuetext', `Add ${fmt(cpus)} vCPUs + ${fmt(memor"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "memory",
+        "snippet": "emory`; amount.textContent = periods[per].amount(units); period.textContent = periods[per].label; slider.setAttribute('aria-valuetext', `Add ${fmt(cpus)} vCPUs + ${fmt(memory)} GiB, ${periods[per].spoken(units)}`); }; // a browser may bring back a moved slider across a reload; the server drew the first stop, so start there slider.value = slider.d"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "GiB",
+        "snippet": "amount.textContent = periods[per].amount(units); period.textContent = periods[per].label; slider.setAttribute('aria-valuetext', `Add ${fmt(cpus)} vCPUs + ${fmt(memory)} GiB, ${periods[per].spoken(units)}`); }; // a browser may bring back a moved slider across a reload; the server drew the first stop, so start there slider.value = slider.default"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); /* ---------- the screens: each plays once as it comes into view, then rests ---------- */ const sleep = (ms) => new Promise((r) => setTimeout(r, still ? 0 : ms)); const esc = (t) => t.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])); function whenVisible(e"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "i = 0; i <= cmd.length; i++) { if (!alive()) return false; el.innerHTML = `${before}<span class=\"p\">$</span> ${esc(cmd.slice(0, i))}<span class=\"caret\"></span>`; await sleep(22 + Math.random() * 18); } return alive(); } /* ---------- hatching drawn by hand, as the engravings shade (Josh, Oct 28) ---------- The bars' shading, not a ruled gradie"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "to(name, alive0 = () => true) { const my = ++sshRun, alive = () => my === sshRun && alive0(); if (!(await typeCmd(poolTerm, '', `ssh ${name}.exe.xyz`, alive))) return; await sleep(380); if (alive()) poolTerm.innerHTML = `<span class=\"p\">$</span> ${esc(`ssh ${name}.exe.xyz`)}\\n<span class=\"root\">root@${esc(name)}:~#</span> <span class=\"caret\"></span>`; } c"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "`ssh ${name}.exe.xyz`)}\\n<span class=\"root\">root@${esc(name)}:~#</span> <span class=\"caret\"></span>`; } const poolStory = story(poolCard, async (alive) => { resetPool(); await sleep(380); for (let i = 0; i < FIRST.length && alive(); i++) { addVm(true); await sleep(i < 3 ? 560 : 300); } if (!alive()) return; await sleep(450); if (alive()) await sshInto"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "caret\"></span>`; } const poolStory = story(poolCard, async (alive) => { resetPool(); await sleep(380); for (let i = 0; i < FIRST.length && alive(); i++) { addVm(true); await sleep(i < 3 ? 560 : 300); } if (!alive()) return; await sleep(450); if (alive()) await sshInto('kilo-kiwi', alive); }); newBtn.addEventListener('click', () => { poolStory.stop();"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "alive) => { resetPool(); await sleep(380); for (let i = 0; i < FIRST.length && alive(); i++) { addVm(true); await sleep(i < 3 ? 560 : 300); } if (!alive()) return; await sleep(450); if (alive()) await sshInto('kilo-kiwi', alive); }); newBtn.addEventListener('click', () => { poolStory.stop(); const v = addVm(true); sshInto(v.name); }); // the hatching"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "= n; }); } async function send(edge) { // a packet along one arrow if (still) return; edge.classList.remove('run'); void edge.offsetWidth; edge.classList.add('run'); await sleep(850); } function ping(node, note) { // a node does its job if (note != null) node.querySelector('span').textContent = note; if (still) return; node.classList.remove('ping'"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "querySelector('.node.is-exe'); setVis(vis); reqLines(false); await send(e1); if (!alive()) return; if (vis === 'private') ping(exe, 'login checked'); else ping(exe); await sleep(300); if (!alive()) return; await send(e2); if (!alive()) return; reqLines(vis === 'private', true); } /* Secrets: the VM calls the model without a key; the gateway adds yours"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "edge'), gw = pane.querySelector('.node.is-exe'); gw.querySelector('span').textContent = 'adds your key'; await send(e1); if (!alive()) return; ping(gw, 'key added'); await sleep(300); if (!alive()) return; await send(e2); } /* Disk: a write lands on kilo-kiwi's disk, and the machine says so itself (df); then what the disk is, one at a time. No replic"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "tWidth; diskBar.style.transition = ''; tags.forEach((t) => t.classList.remove('on')); document.getElementById('disk-used').textContent = '7.5 GB'; df.innerHTML = ''; await sleep(150); if (!alive()) return; diskBar.style.flexBasis = '38%'; document.getElementById('disk-used').textContent = '9.4 GB'; await sleep(900); if (!alive()) return; if (!(awa"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "'7.5 GB'; df.innerHTML = ''; await sleep(150); if (!alive()) return; diskBar.style.flexBasis = '38%'; document.getElementById('disk-used').textContent = '9.4 GB'; await sleep(900); if (!alive()) return; if (!(await typeCmd(df, '', 'df -h /', alive))) return; await sleep(320); if (!alive()) return; df.innerHTML = dfLines('9.4G', '16G', '38%'); f"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "= '38%'; document.getElementById('disk-used').textContent = '9.4 GB'; await sleep(900); if (!alive()) return; if (!(await typeCmd(df, '', 'df -h /', alive))) return; await sleep(320); if (!alive()) return; df.innerHTML = dfLines('9.4G', '16G', '38%'); for (const t of tags) { await sleep(420); if (!alive()) return; t.classList.add('on'); } } const RUN"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "if (!(await typeCmd(df, '', 'df -h /', alive))) return; await sleep(320); if (!alive()) return; df.innerHTML = dfLines('9.4G', '16G', '38%'); for (const t of tags) { await sleep(420); if (!alive()) return; t.classList.add('on'); } } const RUN = { share: runShare, keys: runKeys, disk: runDisk }; const prodStory = story(prod, async (alive) => { vis = 'pri"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "hare, keys: runKeys, disk: runDisk }; const prodStory = story(prod, async (alive) => { vis = 'private'; for (const n of ['share', 'keys', 'disk']) { showPane(n); await sleep(320); if (!alive()) return; await RUN[n](alive); if (!alive()) return; await sleep(1500); if (!alive()) return; } showPane('share'); }); tabs.forEach((t) => t.addEvent"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "s = 'private'; for (const n of ['share', 'keys', 'disk']) { showPane(n); await sleep(320); if (!alive()) return; await RUN[n](alive); if (!alive()) return; await sleep(1500); if (!alive()) return; } showPane('share'); }); tabs.forEach((t) => t.addEventListener('click', () => { prodStory.stop(); showPane(t.dataset.pane); RUN[t.dataset.pane](("
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "li.querySelector('button').addEventListener('click', () => { agentsStory.stop(); fork(a); }); if (after) after.li.after(li); else agentsEl.append(li); agentsCount(); await sleep(560); li.classList.remove('starting'); a.el.textContent = 'up 0m'; } async function fork(a) { const btn = a.li.querySelector('button'); btn.classList.add('pressed'); setTime"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": ": 'claude-sbx', who: 'Claude Code' }, { name: 'codex-sbx', who: 'Codex' }, { name: 'shelley-sbx', who: 'Shelley' }]) { if (!alive()) break; agents.push(a); start(a); await sleep(320); } await sleep(700); if (!alive()) return; await fork(agents[0]); await sleep(900); if (!alive()) return; // half an hour on: every one of them is still running"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "aude Code' }, { name: 'codex-sbx', who: 'Codex' }, { name: 'shelley-sbx', who: 'Shelley' }]) { if (!alive()) break; agents.push(a); start(a); await sleep(320); } await sleep(700); if (!alive()) return; await fork(agents[0]); await sleep(900); if (!alive()) return; // half an hour on: every one of them is still running let before = `<span cla"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "bx', who: 'Shelley' }]) { if (!alive()) break; agents.push(a); start(a); await sleep(320); } await sleep(700); if (!alive()) return; await fork(agents[0]); await sleep(900); if (!alive()) return; // half an hour on: every one of them is still running let before = `<span class=\"c\"># 30 minutes later, Claude comes back...</span>\\n`; agentsTe"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "{ a.el.textContent = a.who.startsWith('fork') ? 'up 29m' : 'up 30m'; if (!still) { a.el.classList.remove('jump'); void a.el.offsetWidth; a.el.classList.add('jump'); } }); await sleep(1000); if (!alive()) return; if (!(await typeCmd(agentsTerm, before, 'ssh claude-sbx.exe.xyz cat notes.md', alive))) return; before += `<span class=\"p\">$</span> ssh claude-sbx"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "sleep",
+        "snippet": "(!(await typeCmd(agentsTerm, before, 'ssh claude-sbx.exe.xyz cat notes.md', alive))) return; before += `<span class=\"p\">$</span> ssh claude-sbx.exe.xyz cat notes.md\\n`; await sleep(460); if (!alive()) return; agentsTerm.innerHTML = `${before}<span class=\"hl\">still here.</span>\\n<span class=\"p\">$</span> <span class=\"caret\"></span>`; });"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "bandwidth",
+        "snippet": ", $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your first 3 months Includes 2 vCPUs + 4 GiB to use across your pools More po"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "bandwidth",
+        "snippet": "CPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any region 100 GiB of filesystem usage 100 GiB of network bandwidth Unlimited users; SSO Choose Work Enterprise For larger fleets and custom requirements. Custom Custom resource limits Dedicated hardware and resources Unlimited users; SSO AWS / GC"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "bandwidth",
+        "snippet": "t(price, p.monthlyUSD); capacity.textContent = `${fmt(p.cpus)} vCPUs / ${fmt(p.memoryGB)} GiB memory`; for (const [metric, value] of [['vms', p.vms], ['disk', p.diskGB], ['bandwidth', p.bandwidthGB]]) { const el = card.querySelector(`[data-scale-metric=\"${metric}\"]`); if (el) el.textContent = fmt(value); } if (cta) cta.href = cta.dataset.s"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Discord",
+        "snippet": "ev Copied We’re a small team based in the Bay Area that builds internet infrastructure designed for developers. Docs About Pricing Security Blog Uses Download the app Follow us on Discord Bluesky X LinkedIn YouTube © 2026 exe. All rights reserved. Terms of service Privacy policy"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "discord",
+        "snippet": "software as easily as you change your mind.\", \"sameAs\": [\"https://x.com/exedev\", \"https://bsky.app/profile/exe.dev\", \"https://www.linkedin.com/company/ssh-exe-dev/\", \"https://discord.gg/jc9WQUfaxf\", \"https://www.youtube.com/@exe-dot-dev\"]}"
+      },
+      {
+        "source_file": "chunks/static_ht_home.js",
+        "match": "billing",
+        "snippet": "wash as they come up the screen. The screens are pictures of the product: // their machines and what they use are made up; the Pool's plan, size and price are Personal's from the billing catalog // (the page's data-* on #ui-pool), so they say what Pricing says. import { painting } from '/static/ht/painting.js'; const still = matchMedia('(prefers-reduced-motion: r"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "region",
+        "snippet": "4 GiB to use across your pools More pool resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any region 100 GiB of filesystem usage 100 GiB of network bandwidth Unlimited users; SSO Choose Work Enterprise For larger fleets and custom requirements. Custom Custom resource limits Dedic"
+      },
+      {
+        "source_file": "chunks/static_ht_pricing.js",
+        "match": "billing",
+        "snippet": "lider prices pool resources past what it includes, by the hour or the month; on a phone, Compare // plans shows one plan at a time. Every number comes from the page, which has the billing catalog's. const fmt = (n) => n.toLocaleString('en-US'); const still = matchMedia('(prefers-reduced-motion: reduce)'); // a price counts to its new value in about a seventh of a"
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://exe.dev/",
+      "text": "exe.dev Product Pricing Blog Docs Uses Log in ssh exe.dev Copied Try free with ChatGPT More Try free with ChatGPT A Private Computer for Your Agents. Change your software as easily as you change your mind. Try free with ChatGPT ssh exe.dev Copied It’s Just a Computer. Actually, it’s lots of computers. Buy CPU and RAM, get as many VMs as you need. SSH in, and you’ve got root. Only pay for the resources you need. Pool Personal plan Reserved 2 vCPU · 4 GiB + New VM It’s Prod for Your Agents. Build tools for your team and your customers. The same platform that keeps internal apps private helps consumer apps go global. We handle auth and manage your secrets for you. Your computers have fast, persistent, and replicated storage. Deploy in regions around the world. Sharing Secrets Disk kilo-kiwi You logged in GET exe.dev TLS · checks login encrypted kilo-kiwi your app :8000 Private Public https://kilo-kiwi.exe.xyz kilo-kiwi holds no key POST LLM gateway adds your key key Anthropic or OpenAI, xAI… integration llm (default) attached to auto:all providers openai, anthropic, fireworks, xai, deepgram kilo-kiwi 9.4 GB $ df -h / Filesystem Size Used Avail Use% /dev/vda 25G 9.4G 16G 38% / · 25 GB NVMe NVMe Persistent Replicated Don’t Settle for Sandboxes. Our computers are real servers, we keep them running for you. VMs start fast and fork fast. Your agents get their own VMs. Works with your Google account. Connect Google Calendar or Gmail and the agent on your VM can add events to your calendar and send emails as you. See our Privacy Notice for how exe.dev handles Google data. VMs Friends Don’t Make Agents Use AWS. Try free with ChatGPT ssh exe.dev Copied We’re a small team based in the Bay Area that builds internet infrastructure designed for developers. Docs About Pricing Security Blog Uses Download the app Follow us on Discord Bluesky X LinkedIn YouTube © 2026 exe. All rights reserved. Terms of service Privacy policy"
+    },
+    {
+      "url": "https://exe.dev/pricing",
+      "text": "Pricing - exe.dev Product Pricing Blog Docs Uses Log in ssh exe.dev Copied Try free with ChatGPT More Try free with ChatGPT Pricing Personal For solo developers and small apps. $ $ 15 / month Try free for 7 days 2 vCPUs / 4 GiB memory Pool size, vCPUs 2 vCPUs, 4 GiB memory, $15 a month 4 vCPUs, 8 GiB memory, $35 a month 8 vCPUs, 16 GiB memory, $75 a month 16 vCPUs, 32 GiB memory, $155 a month 32 vCPUs, 64 GiB memory, $315 a month 50 VMs 100 GiB of filesystem usage 200 GiB of network bandwidth Choose Personal Work For teams and apps at scale. Regular price $75 $ Intro price $ 37.50 / month for your first 3 months Includes 2 vCPUs + 4 GiB to use across your pools More pool resources 2 vCPUs / 4 GiB memory 2 4 8 16 32 64 128 256 512 +$0.105 / hour / pool Hourly Monthly 1,000 VMs per pool Unlimited pools in any region 100 GiB of filesystem usage 100 GiB of network bandwidth Unlimited users; SSO Choose Work Enterprise For larger fleets and custom requirements. Custom Custom resource limits Dedicated hardware and resources Unlimited users; SSO AWS / GCP VPC support Dedicated support Contact us Compare plans in detail Apply for the Startup Program Friends Don’t Make Agents Use AWS. Try free with ChatGPT ssh exe.dev Copied We’re a small team based in the Bay Area that builds internet infrastructure designed for developers. Docs About Pricing Security Blog Uses Download the app Follow us on Discord Bluesky X LinkedIn YouTube © 2026 exe. All rights reserved. Terms of service Privacy policy"
+    }
+  ]
+}

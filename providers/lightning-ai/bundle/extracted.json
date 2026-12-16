@@ -1,0 +1,1747 @@
+{
+  "provider": "Lightning AI Studios",
+  "slug": "lightning-ai",
+  "pages_fetched": [
+    {
+      "url": "https://lightning.ai/pricing",
+      "file": "page_1.html",
+      "bytes": 123933
+    },
+    {
+      "url": "https://lightning.ai/",
+      "file": "page_2.html",
+      "bytes": 77582
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://lightning.ai/docs/overview/llms.txt",
+      "error": "HTTP 404"
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://lightning.ai/clbl/",
+      "file": "clbl",
+      "bytes": 532417
+    },
+    {
+      "url": "https://lightning.ai/_astro/Layout.astro_astro_type_script_index_0_lang.ibAbOCwO.js",
+      "file": "_astro_Layout.astro_astro_type_script_index_0_lang.ibAbOCwO.js",
+      "bytes": 27
+    },
+    {
+      "url": "https://lightning.ai/_astro/GpuGlobe.astro_astro_type_script_index_0_lang.P4Bqv57Q.js",
+      "file": "_astro_GpuGlobe.astro_astro_type_script_index_0_lang.P4Bqv57Q.js",
+      "bytes": 535
+    },
+    {
+      "url": "https://lightning.ai/_astro/PriceCard.astro_astro_type_script_index_0_lang.CrcJ0LDb.js",
+      "file": "_astro_PriceCard.astro_astro_type_script_index_0_lang.CrcJ0LDb.js",
+      "bytes": 1338
+    },
+    {
+      "url": "https://lightning.ai/_astro/LightHorizon.astro_astro_type_script_index_0_lang.BI1f8SxB.js",
+      "file": "_astro_LightHorizon.astro_astro_type_script_index_0_lang.BI1f8SxB.js",
+      "bytes": 958
+    },
+    {
+      "url": "https://lightning.ai/_astro/Tooltip.astro_astro_type_script_index_0_lang.1UK0lnBr.js",
+      "file": "_astro_Tooltip.astro_astro_type_script_index_0_lang.1UK0lnBr.js",
+      "bytes": 986
+    },
+    {
+      "url": "https://lightning.ai/_astro/LandingContactDialog.astro_astro_type_script_index_0_lang.DWSdSn62.js",
+      "file": "_astro_LandingContactDialog.astro_astro_type_script_index_0_lang.DWSdSn62.js",
+      "bytes": 930
+    },
+    {
+      "url": "https://lightning.ai/_astro/pricing.astro_astro_type_script_index_0_lang.CJ-TqZP1.js",
+      "file": "_astro_pricing.astro_astro_type_script_index_0_lang.CJ-TqZP1.js",
+      "bytes": 1469
+    },
+    {
+      "url": "https://lightning.ai/_astro/HeroShowcase.astro_astro_type_script_index_0_lang.C5byx-g3.js",
+      "file": "_astro_HeroShowcase.astro_astro_type_script_index_0_lang.C5byx-g3.js",
+      "bytes": 618
+    },
+    {
+      "url": "https://lightning.ai/_astro/CaseStudies.astro_astro_type_script_index_0_lang.D8NcCQ5i.js",
+      "file": "_astro_CaseStudies.astro_astro_type_script_index_0_lang.D8NcCQ5i.js",
+      "bytes": 1067
+    },
+    {
+      "url": "https://lightning.ai/_astro/index.astro_astro_type_script_index_0_lang.DvQzD_gG.js",
+      "file": "_astro_index.astro_astro_type_script_index_0_lang.DvQzD_gG.js",
+      "bytes": 3475
+    }
+  ],
+  "match_counts": {
+    "pricing": 126,
+    "specs": 122,
+    "limits": 28,
+    "card_kyc_auth": 52,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "BLE T4 · 6,144 AVAILABLE H200 · 512 AVAILABLE L40S · 768 AVAILABLE L4 · 2,304 AVAILABLE From the PyTorch Lightning creators GPUs on demand. Pay only for what you use. Start with a free CPU Studio, then pay as you go. No contracts, no minimums, no idle spend. Upgrade to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 su"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "y as you go. No contracts, no minimums, no idle spend. Upgrade to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 support. Run 1 Studio free 24/7*. No credit card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 De"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "contracts, no minimums, no idle spend. Upgrade to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 support. Run 1 Studio free 24/7*. No credit card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "pgrade to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 support. Run 1 Studio free 24/7*. No credit card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Lar"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 support. Run 1 Studio free 24/7*. No credit card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.51",
+        "snippet": "et started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "rted free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.99",
+        "snippet": "run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H20"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$2.22",
+        "snippet": "t every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "y 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.60",
+        "snippet": "s in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "ro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.7"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.79",
+        "snippet": "lusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "s 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.55",
+        "snippet": "ault (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.79",
+        "snippet": "ee Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "ge (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.54",
+        "snippet": "$0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr R"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "/hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.64",
+        "snippet": "GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": ".99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.50",
+        "snippet": "p 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.19",
+        "snippet": "Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "rep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.71",
+        "snippet": "/hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "ata prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.50",
+        "snippet": "84 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H1"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "$4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 8"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.88",
+        "snippet": "16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "$0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.20",
+        "snippet": "24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "$0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$2.97",
+        "snippet": "48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "$3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.66",
+        "snippet": "96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "$4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.50",
+        "snippet": "41 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "$4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.25",
+        "snippet": "24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "$1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.21",
+        "snippet": "6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "6 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.63",
+        "snippet": "141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "$4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5.82",
+        "snippet": "6 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on bare"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.50",
+        "snippet": "B $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Ku"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "0 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubern"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9.86",
+        "snippet": "$2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Bill"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "/hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.05",
+        "snippet": "6 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Star"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start sm"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.03",
+        "snippet": "1 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start small, Scale big Fro"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start small, Scale big From so"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.03",
+        "snippet": "B $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start small, Scale big From solo projects to Ent"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hr",
+        "snippet": "5 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start small, Scale big From solo projects to Enterpr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "\"WebPage\",\"@id\":\"https://lightning.ai/pricing#webpage\",\"url\":\"https://lightning.ai/pricing\",\"name\":\"Pricing: GPUs on demand, pay only for what you use\",\"description\":\"Start with a free CPU Studio, then pay as you go for CPUs, GPUs and TPUs. Compare the Free, Pro, Teams and Enterprise plans.\",\"isPartOf\":{\"@id\":\"https://lightning.ai/#website\"},\"about\":{\"@id\":\"http"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "htning.ai/pricing\",\"name\":\"Pricing: GPUs on demand, pay only for what you use\",\"description\":\"Start with a free CPU Studio, then pay as you go for CPUs, GPUs and TPUs. Compare the Free, Pro, Teams and Enterprise plans.\",\"isPartOf\":{\"@id\":\"https://lightning.ai/#website\"},\"about\":{\"@id\":\"https://lightning.ai/#organization\"},\"breadcrumb\":{\"@id\":\"https://lightning.a"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "9]],[[\"if\",2,3,4],[\"add\",9],[\"matchSystemEvents\"]],[[\"if\",5],[\"add\",10]],[[\"if\",1],[\"add\",2,0,11,8,7,6,5,4,1,3]]] } ,\"runtime\":[ [50,\"__actids\",[46,\"a\"],[68,\"\",[53,[36,[13,[41,\"$0\"],[3,\"$0\",[\"require\",\"internal.getContainerIds\"]],[\"$0\"]]]],[46,[36,[7]]]]] , [50,\"__c\",[46,\"a\"],[36,[17,[15,\"a\"],\"value\"]]] , [50,\"__ccd_add_1p_data\",[46,\"a\"],[52,\"b\",[\"require\","
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\",2,3,4],[\"add\",9],[\"matchSystemEvents\"]],[[\"if\",5],[\"add\",10]],[[\"if\",1],[\"add\",2,0,11,8,7,6,5,4,1,3]]] } ,\"runtime\":[ [50,\"__actids\",[46,\"a\"],[68,\"\",[53,[36,[13,[41,\"$0\"],[3,\"$0\",[\"require\",\"internal.getContainerIds\"]],[\"$0\"]]]],[46,[36,[7]]]]] , [50,\"__c\",[46,\"a\"],[36,[17,[15,\"a\"],\"value\"]]] , [50,\"__ccd_add_1p_data\",[46,\"a\"],[52,\"b\",[\"require\",\"getConta"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "f\",5],[\"add\",10]],[[\"if\",1],[\"add\",2,0,11,8,7,6,5,4,1,3]]] } ,\"runtime\":[ [50,\"__actids\",[46,\"a\"],[68,\"\",[53,[36,[13,[41,\"$0\"],[3,\"$0\",[\"require\",\"internal.getContainerIds\"]],[\"$0\"]]]],[46,[36,[7]]]]] , [50,\"__c\",[46,\"a\"],[36,[17,[15,\"a\"],\"value\"]]] , [50,\"__ccd_add_1p_data\",[46,\"a\"],[52,\"b\",[\"require\",\"getContainerVersion\"]],[52,\"c\",[30,[17,[15,\"a\"],\"insta"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "s\",[7]]] , [50,\"__dest_aw\",[46,\"a\"],[52,\"b\",[15,\"__module_processDestinationTag\"]],[2,[15,\"b\"],\"A\",[7,[15,\"a\"]]],[2,[15,\"a\"],\"gtmOnSuccess\",[7]]] , [50,\"__e\",[46,\"a\"],[36,[13,[41,\"$0\"],[3,\"$0\",[\"require\",\"internal.getEventData\"]],[\"$0\",\"event\"]]]] , [50,\"__ogt_1p_data_v2\",[46,\"a\"],[50,\"o\",[46,\"q\",\"r\",\"s\",\"t\"],[22,[20,[16,[15,\"r\"],\"type\"],[15,\"s\"]],[46,[53,[22,"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": ", [50,\"__dest_aw\",[46,\"a\"],[52,\"b\",[15,\"__module_processDestinationTag\"]],[2,[15,\"b\"],\"A\",[7,[15,\"a\"]]],[2,[15,\"a\"],\"gtmOnSuccess\",[7]]] , [50,\"__e\",[46,\"a\"],[36,[13,[41,\"$0\"],[3,\"$0\",[\"require\",\"internal.getEventData\"]],[\"$0\",\"event\"]]]] , [50,\"__ogt_1p_data_v2\",[46,\"a\"],[50,\"o\",[46,\"q\",\"r\",\"s\",\"t\"],[22,[20,[16,[15,\"r\"],\"type\"],[15,\"s\"]],[46,[53,[22,[28,[15,\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "odule_processDestinationTag\"]],[2,[15,\"b\"],\"A\",[7,[15,\"a\"]]],[2,[15,\"a\"],\"gtmOnSuccess\",[7]]] , [50,\"__e\",[46,\"a\"],[36,[13,[41,\"$0\"],[3,\"$0\",[\"require\",\"internal.getEventData\"]],[\"$0\",\"event\"]]]] , [50,\"__ogt_1p_data_v2\",[46,\"a\"],[50,\"o\",[46,\"q\",\"r\",\"s\",\"t\"],[22,[20,[16,[15,\"r\"],\"type\"],[15,\"s\"]],[46,[53,[22,[28,[15,\"q\"]],[46,[53,[3,\"q\",[8]]]]],[22,[28,[16,[15"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\".\"]]],[52,\"g\",[\"b\",[15,\"f\"],[30,[17,[15,\"a\"],\"dataLayerVersion\"],1]]],[36,[39,[21,[15,\"g\"],[44]],[15,\"g\"],[17,[15,\"a\"],\"defaultValue\"]]]] , [52,\"__module_adwordsHitType\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"conversion\"],[52,\"c\",\"floodlight\"],[52,\"d\",\"ga_conversion\"],[52,\"e\",\"page_view\"],[52,\"f\",\"remarketing\"],[52,\"g\",\"user_data_lead\"],[52,\"h"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "2,\"g\",[\"b\",[15,\"f\"],[30,[17,[15,\"a\"],\"dataLayerVersion\"],1]]],[36,[39,[21,[15,\"g\"],[44]],[15,\"g\"],[17,[15,\"a\"],\"defaultValue\"]]]] , [52,\"__module_adwordsHitType\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"conversion\"],[52,\"c\",\"floodlight\"],[52,\"d\",\"ga_conversion\"],[52,\"e\",\"page_view\"],[52,\"f\",\"remarketing\"],[52,\"g\",\"user_data_lead\"],[52,\"h\",\"user_d"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "emarketing\"],[52,\"g\",\"user_data_lead\"],[52,\"h\",\"user_data_web\"],[36,[8,\"C\",[15,\"b\"],\"D\",[15,\"c\"],\"E\",[15,\"d\"],\"F\",[15,\"e\"],\"G\",[15,\"f\"],\"H\",[15,\"g\"],\"I\",[15,\"h\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtagSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"ad_storage\"],[52,\"c\",\"ad_user_data\"],[52,\"d\",\"consent_updated\"],[52,\"e\",\"_&emfm\"],[52,\"f\",\"a"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "h\",\"user_data_web\"],[36,[8,\"C\",[15,\"b\"],\"D\",[15,\"c\"],\"E\",[15,\"d\"],\"F\",[15,\"e\"],\"G\",[15,\"f\"],\"H\",[15,\"g\"],\"I\",[15,\"h\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtagSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"ad_storage\"],[52,\"c\",\"ad_user_data\"],[52,\"d\",\"consent_updated\"],[52,\"e\",\"_&emfm\"],[52,\"f\",\"app_remove\"],[52,\"g\",\"app_store_refund\"],[52,"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "data_web\"],[36,[8,\"C\",[15,\"b\"],\"D\",[15,\"c\"],\"E\",[15,\"d\"],\"F\",[15,\"e\"],\"G\",[15,\"f\"],\"H\",[15,\"g\"],\"I\",[15,\"h\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtagSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"ad_storage\"],[52,\"c\",\"ad_user_data\"],[52,\"d\",\"consent_updated\"],[52,\"e\",\"_&emfm\"],[52,\"f\",\"app_remove\"],[52,\"g\",\"app_store_refund\"],[52,\"h\",\"app_"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\",[15,\"cG\"],\"JR\",[15,\"cH\"],\"JS\",[15,\"cI\"],\"JT\",[15,\"cJ\"],\"JU\",[15,\"cK\"],\"JX\",[15,\"cL\"],\"JY\",[15,\"cM\"],\"KB\",[15,\"cN\"],\"KD\",[15,\"cO\"],\"KF\",[15,\"cP\"],\"KG\",[15,\"cQ\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_metadataSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"accept_by_default\"],[52,\"c\",\"allow_ad_personalization\"],[52,\"d\",\"consent_state\"],[52,\"e\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "15,\"cJ\"],\"JU\",[15,\"cK\"],\"JX\",[15,\"cL\"],\"JY\",[15,\"cM\"],\"KB\",[15,\"cN\"],\"KD\",[15,\"cO\"],\"KF\",[15,\"cP\"],\"KG\",[15,\"cQ\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_metadataSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"accept_by_default\"],[52,\"c\",\"allow_ad_personalization\"],[52,\"d\",\"consent_state\"],[52,\"e\",\"consent_updated\"],[52,\"f\",\"conversion_marking_"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"JU\",[15,\"cK\"],\"JX\",[15,\"cL\"],\"JY\",[15,\"cM\"],\"KB\",[15,\"cN\"],\"KD\",[15,\"cO\"],\"KF\",[15,\"cP\"],\"KG\",[15,\"cQ\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_metadataSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"accept_by_default\"],[52,\"c\",\"allow_ad_personalization\"],[52,\"d\",\"consent_state\"],[52,\"e\",\"consent_updated\"],[52,\"f\",\"conversion_marking_called\"],"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\",[15,\"aM\"],\"CJ\",[15,\"aN\"],\"CS\",[15,\"aO\"],\"CV\",[15,\"aP\"],\"CY\",[15,\"aQ\"],\"DA\",[15,\"aR\"],\"DB\",[15,\"aS\"],\"DD\",[15,\"aT\"],\"DF\",[15,\"aU\"],\"DG\",[15,\"aV\"],\"DH\",[15,\"aW\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_dataParams\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"d\",[46,\"f\",\"g\",\"h\",\"i\"],[52,\"j\",[8]],[22,[15,\"f\"],[46,[53,[54,\"k\",[15,\"f\"],[46,[53,[43,[15,\"j\"],"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "V\",[15,\"aP\"],\"CY\",[15,\"aQ\"],\"DA\",[15,\"aR\"],\"DB\",[15,\"aS\"],\"DD\",[15,\"aT\"],\"DF\",[15,\"aU\"],\"DG\",[15,\"aV\"],\"DH\",[15,\"aW\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_dataParams\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"d\",[46,\"f\",\"g\",\"h\",\"i\"],[52,\"j\",[8]],[22,[15,\"f\"],[46,[53,[54,\"k\",[15,\"f\"],[46,[53,[43,[15,\"j\"],[15,\"k\"],[16,[15,\"f\"],[15,\"k\"]]]]]]]]],[22,["
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "P\"],\"CY\",[15,\"aQ\"],\"DA\",[15,\"aR\"],\"DB\",[15,\"aS\"],\"DD\",[15,\"aT\"],\"DF\",[15,\"aU\"],\"DG\",[15,\"aV\"],\"DH\",[15,\"aW\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_dataParams\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"d\",[46,\"f\",\"g\",\"h\",\"i\"],[52,\"j\",[8]],[22,[15,\"f\"],[46,[53,[54,\"k\",[15,\"f\"],[46,[53,[43,[15,\"j\"],[15,\"k\"],[16,[15,\"f\"],[15,\"k\"]]]]]]]]],[22,[1,[1,[15,"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "20,[15,\"f\"],[44]],[20,[15,\"f\"],[15,\"h\"]]],[15,\"g\"],[15,\"f\"]]]],[52,\"b\",[\"require\",\"makeTableMap\"]],[52,\"c\",[\"require\",\"Object\"]],[36,[8,\"A\",[15,\"d\"],\"B\",[15,\"e\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_featureFlags\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",46],[52,\"c\",47],[36,[8,\"D\",[15,\"b\"],\"E\",[15,\"c\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_e"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"g\"],[15,\"f\"]]]],[52,\"b\",[\"require\",\"makeTableMap\"]],[52,\"c\",[\"require\",\"Object\"]],[36,[8,\"A\",[15,\"d\"],\"B\",[15,\"e\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_featureFlags\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",46],[52,\"c\",47],[36,[8,\"D\",[15,\"b\"],\"E\",[15,\"c\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_ecTypes\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"f\"]]]],[52,\"b\",[\"require\",\"makeTableMap\"]],[52,\"c\",[\"require\",\"Object\"]],[36,[8,\"A\",[15,\"d\"],\"B\",[15,\"e\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_featureFlags\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",46],[52,\"c\",47],[36,[8,\"D\",[15,\"b\"],\"E\",[15,\"c\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_ecTypes\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],["
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "e\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_featureFlags\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",46],[52,\"c\",47],[36,[8,\"D\",[15,\"b\"],\"E\",[15,\"c\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_ecTypes\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"fsrc\"],[52,\"c\",\"feid\"],[52,\"d\",\"0\"],[52,\"e\",\"1\"],[52,\"f\",\"2\"],[52,\"g\",\"3\"],[52,\"h\",\"4\"],[36,[8,"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "ule_featureFlags\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",46],[52,\"c\",47],[36,[8,\"D\",[15,\"b\"],\"E\",[15,\"c\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_ecTypes\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"fsrc\"],[52,\"c\",\"feid\"],[52,\"d\",\"0\"],[52,\"e\",\"1\"],[52,\"f\",\"2\"],[52,\"g\",\"3\"],[52,\"h\",\"4\"],[36,[8,\"B\",[15,\"c\"],\"F\",[15,\"g\"],\"D\",[15,\"e\"],\"E"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "reFlags\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",46],[52,\"c\",47],[36,[8,\"D\",[15,\"b\"],\"E\",[15,\"c\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_ecTypes\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"fsrc\"],[52,\"c\",\"feid\"],[52,\"d\",\"0\"],[52,\"e\",\"1\"],[52,\"f\",\"2\"],[52,\"g\",\"3\"],[52,\"h\",\"4\"],[36,[8,\"B\",[15,\"c\"],\"F\",[15,\"g\"],\"D\",[15,\"e\"],\"E\",[15,\"f\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "52,\"d\",\"0\"],[52,\"e\",\"1\"],[52,\"f\",\"2\"],[52,\"g\",\"3\"],[52,\"h\",\"4\"],[36,[8,\"B\",[15,\"c\"],\"F\",[15,\"g\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"],\"C\",[15,\"d\"],\"G\",[15,\"h\"],\"A\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_features\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",489],[52,\"c\",498],[52,\"d\",506],[52,\"e\",532],[52,\"f\",568],[52,\"g\",581],[52,\"h\",592],[52,\"i\",599]"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"g\",\"3\"],[52,\"h\",\"4\"],[36,[8,\"B\",[15,\"c\"],\"F\",[15,\"g\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"],\"C\",[15,\"d\"],\"G\",[15,\"h\"],\"A\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_features\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",489],[52,\"c\",498],[52,\"d\",506],[52,\"e\",532],[52,\"f\",568],[52,\"g\",581],[52,\"h\",592],[52,\"i\",599],[52,\"j\",605],[52,\"k\",612],[52,\"l\",613],[5"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "[52,\"h\",\"4\"],[36,[8,\"B\",[15,\"c\"],\"F\",[15,\"g\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"],\"C\",[15,\"d\"],\"G\",[15,\"h\"],\"A\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_features\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",489],[52,\"c\",498],[52,\"d\",506],[52,\"e\",532],[52,\"f\",568],[52,\"g\",581],[52,\"h\",592],[52,\"i\",599],[52,\"j\",605],[52,\"k\",612],[52,\"l\",613],[52,\"m\",616"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\",[15,\"g\"],\"R\",[15,\"b\"],\"BH\",[15,\"m\"],\"BT\",[15,\"o\"],\"W\",[15,\"d\"],\"CF\",[15,\"p\"],\"EF\",[15,\"r\"],\"BF\",[15,\"k\"],\"DX\",[15,\"q\"],\"V\",[15,\"c\"],\"BO\",[15,\"n\"],\"BC\",[15,\"j\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_crossContainerSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"pld\"],[52,\"c\",\"shared_user_id\"],[52,\"d\",\"shared_user_id_requested\"],[52,\"e\",\"share"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\",[15,\"d\"],\"CF\",[15,\"p\"],\"EF\",[15,\"r\"],\"BF\",[15,\"k\"],\"DX\",[15,\"q\"],\"V\",[15,\"c\"],\"BO\",[15,\"n\"],\"BC\",[15,\"j\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_crossContainerSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"pld\"],[52,\"c\",\"shared_user_id\"],[52,\"d\",\"shared_user_id_requested\"],[52,\"e\",\"shared_user_id_source\"],[36,[8,\"O\",[15,\"b\"],\"T\",[15,\"c\"],\"U"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "],\"CF\",[15,\"p\"],\"EF\",[15,\"r\"],\"BF\",[15,\"k\"],\"DX\",[15,\"q\"],\"V\",[15,\"c\"],\"BO\",[15,\"n\"],\"BC\",[15,\"j\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_crossContainerSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"pld\"],[52,\"c\",\"shared_user_id\"],[52,\"d\",\"shared_user_id_requested\"],[52,\"e\",\"shared_user_id_source\"],[36,[8,\"O\",[15,\"b\"],\"T\",[15,\"c\"],\"U\",[15,\"d\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": ",\"pld\"],[52,\"c\",\"shared_user_id\"],[52,\"d\",\"shared_user_id_requested\"],[52,\"e\",\"shared_user_id_source\"],[36,[8,\"O\",[15,\"b\"],\"T\",[15,\"c\"],\"U\",[15,\"d\"],\"V\",[15,\"e\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_platformSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",1],[52,\"c\",2],[52,\"d\",3],[52,\"e\",4],[52,\"f\",5],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "d_user_id_requested\"],[52,\"e\",\"shared_user_id_source\"],[36,[8,\"O\",[15,\"b\"],\"T\",[15,\"c\"],\"U\",[15,\"d\"],\"V\",[15,\"e\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_platformSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",1],[52,\"c\",2],[52,\"d\",3],[52,\"e\",4],[52,\"f\",5],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\"d\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"]]]],[36,[\"a\"]]]],[\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "_requested\"],[52,\"e\",\"shared_user_id_source\"],[36,[8,\"O\",[15,\"b\"],\"T\",[15,\"c\"],\"U\",[15,\"d\"],\"V\",[15,\"e\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_platformSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",1],[52,\"c\",2],[52,\"d\",3],[52,\"e\",4],[52,\"f\",5],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\"d\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] ,"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",1],[52,\"c\",2],[52,\"d\",3],[52,\"e\",4],[52,\"f\",5],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\"d\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_goldEventUsageId\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",1],[52,\"c\",2],[52,\"d\",5],[52,\"e\",6],[52,\"f\",7],[52,\"g\",8],[52,\"h\",9],[52,\"i\",11],[52,\"j"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"c\",2],[52,\"d\",3],[52,\"e\",4],[52,\"f\",5],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\"d\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_goldEventUsageId\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",1],[52,\"c\",2],[52,\"d\",5],[52,\"e\",6],[52,\"f\",7],[52,\"g\",8],[52,\"h\",9],[52,\"i\",11],[52,\"j\",15],[52,\"k\",16],[52,\"l\",20],[52,\"m\",21],[52,\"n\","
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "2,\"d\",3],[52,\"e\",4],[52,\"f\",5],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\"d\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_goldEventUsageId\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",1],[52,\"c\",2],[52,\"d\",5],[52,\"e\",6],[52,\"f\",7],[52,\"g\",8],[52,\"h\",9],[52,\"i\",11],[52,\"j\",15],[52,\"k\",16],[52,\"l\",20],[52,\"m\",21],[52,\"n\",23],[52,\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"],\"A\",[15,\"b\"],\"T\",[15,\"l\"],\"E\",[15,\"d\"],\"F\",[15,\"e\"],\"B\",[15,\"c\"],\"H\",[15,\"g\"],\"AN\",[15,\"q\"],\"I\",[15,\"h\"],\"G\",[15,\"f\"],\"U\",[15,\"m\"],\"AO\",[15,\"r\"],\"AA\",[15,\"p\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_autoEventBlockSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"ae_block_downloads\"],[52,\"c\",\"ae_block_form\"],[52,\"d\",\"ae_block_history\"],[52,\"e\","
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": ",\"B\",[15,\"c\"],\"H\",[15,\"g\"],\"AN\",[15,\"q\"],\"I\",[15,\"h\"],\"G\",[15,\"f\"],\"U\",[15,\"m\"],\"AO\",[15,\"r\"],\"AA\",[15,\"p\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_autoEventBlockSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"ae_block_downloads\"],[52,\"c\",\"ae_block_form\"],[52,\"d\",\"ae_block_history\"],[52,\"e\",\"ae_block_outbound_click\"],[52,\"f\",\"ae_block_scroll\"],"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"c\"],\"H\",[15,\"g\"],\"AN\",[15,\"q\"],\"I\",[15,\"h\"],\"G\",[15,\"f\"],\"U\",[15,\"m\"],\"AO\",[15,\"r\"],\"AA\",[15,\"p\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_autoEventBlockSchema\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",\"ae_block_downloads\"],[52,\"c\",\"ae_block_form\"],[52,\"d\",\"ae_block_history\"],[52,\"e\",\"ae_block_outbound_click\"],[52,\"f\",\"ae_block_scroll\"],[52,\"g\",\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "_block_outbound_click\"],[52,\"f\",\"ae_block_scroll\"],[52,\"g\",\"ae_block_video\"],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\"d\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"],\"F\",[15,\"g\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_containerStorageKey\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",36],[36,[8,\"AK\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtag\",[13,[41,\"$0\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "2,\"g\",\"ae_block_video\"],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\"d\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"],\"F\",[15,\"g\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_containerStorageKey\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",36],[36,[8,\"AK\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtag\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"n\",[46,\"r\",\"s\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "_block_video\"],[36,[8,\"A\",[15,\"b\"],\"B\",[15,\"c\"],\"C\",[15,\"d\"],\"D\",[15,\"e\"],\"E\",[15,\"f\"],\"F\",[15,\"g\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_containerStorageKey\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",36],[36,[8,\"AK\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtag\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"n\",[46,\"r\",\"s\",\"t\"],[65"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "15,\"f\"],\"F\",[15,\"g\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_containerStorageKey\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",36],[36,[8,\"AK\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtag\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"n\",[46,\"r\",\"s\",\"t\"],[65,\"u\",[15,\"s\"],[46,[53,[22,[2,[15,\"r\"],\"hasOwnProperty\",[7,[15,\"u\"]]],[46,[53,[4"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"$0\"]]] , [52,\"__module_containerStorageKey\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",36],[36,[8,\"AK\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtag\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"n\",[46,\"r\",\"s\",\"t\"],[65,\"u\",[15,\"s\"],[46,[53,[22,[2,[15,\"r\"],\"hasOwnProperty\",[7,[15,\"u\"]]],[46,[53,[43,[15,\"r\"],[15,\"u\"],[\"t\",[16,[15,\"r\"],"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "[52,\"__module_containerStorageKey\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[52,\"b\",36],[36,[8,\"AK\",[15,\"b\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_gtag\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"n\",[46,\"r\",\"s\",\"t\"],[65,\"u\",[15,\"s\"],[46,[53,[22,[2,[15,\"r\"],\"hasOwnProperty\",[7,[15,\"u\"]]],[46,[53,[43,[15,\"r\"],[15,\"u\"],[\"t\",[16,[15,\"r\"],[15,\"u\"]]"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"],\"IJ\"],[17,[15,\"c\"],\"IL\"],[17,[15,\"c\"],\"EE\"]]]]],[36,[8,\"B\",[15,\"k\"],\"D\",[15,\"m\"],\"A\",[15,\"j\"],\"C\",[15,\"l\"],\"F\",[15,\"o\"],\"G\",[15,\"p\"],\"E\",[15,\"n\"],\"H\",[15,\"q\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_platformDetection\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"o\",[46],[68,\"v\",[53,[22,[28,[\"e\",[17,[15,\"h\"],\"V\"]]],[46,[53,[36,[7]]]]],[52,\"v\",[\"b\",[17"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "[36,[8,\"B\",[15,\"k\"],\"D\",[15,\"m\"],\"A\",[15,\"j\"],\"C\",[15,\"l\"],\"F\",[15,\"o\"],\"G\",[15,\"p\"],\"E\",[15,\"n\"],\"H\",[15,\"q\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_platformDetection\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"o\",[46],[68,\"v\",[53,[22,[28,[\"e\",[17,[15,\"h\"],\"V\"]]],[46,[53,[36,[7]]]]],[52,\"v\",[\"b\",[17,[15,\"g\"],\"O\"]]],[22,[\"n\",[15,\"v\"]],[46,[53,[36,[15"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\",[15,\"k\"],\"D\",[15,\"m\"],\"A\",[15,\"j\"],\"C\",[15,\"l\"],\"F\",[15,\"o\"],\"G\",[15,\"p\"],\"E\",[15,\"n\"],\"H\",[15,\"q\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_platformDetection\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"o\",[46],[68,\"v\",[53,[22,[28,[\"e\",[17,[15,\"h\"],\"V\"]]],[46,[53,[36,[7]]]]],[52,\"v\",[\"b\",[17,[15,\"g\"],\"O\"]]],[22,[\"n\",[15,\"v\"]],[46,[53,[36,[15,\"v\"]]]]]"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "ype\"]],[52,\"l\",[\"require\",\"internal.isDomReady\"]],[52,\"m\",[\"require\",\"fromBase64\"]],[52,\"n\",[51,\"\",[7,\"v\"],[36,[20,[\"k\",[15,\"v\"]],\"array\"]]]],[36,[8,\"A\",[15,\"o\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_enhancedMeasurement\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"e\",[46,\"g\"],[52,\"h\",[\"b\"]],[52,\"i\",[7]],[53,[41,\"j\"],[3,\"j\",0],[63,[7,\"j\"],[23,[15,\"j\"]"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": ",\"m\",[\"require\",\"fromBase64\"]],[52,\"n\",[51,\"\",[7,\"v\"],[36,[20,[\"k\",[15,\"v\"]],\"array\"]]]],[36,[8,\"A\",[15,\"o\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_enhancedMeasurement\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"e\",[46,\"g\"],[52,\"h\",[\"b\"]],[52,\"i\",[7]],[53,[41,\"j\"],[3,\"j\",0],[63,[7,\"j\"],[23,[15,\"j\"],[17,[15,\"h\"],\"length\"]],[33,[15,\"j\"],[3,\"j\",[0,[15,\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "quire\",\"fromBase64\"]],[52,\"n\",[51,\"\",[7,\"v\"],[36,[20,[\"k\",[15,\"v\"]],\"array\"]]]],[36,[8,\"A\",[15,\"o\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_enhancedMeasurement\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"e\",[46,\"g\"],[52,\"h\",[\"b\"]],[52,\"i\",[7]],[53,[41,\"j\"],[3,\"j\",0],[63,[7,\"j\"],[23,[15,\"j\"],[17,[15,\"h\"],\"length\"]],[33,[15,\"j\"],[3,\"j\",[0,[15,\"j\"],1]]],"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "require\",\"internal.getDestinationIds\"]],[52,\"c\",[15,\"__module_metadataSchema\"]],[52,\"d\",[\"require\",\"internal.claimDestination\"]],[36,[8,\"A\",[15,\"e\"],\"B\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_ccdEmFormActivity\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"q\",[46,\"r\",\"s\",\"t\"],[52,\"u\",[20,[2,[15,\"r\"],\"indexOf\",[7,\"AW-\"]],0]],[22,[20,[15,\"s\"],[44"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": ",\"__module_metadataSchema\"]],[52,\"d\",[\"require\",\"internal.claimDestination\"]],[36,[8,\"A\",[15,\"e\"],\"B\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_ccdEmFormActivity\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"q\",[46,\"r\",\"s\",\"t\"],[52,\"u\",[20,[2,[15,\"r\"],\"indexOf\",[7,\"AW-\"]],0]],[22,[20,[15,\"s\"],[44]],[46,[53,[3,\"s\",[15,\"u\"]]]]],[\"c\",[15,\"r\"],[51,\"\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "e_metadataSchema\"]],[52,\"d\",[\"require\",\"internal.claimDestination\"]],[36,[8,\"A\",[15,\"e\"],\"B\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_ccdEmFormActivity\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"q\",[46,\"r\",\"s\",\"t\"],[52,\"u\",[20,[2,[15,\"r\"],\"indexOf\",[7,\"AW-\"]],0]],[22,[20,[15,\"s\"],[44]],[46,[53,[3,\"s\",[15,\"u\"]]]]],[\"c\",[15,\"r\"],[51,\"\",[7,\"v\"],"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "dwordsHitType\"]],[52,\"k\",[17,[15,\"e\"],\"B\"]],[52,\"l\",\"form_submit\"],[52,\"m\",\"form_start\"],[52,\"n\",\"button_click\"],[52,\"o\",\"click\"],[52,\"p\",26],[36,[8,\"A\",[15,\"q\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_taskSetTestHitParams\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"f\",[46,\"g\"],[22,[2,[15,\"g\"],\"getMetadata\",[7,[17,[15,\"e\"],\"BW\"]]],[46,[53,[2,[15,\"g\"],"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "orm_submit\"],[52,\"m\",\"form_start\"],[52,\"n\",\"button_click\"],[52,\"o\",\"click\"],[52,\"p\",26],[36,[8,\"A\",[15,\"q\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_taskSetTestHitParams\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"f\",[46,\"g\"],[22,[2,[15,\"g\"],\"getMetadata\",[7,[17,[15,\"e\"],\"BW\"]]],[46,[53,[2,[15,\"g\"],\"setHitData\",[7,[17,[15,\"d\"],\"IV\"],\"1\"]]]]]],[52,\"b\",["
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "t\"],[52,\"m\",\"form_start\"],[52,\"n\",\"button_click\"],[52,\"o\",\"click\"],[52,\"p\",26],[36,[8,\"A\",[15,\"q\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_taskSetTestHitParams\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"f\",[46,\"g\"],[22,[2,[15,\"g\"],\"getMetadata\",[7,[17,[15,\"e\"],\"BW\"]]],[46,[53,[2,[15,\"g\"],\"setHitData\",[7,[17,[15,\"d\"],\"IV\"],\"1\"]]]]]],[52,\"b\",[\"require\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\",\"internal.isFeatureEnabled\"]],[52,\"c\",[15,\"__module_features\"]],[52,\"d\",[15,\"__module_gtagSchema\"]],[52,\"e\",[15,\"__module_metadataSchema\"]],[36,[8,\"A\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_taskEnableEncryption\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"h\",[46,\"j\"],[52,\"k\",[2,[15,\"j\"],\"getMetadata\",[7,[17,[15,\"g\"],\"AX\"]]]],[22,[1,[30,[20,"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "features\"]],[52,\"d\",[15,\"__module_gtagSchema\"]],[52,\"e\",[15,\"__module_metadataSchema\"]],[36,[8,\"A\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_taskEnableEncryption\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"h\",[46,\"j\"],[52,\"k\",[2,[15,\"j\"],\"getMetadata\",[7,[17,[15,\"g\"],\"AX\"]]]],[22,[1,[30,[20,[15,\"k\"],[17,[15,\"b\"],\"I\"]],[20,[15,\"k\"],[17,[15,\"b\"],"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "]],[52,\"d\",[15,\"__module_gtagSchema\"]],[52,\"e\",[15,\"__module_metadataSchema\"]],[36,[8,\"A\",[15,\"f\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_taskEnableEncryption\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"h\",[46,\"j\"],[52,\"k\",[2,[15,\"j\"],\"getMetadata\",[7,[17,[15,\"g\"],\"AX\"]]]],[22,[1,[30,[20,[15,\"k\"],[17,[15,\"b\"],\"I\"]],[20,[15,\"k\"],[17,[15,\"b\"],\"H\"]]],[\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "$0",
+        "snippet": "\"internal.isFeatureEnabled\"]],[52,\"e\",[15,\"__module_features\"]],[52,\"f\",[15,\"__module_featureFlags\"]],[52,\"g\",[15,\"__module_metadataSchema\"]],[36,[8,\"A\",[15,\"h\"]]]],[36,[\"a\"]]]],[\"$0\"]]] , [52,\"__module_processDestinationTag\",[13,[41,\"$0\"],[3,\"$0\",[51,\"\",[7],[50,\"a\",[46],[50,\"r\",[46,\"w\",\"x\"],[22,[1,[28,[\"s\"]],[\"i\"]],[46,[53,[36]]]],[41,\"y\"],[3,\"y\",[17,[15,\"w\"]"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$4.50",
+        "snippet": "ference. 08 Inference Run your own AI at scale on our 50,000 GPUs and reduce AI costs. On-demand H200s Guaranteed availability, self-serve in minutes. No long-term contracts. From $4.50/hr. H200 AVAILABLE NOW 1 2 4 8 $ 4.50 / hr What teams build on Lightning DEDICATED GPUS Shipping 100M+ lines of code a day. Read more → TRAINING AT SCALE Advancing cancer research"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/hr",
+        "snippet": "ce. 08 Inference Run your own AI at scale on our 50,000 GPUs and reduce AI costs. On-demand H200s Guaranteed availability, self-serve in minutes. No long-term contracts. From $4.50/hr. H200 AVAILABLE NOW 1 2 4 8 $ 4.50 / hr What teams build on Lightning DEDICATED GPUS Shipping 100M+ lines of code a day. Read more → TRAINING AT SCALE Advancing cancer research 2x"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "support Encryption at rest & in transit Bring your own cloud Runs on your stack (K8s, Slurm) Elastic multi-cloud portability BY THE CREATORS OF PYTORCH LIGHTNING Start now with a free CPU Studio Start free. Instant on-demand GPUs. Get started About About Lightning AI Careers Investors Partners Pricing Terms and Conditions Privacy Policy Subprocessors Community"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "rest & in transit Bring your own cloud Runs on your stack (K8s, Slurm) Elastic multi-cloud portability BY THE CREATORS OF PYTORCH LIGHTNING Start now with a free CPU Studio Start free. Instant on-demand GPUs. Get started About About Lightning AI Careers Investors Partners Pricing Terms and Conditions Privacy Policy Subprocessors Community Blog r/LightningAI Git"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "4 · 6,144 AVAILABLE H200 · 512 AVAILABLE L40S · 768 AVAILABLE L4 · 2,304 AVAILABLE From the PyTorch Lightning creators GPUs on demand. Pay only for what you use. Start with a free CPU Studio, then pay as you go. No contracts, no minimums, no idle spend. Upgrade to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 suppor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "24/7 support. Run 1 Studio free 24/7*. No credit card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ult"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "No credit card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "it card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "mitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": ". Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "ee Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "os run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "tart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /h"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "U Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": ".60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "a 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.8"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "0S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "00 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "0 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "XP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "00 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H1"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 cluste"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "4 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquir"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "0 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start small, Scale b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "4 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start small, Scale big From solo projects"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start small, Scale big From solo projects to Enterprise AI, choo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "nterprise AI, choose a plan that grows with you. Monthly Annual Academic pricing Free $0 Built for students and hobbyists Choose Free Up to 2 seats Up to 2 concurrent GPUs 50GB of persistent storage Pay as you go 32 core CPUs Single GPUs 1 free Studio with 4 hour restarts Up to 80% off on interruptible Pro Save 60% Academic pricing $50 /mo $50 $ 20 10 /mo Built for de"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "I, choose a plan that grows with you. Monthly Annual Academic pricing Free $0 Built for students and hobbyists Choose Free Up to 2 seats Up to 2 concurrent GPUs 50GB of persistent storage Pay as you go 32 core CPUs Single GPUs 1 free Studio with 4 hour restarts Up to 80% off on interruptible Pro Save 60% Academic pricing $50 /mo $50 $ 20 10 /mo Built for developers"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "e 60% Academic pricing $50 /mo $50 $ 20 10 /mo Built for developers and researchers Choose Pro 240 annual credits 100 annual credits Up to 5 seats Up to 6 concurrent GPUs 200GB of persistent storage All Free features 64 core CPUs Multi GPUs 1 free 24/7 Studio Connect your S3 buckets Distributed data prep Reserve machines for jobs Teams Most popular Save 15% $140 /mo $"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "mic pricing $50 /mo $50 $ 20 10 /mo Built for developers and researchers Choose Pro 240 annual credits 100 annual credits Up to 5 seats Up to 6 concurrent GPUs 200GB of persistent storage All Free features 64 core CPUs Multi GPUs 1 free 24/7 Studio Connect your S3 buckets Distributed data prep Reserve machines for jobs Teams Most popular Save 15% $140 /mo $140 $ 11"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "hines for jobs Teams Most popular Save 15% $140 /mo $140 $ 119 /mo Built for research labs and teams Choose Teams 600 annual credits Up to 10 seats Up to 12 concurrent GPUs 2TB of persistent storage All Pro features 96 core CPUs Full-node GPUs Multi-node training Use via AWS marketplace Real-time cost controls Spending limits Enterprise Custom Built for security-first"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "obs Teams Most popular Save 15% $140 /mo $140 $ 119 /mo Built for research labs and teams Choose Teams 600 annual credits Up to 10 seats Up to 12 concurrent GPUs 2TB of persistent storage All Pro features 96 core CPUs Full-node GPUs Multi-node training Use via AWS marketplace Real-time cost controls Spending limits Enterprise Custom Built for security-first organiz"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "Real-time cost controls Spending limits Enterprise Custom Built for security-first organizations Request a quote Custom credits Unlimited seats Unlimited concurrent GPUs Unlimited persistent storage All Teams features Priority GPU access Instant access to H200s Use your AWS or GCP credits Use your own VPC and images Role-based access controls SAML/SSO and SOC 2 Type 2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "ost controls Spending limits Enterprise Custom Built for security-first organizations Request a quote Custom credits Unlimited seats Unlimited concurrent GPUs Unlimited persistent storage All Teams features Priority GPU access Instant access to H200s Use your AWS or GCP credits Use your own VPC and images Role-based access controls SAML/SSO and SOC 2 Type 2 99.95%"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "ll 94 features, side by side. Free $0 Choose Free Pro $50/mo $20/mo Choose Pro Teams $140/mo per user $119/mo per user Choose Teams Enterprise Custom Request a quote Compute GPU & CPU ceilings, credits, cost controls Free credits 40 monthly / 240 annually 50 monthly / 600 annually Custom Max GPUs per Studio 1 4 8 8 Max concurrent GPUs 2 6 12 Unlimited A100, H10"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "ours Unlimited Unlimited Unlimited Max CPUs per Studio 32 64 192 192 Reserve machines for jobs Organization level cloud cost management Use your own AWS or GCP account Free active CPU Studios 1 1 1 1 Free active CPU Studio session limit 4 hours Unlimited Unlimited Unlimited Max inactive Studios Unlimited Unlimited Unlimited Unlimited Additional CPU/GPU credits"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "ed Max CPUs per Studio 32 64 192 192 Reserve machines for jobs Organization level cloud cost management Use your own AWS or GCP account Free active CPU Studios 1 1 1 1 Free active CPU Studio session limit 4 hours Unlimited Unlimited Unlimited Max inactive Studios Unlimited Unlimited Unlimited Unlimited Additional CPU/GPU credits Pay-as-you-go Pay-as-you-go Pay-"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "Free active CPU Studios 1 1 1 1 Free active CPU Studio session limit 4 hours Unlimited Unlimited Unlimited Max inactive Studios Unlimited Unlimited Unlimited Unlimited Additional CPU/GPU credits Pay-as-you-go Pay-as-you-go Pay-as-you-go Bulk pricing T4, L4, L40S session limit Unlimited Unlimited Unlimited Unlimited Cloud providers All All All All Interruptible"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "-you-go Pay-as-you-go Bulk pricing T4, L4, L40S session limit Unlimited Unlimited Unlimited Unlimited Cloud providers All All All All Interruptible instances Change Studio between CPU and GPUs Use without an AWS or GCP account Basic cloud cost management Set up a custom machine Studio runtime IDEs, notebooks, SSH, auto-sleep Ready-to-code (no CUDA setup, etc..."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "tudio runtime IDEs, notebooks, SSH, auto-sleep Ready-to-code (no CUDA setup, etc...) Build templates with Base Studios 1 1 1 Unlimited Customize auto sleep behavior Auto switch to CPU when inactive Advanced configuration for Base Studios Bring your own images Connect internal pip/conda mirrors Custom resource tagging Setup once, reuse any time Code from the bro"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "ser Sudo access Terminal access Connect via SSH Background execution limit Unlimited Unlimited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unli"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "Connect via SSH Background execution limit Unlimited Unlimited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 bucket"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "SSH Background execution limit Unlimited Unlimited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "xecution limit Unlimited Unlimited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "n limit Unlimited Unlimited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance storage"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "ited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance storage (EFS/Filestore) Visualize/ex"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ted Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance storage (EFS/Filestore) Visualize/explore"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "limited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance storage (EFS/Filestore) Visualize/explore datase"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "d Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance storage (EFS/Filestore) Visualize/explore datasets Upl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "tor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance storage (EFS/Filestore) Visualize/explore datasets Upload da"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "rics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance storage (EFS/Filestore) Visualize/explore datasets Upload data Create cloud-agn"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "B 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-performance storage (EFS/Filestore) Visualize/explore datasets Upload data Create cloud-agnostic folders Collaboration Teamspaces, org management, seats Seat price $0 $0 $140 per user/month Custom Au"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "CPU",
+        "snippet": "age\",\"@id\":\"https://lightning.ai/pricing#webpage\",\"url\":\"https://lightning.ai/pricing\",\"name\":\"Pricing: GPUs on demand, pay only for what you use\",\"description\":\"Start with a free CPU Studio, then pay as you go for CPUs, GPUs and TPUs. Compare the Free, Pro, Teams and Enterprise plans.\",\"isPartOf\":{\"@id\":\"https://lightning.ai/#website\"},\"about\":{\"@id\":\"https://"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": ")},fb=function(a,b){var c,d,f,h,e;c=b.ja;d=b.info;f=b.F;h=b.m;e=b.length;return F(function(g){return g.h==1?g.yield(a.expand(c,Xa({F:f,info:d,m:h,length:e}),e),2):g.return(g.i)})},gb=function(a,b){var c,d,f,h,e,g,k;c=b.A;d=b.B;f=b.info;h=b.F;e=b.m;g=b.length;k=b.salt;var l;return F(function(m){return m.h==1?m.yield(db(a,Wa({B:d,A:c, m:e}),k),2):m.h!=3?(l=m.i,m"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": ");case 2:return new W(new U(\"SHA-384\"),2);case 3:return new W(new U(\"SHA-512\"),3)}},sb=function(a,b,c,d){var f,h;return F(function(e){return e.h==1?(f=K(c,d),h=K(Ta,kb(a)),e.yield(gb(a.fa,{A:b,B:\"eae_prk\",info:f,F:\"shared_secret\",m:h,length:hb(a.fa)}),2)):e.return(e.i)})}; W.prototype.pa=function(a,b){var c=this,d,f,h,e,g,k;return F(function(l){switch(l.h){cas"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "tion\")throw bb(Error(\"Attempting to execute non-function \"+b[0]+\".\"));return f.apply(a,d)}catch(h){var g=a.Dm();g&&g(h,b.context?{id:b[0],line:b.context.line}:null);throw h;}};var gb=function(){this.M=new Ua;this.H=new Za(this.M)};l=gb.prototype;l.Sd=function(){return this.M};l.Ob=function(a){this.H.Ob(a)};l.od=function(a){this.H.od(a)};l.execute=function(a){r"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "ion \"+b[0]+\".\"));return f.apply(a,d)}catch(h){var g=a.Dm();g&&g(h,b.context?{id:b[0],line:b.context.line}:null);throw h;}};var gb=function(){this.M=new Ua;this.H=new Za(this.M)};l=gb.prototype;l.Sd=function(){return this.M};l.Ob=function(a){this.H.Ob(a)};l.od=function(a){this.H.od(a)};l.execute=function(a){return this.K([a].concat(w(Ma.apply(1,arguments))))};l"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": ",d)&&d!==\"__proto__\"){var e=a[d];Bb(e)==\"array\"?(Bb(c[d])!=\"array\"&&(c[d]=[]),c[d]=Eb(e,c[d])):Db(e)?(Db(c[d])||(c[d]={}),c[d]=Eb(e,c[d])):c[d]=e}return c};function Fb(){}function Gb(a){return typeof a===\"function\"}function Hb(a){return typeof a===\"string\"}function Ib(a){return typeof a===\"number\"&&!isNaN(a)}function Jb(a){return Array.isArray(a)?a:[a]}functio"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": ",!1)}function jd(a){A.setTimeout(a,0)}function kd(a,b){var c=Ma.apply(2,arguments),d,e=(d=A).setInterval.apply(d,[a,b].concat(w(c)));Oc.push(e);return e} function ld(a){var b=A;if(Gb(b.queueMicrotask))try{b.queueMicrotask(a);return}catch(d){}var c;Gb((c=b.Promise)==null?void 0:c.resolve)?b.Promise.resolve().then(function(){a()}).catch(function(){}):jd(a)}funct"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "y(2,arguments),d,e=(d=A).setInterval.apply(d,[a,b].concat(w(c)));Oc.push(e);return e} function ld(a){var b=A;if(Gb(b.queueMicrotask))try{b.queueMicrotask(a);return}catch(d){}var c;Gb((c=b.Promise)==null?void 0:c.resolve)?b.Promise.resolve().then(function(){a()}).catch(function(){}):jd(a)}function md(a,b){return a&&b&&a.attributes&&a.attributes[b]?a.attributes["
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "m)||(c==null?0:c.credentials)&&c.credentials!==\"include\")return e==null||e(),!1;if(b){var h=rd(a,b);h?d==null||d():e==null||e();return h}dd.mr(a,d,e);return!0}function vd(){return Gb(A.fetch)}function wd(a,b){var c=a[b];c&&typeof c.animVal===\"string\"&&(c=c.animVal);return c}function xd(){var a=A.performance;if(a&&Gb(a.now))return a.now()} function yd(){var a,b"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "h}dd.mr(a,d,e);return!0}function vd(){return Gb(A.fetch)}function wd(a,b){var c=a[b];c&&typeof c.animVal===\"string\"&&(c=c.animVal);return c}function xd(){var a=A.performance;if(a&&Gb(a.now))return a.now()} function yd(){var a,b=A.performance;if(b&&b.getEntriesByType)try{var c=b.getEntriesByType(\"navigation\");c&&c.length>0&&(a=c[0].type)}catch(d){return\"e\"}if(!"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "luate(a)}catch(f){if(!(f instanceof ab&&f.km))throw f;c=f}var e=this.evaluate(b);if(e instanceof Ra)return e;if(c)throw c;if(d instanceof Ra)return d};var of=function(){this.H=new gb;nf(this)};of.prototype.execute=function(a){return this.H.K(a)};var nf=function(a){var b=function(c,d){var e=new Nd(String(c),d);e.Va();var f=String(c);a.H.H.set(f,e);cb.set(f,e)};"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "p\",Ke);b(\"and\",Bd);b(\"contains\",Ed);b(\"equals\",Cd);b(\"or\",Dd);b(\"startsWith\",Fd);b(\"variable\",Gd)};of.prototype.Ob=function(a){this.H.Ob(a)};var rf=function(){this.K=!1;this.H=new gb;pf(this);this.K=!0};rf.prototype.execute=function(a){return sf(this.H.K(a))};rf.prototype.Va=function(){this.H.Va()}; var pf=function(a){var b=function(c,d){var e=String(c),f=new"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "onversion_linker\",Wg:\"conversion_linker_disabled\",Ae:\"conversion_api\",li:\"_&rcb\",Xg:\"cookie_deprecation\", kb:\"cookie_domain\",lb:\"cookie_expires\",yb:\"cookie_flags\",sc:\"cookie_name\",Gb:\"cookie_path\",mb:\"cookie_prefix\",uc:\"cookie_update\",vc:\"country\",Ua:\"currency\",wd:\"customer_lifetime_value\",Be:\"customer_type\",xd:\"custom_map\",mi:\"gcldc_link_decoration_source\",ni"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "gth;e++)d[e]=this.evaluate(d[e]);try{return b.apply(this,d)}catch(g){throw bb(g);}});c.Va();return c} function yh(a,b){var c=new lb,d;for(d in b)if(b.hasOwnProperty(d)){var e=b[d];Gb(e)?c.set(d,xh(a+\"_\"+d,e)):Db(e)?c.set(d,yh(a+\"_\"+d,e)):(Ib(e)||Hb(e)||typeof e===\"boolean\")&&c.set(d,e)}c.Va();return c};function zh(a,b){if(!oh(a))throw L(this.getName(),[\"string"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "g to add a function which already exists: \"+a+\".\");if(this.H.hasOwnProperty(a))throw Error(\"Attempting to add an API with an existing private API name: \"+a+\".\");this.K[a]=c?void 0:Gb(b)?xh(a,b):yh(a,b)};function fi(a,b){var c=void 0;return c};function gi(){var a={}; return a};var hi={},ii=(hi[J.D.ra]=\"gcu\",hi[J.D.de]=\"ept\",hi[J.D.Fb]=\"gclgb\",hi[J.D.Ta]=\"gclaw\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "storage",
+        "snippet": ":(f=b.Se)==null?0:f[d]))return}e=e===!0?\"1\":e===!1?\"0\":c?encodeURIComponent(String(e)):String(e);return d+\"=\"+e}}).filter(function(d){return!!d}).join(\"&\")};var jj=function(){this.storage=Wa()};jj.prototype.set=function(a,b){this.storage.set(String(a),b)};jj.prototype.get=function(a){return this.storage.get(String(a))};var kj;function lj(a,b){kj||(kj=new jj);kj.set"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "storage",
+        "snippet": "?\"0\":c?encodeURIComponent(String(e)):String(e);return d+\"=\"+e}}).filter(function(d){return!!d}).join(\"&\")};var jj=function(){this.storage=Wa()};jj.prototype.set=function(a,b){this.storage.set(String(a),b)};jj.prototype.get=function(a){return this.storage.get(String(a))};var kj;function lj(a,b){kj||(kj=new jj);kj.set(a,b)}function mj(a){kj||(kj=new jj);return kj.get"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "storage",
+        "snippet": "lter(function(d){return!!d}).join(\"&\")};var jj=function(){this.storage=Wa()};jj.prototype.set=function(a,b){this.storage.set(String(a),b)};jj.prototype.get=function(a){return this.storage.get(String(a))};var kj;function lj(a,b){kj||(kj=new jj);kj.set(a,b)}function mj(a){kj||(kj=new jj);return kj.get(a)}function nj(a,b){kj||(kj=new jj);var c=kj;c.storage.has(String("
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "storage",
+        "snippet": "return this.storage.get(String(a))};var kj;function lj(a,b){kj||(kj=new jj);kj.set(a,b)}function mj(a){kj||(kj=new jj);return kj.get(a)}function nj(a,b){kj||(kj=new jj);var c=kj;c.storage.has(String(a))||c.storage.set(String(a),b());return c.storage.get(String(a))};var oj={},pj=(oj.tdp=1,oj.exp=1,oj.gtm=1,oj.pid=1,oj.dl=1,oj.seq=1,oj.t=1,oj.v=1,oj),rj=function(){va"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "storage",
+        "snippet": "ring(a))};var kj;function lj(a,b){kj||(kj=new jj);kj.set(a,b)}function mj(a){kj||(kj=new jj);return kj.get(a)}function nj(a,b){kj||(kj=new jj);var c=kj;c.storage.has(String(a))||c.storage.set(String(a),b());return c.storage.get(String(a))};var oj={},pj=(oj.tdp=1,oj.exp=1,oj.gtm=1,oj.pid=1,oj.dl=1,oj.seq=1,oj.t=1,oj.v=1,oj),rj=function(){var a=qj;return Object.keys("
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "storage",
+        "snippet": "||(kj=new jj);kj.set(a,b)}function mj(a){kj||(kj=new jj);return kj.get(a)}function nj(a,b){kj||(kj=new jj);var c=kj;c.storage.has(String(a))||c.storage.set(String(a),b());return c.storage.get(String(a))};var oj={},pj=(oj.tdp=1,oj.exp=1,oj.gtm=1,oj.pid=1,oj.dl=1,oj.seq=1,oj.t=1,oj.v=1,oj),rj=function(){var a=qj;return Object.keys(a.H).filter(function(b){return a.H[b"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "=void 0?!1:a,b===void 0?!1:b)};var yn=[\"ad_storage\",\"analytics_storage\",\"ad_user_data\",\"ad_personalization\"],zn=[J.D.Xb,J.D.Ac,J.D.Dd,J.D.xb,J.D.Yb,J.D.pb,J.D.zb,J.D.mb,J.D.kb,J.D.Gb],Cn=function(){var a=An;!a.P&&a.H&&(yn.some(function(b){return $m.containerScopedDefaults[b]!==1})||Bn(\"mbc\"));a.P=!0},Bn=function(a){tl.M&&(uj(a,\"1\"),xn())},Dn=function(a,b){var"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": ".H= !1;this.M={};this.K={}};var En={},Fn=Object.freeze((En[J.D.qc]=1,En[J.D.Ug]=1,En[J.D.ii]=1,En[J.D.Sb]=1,En[J.D.Da]=1,En[J.D.kb]=1,En[J.D.lb]=1,En[J.D.yb]=1,En[J.D.sc]=1,En[J.D.Gb]=1,En[J.D.mb]=1,En[J.D.uc]=1,En[J.D.xd]=1,En[J.D.Ma]=1,En[J.D.fo]=1,En[J.D.Cf]=1,En[J.D.si]=1,En[J.D.eh]=1,En[J.D.Tc]=1,En[J.D.Dd]=1,En[J.D.qo]=1,En[J.D.Ra]=1,En[J.D.Gf]=1,En[J.D."
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "!0};xp.prototype.K=function(a,b,c){rd(b,c==null?void 0:c.body)?a.Ze():a.Lc(void 0)};var yp=function(){vp.call(this,\"Fetch\",1)};qa(yp,vp);yp.prototype.isSupported=function(){return Gb(A.fetch)};yp.prototype.H=function(){return!0}; yp.prototype.K=function(a,b,c){A.fetch(b,c==null?void 0:c.fb).then(function(d){a.nd(d)}).catch(function(d){a.Lc(d)})};var zp=functio"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "rn vb(\"TAGGING\",53),7}return 0};var Zr={},$r=(Zr.gclid=!0,Zr.dclid=!0,Zr.gbraid=!0,Zr.wbraid=!0,Zr),as=/^\\w+$/,bs=/^[\\w-]+$/,cs={},ds=(cs.aw=\"FPGCLAW\",cs),es={},fs=(es.ag=\"_ag\",es.gb=\"_gb\",es.aw=\"_aw\",es.dc=\"_dc\",es.gf=\"_gf\",es.ha=\"_ha\",es.gp=\"_gp\",es.gs=\"_gs\",es),gs=/^(?:www\\.)?google(?:\\.com?)?(?:\\.[a-z]{2}t?)?$/,hs=/^www\\.googleadservices\\.com$/;function is"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "on(b){return b.gclid})}function ns(a){return os(a).filter(function(b){return b.gclid}).map(function(b){return b.gclid})}function os(a,b){b=b===void 0?!1:b;var c=ps(a.prefix),d=qs(\"gb\",c),e=qs(\"ag\",c);if(!e||!d)return[];var f=function(k){return function(m){m.rg=k;return m}},g=ms(d,b).map(f(\"gb\")),h=rs(e).map(f(\"ag\"));return g.concat(h).sort(function(k,m){return"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": ".gclid})}function os(a,b){b=b===void 0?!1:b;var c=ps(a.prefix),d=qs(\"gb\",c),e=qs(\"ag\",c);if(!e||!d)return[];var f=function(k){return function(m){m.rg=k;return m}},g=ms(d,b).map(f(\"gb\")),h=rs(e).map(f(\"ag\"));return g.concat(h).sort(function(k,m){return m.timestamp-k.timestamp})} function ss(a,b,c,d,e){var f=Kb(a,function(g){return g.gclid===b});f?(f.timestamp<c"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "(a,\"aw\");h(a,\"dc\");break;case \"ds\":h(a,\"dc\");break;case \"3p.ds\":h(a,\"dc\");break;case \"gf\":h(a,\"gf\");break;case \"ha\":h(a,\"ha\")}c&&h(c,\"dc\");d!==void 0&&bs.test(d)&&(g.wbraid=d,h(d,\"gb\"));e!==void 0&&bs.test(e)&&(g.gbraid=e,h(e,\"ag\"));f!==void 0&&bs.test(f)&&(g.gad_source=f,h(f,\"gs\"));return g} function Ls(){var a=Ks(),b=!0,c=p(Object.keys(a)),d=c.next();try{for"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "[];var f=ps(c.prefix),g=d||Wb(),h=Math.round(g/1E3),k=is(),m=!1,n=!1,q=li(5),r=function(){if(js(k)){var t=cr(c,g,!0);t.Mc=k;var u=function(T,W){var ea=qs(T,f);ea&&(Xq(ea,W,t),T!==\"gb\"&&(m=!0))},v=function(T){var W=[\"GCL\",h,T];e.length>0&&W.push(e.join(\".\"));return W.join(\".\")},x=p([\"aw\",\"dc\",\"gf\",\"ha\",\"gp\"]),y=x.next();try{for(;!y.done;y=x.next()){var B=y.valu"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "&&W.push(e.join(\".\"));return W.join(\".\")},x=p([\"aw\",\"dc\",\"gf\",\"ha\",\"gp\"]),y=x.next();try{for(;!y.done;y=x.next()){var B=y.value;a[B]&&u(B,v(a[B][0]))}}finally{z(x,y)}if((!m||q)&&a.gb){var E=a.gb[0],F=qs(\"gb\",f);!b&&ms(F).some(function(T){return T.gclid=== E&&T.labels&&T.labels.length>0})||u(\"gb\",v(E))}}if(!n&&a.gbraid&&js(\"ad_storage\")&&(n=!0,!m||q)){var G=a.g"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "oin(\".\"));return W.join(\".\")},x=p([\"aw\",\"dc\",\"gf\",\"ha\",\"gp\"]),y=x.next();try{for(;!y.done;y=x.next()){var B=y.value;a[B]&&u(B,v(a[B][0]))}}finally{z(x,y)}if((!m||q)&&a.gb){var E=a.gb[0],F=qs(\"gb\",f);!b&&ms(F).some(function(T){return T.gclid=== E&&T.labels&&T.labels.length>0})||u(\"gb\",v(E))}}if(!n&&a.gbraid&&js(\"ad_storage\")&&(n=!0,!m||q)){var G=a.gbraid,I=qs(\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "turn W.join(\".\")},x=p([\"aw\",\"dc\",\"gf\",\"ha\",\"gp\"]),y=x.next();try{for(;!y.done;y=x.next()){var B=y.value;a[B]&&u(B,v(a[B][0]))}}finally{z(x,y)}if((!m||q)&&a.gb){var E=a.gb[0],F=qs(\"gb\",f);!b&&ms(F).some(function(T){return T.gclid=== E&&T.labels&&T.labels.length>0})||u(\"gb\",v(E))}}if(!n&&a.gbraid&&js(\"ad_storage\")&&(n=!0,!m||q)){var G=a.gbraid,I=qs(\"ag\",f);if(b|"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "{var B=y.value;a[B]&&u(B,v(a[B][0]))}}finally{z(x,y)}if((!m||q)&&a.gb){var E=a.gb[0],F=qs(\"gb\",f);!b&&ms(F).some(function(T){return T.gclid=== E&&T.labels&&T.labels.length>0})||u(\"gb\",v(E))}}if(!n&&a.gbraid&&js(\"ad_storage\")&&(n=!0,!m||q)){var G=a.gbraid,I=qs(\"ag\",f);if(b||!rs(I).some(function(T){return T.gclid===G&&T.labels&&T.labels.length>0})){var M={},P=(M"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "B=Math.round(x/1E3),E=ts(t.labels||[],[a]),F=void 0;if((F=y)==null?0:F.includes(1))if(n.rg===\"ag\"&&!h.ag){var G={},I=(G.k=v,G.i=\"\"+B,G.b=E,G);ir(r,I,5,b,x);h.ag=!0}else if(n.rg===\"gb\"&&!h.gb){var M=[u,B,v].concat(E).join(\".\"),P=cr(b,x,!0); P.Mc=is();Xq(r,M,P);h.gb=!0}var T=void 0;c&&((T=y)==null?0:T.includes(2))&&g.push(wa({},n,{labels:E}))}}finally{z(k,m)}g.l"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "ound(x/1E3),E=ts(t.labels||[],[a]),F=void 0;if((F=y)==null?0:F.includes(1))if(n.rg===\"ag\"&&!h.ag){var G={},I=(G.k=v,G.i=\"\"+B,G.b=E,G);ir(r,I,5,b,x);h.ag=!0}else if(n.rg===\"gb\"&&!h.gb){var M=[u,B,v].concat(E).join(\".\"),P=cr(b,x,!0); P.Mc=is();Xq(r,M,P);h.gb=!0}var T=void 0;c&&((T=y)==null?0:T.includes(2))&&g.push(wa({},n,{labels:E}))}}finally{z(k,m)}g.length&&S"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": ")if(n.rg===\"ag\"&&!h.ag){var G={},I=(G.k=v,G.i=\"\"+B,G.b=E,G);ir(r,I,5,b,x);h.ag=!0}else if(n.rg===\"gb\"&&!h.gb){var M=[u,B,v].concat(E).join(\".\"),P=cr(b,x,!0); P.Mc=is();Xq(r,M,P);h.gb=!0}var T=void 0;c&&((T=y)==null?0:T.includes(2))&&g.push(wa({},n,{labels:E}))}}finally{z(k,m)}g.length&&Ss(\"gcl_gb\",g,b)}return d}function lt(a,b){var c=ps(b),d=qs(a,c);if(!d)retu"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "for(var e=a[d.value],f=0;f<e.length;f++)b=Math.max(b,Number(e[f].timestamp))}finally{z(c,d)}return b} function nt(a){var b=Math.max(lt(\"aw\",a),mt(js(is())?zq():{})),c=Math.max(lt(\"gb\",a),mt(js(is())?zq(\"_gac_gb\",!0):{}));c=Math.max(c,lt(\"ag\",a));return c>b};function ot(a){var b,c=A,d=[];try{c.navigation&&c.navigation.entries&&(d=c.navigation.entries())}catch(t"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gb",
+        "snippet": "2);return ms(h,k)}return Es(h)},Qt=function(a){var b=Vj(\"gcl\"+a),c=a===\"dc\"||a===\"aw\"?Vj(\"gcl\"+a+\"_src\"):void 0;if(b)return At(b,c)},St=function(a,b,c){if(a===\"aw\"||a===\"dc\"||a===\"gb\"){var d=Vj(\"gcl\"+a);if(d)return d.split(\".\")}var e=ps(b);if(e===\"_gcl\"){var f=!ip(kq)&&c,g;g=Ks()[a]||[];if(g.length> 0)return f?[\"0\"]:g}var h=qs(a,e);return h?ls(h):[]},Ut=functi"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "=void 0){h===null&&(h=\"\");var k=\"gap.\"+g,m=String(h);c?c(k,m):b[k]=m}}}finally{z(e,f)}}};function Wt(a,b){try{b=b||0;if(a===void 0||a===null)return\"\"+a;if(Hb(a))return'\"'+a+'\"';if(Gb(a))return\"[function]\";if(Array.isArray(a)||Qb(a)){if(b>3)return\"[...]\";for(var c=[],d=0;d<a.length;d++)c.push(Wt(a[d],b+1));return\"[\"+c.join(\", \")+\"]\"}if(a.constructor===Object){i"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "h)))}U(e,K.J.Oc,f);return e},jv=function(a){if(S(a, K.J.da)===V.V.za){a=iv(a);U(a,K.J.bi,ip(kq));U(a,K.J.Oc,Su(a));var b=nj(1,function(){return[]});b.length===0&&ld(hv);b.push(a);(Gb(a.N.onSuccess)?a.N.onSuccess:Fb)()}};var kv=function(a,b){b=b===void 0?[\"ad_storage\",\"ad_user_data\"]:b;up.call(this,a,b);this.M=2;this.parameterEncoding=3};qa(kv,up);kv.prototype."
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "rn{hasUpd:d,hasUpdToHash:c}},sw=function(a){var b=tw(a.name),c=/^e\\d+$/.test(a.value);return b&&!c&&!lw(a.value)},tw=function(a){return uw.indexOf(a)!==-1},Aw=function(a,b,c,d){if(Gb(A.Promise))try{var e=!1;e=!!b&&!(!google_tag_manager_external||!google_tag_manager_external.encrypt)&&(d?gq(d):!1);var f=pw(a,e),g=vw(f).then(function(k){var m=k.Eb,n=m.filter(fun"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": ".length;++d){var e=Lw(c[d]),f=Fi.test(e);b&&!f&&R(89);!b&&f&&R(88)}},Nw=function(a){var b=a?pw(a): [];return ww({Eb:b})},Ow=function(a){return a&&a!=null&&Object.keys(a).length>0&&Gb(A.Promise)?pw(a).some(function(b){return b.value&&tw(b.name)&&!Fi.test(b.value)}):!1},Lw=function(a){return a==null?\"\":Hb(a)?Ub(String(a)):\"e0\"},Iw=function(a){return a.replace(Pw"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "try{return a.forEach(function(b){b.value&&tw(b.name)&&(b.value=Ki(b.value))}),{Eb:a}}catch(b){return{Eb:[]}}},vw=function(a){return a.some(function(b){return b.value&&tw(b.name)})?Gb(A.Promise)?Promise.all(a.map(function(b){return b.value&&tw(b.name)?Hi(b.value).then(function(c){b.value=c}):Promise.resolve()})).then(function(){return{Eb:a}}).catch(function(){r"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "0)},c==null?void 0:c.Qd)}};var cx= new bx;var dx=Object.freeze({cache:\"no-store\",credentials:\"include\",method:\"GET\",keepalive:!0,redirect:\"follow\"}); function ex(a,b,c,d,e,f){if(!Gb(A.fetch))return f==null||f(void 0,void 0),!1;var g=Object.assign({},dx);b&&(g.body=b,g.method=\"POST\");Object.assign(g,d);A.fetch(a,g).then(function(h){if(h.ok){if(h.body){var k,m;"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": ",void 0)}).catch(function(h){f==null||f(void 0,h)});return!0};var fx=function(a){vp.call(this,\"FetchRichResponse\",1);this.M=a};qa(fx,vp);fx.prototype.isSupported=function(){return Gb(A.fetch)};fx.prototype.H=function(){return!0};fx.prototype.K=function(a,b,c){ex(b,c==null?void 0:c.body,this.M,c==null?void 0:c.fb,a.nd,function(d,e){d?a.nd(d):a.Lc(e)})};var gx=f"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "ch(n){m=\"\"}return m};var rx=Object.freeze({attributionsrc:\"\"}),sx=Object.freeze({eventSourceEligible:!1,triggerEligible:!0});function tx(){var a=XMLHttpRequest.prototype;return a&&Gb(a.setAttributionReporting)}; var ux=function(a,b){var c=void 0;a instanceof yp?c=wa({},td):a instanceof fx&&(c={},tx()&&(c.attributionReporting=sx));!b&&c&&(c.credentials=\"omit\",c"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gB",
+        "snippet": "{return this.name};var eB=function(){this.macros=[];this.rules=[];this.predicates=[];this.tags=[];this.ek=[]};eB.prototype.getRules=function(){return this.rules};var fB=new eB;var gB=!1;var hB=new Set(\"dest_aw dest_ga dest_mc dest_dc __dest_aw __dest_ga __dest_mc __dest_dc\".split(\" \")),iB,jB=new Map;function kB(a){var b=jB.get(a);b===void 0&&(b=ln(qn(3)),jB.se"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "gB",
+        "snippet": "st_ga dest_mc dest_dc __dest_aw __dest_ga __dest_mc __dest_dc\".split(\" \")),iB,jB=new Map;function kB(a){var b=jB.get(a);b===void 0&&(b=ln(qn(3)),jB.set(a,b));var c;if(!(c=b||Fl()||gB||Rf(66)||!zm().includes(a)||lB(a)===3||a.indexOf(\"UA-\")===0)){if(iB===void 0)a:{for(var d=fB.tags,e=0;e<d.length;e++){var f=d[e];if(f&&hB.has(f.O)){iB=!0;break a}}iB=!1}c=!iB}retu"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "GB",
+        "snippet": "f(!c||!c[d])return!1;delete c[d];return!0};function FB(a,b,c){return{entityType:a,indexInOriginContainer:b,nameInOriginContainer:c,originContainerId:H(5),originCId:Bm()}};function GB(a,b){if(data.entities){var c=data.entities[a];if(c)return c[b]}};function HB(){return A[IB()]} function IB(){return A.GoogleAnalyticsObject||\"ga\"}var LB=new function(){this.H={}};"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "cc(k,m),b)}}finally{z(d,e)}};var QB={},RB=(QB[J.D.Mk]=1,QB[J.D.Xb]=2,QB[J.D.Ac]=2,QB[J.D.ab]=3,QB[J.D.wd]=4,QB[J.D.wf]=5,QB[J.D.uc]=6,QB[J.D.mb]=6,QB[J.D.kb]=6,QB[J.D.sc]=6,QB[J.D.Gb]=6,QB[J.D.yb]=6,QB[J.D.lb]=7,QB[J.D.ob]=9,QB[J.D.Ug]=10,QB[J.D.Sb]=11,QB),SB={},TB=(SB.unknown=13,SB.standard=14,SB.unique=15,SB.per_session=16,SB.transactions=17,SB.items_sold=18"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "GB",
+        "snippet": "+)if(a[d]){var e=fB.tags[d];var f=Uo(b.hd);try{var g=vC(d,{onSuccess:f,onFailure:f,terminate:f},b,d);if(g){var h=kA[e.O];c.push({tn:d,priorityOverride:(h?h.priorityOverride||0:0)||GB(e.O,1)||0,execute:g})}else BC(d,b),f()}catch(m){e.getName(),f()}}c.sort(CC);for(var k=0;k<c.length;k++)c[k].execute();return c.length>0}; function EC(a,b){if(!FC)return!1;var c=a["
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "GB",
+        "snippet": "=!0)}catch(t){k=!0}}}finally{z(n,q)}return k||e}} function KC(a){for(var b=[],c=0;c<a.length;c++)if(a[c]){var d=fB.tags[c].O;if(Dj[d]||fB.tags[c].Ja.original_activity_id!==void 0||GB(d,2))b[c]=!0}return b}function LC(a,b){if(!b)return b;for(var c=0;c<a.length;c++)if(a[c]&&fB.tags[c]&&!Ej[fB.tags[c].O])return!0;return!1};var MC=Wf(61,1E3),NC=Wf(68,2E3),kp=[\"ad_"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": ",J.D.ye,J.D.ze,J.D.qh,J.D.Uc,J.D.qc,J.D.ob,J.D.ab,J.D.vc,J.D.Hd,J.D.wd,J.D.bd,J.D.zd,J.D.Sc,J.D.oe,J.D.Tb,J.D.zb,J.D.Ib,J.D.se,J.D.pe,J.D.qe,J.D.Yg,J.D.kb,J.D.mb,J.D.lb,J.D.yb,J.D.Gb,J.D.uc,\"_reserved.rr\",J.D.ad,J.D.Yc,J.D.Zc,J.D.Vg,J.D.Be,J.D.Cd,J.D.vd,J.D.xf,J.D.yf,J.D.wf,J.D.wc,J.D.xd,J.D.sc,J.D.Sb,J.D.Dd,J.D.Di,J.D.kh, J.D.ih,J.D.jh,J.D.mh,J.D.Ci,J.D.Of,J."
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "f,J.D.Nf],DD=new Set([J.D.zc,J.D.xf,J.D.Di,J.D.kh,J.D.ih,J.D.jh,J.D.mh,J.D.Ci]),ED={},FD=wa({},pD,(ED[J.D.Tb]=!0,ED[J.D.uc]=!0,ED[J.D.Ib]=!1,ED[J.D.ab]=!1,ED[J.D.kb]=\"auto\",ED[J.D.Gb]=\"/\",ED[J.D.mb]=\"\",ED[J.D.yb]=\"\",ED[J.D.vd]=\"\",ED[J.D.xf]=!0,ED[J.D.yf]=!1,ED[J.D.wf]=!1,ED[J.D.sc]=\"\",ED[J.D.Sb]=!0,ED[J.D.Dd]=!1,ED)),GD=/^u([1-9]\\d?|100)$/;function HD(){return"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "&b.eventMetadata[K.J.gj]&&(b.noGtmEvent=!0);e.eventModel[J.D.xc]&&(b.noGtmEvent=!0);return b.noGtmEvent?void 0:e}}},IE.get=function(a,b){R(53);if(a.length===4&&Hb(a[1])&&Hb(a[2])&&Gb(a[3])){var c=jD(a[1],b.isGtmEvent),d=String(a[2]), e=a[3];if(c){qE.H||R(43);var f=pE();if(Kb(zm(),function(h){return c.destinationId===h})){oE(a,b);var g={};Eb((g[J.D.Ee]=d,g[J.D."
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": "c=(g.event=\"gtm.js\",g[\"gtm.start\"]=a[1].getTime(),g[\"gtm.uniqueEventId\"]=e,g[\"gtm.priorityId\"]=f,g)}else Wt(a), c=void 0;return c},IE.policy=function(a){if(a.length===3&&Hb(a[1])&&Gb(a[2])){Wx(a[1],a[2]);R(74);if(a[1]===\"all\"){R(75);var b=!1;try{b=a[2](H(5),\"unknown\",{})}catch(k){}b||R(76)}if(O(610)){var c=a[1]===\"all\";if(Qx.includes(a[1])||c){var d=c?\"a\":\"i\","
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": ");for(var b=!1,c;!a.P&&(c=xF(a));){a.P=!0;var d=IA;delete d.H.eventModel;FA(d);var e=c,f=e.message, g=e.messageContext;if(f==null)a.P=!1;else{g.fromContainerExecution&&JA();try{if(Gb(f))try{f.call(KA)}catch(Ob){}else if(Array.isArray(f)){if(Hb(f[0])){var h=f[0].split(\".\"),k=h.pop(),m=f.slice(1),n=LA(h.join(\".\"),2);if(n!=null)try{n[k].apply(n,m)}catch(Ob){}}}el"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "persistent",
+        "snippet": "n(b=a.H)!=null?b:null},wG=function(a,b,c){if(uG(a))if(a.H===a.K){var d=a.wa.get(b);d&&d(a.H,c)}else{var e=a.aa.get(b);if(e&&e.Mj){vG(a);var f=++a.Fc;a.ka.set(f,{nd:e.nd,Hp:e.Om(c),persistent:b===\"addEventListener\"});a.H.postMessage(e.Mj(c,f),\"*\")}}},vG=function(a){a.U||(a.U=function(b){if(b.source===a.H)try{var c;c=a.Ga?a.Ga(b):void 0;var d=c;if(d){var e=d.Vq,f=a.ka.g"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "persistent",
+        "snippet": "Listener\"});a.H.postMessage(e.Mj(c,f),\"*\")}}},vG=function(a){a.U||(a.U=function(b){if(b.source===a.H)try{var c;c=a.Ga?a.Ga(b):void 0;var d=c;if(d){var e=d.Vq,f=a.ka.get(e);if(f){f.persistent||a.ka.delete(e);var g; (g=f.nd)==null||g.call(f,f.Hp,d.payload)}}}catch(h){}},Yt(a.K,\"message\",a.U))};var xG=function(a,b){var c=b.listener,d=(0,a.__gpp)(\"addEventListener\",c);d&&"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "GB",
+        "snippet": ".priorityQueue,im:Ux(a),og:function(e){c.hd.og(e)},Eh:d,originalEventData:c.originalEventData,N:c.N,originalSendTo:c.originalSendTo,Mp:{index:b.index,type:b.type,name:b.name},Wh:!!GB(a,3),Cb:function(){return a}},OG())} function OG(){if(!LG())return{jb:void 0,log:function(){}};var a=MG(),b,c;return{jb:{fk:[],qg:{},hc:function(d,e,f){e===1&&(b=d);e===7&&(c=f);a"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Gb",
+        "snippet": ");var u=NG(b,d);var v;v=sf(a.H.P(u,[b,f]));a.Ob();v instanceof Ra&&(v.type===\"return\"?v=v.data:v=void 0);return D(v,void 0,e)}}function TG(a){var b=a.gtmOnSuccess,c=a.gtmOnFailure;Gb(b)&&(a.gtmOnSuccess=function(){jd(b)});Gb(c)&&(a.gtmOnFailure=function(){jd(c)})};var UG=function(a){if(px(a))return!0;if(!ak())return!1;switch(S(a,K.J.da)){case V.V.ma:return!0;c"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "CPU",
+        "snippet": "ort Encryption at rest & in transit Bring your own cloud Runs on your stack (K8s, Slurm) Elastic multi-cloud portability BY THE CREATORS OF PYTORCH LIGHTNING Start now with a free CPU Studio Start free. Instant on-demand GPUs. Get started About About Lightning AI Careers Investors Partners Pricing Terms and Conditions Privacy Policy Subprocessors Community Blog"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "L4 · 2,304 AVAILABLE From the PyTorch Lightning creators GPUs on demand. Pay only for what you use. Start with a free CPU Studio, then pay as you go. No contracts, no minimums, no idle spend. Upgrade to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 support. Run 1 Studio free 24/7*. No credit card. No commitments. Get"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "From solo projects to Enterprise AI, choose a plan that grows with you. Monthly Annual Academic pricing Free $0 Built for students and hobbyists Choose Free Up to 2 seats Up to 2 concurrent GPUs 50GB of persistent storage Pay as you go 32 core CPUs Single GPUs 1 free Studio with 4 hour restarts Up to 80% off on interruptible Pro Save 60% Academic pricing $50 /mo $50"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "on interruptible Pro Save 60% Academic pricing $50 /mo $50 $ 20 10 /mo Built for developers and researchers Choose Pro 240 annual credits 100 annual credits Up to 5 seats Up to 6 concurrent GPUs 200GB of persistent storage All Free features 64 core CPUs Multi GPUs 1 free 24/7 Studio Connect your S3 buckets Distributed data prep Reserve machines for jobs Teams Most po"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "d data prep Reserve machines for jobs Teams Most popular Save 15% $140 /mo $140 $ 119 /mo Built for research labs and teams Choose Teams 600 annual credits Up to 10 seats Up to 12 concurrent GPUs 2TB of persistent storage All Pro features 96 core CPUs Full-node GPUs Multi-node training Use via AWS marketplace Real-time cost controls Spending limits Enterprise Custom B"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "g Use via AWS marketplace Real-time cost controls Spending limits Enterprise Custom Built for security-first organizations Request a quote Custom credits Unlimited seats Unlimited concurrent GPUs Unlimited persistent storage All Teams features Priority GPU access Instant access to H200s Use your AWS or GCP credits Use your own VPC and images Role-based access controls"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "e Custom Request a quote Compute GPU & CPU ceilings, credits, cost controls Free credits 40 monthly / 240 annually 50 monthly / 600 annually Custom Max GPUs per Studio 1 4 8 8 Max concurrent GPUs 2 6 12 Unlimited A100, H100, H200 session limit 4 hours Unlimited Unlimited Unlimited Max CPUs per Studio 32 64 192 192 Reserve machines for jobs Organization level cloud cos"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "ts, cost controls Free credits 40 monthly / 240 annually 50 monthly / 600 annually Custom Max GPUs per Studio 1 4 8 8 Max concurrent GPUs 2 6 12 Unlimited A100, H100, H200 session limit 4 hours Unlimited Unlimited Unlimited Max CPUs per Studio 32 64 192 192 Reserve machines for jobs Organization level cloud cost management Use your own AWS or GCP account Free act"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "dio 32 64 192 192 Reserve machines for jobs Organization level cloud cost management Use your own AWS or GCP account Free active CPU Studios 1 1 1 1 Free active CPU Studio session limit 4 hours Unlimited Unlimited Unlimited Max inactive Studios Unlimited Unlimited Unlimited Unlimited Additional CPU/GPU credits Pay-as-you-go Pay-as-you-go Pay-as-you-go Bulk pricin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "mited Unlimited Max inactive Studios Unlimited Unlimited Unlimited Unlimited Additional CPU/GPU credits Pay-as-you-go Pay-as-you-go Pay-as-you-go Bulk pricing T4, L4, L40S session limit Unlimited Unlimited Unlimited Unlimited Cloud providers All All All All Interruptible instances Change Studio between CPU and GPUs Use without an AWS or GCP account Basic cloud co"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "sleep",
+        "snippet": "ptible instances Change Studio between CPU and GPUs Use without an AWS or GCP account Basic cloud cost management Set up a custom machine Studio runtime IDEs, notebooks, SSH, auto-sleep Ready-to-code (no CUDA setup, etc...) Build templates with Base Studios 1 1 1 Unlimited Customize auto sleep behavior Auto switch to CPU when inactive Advanced configuration for B"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "sleep",
+        "snippet": "ment Set up a custom machine Studio runtime IDEs, notebooks, SSH, auto-sleep Ready-to-code (no CUDA setup, etc...) Build templates with Base Studios 1 1 1 Unlimited Customize auto sleep behavior Auto switch to CPU when inactive Advanced configuration for Base Studios Bring your own images Connect internal pip/conda mirrors Custom resource tagging Setup once, reus"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "Setup once, reuse any time Code from the browser Connect local IDE (VSCode, PyCharm, ...) Notebooks on the browser Sudo access Terminal access Connect via SSH Background execution limit Unlimited Unlimited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "sleep",
+        "snippet": "otebooks on the browser Sudo access Terminal access Connect via SSH Background execution limit Unlimited Unlimited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "kground execution limit Unlimited Unlimited Unlimited Unlimited Monitor system metrics real-time Studio auto sleep Data Buckets, storage limits, dataset tooling Persistent storage limit 50 GB 200 GB 2 TB Unlimited Free storage 10 GB 10 GB 10 GB 10 GB Additional storage Pay-as-you-go Pay-as-you-go Pay-as-you-go Unlimited Connect S3, GCS and R2 buckets High-perform"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Egress",
+        "snippet": "g Agnostic Storage Layer You pay to store data, not to use it. The bill is set by what you keep, not how hard your team works. Storage $ 0.10 /GB-month The only line on your bill. Egress $ 0 /GB out AWS meters this at $0.09/GB. Requests $ 0 /1K requests AWS meters writes at $0.005/1K. How the bill scales as data moves AWS meters every move. Lightning charges for w"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "limit",
+        "snippet": "th)throw new I(\"Both byte arrays should be of the same length\");for(var h=new Uint8Array(f.length),e=0;e<h.length;e++)h[e]=f[e]^c[e];if(a.sequenceNumber>=a.Ba)throw new H(\"message limit reached\");a.sequenceNumber+=BigInt(1);return h};V.prototype.getKey=function(){return this.key}; function jb(a,b,c,d,f,h){var e,g,k,l,m,p,u,z,D;return F(function(v){switch(v.h){cas"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "timeout",
+        "snippet": "];this.eventData={tags:[]};this.U=!1;this.K=this.M=0;Po(this,a,b)},Ro=function(a,b,c,d){if(Ej.hasOwnProperty(b)||b===\"__zone\")return-1;var e={};Db(d)&&(e=Eb(d,e));e.id=c;e.status=\"timeout\";return a.eventData.tags.push(e)-1},So=function(a,b,c,d){var e=a.eventData.tags[b];e&&(e.status=c,e.executionTime=d)},To=function(a){if(!a.H){for(var b=a.P,c=0;c<b.length;c++)b[c]"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "\"+c);if(m===\"e2\")k=-1;else{var n=new Uint8Array(m),q=BigInt(0),r=p(n),t=r.next();try{for(;!t.done;t=r.next())q=q<<BigInt(8)|BigInt(t.value)}finally{z(r,t)}k=Number(q%BigInt(Number.MAX_SAFE_INTEGER))}}Oi.Yj(b,c,k)}}if(!a.M[c]){var u=Wi(b,c);u&&wj.H.K.add(u)}},Wp=function(){return Jk(Ek.ba.So, {})},bq=function(a,b){var c=aq;if(!c.U.has(a)){var d=Wp();c.K[a]||(d.studies||{})[a"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "function(d){var e=c(d);if(e)return!0;var f=d&&d[\"function\"];if(!f||typeof f!==\"string\")return!0;f=f.replace(/^_*/,\"\");var g=qC(),h=a;b&&(h=Eb(a,null),h[\"gtm.uniqueEventId\"]=Number.MAX_SAFE_INTEGER);var k=!1,m=nj(21,function(){return{}})[f]||[],n=p(g),q=n.next();try{for(;!q.done;q=n.next()){var r=q.value;try{r({entityId:f,securityGroups:m,originalEventData:h})||(k=!0)}catch("
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "prune",
+        "snippet": "otype.get=function(){for(var a={},b=0;b<this.messages.length;b++){var c=this.messages[b],d=a[c.notBeforeEventId];d||(d=[],a[c.notBeforeEventId]=d);d.push(c)}return a};rE.prototype.prune=function(a){for(var b=[],c=[],d=0;d<this.messages.length;d++){var e=this.messages[d];e.notBeforeEventId===a?b.push(e):c.push(e)}this.messages=c;return b}; function sE(a,b,c){c.eve"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "Timeout",
+        "snippet": "){}},e=this.H(); if(e)d(e);else{var f=FH(this.window);if(f){b=Math.min(Math.max(isFinite(b)?b:0,0),1E3);var g=this.window.setTimeout(function(){d.Cg||(d.Cg=!0,R(106),d(null,Error(\"Timeout\")))},b);f.then(function(h){d.Cg||(d.Cg=!0,R(104),c.window.clearTimeout(g),d(h))}).catch(function(h){d.Cg||(d.Cg=!0,R(105),c.window.clearTimeout(g),d(null,h))})}else d(null)}};IH.p"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "limit",
+        "snippet": "{var c=this;return h}oN.R=\"internal.enableAutoEventOnLinkClick\"; function zN(a,b){var c=this;return g}zN.R=\"internal.enableAutoEventOnScroll\";function AN(a){return function(){if(a.limit&&a.Oj>=a.limit)a.Lh&&A.clearInterval(a.Lh);else{a.Oj++;var b=Wb();GF({event:a.eventName,\"gtm.timerId\":a.Lh,\"gtm.timerEventNumber\":a.Oj,\"gtm.timerInterval\":a.interval,\"gtm.timerLim"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "limit",
+        "snippet": "urn h}oN.R=\"internal.enableAutoEventOnLinkClick\"; function zN(a,b){var c=this;return g}zN.R=\"internal.enableAutoEventOnScroll\";function AN(a){return function(){if(a.limit&&a.Oj>=a.limit)a.Lh&&A.clearInterval(a.Lh);else{a.Oj++;var b=Wb();GF({event:a.eventName,\"gtm.timerId\":a.Lh,\"gtm.timerEventNumber\":a.Oj,\"gtm.timerInterval\":a.interval,\"gtm.timerLimit\":a.limit,\"gt"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "limit",
+        "snippet": ">=a.limit)a.Lh&&A.clearInterval(a.Lh);else{a.Oj++;var b=Wb();GF({event:a.eventName,\"gtm.timerId\":a.Lh,\"gtm.timerEventNumber\":a.Oj,\"gtm.timerInterval\":a.interval,\"gtm.timerLimit\":a.limit,\"gtm.timerStartTime\":a.rn,\"gtm.timerCurrentTime\":b,\"gtm.timerElapsedTime\":b-a.rn,\"gtm.triggers\":a.Dr})}}} function BN(a,b){ return f}BN.R=\"internal.enableAutoEventOnTimer\";var Jc="
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "on(){},Sm:function(){},onFailure:function(){}}:q;this.rj=m;this.global=n;this.K=q;this.U=this.X=this.heartbeatCount=this.Ch=0;this.Bb=!1;this.H={};this.id=String(Math.floor(Number.MAX_SAFE_INTEGER*Math.random()));this.state=0;this.Bg=BO(this.global);this.Og=BO(this.global);this.P=10};k.prototype.init=function(){this.M(1); this.ka()};k.prototype.getState=function(){return{st"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "!Sm()))if(Rf(70))nB();else{Rf(64)&&wj.H.K.add(118517917);Aj();Bj(wj.H,Tf(67));zj(wj.H,H(72));tl.H&&Nz();ji[4]=!0;var a=uo(\"debugGroupId\",function(){return String(Math.floor(Number.MAX_SAFE_INTEGER*Math.random()))});ep(a);HG();qu();XC();if(Jm()){H(5);H(5);kJ();pC().removeExternalRestrictions(Bm());}else{LH.P(); eY().bootstrap=Wb();Rf(51)&&BF();tl.H&&Oz();typeof A.name===\"str"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "idle",
+        "snippet": "ssify, and structure multimodal data at scale, lowering cost and widening access.” Erik Sherman FOUNDER OF CLEATUS Set budgets by team or project Real-time cost tracking Autosleep idle compute SSO + role-based access Fine-grained data access Audit logs SOC2 & HIPAA compliance Private cloud & VPC support Encryption at rest & in transit Bring your own cloud Runs o"
+      },
+      {
+        "source_file": "chunks/_astro_index.astro_astro_type_script_index_0_lang.DvQzD_gG.js",
+        "match": "pause",
+        "snippet": "`,e.src=e.dataset.src??``),i||e.play().catch(()=>{})};if(typeof IntersectionObserver<`u`){let e=new IntersectionObserver(e=>{for(let t of e){let e=t.target;t.isIntersecting?o(e):e.pause()}},{threshold:.1});a.forEach(t=>e.observe(t))}else a.forEach(o);document.querySelectorAll(`[data-typewriter]`).forEach(e=>{let t=e.querySelector(`.tw-text`),n=e.querySelector(`.t"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "contracts, no minimums, no idle spend. Upgrade to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 support. Run 1 Studio free 24/7*. No credit card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "US-East",
+        "snippet": "02.40 Save 12% Normal iteration 5 $485.25 $102.40 Save 79% Heavy experimentation 10 $946.05 $102.40 Save 89% Same 1 TB dataset in every row; a move is the full TB leaving storage. US-East, 1 TB = 1,024 GB. AWS S3 Standard vs. Lightning storage, public list rates. You have to try it to believe it. 450,000+ builders love Lightning AI “We simply wouldn’t have had the"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "ier to use your AWS/GCP credits. Which cloud providers does Lightning support? Currently AWS and GCP. Azure support is coming soon. Start now with a free CPU Studio Start free. No credit card. Instant on-demand GPUs. Get started Talk to our team About About Lightning AI Careers Investors Partners Pricing Terms and Conditions Privacy Policy Subprocessors Community Blog"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "emand GPUs. Get started Talk to our team About About Lightning AI Careers Investors Partners Pricing Terms and Conditions Privacy Policy Subprocessors Community Blog r/LightningAI GitHub AI Education Docs Lightning AI Studio PyTorch Lightning LitServe Fabric LitGPT TorchMetrics Thunder © 2026 Lightning AI. All rights reserved."
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "discord",
+        "snippet": "ightning.ai\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://lightning.ai/favicon/android-chrome-512x512.png\",\"width\":512,\"height\":512},\"sameAs\":[\"https://x.com/LightningAI\",\"https://discord.gg/MWAEvnC5fU\",\"https://github.com/Lightning-AI\",\"https://www.linkedin.com/company/pytorch-lightning/\",\"https://www.youtube.com/c/PyTorchLightning\"],\"founder\":{\"@type\":\"Person\",\"n"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "ageObject\",\"url\":\"https://lightning.ai/favicon/android-chrome-512x512.png\",\"width\":512,\"height\":512},\"sameAs\":[\"https://x.com/LightningAI\",\"https://discord.gg/MWAEvnC5fU\",\"https://github.com/Lightning-AI\",\"https://www.linkedin.com/company/pytorch-lightning/\",\"https://www.youtube.com/c/PyTorchLightning\"],\"founder\":{\"@type\":\"Person\",\"name\":\"William Falcon\",\"url\":\"ht"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "taSchema\"]],[52,\"k\",[15,\"__module_gtagSchema\"]],[52,\"m\",[8,\"email\",\"1\",\"phone_number\",\"2\",\"first_name\",\"3\",\"last_name\",\"4\",\"country\",\"5\",\"postal_code\",\"6\",\"street\",\"7\",\"city\",\"8\",\"region\",\"9\"]],[\"e\",[15,\"d\"],[51,\"\",[7,\"n\"],[22,[21,[2,[15,\"n\"],\"getMetadata\",[7,[17,[15,\"j\"],\"AX\"]]],[17,[15,\"i\"],\"C\"]],[46,[53,[36]]]],[22,[28,[\"g\",[17,[15,\"k\"],\"B\"]]],[46,[36]]],[52,\"o"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "[8]],[\"p\",[15,\"r\"],\"first_name\",\"firstNameValue\"],[\"p\",[15,\"r\"],\"last_name\",\"lastNameValue\"],[\"p\",[15,\"r\"],\"street\",\"streetValue\"],[\"p\",[15,\"r\"],\"city\",\"cityValue\"],[\"p\",[15,\"r\"],\"region\",\"regionValue\"],[\"p\",[15,\"r\"],\"country\",\"countryValue\"],[\"p\",[15,\"r\"],\"postal_code\",\"postalCodeValue\"],[43,[15,\"q\"],\"name_and_address\",[7,[15,\"r\"]]]]]],[43,[15,\"n\"],\"selectors\",[1"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-CO",
+        "snippet": "6iITDKRi/fJM0=\\\",\\\"version\\\":0},\\\"id\\\":\\\"060f9125-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-CT",
+        "snippet": "Ri/fJM0=\\\",\\\"version\\\":0},\\\"id\\\":\\\"060f9125-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-MT",
+        "snippet": "0=\\\",\\\"version\\\":0},\\\"id\\\":\\\"060f9125-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-NE",
+        "snippet": "\"version\\\":0},\\\"id\\\":\\\"060f9125-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-NH",
+        "snippet": "on\\\":0},\\\"id\\\":\\\"060f9125-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-TX",
+        "snippet": "},\\\"id\\\":\\\"060f9125-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-MN",
+        "snippet": "\\\":\\\"060f9125-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-NJ",
+        "snippet": "60f9125-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-MD",
+        "snippet": "5-6a43-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-OR",
+        "snippet": "-4ea4-bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"1"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-DE",
+        "snippet": "bbd9-8226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-LA",
+        "snippet": "226b4132b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\","
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-VT",
+        "snippet": "32b91\\\"}]}\",\"44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"a"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-CO",
+        "snippet": "44\":\"124706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|ana"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-CT",
+        "snippet": "24706729~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-MT",
+        "snippet": "29~124706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_stora"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-NE",
+        "snippet": "706737\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_storage|ad_"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-NH",
+        "snippet": "\",\"45\":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_storage|ad_user_d"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-TX",
+        "snippet": ":true,\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_storage|ad_user_data|ad"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-MN",
+        "snippet": "\"46\":{\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_storage|ad_user_data|ad_perso"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-NJ",
+        "snippet": "\"1\":\"1000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_storage|ad_user_data|ad_personaliza"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-MD",
+        "snippet": "000\",\"10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_storage|ad_user_data|ad_personalization\","
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-OR",
+        "snippet": "10\":\"6cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_storage|ad_user_data|ad_personalization\",\"44\":\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-DE",
+        "snippet": "cg0\",\"11\":\"6c10\",\"14\":\"1000\",\"16\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE~US-LA~US-VT\",\"17\":\"US-CO~US-CT~US-MT~US-NE~US-NH~US-TX~US-MN~US-NJ~US-MD~US-OR~US-DE\",\"2\":\"9\",\"20\":\"5000\",\"21\":\"5000\",\"22\":\"4.10.0\",\"23\":\"0.0.0\",\"25\":\"1\",\"26\":\"4000\",\"27\":\"100\",\"3\":\"5\",\"4\":\"ad_storage|analytics_storage|ad_user_data|ad_personalization\",\"44\":\"15000\""
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "verify",
+        "snippet": "an 64 bytes\");break;default:throw new I(a+\" is not supported\");}return f.yield(globalThis.crypto.subtle.importKey(\"raw\",b,{name:\"HMAC\",hash:{name:a},length:b.length*8},!1,[\"sign\",\"verify\"]),2)}d=f.i;return f.return(new ab(a,d,c))})};var U=function(a){this.P=a},eb=function(a,b){var c,d,f,h;c=b.A;d=b.B;f=b.m;h=b.salt;return F(function(e){return e.h==1?e.yield(db(a,W"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "0:break;case 9:return\"e4\";case 6:return\"e5\";case 14:return\"e6\";default:return\"e7\"}};var J={D:{Qa:\"ad_personalization\",fa:\"ad_storage\",ia:\"ad_user_data\",sa:\"analytics_storage\",nc:\"region\",ra:\"consent_updated\",Qg:\"wait_for_update\",de:\"endpoint_type\",Ck:\"_&emfm\",Gn:\"app_remove\",Hn:\"app_store_refund\",In:\"app_store_subscription_cancel\",Jn:\"app_store_subscription_conve"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "f,g)};Um.prototype.waitForUpdate=function(a,b,c){for(var d=0;d<a.length;d++)Vm(this,a[d],void 0,void 0,\"\",\"\",b,c)}; var Vm=function(a,b,c,d,e,f,g,h){var k=a.entries,m=k[b]||{},n=m.region,q=d&&Hb(d)?d.toUpperCase():void 0;e=e.toUpperCase();f=f.toUpperCase();if(e===\"\"||q===f||(q===e?n!==f:!q&&!n)){var r=!!(g&&g>0&&m.update===void 0),t={region:q,declare_region:m.decl"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": ".entries,m=k[b]||{},n=m.region,q=d&&Hb(d)?d.toUpperCase():void 0;e=e.toUpperCase();f=f.toUpperCase();if(e===\"\"||q===f||(q===e?n!==f:!q&&!n)){var r=!!(g&&g>0&&m.update===void 0),t={region:q,declare_region:m.declare_region,implicit:m.implicit,default:c!==void 0?c:m.default,declare:m.declare,update:m.update,quiet:r};if(e!==\"\"||m.default!==!1)k[b]=t;r&&A.setTimeout(fu"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "his.active=!0;var f=this.entries,g=f[a]||{},h=g.declare_region,k=c&&Hb(c)?c.toUpperCase():void 0;d=d.toUpperCase();e=e.toUpperCase();if(d===\"\"||k===e||(k===d?h!==e:!k&&!h)){var m={region:g.region,declare_region:k,declare:b===\"granted\",implicit:g.implicit,default:g.default,update:g.update,quiet:g.quiet};if(d!==\"\"||g.declare!==!1)f[a]=m}}; l.implicit=function(a,b){t"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "e=!0;var f=this.entries,g=f[a]||{},h=g.declare_region,k=c&&Hb(c)?c.toUpperCase():void 0;d=d.toUpperCase();e=e.toUpperCase();if(d===\"\"||k===e||(k===d?h!==e:!k&&!h)){var m={region:g.region,declare_region:k,declare:b===\"granted\",implicit:g.implicit,default:g.default,update:g.update,quiet:g.quiet};if(d!==\"\"||g.declare!==!1)f[a]=m}}; l.implicit=function(a,b){this.usedI"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "ddress sha256_email_address phone_number sha256_phone_number first_name last_name\".split(\" \"),fw=\"first_name sha256_first_name last_name sha256_last_name street sha256_street city region country postal_code\".split(\" \");function gw(a,b){if(!b._tag_metadata){for(var c={},d=0,e=0;e<a.length;e++)d+=hw(a[e],b,c)?1:0;d>0&&(b._tag_metadata=c)}} function hw(a,b,c){var d=b"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "_street,Wa:t.street,jd:t.sha256_street},Fw(Hw))),w(Cw({name:\"city\",raw:r.city,Wa:t.city},Fw(Hw))),w(Cw({name:\"postal_code\",raw:r.postal_code,Wa:t.postal_code},Fw(Iw))),w(Cw({name:\"region\",raw:r.region,Wa:t.region},Fw(Hw))), w(Cw({name:\"country\",raw:r.country,Wa:t.country},Fw(Iw))));for(var u=w(n),v=[],x=Jb(a.address||{}),y=0;y<x.length;y++){for(var B=x[y],E=B._tag"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "treet,jd:t.sha256_street},Fw(Hw))),w(Cw({name:\"city\",raw:r.city,Wa:t.city},Fw(Hw))),w(Cw({name:\"postal_code\",raw:r.postal_code,Wa:t.postal_code},Fw(Iw))),w(Cw({name:\"region\",raw:r.region,Wa:t.region},Fw(Hw))), w(Cw({name:\"country\",raw:r.country,Wa:t.country},Fw(Iw))));for(var u=w(n),v=[],x=Jb(a.address||{}),y=0;y<x.length;y++){for(var B=x[y],E=B._tag_metadata||{},"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "ha256_street},Fw(Hw))),w(Cw({name:\"city\",raw:r.city,Wa:t.city},Fw(Hw))),w(Cw({name:\"postal_code\",raw:r.postal_code,Wa:t.postal_code},Fw(Iw))),w(Cw({name:\"region\",raw:r.region,Wa:t.region},Fw(Hw))), w(Cw({name:\"country\",raw:r.country,Wa:t.country},Fw(Iw))));for(var u=w(n),v=[],x=Jb(a.address||{}),y=0;y<x.length;y++){for(var B=x[y],E=B._tag_metadata||{},F=[].concat("
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "Pa:B.sha256_street,Wa:E.street,jd:E.sha256_street},Hw)),w(Cw({name:\"city\",raw:B.city,Wa:E.city}, Hw)),w(Cw({name:\"postal_code\",raw:B.postal_code,Wa:E.postal_code},Iw)),w(Cw({name:\"region\",raw:B.region,Wa:E.region},Hw)),w(Cw({name:\"country\",raw:B.country,Wa:E.country},Iw))),G=0;G<F.length;G++)F[G].index=y;v.push.apply(v,w(F))}e.call(d,c,g.call(f,m,u,w(v)));if(b&&!J"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "reet,Wa:E.street,jd:E.sha256_street},Hw)),w(Cw({name:\"city\",raw:B.city,Wa:E.city}, Hw)),w(Cw({name:\"postal_code\",raw:B.postal_code,Wa:E.postal_code},Iw)),w(Cw({name:\"region\",raw:B.region,Wa:E.region},Hw)),w(Cw({name:\"country\",raw:B.country,Wa:E.country},Iw))),G=0;G<F.length;G++)F[G].index=y;v.push.apply(v,w(F))}e.call(d,c,g.call(f,m,u,w(v)));if(b&&!Jw(a,c)){var I="
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "reet,jd:E.sha256_street},Hw)),w(Cw({name:\"city\",raw:B.city,Wa:E.city}, Hw)),w(Cw({name:\"postal_code\",raw:B.postal_code,Wa:E.postal_code},Iw)),w(Cw({name:\"region\",raw:B.region,Wa:E.region},Hw)),w(Cw({name:\"country\",raw:B.country,Wa:E.country},Iw))),G=0;G<F.length;G++)F[G].index=y;v.push.apply(v,w(F))}e.call(d,c,g.call(f,m,u,w(v)));if(b&&!Jw(a,c)){var I=c.push,M=I.a"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "w=/^\\S+@\\S+\\.\\S+$/,Sw=/^\\+\\d{10,15}$/,Rw=/^\\+\\d{7,15}$/,Pw=/[.~]/g,Vw={},rw=(Vw.email=\"em\",Vw.phone_number=\"pn\",Vw.first_name=\"fn\",Vw.last_name=\"ln\",Vw.street=\"sa\",Vw.city=\"ct\",Vw.region=\"rg\",Vw.country=\"co\",Vw.postal_code=\"pc\",Vw.error_code=\"ec\",Vw.raw_email=\"rem\",Vw.raw_phone_number=\"rpn\",Vw.raw_first_name=\"rfn\",Vw.raw_last_name=\"rln\",Vw.raw_street=\"rsa\",Vw); va"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": ",\"i\"),gF=RegExp(\"first_?name\",\"i\"),hF=RegExp(\"last_?name\",\"i\"),iF=RegExp(\"country\",\"i\"),jF=RegExp(\"post|zip\",\"i\"),kF=RegExp(\"address|street\",\"i\"),lF=RegExp(\"city\", \"i\"),mF=RegExp(\"region|state|province\",\"i\"),nF={},dF=(nF[\"1\"]={Kc:/e[-_]?mail|mail(?!ing)|correo|epost|emel|(^|[^a-z0-9])em([^a-z0-9]|$)/i,la:XE,Iq:!0},nF[\"2\"]={Kc:fF,la:function(a){return OE(a,!1)}},nF"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "US-CO",
+        "snippet": "fa)){var d;b=(d=wo(\"pscdl\"))!=null?d:Ik(Ek.ba.Sg)}else b=\"denied\";var e=b;e!=null&&X(a,J.D.Xg,e)};var BH=function(a){var b=S(a,K.J.Fo);b&&X(a,J.D.Sk,b)};var CH=function(a){Uk()===\"US-CO\"&&X(a,J.D.Fd,1)};var DH=\"platform platformVersion architecture model uaFullVersion bitness fullVersionList wow64\".split(\" \");function EH(a){var b;return(b=a.google_tag_data)!=null"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "witch(a){case \"1\":return\"email\";case \"2\":return\"phone_number\";case \"3\":return\"first_name\";case \"4\":return\"last_name\";case \"8\":return\"street\";case \"9\":return\"city\";case \"10\":return\"region\";case \"6\":return\"postal_code\";case \"5\":return\"country\"}},zM=function(a){var b=new lb,c=yM(a.ya);c!==void 0&&b.set(\"type\",c);b.set(\"userData\",a.ua);b.set(\"tagName\",\"DLYR\");return b"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "length;x++){var y={},B={};t=rQ(y,\"first_name\",v[x].first_name,B)||t;t=rQ(y,\"last_name\",v[x].last_name,B)||t;t=rQ(y,\"street\",v[x].street,B)||t;t=rQ(y,\"city\",v[x].city,B)||t;t=rQ(y,\"region\",v[x].region,B)||t;t=rQ(y,\"country\",v[x].country,B)||t;t=rQ(y,\"postal_code\",v[x].postal_code, B)||t;r.address.push(y);q&&(y._tag_metadata=B)}q&&(r._tag_metadata=u);m=t?r:void 0}el"
+      },
+      {
+        "source_file": "chunks/clbl",
+        "match": "region",
+        "snippet": "ar y={},B={};t=rQ(y,\"first_name\",v[x].first_name,B)||t;t=rQ(y,\"last_name\",v[x].last_name,B)||t;t=rQ(y,\"street\",v[x].street,B)||t;t=rQ(y,\"city\",v[x].city,B)||t;t=rQ(y,\"region\",v[x].region,B)||t;t=rQ(y,\"country\",v[x].country,B)||t;t=rQ(y,\"postal_code\",v[x].postal_code, B)||t;r.address.push(y);q&&(y._tag_metadata=B)}q&&(r._tag_metadata=u);m=t?r:void 0}else m=void 0;U"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "ree. Instant on-demand GPUs. Get started About About Lightning AI Careers Investors Partners Pricing Terms and Conditions Privacy Policy Subprocessors Community Blog r/LightningAI GitHub AI Education Docs Lightning AI Studio PyTorch Lightning LitServe Fabric LitGPT TorchMetrics Thunder © 2026 Lightning AI. All rights reserved."
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://lightning.ai/pricing",
+      "text": "Pricing: GPUs on demand, pay only for what you use | Lightning AI Products Solutions Resources Pricing Careers Models Agents Infrastructure Open source Enterprise Academia Frontier Labs Startups Customer Stories Docs Blog Security Videos Contact us Log in Open app Products Models Agents Infrastructure Open source Solutions Enterprise Frontier Labs Academia Startups Resources Customer Stories Blog Videos Docs Security Pricing Careers H100 · 2,048 AVAILABLE A100 · 3,072 AVAILABLE L40S · 1,536 AVAILABLE H200 · 1,024 AVAILABLE L4 · 4,096 AVAILABLE H100 · 896 AVAILABLE T4 · 6,144 AVAILABLE H200 · 512 AVAILABLE L40S · 768 AVAILABLE L4 · 2,304 AVAILABLE From the PyTorch Lightning creators GPUs on demand. Pay only for what you use. Start with a free CPU Studio, then pay as you go. No contracts, no minimums, no idle spend. Upgrade to Enterprise to bring your own cloud, use your AWS/GCP credits, and get SOC 2, HIPAA and 24/7 support. Run 1 Studio free 24/7*. No credit card. No commitments. Get started free *Free Studios run 24/7 but require restart every 4 hours. No restrictions in Pro or higher. CPU GPU TPU Clusters 1 2 4 8 Default (CPU) 16 GB Free Large (CPU) 32 GB $0.51 /hr X-Large (CPU) 64 GB $0.99 /hr Data prep 128 GB $2.22 /hr Data prep max 256 GB $3.60 /hr Data prep ultra 384 GB $4.79 /hr T4 16 GB $0.55 /hr L4 24 GB $0.79 /hr L40S 48 GB $3.54 /hr RTXP 6000 96 GB $4.64 /hr H200 141 GB $4.50 /hr L4 24 GB $1.19 /hr RTXP 6000 96 GB $4.71 /hr H200 141 GB $4.50 /hr T4 16 GB $0.88 /hr L4 24 GB $1.20 /hr L40S 48 GB $2.97 /hr RTXP 6000 96 GB $4.66 /hr H200 141 GB $4.50 /hr L4 24 GB $1.25 /hr L40S 48 GB $4.21 /hr RTXP 6000 96 GB $4.63 /hr H100 80 GB $5.82 /hr H200 141 GB $4.50 /hr B200 180 GB $9.86 /hr 1 TPU 32 GB $3.05 /hr 4 TPU 32 GB $3.03 /hr 8 TPU 32 GB $3.03 /hr 8 TPU 95 GB $4.72 /hr Reserve A100, H100, H200, B200 clusters on baremetal, SLURM or Kubernetes. Inquire Billed by the second. Start small, Scale big From solo projects to Enterprise AI, choose a plan that grows with you. Monthly Annual Academic pricing Free $0 Built for students and hobbyists Choose Free Up to 2 seats Up to 2 concurrent GPUs 50GB of persistent storage Pay as you go 32 core CPUs Single GPUs 1 free Studio with 4 hour restarts Up to 80% off on interruptible Pro Save 60% Academic pricing $50 /mo $50 $ 20 10 /mo Built for developers and researchers Choose Pro 240 annual credits 100 annual credits Up to 5 seats Up to 6 concurrent GPUs 200GB of persistent storage All Free features 64 core CPUs Multi GPUs 1 free 24/7 Studio Connect your S3 buckets Distributed data prep Reserve machines for jobs Teams Most popular Save 15% $140 /mo $140 $ 119 /mo Built for research labs and teams Choose Teams 600 annual credits Up to 10 seats Up to 12 concurrent GPUs 2TB of persistent storage All Pro features 96 core CPUs Full-node GPUs Multi-node training Use via AWS marketplace Real-time cost controls Spending limits Enterprise Custom Built for security-first organizations Request a quote Custom credits Unlimited seats Unlimited concurrent GPUs Unlimited persistent storage All Teams features Priority GPU access Instant access to H200s Use your AWS or GCP credits Use your own VPC and images Role-based access controls SAML/SSO and SOC 2 Type 2 99.95% uptime SLA Dedicated Slack and ML Engineer Compare plans All 94 features, side by side. Free $0 Choose Free Pro $50/mo $20/mo Choose Pro Teams $140/mo per user $119/mo per user Choose Teams Enterprise Custom Request a quote Compute GPU & CPU ceilings, credits, cost controls Free credits 40 monthly / 240 annually 50 monthly / 600 annually Custom Max GPUs per Studio 1 4 8 8 Max concurrent GPUs 2 6 12 Unlimited A100, H100, H200 session limit 4 hours Unlimited Unlimited Unlimited Max CPUs per Studio 32 64 192 192 Reserve machines for jobs Organization level cloud cost management Use your own AWS or GCP account Free active CPU Studios 1 1 1 1 Free active CPU Studio session limit 4 hours Unlimited Unlimited Unlimited Max inactive Studios Unlimi"
+    },
+    {
+      "url": "https://lightning.ai/",
+      "text": "Lightning - The AI cloud PyTorch developers love | Lightning AI Products Solutions Resources Pricing Careers Models Agents Infrastructure Open source Enterprise Academia Frontier Labs Startups Customer Stories Docs Blog Security Videos Contact us Log in Open app Products Models Agents Infrastructure Open source Solutions Enterprise Frontier Labs Academia Startups Resources Customer Stories Blog Videos Docs Security Pricing Careers H200 · 2,048 AVAILABLE B200 · 512 AVAILABLE H100 · 1,536 AVAILABLE A100 · 3,072 AVAILABLE H200 · 1,024 AVAILABLE H200 · 1,280 AVAILABLE H100 · 896 AVAILABLE B200 · 384 AVAILABLE RTXP 6000 · 640 AVAILABLE L4 · 4,096 AVAILABLE H200 · 768 AVAILABLE A100 · 1,152 AVAILABLE Build, train and deploy your own specialized models. Everything AI teams need to own their AI: guaranteed on-demand GPUs, clusters, AI coding agents, and enterprise-grade infrastructure. Get started Trusted by 500,000+ devs and AI teams Stop renting AI. Own it instead. Specialized models outperform general-purpose models. Lightning provides the enterprise-grade tools, expertise, and GPUs to help you own your own AI. 01 Build datasets Collect, clean, and organize the data your model will learn from. 02 Prototype models Interactively code, debug, and refine models with on-demand GPUs + ssh. 03 Optimize models Run hundreds of experiments in parallel to find the best model. 04 Compare models Compare hundreds of training runs to identify the best model. 05 Pretrain models Train models from scratch on large IB GPU clusters with large datasets. 06 Post-train models Specialize pre-trained models to your data and task with RL, sandboxes. 07 Evaluate models Test accuracy, safety, and reliability before inference. 08 Inference Run your own AI at scale on our 50,000 GPUs and reduce AI costs. On-demand H200s Guaranteed availability, self-serve in minutes. No long-term contracts. From $4.50/hr. H200 AVAILABLE NOW 1 2 4 8 $ 4.50 / hr What teams build on Lightning DEDICATED GPUS Shipping 100M+ lines of code a day. Read more → TRAINING AT SCALE Advancing cancer research 2x faster Read more → MODELS FOR EDGE AI Cut 2 years of dev to 4 months Read more → ON-DEMAND GPUS Tripled GPU utilization on the same hardware Read more → ENTERPRISE OPTIMIZATION Building client ML pipelines at scale Read more → Trusted by researchers. Loved by IT. Full control for researchers - with the guardrails IT demands. Hardened over 5+ years in the enterprise. SOC2 HIPAA GDPR “We simply wouldn't have had the compute access or the ability to iterate so fast. In these past 4-5 months, we've been able to do 1.5-2 years worth of work.” Niall Lyons STAFF DEEP LEARNING RESEARCHER AT INFINEON “The ability to easily scale from development to testing, to extensive market simulations is a game-changer” Jonathan Masci CO-FOUNDER AND CHIEF SCIENTIST AT NNAISENSE “Suddenly, scaling compute was effortless, live pipelines could be updated in minutes, and shared studios transformed how we collaborate.” Eric Nielson DIRECTOR OF EXECUTIVE DATA TEAM AT SLALOM “Speed lets us focus on solving real problems, not getting stuck on re-inventing our own wheels.” Igor Poletaev CHIEF SCIENCE OFFICER AT INWORLD “Instead of spending two weeks just figuring out how to run a script, people are analyzing data on day one.” Dr. Matt Whiteway RESEARCH SCIENTIST AT COLUMBIA UNIVERSITY “Setting up a consistent working environment was no longer a challenge. Everyone could see experiments, rerun them, debug issues, and contribute without friction.” Nithin Parson CO-FOUNDER OF RETICULAR AI “This gives us the ability to easily ingest, classify, and structure multimodal data at scale, lowering cost and widening access.” Erik Sherman FOUNDER OF CLEATUS “We simply wouldn't have had the compute access or the ability to iterate so fast. In these past 4-5 months, we've been able to do 1.5-2 years worth of work.” Niall Lyons STAFF DEEP LEARNING RESEARCHER AT INFINEON “The ability to easily scale from development to testing, to"
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "provider": "CircleCI",
+  "slug": "circleci",
+  "pages_fetched": [
+    {
+      "url": "https://circleci.com/pricing/",
+      "file": "page_1.html",
+      "bytes": 16214
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://circleci.com/docs/llms.txt",
+      "file": "providers\\circleci\\docs\\docs_llms.txt",
+      "bytes": 126948
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 60,
+    "specs": 22,
+    "limits": 13,
+    "card_kyc_auth": 10,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "--- title: \"Pricing and Plan Information - CircleCI\" description: \"Start building on CircleCI for free. Plans scale as you go: choose the machines and resources your team needs to go fast.\" doc_version: \"1\" l"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "your team needs to go fast.\" doc_version: \"1\" last_updated: \"2026-12-16T12:03:30-08:00\" url: \"https://circleci.com/pricing/\" --- # The most flexible usage-based CI/CD anywhere ### Free All our premium features. For free. No credit card required. $0 /month * Up to 6,000 build minutes ( Number of build minutes when using a small Docker resource class ) * Up to 5 a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "rsion: \"1\" last_updated: \"2026-12-16T12:03:30-08:00\" url: \"https://circleci.com/pricing/\" --- # The most flexible usage-based CI/CD anywhere ### Free All our premium features. For free. No credit card required. $0 /month * Up to 6,000 build minutes ( Number of build minutes when using a small Docker resource class ) * Up to 5 active users/month * Docker, Windows"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "\" last_updated: \"2026-12-16T12:03:30-08:00\" url: \"https://circleci.com/pricing/\" --- # The most flexible usage-based CI/CD anywhere ### Free All our premium features. For free. No credit card required. $0 /month * Up to 6,000 build minutes ( Number of build minutes when using a small Docker resource class ) * Up to 5 active users/month * Docker, Windows, Linux, Ar"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "12-16T12:03:30-08:00\" url: \"https://circleci.com/pricing/\" --- # The most flexible usage-based CI/CD anywhere ### Free All our premium features. For free. No credit card required. $0 /month * Up to 6,000 build minutes ( Number of build minutes when using a small Docker resource class ) * Up to 5 active users/month * Docker, Windows, Linux, Arm, macOS, self-hos"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "en using a small Docker resource class ) * Up to 5 active users/month * Docker, Windows, Linux, Arm, macOS, self-hosted runners * 30x concurrency ### Performance Our most flexible plan. Pay only for what you use. Starting at $15 /month ( Option to purchase bulk credits at a discount. ) * 30,000 credits included free * 5 active users ( Add additional users for $1"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$15",
+        "snippet": "to 5 active users/month * Docker, Windows, Linux, Arm, macOS, self-hosted runners * 30x concurrency ### Performance Our most flexible plan. Pay only for what you use. Starting at $15 /month ( Option to purchase bulk credits at a discount. ) * 30,000 credits included free * 5 active users ( Add additional users for $15/month. ) included free * Larger resources"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "concurrency ### Performance Our most flexible plan. Pay only for what you use. Starting at $15 /month ( Option to purchase bulk credits at a discount. ) * 30,000 credits included free * 5 active users ( Add additional users for $15/month. ) included free * Larger resources * 80x concurrency * Optional 8x5 support add-on ### Scale Enterprise-level power. Built f"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$15",
+        "snippet": "an. Pay only for what you use. Starting at $15 /month ( Option to purchase bulk credits at a discount. ) * 30,000 credits included free * 5 active users ( Add additional users for $15/month. ) included free * Larger resources * 80x concurrency * Optional 8x5 support add-on ### Scale Enterprise-level power. Built for unlimited scale. Billed annually. Get in touc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "you use. Starting at $15 /month ( Option to purchase bulk credits at a discount. ) * 30,000 credits included free * 5 active users ( Add additional users for $15/month. ) included free * Larger resources * 80x concurrency * Optional 8x5 support add-on ### Scale Enterprise-level power. Built for unlimited scale. Billed annually. Get in touch * Customizable plans"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "trols * Largest resource classes * All environments, even GPU * Optional 24/7 support add-on Prices do not include applicable taxes. ## CircleCI runs on credits ### Buy Choose the credit plan that’s right for your team. ### Build Spend credits on seats, resources, and more. ### Repeat Automatic refills keep your team building. ### Plan overview | | Free | Performa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "Largest resource classes * All environments, even GPU * Optional 24/7 support add-on Prices do not include applicable taxes. ## CircleCI runs on credits ### Buy Choose the credit plan that’s right for your team. ### Build Spend credits on seats, resources, and more. ### Repeat Automatic refills keep your team building. ### Plan overview | | Free | Performance |"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "credits ### Buy Choose the credit plan that’s right for your team. ### Build Spend credits on seats, resources, and more. ### Repeat Automatic refills keep your team building. ### Plan overview | | Free | Performance | Scale | | --- | --- | --- | --- | | Credits ? ( Credits are used to pay for your team’s usage based on number of active users, machine type and s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "oose the credit plan that’s right for your team. ### Build Spend credits on seats, resources, and more. ### Repeat Automatic refills keep your team building. ### Plan overview | | Free | Performance | Scale | | --- | --- | --- | --- | | Credits ? ( Credits are used to pay for your team’s usage based on number of active users, machine type and size, and premium f"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "le | | --- | --- | --- | --- | | Credits ? ( Credits are used to pay for your team’s usage based on number of active users, machine type and size, and premium features. ) | 30,000 free credits/month | 30,000 credits ( 30,000 free credits/month + $15 for every additional 25,000 credits. ) /month included | Custom | | Users ? ( Any user who commits code changes on"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Credits are used to pay for your team’s usage based on number of active users, machine type and size, and premium features. ) | 30,000 free credits/month | 30,000 credits ( 30,000 free credits/month + $15 for every additional 25,000 credits. ) /month included | Custom | | Users ? ( Any user who commits code changes on a project building on CircleCI. ) | 5 active"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$15",
+        "snippet": "ay for your team’s usage based on number of active users, machine type and size, and premium features. ) | 30,000 free credits/month | 30,000 credits ( 30,000 free credits/month + $15 for every additional 25,000 credits. ) /month included | Custom | | Users ? ( Any user who commits code changes on a project building on CircleCI. ) | 5 active users included | 5"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small | Yes | Yes | Yes | | ###### Medium | Yes | Yes | Yes | | ###### Medium+ | Yes | Yes | Yes | | ###### Large | Yes"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "es | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | ###### 2 X-large+ | No | No | Yes | | **(x86) Docker (Gen 2)** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small | Yes | Yes | Yes | | ###### Medium | Yes | Yes | Yes | | ###### Medium+ | Yes | Yes | Yes | | ###### Large | Yes"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | ###### 2 X-large+ | No | No | Yes | | **(Arm) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "| ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | **(Arm) Docker (Gen 2) (Beta)** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "##### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | **Linux VM / (x86) Remote Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "e | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | ###### 2 X-large+ | No | No | Yes | | **Linux VM / (x86) Remote Docker (Gen 2)** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | ###### 2 X-large+ | No | No | Yes | | **Linux VM / (Arm) Remote Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | **Linux VM / (Arm) Remote Docker (Gen 2) (Beta)** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "-- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | **Windows VM** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "--- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | **macOS VM** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### M4 Pro Medium | Yes | Yes | Yes | | ###### M4 Pro Large | No | Yes | Yes | | **GPU** | Free | Performance | Scale | | --"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "No | Yes | | **macOS VM** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### M4 Pro Medium | Yes | Yes | Yes | | ###### M4 Pro Large | No | Yes | Yes | | **GPU** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small Nvidia Tesla P4 GPU | No | No | Yes | | ###### Small Multi 2 Nvidia Tesla T4 GPUs | No | No | Yes | | ###### Small"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "lligent test selection | Yes | Yes | Yes | | Dynamic test splitting | Yes | Yes | Yes | | Auto-rerun failed tests | Yes | Yes | Yes | | Dynamic parallelism | Yes | Yes | Yes | | | Free | Performance | Scale | | --- | --- | --- | --- | | Self-hosted runner ? ( The maximum number of tasks that can run at once across all your self-hosted runners. CircleCI doesn’t c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ly by your organization. ) | Yes | Yes | Yes | | Deploys | Yes | Yes | Yes | | Single sign-on (SSO) | No | Yes | Yes | | Config policies | No | No | Yes | ### Included support | | Free | Performance | Scale | | --- | --- | --- | --- | | Community support ? ( Access to our 24/7 community support forum. ) | Yes | Yes | Yes | | Ticket-based global support ? ( Our t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ed global support ? ( Our team of expert support engineers, based around the world. ) | No | Yes | Yes | ### Support packages [Learn more](https://circleci.com/support/plans/) | | Free | Performance | Scale | | --- | --- | --- | --- | | Support SLA | No | 8x5 SLAs available | 8x5 and 24x7 SLAs available | ### Technical services [Learn more](https://circleci.com/"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "--- | --- | --- | | Support SLA | No | 8x5 SLAs available | 8x5 and 24x7 SLAs available | ### Technical services [Learn more](https://circleci.com/support/technical-services/) | | Free | Performance | Scale | | --- | --- | --- | --- | | Technical services | No | No | Add-on services available | [See full pricing list](https://circleci.com/pricing/price-list/) ##"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "ce. Your credits are used in real time whenever your organization is actively using a compute resource on CircleCI. **Add-on features** - Some features of CircleCI have additional credit costs associated with them. These costs may be represented in credits per use or in credits per minute. **Additional network & storage use** - network and storage utilization beyo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "associated with them. These costs may be represented in credits per use or in credits per minute. **Additional network & storage use** - network and storage utilization beyond the plan-specified thresholds is charged at 420 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month and do not roll over. The Performance plan includes the"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "**Additional network & storage use** - network and storage utilization beyond the plan-specified thresholds is charged at 420 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month and do not roll over. The Performance plan includes the 30,000 credits available to the Free plan; these expire and do not roll over month-to-month. Perf"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "itional network & storage use** - network and storage utilization beyond the plan-specified thresholds is charged at 420 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month and do not roll over. The Performance plan includes the 30,000 credits available to the Free plan; these expire and do not roll over month-to-month. Performan"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "n beyond the plan-specified thresholds is charged at 420 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month and do not roll over. The Performance plan includes the 30,000 credits available to the Free plan; these expire and do not roll over month-to-month. Performance plan users may purchase additional credits at $15 for every 2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "at 420 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month and do not roll over. The Performance plan includes the 30,000 credits available to the Free plan; these expire and do not roll over month-to-month. Performance plan users may purchase additional credits at $15 for every 25,000 credits. Any paid credits roll over month to"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "0 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month and do not roll over. The Performance plan includes the 30,000 credits available to the Free plan; these expire and do not roll over month-to-month. Performance plan users may purchase additional credits at $15 for every 25,000 credits. Any paid credits roll over month to mont"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "pire after a month and do not roll over. The Performance plan includes the 30,000 credits available to the Free plan; these expire and do not roll over month-to-month. Performance plan users may purchase additional credits at $15 for every 25,000 credits. Any paid credits roll over month to month, and expire after a year. Unused credits will be forfeited if the"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$15",
+        "snippet": "erformance plan includes the 30,000 credits available to the Free plan; these expire and do not roll over month-to-month. Performance plan users may purchase additional credits at $15 for every 25,000 credits. Any paid credits roll over month to month, and expire after a year. Unused credits will be forfeited if the account subscription is canceled. ### How do"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "ces, Docker Layer Caching, as well as concurrency and parallelism mean you can do more in a minute on CircleCI than anywhere else. ### How do I manage billing with the Performance Plan? An admin for your CircleCI account can sign up for a paid plan using using a credit card, log into the CircleCI application, and go to Settings → Plan Overview. The Performance p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "m mean you can do more in a minute on CircleCI than anywhere else. ### How do I manage billing with the Performance Plan? An admin for your CircleCI account can sign up for a paid plan using using a credit card, log into the CircleCI application, and go to Settings → Plan Overview. The Performance plan provides two purchase options for your convenience. 1. In th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "ore in a minute on CircleCI than anywhere else. ### How do I manage billing with the Performance Plan? An admin for your CircleCI account can sign up for a paid plan using using a credit card, log into the CircleCI application, and go to Settings → Plan Overview. The Performance plan provides two purchase options for your convenience. 1. In the M2M (or default) op"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "illing with the Performance Plan? An admin for your CircleCI account can sign up for a paid plan using using a credit card, log into the CircleCI application, and go to Settings → Plan Overview. The Performance plan provides two purchase options for your convenience. 1. In the M2M (or default) option, credits are purchased on a monthly cycle. You can set up a mo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "n? An admin for your CircleCI account can sign up for a paid plan using using a credit card, log into the CircleCI application, and go to Settings → Plan Overview. The Performance plan provides two purchase options for your convenience. 1. In the M2M (or default) option, credits are purchased on a monthly cycle. You can set up a monthly amount to be billed at th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "u use up all your credits, then credits automatically refill to a level of 25% of your monthly amount, with a minimum refill amount of 25,000 credits. For example: If your monthly credit purchase is 200,000 credits, you will automatically be refilled 50,000 credits when you run out of credits. 2. In the Prepaid Billing option, credits can be purchased at a discoun"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "s 200,000 credits, you will automatically be refilled 50,000 credits when you run out of credits. 2. In the Prepaid Billing option, credits can be purchased at a discount based on credit volume. When credits run out, the account is reloaded based on your usage. * Bulk purchases can be made starting at 1 million credits for $600. Discounts start when you purchase 5"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$600",
+        "snippet": "e purchased at a discount based on credit volume. When credits run out, the account is reloaded based on your usage. * Bulk purchases can be made starting at 1 million credits for $600. Discounts start when you purchase 5 million credits for $3,000. * To purchase discounted credits in bulk, visit the **Plan Overview** Page in your CircleCI account, and select th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3",
+        "snippet": "run out, the account is reloaded based on your usage. * Bulk purchases can be made starting at 1 million credits for $600. Discounts start when you purchase 5 million credits for $3,000. * To purchase discounted credits in bulk, visit the **Plan Overview** Page in your CircleCI account, and select the **Prepaid Billing** option. Please note that all paid cred"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "purchases can be made starting at 1 million credits for $600. Discounts start when you purchase 5 million credits for $3,000. * To purchase discounted credits in bulk, visit the **Plan Overview** Page in your CircleCI account, and select the **Prepaid Billing** option. Please note that all paid credits are valid up to 12 months from the time of purchase, regardl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "credits are valid up to 12 months from the time of purchase, regardless of the purchase option. Updates to payments can be made in the billing portal, and also in the applications Plan Overview page. [Learn more about Prepaid Billing here](https://circleci.com/docs/guides/plans-pricing/credits/#what-is-prepaid-billing). ### What if I am building open-source? Cir"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "e. [Learn more about Prepaid Billing here](https://circleci.com/docs/guides/plans-pricing/credits/#what-is-prepaid-billing). ### What if I am building open-source? CircleCI offers free access to compute time and resources for organizations on our Free plan. Open source projects can access up to 400,000 credits per month (equivalent to 80,000 build minutes) to us"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "s/guides/plans-pricing/credits/#what-is-prepaid-billing). ### What if I am building open-source? CircleCI offers free access to compute time and resources for organizations on our Free plan. Open source projects can access up to 400,000 credits per month (equivalent to 80,000 build minutes) to use on Linux, Arm, and Docker. Open source Windows and macOS builds o"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "des/plans-pricing/credits/#what-is-prepaid-billing). ### What if I am building open-source? CircleCI offers free access to compute time and resources for organizations on our Free plan. Open source projects can access up to 400,000 credits per month (equivalent to 80,000 build minutes) to use on Linux, Arm, and Docker. Open source Windows and macOS builds or pri"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "month (equivalent to 80,000 build minutes) to use on Linux, Arm, and Docker. Open source Windows and macOS builds or private repositories can use the 30,000 credits offered in our free plan. If you are building a bigger open source project and would like the flexibility of our new plans, [let us know](https://circleci.com/contact/) how we can help you! [Learn mo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "(equivalent to 80,000 build minutes) to use on Linux, Arm, and Docker. Open source Windows and macOS builds or private repositories can use the 30,000 credits offered in our free plan. If you are building a bigger open source project and would like the flexibility of our new plans, [let us know](https://circleci.com/contact/) how we can help you! [Learn more ab"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "queueing. You pay for compute based on the total amount of time you use compute resources, not the number of resources that you have access to. This means you can choose the right plan for your team to maximize concurrent jobs and parallelism for your jobs to minimize queuing. For example, say you have a workflow with 10 jobs that each take 5 minutes to run. If"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "hosted runner concurrency is the amount of runner tasks that can be run at the same time. This applies to both machine and container runner. For example, CircleCI customers on the Free plan have 5 concurrent tasks that can be used for machine and container runner. ### How are self-hosted runners billed? Runner compute doesn’t use credits. CircleCI doesn’t charge"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "d runner concurrency is the amount of runner tasks that can be run at the same time. This applies to both machine and container runner. For example, CircleCI customers on the Free plan have 5 concurrent tasks that can be used for machine and container runner. ### How are self-hosted runners billed? Runner compute doesn’t use credits. CircleCI doesn’t charge per"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "per month for each additional user. ) included | Custom | | Network ? ( The network transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | |"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ch additional user. ) included | Custom | | Network ? ( The network transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | | --- | --- | ---"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "r. ) included | Custom | | Network ? ( The network transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ######"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "Custom | | Network ? ( The network transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small | Yes | Yes | Y"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "etwork ? ( The network transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small | Yes | Yes | Yes | |"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "etwork transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small | Yes | Yes | Yes | | ###### Medium |"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "mit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small | Yes | Yes | Yes | | ###### Medium | Yes | Yes | Yes |"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ocker layer caching ? ( Cache the individual layers of any Docker images built during your jobs. ) | Yes | Yes | Yes | | IP ranges ? ( Usage for IP ranges is billed at 450 credits/GB per job. ) | No | Yes | Yes | | Private orbs ? ( Create reusable packages of YAML config, called orbs, to be used exclusively by your organization. ) | Yes | Yes | Yes | | Deploys"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "* - Some features of CircleCI have additional credit costs associated with them. These costs may be represented in credits per use or in credits per minute. **Additional network & storage use** - network and storage utilization beyond the plan-specified thresholds is charged at 420 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "I have additional credit costs associated with them. These costs may be represented in credits per use or in credits per minute. **Additional network & storage use** - network and storage utilization beyond the plan-specified thresholds is charged at 420 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month and do not roll over. The P"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "credits per use or in credits per minute. **Additional network & storage use** - network and storage utilization beyond the plan-specified thresholds is charged at 420 credits per GB. ### Do credits expire? Credits on the Free plan expire after a month and do not roll over. The Performance plan includes the 30,000 credits available to the Free plan; these expi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "runner. ### How are self-hosted runners billed? Runner compute doesn’t use credits. CircleCI doesn’t charge per build minute on self-hosted runners. Jobs on runners can still use storage and network. Restoring caches and workspaces to a runner counts as network egress, and saving caches, workspaces, test results and artifacts counts as storage. Usage above your pl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "unners can still use storage and network. Restoring caches and workspaces to a runner counts as network egress, and saving caches, workspaces, test results and artifacts counts as storage. Usage above your plan’s monthly allowance is billed at 420 credits per GB. Self-hosted runner concurrency depends on your plan. Free runs up to 5 tasks at once, Performance up to"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "unner counts as network egress, and saving caches, workspaces, test results and artifacts counts as storage. Usage above your plan’s monthly allowance is billed at 420 credits per GB. Self-hosted runner concurrency depends on your plan. Free runs up to 5 tasks at once, Performance up to 20, and Scale has no limit. Your organization needs at least one credit to"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "self-hosted runners. Any egress triggered by our cloud executors is not passed on to the customer. Self-hosted runners can incur network egress cost (at a rate of 420 credits per GB) if usage exceeds the network allowance included in your plan. CircleCI does not charge per build minute on self-hosted runners. [Learn more about how to calculate and adjust netw"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "ge exceeds the network allowance included in your plan. CircleCI does not charge per build minute on self-hosted runners. [Learn more about how to calculate and adjust network and storage usage](https://circleci.com/docs/guides/optimize/persist-data/#managing-network-and-storage-usage) Activities that utilize **storage** include saving caches and workspaces in jobs"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "inute on self-hosted runners. [Learn more about how to calculate and adjust network and storage usage](https://circleci.com/docs/guides/optimize/persist-data/#managing-network-and-storage-usage) Activities that utilize **storage** include saving caches and workspaces in jobs, uploading test results, and building artifacts. Both network and storage beyond the monthl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "about how to calculate and adjust network and storage usage](https://circleci.com/docs/guides/optimize/persist-data/#managing-network-and-storage-usage) Activities that utilize **storage** include saving caches and workspaces in jobs, uploading test results, and building artifacts. Both network and storage beyond the monthly thresholds are charged at 420 credits p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "aging-network-and-storage-usage) Activities that utilize **storage** include saving caches and workspaces in jobs, uploading test results, and building artifacts. Both network and storage beyond the monthly thresholds are charged at 420 credits per GB ($0.252/GB). ### How is Docker Layer Caching (DLC) charged? Docker layer caching uses 200 credits per job run in a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "include saving caches and workspaces in jobs, uploading test results, and building artifacts. Both network and storage beyond the monthly thresholds are charged at 420 credits per GB ($0.252/GB). ### How is Docker Layer Caching (DLC) charged? Docker layer caching uses 200 credits per job run in a pipeline (equivalent to $0.12 per job run). For example, if your"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ing caches and workspaces in jobs, uploading test results, and building artifacts. Both network and storage beyond the monthly thresholds are charged at 420 credits per GB ($0.252/GB). ### How is Docker Layer Caching (DLC) charged? Docker layer caching uses 200 credits per job run in a pipeline (equivalent to $0.12 per job run). For example, if your configurat"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "credits each time these jobs are run in addition to the compute credits per minute usage. ### How much does the IP ranges feature cost? The IP ranges feature costs 450 credits per GB of data used by jobs with the feature enabled. ### How is Smarter Testing charged? Test running, static test splitting, test analytics, and manually rerunning failed tests are fre"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "transfer",
+        "snippet": "n a project building on CircleCI. ) | 5 active users included | 5 active users ( 25,000 credits per month for each additional user. ) included | Custom | | Network ? ( The network transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "ct building on CircleCI. ) | 5 active users included | 5 active users ( 25,000 credits per month for each additional user. ) included | Custom | | Network ? ( The network transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Concurrent",
+        "snippet": "Nvidia Tesla T4 GPU | No | No | Yes | | ###### Large Nvidia Tesla V100 GPU | No | No | Yes | [See full pricing list](https://circleci.com/pricing/price-list/) ### Key features | **Concurrent job runs** | | --- | | Docker | 30 | 80 | Unlimited | | Linux VM | 30 | 80 | Unlimited | | Arm VM (Linux) | 30 | 80 | Unlimited | | Windows VM | 30 | 80 | Unlimited | | macOS VM |"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": ", [let us know](https://circleci.com/contact/) how we can help you! [Learn more about building open source projects with CircleCI.](https://circleci.com/open-source/) ### What are concurrent job runs? Concurrent job runs refers to the number of jobs that can run simultaneously without queueing. You pay for compute based on the total amount of time you use compute reso"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Concurrent",
+        "snippet": "://circleci.com/contact/) how we can help you! [Learn more about building open source projects with CircleCI.](https://circleci.com/open-source/) ### What are concurrent job runs? Concurrent job runs refers to the number of jobs that can run simultaneously without queueing. You pay for compute based on the total amount of time you use compute resources, not the number"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "ased on the total amount of time you use compute resources, not the number of resources that you have access to. This means you can choose the right plan for your team to maximize concurrent jobs and parallelism for your jobs to minimize queuing. For example, say you have a workflow with 10 jobs that each take 5 minutes to run. If you are limited to 1x concurrency, ea"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "currency is the amount of runner tasks that can be run at the same time. This applies to both machine and container runner. For example, CircleCI customers on the Free plan have 5 concurrent tasks that can be used for machine and container runner. ### How are self-hosted runners billed? Runner compute doesn’t use credits. CircleCI doesn’t charge per build minute on se"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": ". CircleCI doesn’t charge per build minute on self-hosted runners. Jobs on runners can still use storage and network. Restoring caches and workspaces to a runner counts as network egress, and saving caches, workspaces, test results and artifacts counts as storage. Usage above your plan’s monthly allowance is billed at 420 credits per GB. Self-hosted runner concurr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "n’s monthly allowance is billed at 420 credits per GB. Self-hosted runner concurrency depends on your plan. Free runs up to 5 tasks at once, Performance up to 20, and Scale has no limit. Your organization needs at least one credit to use runners. [Learn more about self-hosted runners](https://circleci.com/docs/runner/runner-overview/) ### How is network egress me"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "no limit. Your organization needs at least one credit to use runners. [Learn more about self-hosted runners](https://circleci.com/docs/runner/runner-overview/) ### How is network egress measured? Network egress is triggered by restoring caches and workspaces to self-hosted runners. Any egress triggered by our cloud executors is not passed on to the customer. Self"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "ion needs at least one credit to use runners. [Learn more about self-hosted runners](https://circleci.com/docs/runner/runner-overview/) ### How is network egress measured? Network egress is triggered by restoring caches and workspaces to self-hosted runners. Any egress triggered by our cloud executors is not passed on to the customer. Self-hosted runners can incur"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "](https://circleci.com/docs/runner/runner-overview/) ### How is network egress measured? Network egress is triggered by restoring caches and workspaces to self-hosted runners. Any egress triggered by our cloud executors is not passed on to the customer. Self-hosted runners can incur network egress cost (at a rate of 420 credits per GB) if usage exceeds the network"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "ered by restoring caches and workspaces to self-hosted runners. Any egress triggered by our cloud executors is not passed on to the customer. Self-hosted runners can incur network egress cost (at a rate of 420 credits per GB) if usage exceeds the network allowance included in your plan. CircleCI does not charge per build minute on self-hosted runners. [Learn more"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "\" last_updated: \"2026-12-16T12:03:30-08:00\" url: \"https://circleci.com/pricing/\" --- # The most flexible usage-based CI/CD anywhere ### Free All our premium features. For free. No credit card required. $0 /month * Up to 6,000 build minutes ( Number of build minutes when using a small Docker resource class ) * Up to 5 active users/month * Docker, Windows, Linux, Arm, ma"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "ccess to more powerful resources, Docker Layer Caching, as well as concurrency and parallelism mean you can do more in a minute on CircleCI than anywhere else. ### How do I manage billing with the Performance Plan? An admin for your CircleCI account can sign up for a paid plan using using a credit card, log into the CircleCI application, and go to Settings → Plan O"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "ore in a minute on CircleCI than anywhere else. ### How do I manage billing with the Performance Plan? An admin for your CircleCI account can sign up for a paid plan using using a credit card, log into the CircleCI application, and go to Settings → Plan Overview. The Performance plan provides two purchase options for your convenience. 1. In the M2M (or default) option,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "rchase options for your convenience. 1. In the M2M (or default) option, credits are purchased on a monthly cycle. You can set up a monthly amount to be billed at the start of your billing cycle. * Credits are purchased in blocks of 25,000. At the beginning of each billing month (based on your purchase date), you are charged for your credits and those credits are ad"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "urchased on a monthly cycle. You can set up a monthly amount to be billed at the start of your billing cycle. * Credits are purchased in blocks of 25,000. At the beginning of each billing month (based on your purchase date), you are charged for your credits and those credits are added to your account. * When you use up all your credits, then credits automatically r"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Billing",
+        "snippet": "f 25,000 credits. For example: If your monthly credit purchase is 200,000 credits, you will automatically be refilled 50,000 credits when you run out of credits. 2. In the Prepaid Billing option, credits can be purchased at a discount based on credit volume. When credits run out, the account is reloaded based on your usage. * Bulk purchases can be made starting at"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Billing",
+        "snippet": "start when you purchase 5 million credits for $3,000. * To purchase discounted credits in bulk, visit the **Plan Overview** Page in your CircleCI account, and select the **Prepaid Billing** option. Please note that all paid credits are valid up to 12 months from the time of purchase, regardless of the purchase option. Updates to payments can be made in the billing"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "Billing** option. Please note that all paid credits are valid up to 12 months from the time of purchase, regardless of the purchase option. Updates to payments can be made in the billing portal, and also in the applications Plan Overview page. [Learn more about Prepaid Billing here](https://circleci.com/docs/guides/plans-pricing/credits/#what-is-prepaid-billing)."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Billing",
+        "snippet": "e of purchase, regardless of the purchase option. Updates to payments can be made in the billing portal, and also in the applications Plan Overview page. [Learn more about Prepaid Billing here](https://circleci.com/docs/guides/plans-pricing/credits/#what-is-prepaid-billing). ### What if I am building open-source? CircleCI offers free access to compute time and reso"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "he billing portal, and also in the applications Plan Overview page. [Learn more about Prepaid Billing here](https://circleci.com/docs/guides/plans-pricing/credits/#what-is-prepaid-billing). ### What if I am building open-source? CircleCI offers free access to compute time and resources for organizations on our Free plan. Open source projects can access up to 400,00"
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://circleci.com/pricing/",
+      "text": "--- title: \"Pricing and Plan Information - CircleCI\" description: \"Start building on CircleCI for free. Plans scale as you go: choose the machines and resources your team needs to go fast.\" doc_version: \"1\" last_updated: \"2026-12-16T12:03:30-08:00\" url: \"https://circleci.com/pricing/\" --- # The most flexible usage-based CI/CD anywhere ### Free All our premium features. For free. No credit card required. $0 /month * Up to 6,000 build minutes ( Number of build minutes when using a small Docker resource class ) * Up to 5 active users/month * Docker, Windows, Linux, Arm, macOS, self-hosted runners * 30x concurrency ### Performance Our most flexible plan. Pay only for what you use. Starting at $15 /month ( Option to purchase bulk credits at a discount. ) * 30,000 credits included free * 5 active users ( Add additional users for $15/month. ) included free * Larger resources * 80x concurrency * Optional 8x5 support add-on ### Scale Enterprise-level power. Built for unlimited scale. Billed annually. Get in touch * Customizable plans * Enterprise controls * Largest resource classes * All environments, even GPU * Optional 24/7 support add-on Prices do not include applicable taxes. ## CircleCI runs on credits ### Buy Choose the credit plan that’s right for your team. ### Build Spend credits on seats, resources, and more. ### Repeat Automatic refills keep your team building. ### Plan overview | | Free | Performance | Scale | | --- | --- | --- | --- | | Credits ? ( Credits are used to pay for your team’s usage based on number of active users, machine type and size, and premium features. ) | 30,000 free credits/month | 30,000 credits ( 30,000 free credits/month + $15 for every additional 25,000 credits. ) /month included | Custom | | Users ? ( Any user who commits code changes on a project building on CircleCI. ) | 5 active users included | 5 active users ( 25,000 credits per month for each additional user. ) included | Custom | | Network ? ( The network transfer limit applies to self-hosted runners only, when restoring caches and workspaces. ) | 1 GB included | 5 GB included | 50 GB included | | Storage | 2 GB included | 2 GB included | 200 GB included | ### Resource classes | **(x86) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small | Yes | Yes | Yes | | ###### Medium | Yes | Yes | Yes | | ###### Medium+ | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | ###### 2 X-large+ | No | No | Yes | | **(x86) Docker (Gen 2)** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Small | Yes | Yes | Yes | | ###### Medium | Yes | Yes | Yes | | ###### Medium+ | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | ###### 2 X-large+ | No | No | Yes | | **(Arm) Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | **(Arm) Docker (Gen 2) (Beta)** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | **Linux VM / (x86) Remote Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | ###### 2 X-large+ | No | No | Yes | | **Linux VM / (x86) Remote Docker (Gen 2)** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes | Yes | Yes | | ###### Large | Yes | Yes | Yes | | ###### X-large | No | Yes | Yes | | ###### 2 X-large | No | No | Yes | | ###### 2 X-large+ | No | No | Yes | | **Linux VM / (Arm) Remote Docker** | Free | Performance | Scale | | --- | --- | --- | --- | | ###### Medium | Yes "
+    }
+  ]
+}

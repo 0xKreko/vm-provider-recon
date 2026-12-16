@@ -1,0 +1,764 @@
+{
+  "provider": "UFO Hosting",
+  "slug": "ufo-hosting",
+  "pages_fetched": [
+    {
+      "url": "https://ufo.hosting/",
+      "file": "page_1.html",
+      "bytes": 283713
+    }
+  ],
+  "docs_saved": [],
+  "chunks_downloaded": [
+    {
+      "url": "https://cdn.botfaqtor.ru/one.js",
+      "file": "one.js",
+      "bytes": 169269
+    },
+    {
+      "url": "https://ufo.hosting/build/assets/app-v2-Bmu4xPwu.js",
+      "file": "build_assets_app-v2-Bmu4xPwu.js",
+      "bytes": 13991
+    },
+    {
+      "url": "https://ufo.hosting/js/splide.js",
+      "file": "js_splide.js",
+      "bytes": 29960
+    },
+    {
+      "url": "https://ufo.hosting/js/smooth-scrollbar.js",
+      "file": "js_smooth-scrollbar.js",
+      "bytes": 14348
+    },
+    {
+      "url": "https://ufo.hosting/js/gsap.js",
+      "file": "js_gsap.js",
+      "bytes": 127406
+    }
+  ],
+  "match_counts": {
+    "pricing": 7,
+    "specs": 67,
+    "limits": 52,
+    "card_kyc_auth": 11,
+    "api_endpoints": 3
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "TIER",
+        "snippet": "дительность Наш VDS хостинг базируется на серверах с процессором Intel Xeon E5-2697A v4, что обеспечивает надёжную и мощную инфраструктуру для любых проектов. Надежность стандарта TIER III Дата-центр соответствует стандарту TIER III, что гарантирует непрерывную работу, устойчивость к сбоям и высокую доступность для ваших данных. 005 Поможем в решении ваших вопро"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "TIER",
+        "snippet": "рверах с процессором Intel Xeon E5-2697A v4, что обеспечивает надёжную и мощную инфраструктуру для любых проектов. Надежность стандарта TIER III Дата-центр соответствует стандарту TIER III, что гарантирует непрерывную работу, устойчивость к сбоям и высокую доступность для ваших данных. 005 Поможем в решении ваших вопросов Надёжность и защита данных. Инфраструкту"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "free",
+        "snippet": "o.Move,b=o.Scroll,w=o.Controller,x=o.Elements.track,k=o.Media.reduce,r=(n=o.Direction).resolve,S=n.orient,E=y.getPosition,L=y.exceededLimit,O=!1;function j(){var n=c.drag;C(!n),a=\"free\"===n}function N(n){var t,i,r;l=!1,d||(t=R(n),i=n.target,r=c.noDrag,cn(i,\".\"+mt+\", .\"+vt)||r&&cn(i,r)||!t&&n.button||(w.isBusy()?F(n,!0):(v=t?x:window,s=m.is([G,rn]),u=null,p(v,zt,"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "$1",
+        "snippet": ",n=i.style,a=i._gsap;for(t=0;t<r.length;t+=3)r[t+1]?2===r[t+1]?i[r[t]](r[t+2]):i[r[t]]=r[t+2]:r[t+2]?n[r[t]]=r[t+2]:n.removeProperty(\"--\"===r[t].substr(0,2)?r[t]:r[t].replace(hr,\"-$1\").toLowerCase());if(this.tfm){for(e in this.tfm)a[e]=this.tfm[e];a.svg&&(a.renderTransform(),i.setAttribute(\"data-svg-origin\",this.svgo||\"\")),(t=Ye())&&t.isStart||n[cr]||(Kd(n),a."
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "$1",
+        "snippet": "replace(/^https/,\"http\"),t):De.createElement(t);return r&&r.style?r:De.createElement(t)}function Pd(t,e,r){var i=getComputedStyle(t);return i[e]||i.getPropertyValue(e.replace(hr,\"-$1\").toLowerCase())||i.getPropertyValue(e)||!r&&Pd(t,mr(e)||e,1)||\"\"}function Sd(){(function _windowExists(){return\"undefined\"!=typeof window})()&&window.document&&(Ee=window,De=Ee.d"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "$1",
+        "snippet": "on Xd(t,e){if(e){var r,i=t.style;e in ar&&e!==pr&&(e=cr),i.removeProperty?(\"ms\"!==(r=e.substr(0,2))&&\"webkit\"!==e.substr(0,6)||(e=\"-\"+e),i.removeProperty(\"--\"===r?e:e.replace(hr,\"-$1\").toLowerCase())):i.removeAttribute(e)}}function Yd(t,e,r,i,n,a){var s=new _e(t._pt,e,r,0,1,a?Ad:zd);return(t._pt=s).b=i,s.e=n,t._props.push(r),s}function _d(t,e,r,i){var n,a,s,o,"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "$1",
+        "snippet": "tion _setState(e){if(e){var t,r,n=e.t.style,i=e.length,o=0;for((e.t._gsap||He.core.getCache(e.t)).uncache=1;o<i;o+=2)r=e[o+1],t=e[o],r?n[t]=r:n[t]&&n.removeProperty(t.replace(te,\"-$1\").toLowerCase())}},Ot={left:0,top:0},re=/(webkit|moz|length|cssText|inset)/i,ne=(ScrollTrigger.prototype.init=function init(M,O){if(this.progress=this.start=0,this.vars&&this.kill"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "захстан Россия Турция Финляндия Франция Россия Финляндия Франция 1 месяц 3 месяца -5% 6 месяцев -10% 12 месяцев -15% Тариф Naos Страна Россия 640₽ 577₽ / в месяц null₽ за 3 месяца CPU: vCore x1 RAM: 1 GB ECC SSD: 25 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Стр"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "ан Россия Турция Финляндия Франция Россия Финляндия Франция 1 месяц 3 месяца -5% 6 месяцев -10% 12 месяцев -15% Тариф Naos Страна Россия 640₽ 577₽ / в месяц null₽ за 3 месяца CPU: vCore x1 RAM: 1 GB ECC SSD: 25 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Рос"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Турция Финляндия Франция Россия Финляндия Франция 1 месяц 3 месяца -5% 6 месяцев -10% 12 месяцев -15% Тариф Naos Страна Россия 640₽ 577₽ / в месяц null₽ за 3 месяца CPU: vCore x1 RAM: 1 GB ECC SSD: 25 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Финляндия Франция Россия Финляндия Франция 1 месяц 3 месяца -5% 6 месяцев -10% 12 месяцев -15% Тариф Naos Страна Россия 640₽ 577₽ / в месяц null₽ за 3 месяца CPU: vCore x1 RAM: 1 GB ECC SSD: 25 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "дия Франция Россия Финляндия Франция 1 месяц 3 месяца -5% 6 месяцев -10% 12 месяцев -15% Тариф Naos Страна Россия 640₽ 577₽ / в месяц null₽ за 3 месяца CPU: vCore x1 RAM: 1 GB ECC SSD: 25 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в мес"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ция Россия Финляндия Франция 1 месяц 3 месяца -5% 6 месяцев -10% 12 месяцев -15% Тариф Naos Страна Россия 640₽ 577₽ / в месяц null₽ за 3 месяца CPU: vCore x1 RAM: 1 GB ECC SSD: 25 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "Россия Финляндия Франция 1 месяц 3 месяца -5% 6 месяцев -10% 12 месяцев -15% Тариф Naos Страна Россия 640₽ 577₽ / в месяц null₽ за 3 месяца CPU: vCore x1 RAM: 1 GB ECC SSD: 25 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 2 GB ECC SSD: 40 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 2 GB ECC SSD: 40 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 2 GB ECC SSD: 40 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Стра"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ионные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 2 GB ECC SSD: 40 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Рос"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 2 GB ECC SSD: 40 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 2 GB ECC SSD: 40 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "ux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 2 GB ECC SSD: 40 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в м"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 4 GB ECC SSD: 60 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тари"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "ационные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 4 GB ECC SSD: 60 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 4 GB ECC SSD: 60 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Стран"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 4 GB ECC SSD: 60 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Росс"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 4 GB ECC SSD: 60 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "правления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 4 GB ECC SSD: 60 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "вления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 4 GB ECC SSD: 60 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в м"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 6 GB ECC SSD: 70 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тари"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "ационные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 6 GB ECC SSD: 70 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diade"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 6 GB ECC SSD: 70 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Стран"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 6 GB ECC SSD: 70 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Росс"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "nux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 6 GB ECC SSD: 70 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 6 GB ECC SSD: 70 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 6 GB ECC SSD: 70 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в м"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 8 GB ECC SSD: 90 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тари"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "ационные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 8 GB ECC SSD: 90 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arctu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 8 GB ECC SSD: 90 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Стр"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 8 GB ECC SSD: 90 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Ро"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "nux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 8 GB ECC SSD: 90 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 262"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 8 GB ECC SSD: 90 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 8 GB ECC SSD: 90 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "перационные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в месяц null₽ за 3 месяца CPU: vCore x6 RAM: 10 GB ECC SSD: 100 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Та"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "ионные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в месяц null₽ за 3 месяца CPU: vCore x6 RAM: 10 GB ECC SSD: 100 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Cas"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "стемы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в месяц null₽ за 3 месяца CPU: vCore x6 RAM: 10 GB ECC SSD: 100 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Стр"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "O Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в месяц null₽ за 3 месяца CPU: vCore x6 RAM: 10 GB ECC SSD: 100 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Рос"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в месяц null₽ за 3 месяца CPU: vCore x6 RAM: 10 GB ECC SSD: 100 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в месяц null₽ за 3 месяца CPU: vCore x6 RAM: 10 GB ECC SSD: 100 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "ели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в месяц null₽ за 3 месяца CPU: vCore x6 RAM: 10 GB ECC SSD: 100 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в м"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в месяц null₽ за 3 месяца CPU: vCore x8 RAM: 12 GB ECC SSD: 150 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Та"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "ационные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в месяц null₽ за 3 месяца CPU: vCore x8 RAM: 12 GB ECC SSD: 150 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sir"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в месяц null₽ за 3 месяца CPU: vCore x8 RAM: 12 GB ECC SSD: 150 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Стр"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в месяц null₽ за 3 месяца CPU: vCore x8 RAM: 12 GB ECC SSD: 150 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Рос"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "ux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в месяц null₽ за 3 месяца CPU: vCore x8 RAM: 12 GB ECC SSD: 150 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "s Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в месяц null₽ за 3 месяца CPU: vCore x8 RAM: 12 GB ECC SSD: 150 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "анели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в месяц null₽ за 3 месяца CPU: vCore x8 RAM: 12 GB ECC SSD: 150 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в м"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в месяц null₽ за 3 месяца CPU: vCore x10 RAM: 14 GB ECC SSD: 170 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Т"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "ационные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в месяц null₽ за 3 месяца CPU: vCore x10 RAM: 14 GB ECC SSD: 170 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Ok"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "истемы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в месяц null₽ за 3 месяца CPU: vCore x10 RAM: 14 GB ECC SSD: 170 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Стран"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "SO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в месяц null₽ за 3 месяца CPU: vCore x10 RAM: 14 GB ECC SSD: 170 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Росси"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "x Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в месяц null₽ за 3 месяца CPU: vCore x10 RAM: 14 GB ECC SSD: 170 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Россия 5500₽"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в месяц null₽ за 3 месяца CPU: vCore x10 RAM: 14 GB ECC SSD: 170 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Россия 5500₽ 5000₽ /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "нели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в месяц null₽ за 3 месяца CPU: vCore x10 RAM: 14 GB ECC SSD: 170 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Россия 5500₽ 5000₽ / в мес"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Россия 5500₽ 5000₽ / в месяц null₽ за 3 месяца CPU: vCore x16 RAM: 16 GB ECC SSD: 210 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Т"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCore",
+        "snippet": "ерационные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Россия 5500₽ 5000₽ / в месяц null₽ за 3 месяца CPU: vCore x16 RAM: 16 GB ECC SSD: 210 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Al"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Россия 5500₽ 5000₽ / в месяц null₽ за 3 месяца CPU: vCore x16 RAM: 16 GB ECC SSD: 210 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Alphard Ст"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Россия 5500₽ 5000₽ / в месяц null₽ за 3 месяца CPU: vCore x16 RAM: 16 GB ECC SSD: 210 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Alphard Страна Ро"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "memory",
+        "snippet": "\",\"__dirname\",\"__filename\"],n=0;try{for(var r=0;r<t.length;r++){var o=t[r];o in e&&void 0===e[o]&&(n|=1<<r)}}catch(t){}return n}function P(){try{var t=e.performance&&e.performance.memory;return!!(t&&\"number\"==typeof t.jsHeapSizeLimit&&t.jsHeapSizeLimit>0)}catch(t){return!1}}function B(){try{var t=performance.timing,e=t.domContentLoadedEventEnd>0?t.domContentLoaded"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "storage",
+        "snippet": "re/client\"),s=t(\"./base\"),l=t(\"./fp\"),u=t(\"./status\"),p=t(\"./status_async\"),d=t(\"./loadIframe\"),f=t(\"./yandex-protect\"),h=t(\"./google-protect\"),m=t(\"./vk-protect\"),v=t(\"./core/uid-storage\"),b=t(\"./core/ym-client-id\"),g=t(\"./utils\"),y=t(\"./init\"),w=t(\"./captcha-defence\"),x=t(\"./captcha-settings\"),E=t(\"./services\"),C=document.currentScript,I=!(!C||!C.async),_=new v.U"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "storage",
+        "snippet": "2]}})})})(window).catch(function(t){console.log(t)})},{\"./base\":1,\"./captcha-defence\":2,\"./captcha-settings\":3,\"./core/client\":5,\"./core/criterias\":6,\"./core/events\":7,\"./core/uid-storage\":13,\"./core/ym-client-id\":16,\"./fp\":18,\"./google-protect\":19,\"./init\":21,\"./loadIframe\":22,\"./services\":23,\"./status\":30,\"./status_async\":31,\"./utils\":32,\"./vk-protect\":33,\"./yand"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "memory",
+        "snippet": "n,++t._eventsCount;else if(\"function\"==typeof a?a=i[e]=r?[n,a]:[a,n]:r?a.unshift(n):a.push(n),(o=u(t))>0&&a.length>o&&!a.warned){a.warned=!0;var s=new Error(\"Possible EventEmitter memory leak detected. \"+a.length+\" \"+String(e)+\" listeners added. Use emitter.setMaxListeners() to increase limit\");s.name=\"MaxListenersExceededWarning\",s.emitter=t,s.type=e,s.count=a.le"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "gb",
+        "snippet": "c.v)+c.u}}function fb(i){var n=Math.pow(10,((i+\"\").split(\".\")[1]||\"\").length);return function(e){var r=ja(Math.round(parseFloat(e)/i)*i*n);return(r-r%1)/n+(t(e)?0:Ya(e))}}function gb(h,e){var l,f,r=Z(h);return!r&&v(h)&&(l=r=h.radius||U,h.values?(h=Mt(h.values),(f=!t(h[0]))&&(l*=l)):h=fb(h.increment)),Wa(e,r?s(h)?function(t){return f=h(t),Math.abs(f-t)<=l?f:t}:"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "gb",
+        "snippet": "apYoyo:function wrapYoyo(e,t,r){var i=t-e,n=2*i;return Z(e)?lb(e,wrapYoyo(0,e.length-1),t):Wa(r,function(t){return e+(i<(t=(n+(t-e)%n)%n||0)?n-t:t)})},distribute:eb,random:hb,snap:gb,normalize:function normalize(t,e,r){return Pt(t,e,0,1,r)},getUnit:Ya,clamp:function clamp(e,r,t){return Wa(t,function(t){return kt(e,r,t)})},splitColor:Ab,toArray:Mt,selector:cb,m"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "gb",
+        "snippet": "b,r):r.r(t,r.d),r=r._next}},{name:\"endArray\",init:function init(t,e){for(var r=e.length;r--;)this.add(t,r,t[r]||0,e[r],0,0,0,0,0,1)}},Lc(\"roundProps\",fb),Lc(\"modifiers\"),Lc(\"snap\",gb))||Se;$t.version=Xt.version=ze.version=\"3.12.7\",o=1,x()&&Ft();function vd(t,e){return e.set(e.t,e.p,Math.round(1e4*(e.s+e.c*t))/1e4+e.u,e)}function wd(t,e){return e.set(e.t,e.p,1="
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:inline",
+        "match": "timeout",
+        "snippet": "lottieStarter.observe(container.closest(\".splide\") || container); }); var later = function() { if (\"requestIdleCallback\" in window) requestIdleCallback(start, { timeout: 2000 }); else setTimeout(start, 1000); }; if (document.readyState === \"complete\") later(); else window.addEventListener(\"load\", later, { once: true }); } f"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "pause",
+        "snippet": "entries.forEach(function(entry) { var anim = entry.target.ufoLottie; if (!anim) return; if (entry.isIntersecting) anim.play(); else anim.pause(); }); }, { rootMargin: \"50px\" }); } containers.forEach(function(container) { if (!container.isConnected) return; container.innerHTML"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "MAX_BYTES",
+        "snippet": "rn r(this,arguments,void 0,function(e,n,r){var i,a;return void 0===r&&(r=!1),o(this,function(o){switch(o.label){case 0:return i=JSON.stringify(n),a=r&&t.byteLength(i)<=t.KEEPALIVE_MAX_BYTES,[4,t.request(\"POST\",e,i,t.jsonHeaders(),a,200,299)];case 1:return[2,o.sent().text]}})})},t.post_status=function(e,n){return r(this,void 0,void 0,function(){return o(this,function("
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "MAX_BYTES",
+        "snippet": "abel){case 0:return r=t.jsonHeaders(),void 0!==i&&(r.fl=\"1\"),[4,t.request(\"POST\",e,JSON.stringify(n),r,!1,200,302)];case 1:return[2,[(a=o.sent()).status,a.text]]}})})},t.KEEPALIVE_MAX_BYTES=6e4,t}();n.Http=i},{}],12:[function(t,e,n){\"use strict\";var r=this&&this.__awaiter||function(t,e,n,r){return new(n||(n=Promise))(function(o,i){function a(t){try{s(r.next(t))}catch"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "MAX_ATTEMPTS",
+        "snippet": ",t.onerror=function(){e.unavailable()};try{t.src=i.FALLBACK_IMAGE}catch(t){e.unavailable()}}o.push(setTimeout(c,t.IMG_TOTAL_TIMEOUT_MS)),function i(){if(!n)if(e.imgAttempts>=t.IMG_MAX_ATTEMPTS)0===r&&c();else{e.imgAttempts++,r++;var l=new Image;l.crossOrigin=\"Anonymous\",l.onload=function(){!function(t){if(!n){n=!0,a(),e.img=t;try{e.setLoading(!1),e.draw(t)}catch(t){s()}"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "MAX_ATTEMPTS",
+        "snippet": "nsition=\"\",t.sliderMask.style.transition=\"\",t.sliderMask.style.borderRadius=\"20px 0 0 20px\",t.canvasCtx.clearRect(0,0,e,n),t.blockCtx.clearRect(0,0,e,n),t.loadImage()},800)},t.IMG_MAX_ATTEMPTS=3,t.IMG_TIMEOUT_MS=4e3,t.IMG_TOTAL_TIMEOUT_MS=12e3,t}()},{\"./fallback-image\":26,\"./styles\":28,\"./utils\":29}],28:[function(t,e,n){\"use strict\";Object.defineProperty(n,\"__esModule\","
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "limit",
+        "snippet": "length>o&&!a.warned){a.warned=!0;var s=new Error(\"Possible EventEmitter memory leak detected. \"+a.length+\" \"+String(e)+\" listeners added. Use emitter.setMaxListeners() to increase limit\");s.name=\"MaxListenersExceededWarning\",s.emitter=t,s.type=e,s.count=a.length,c=s,console&&console.warn&&console.warn(c)}return t}function d(){if(!this.fired)return this.target.rem"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "IDLE",
+        "snippet": "t),i&&r(n,i),Object.defineProperty(n,\"prototype\",{writable:!1})} var n,t;n=this,t=function(){\"use strict\";var v=\"(prefers-reduced-motion: reduce)\",G=4,rn=5,r={CREATED:1,MOUNTED:2,IDLE:3,MOVING:G,SCROLLING:rn,DRAGGING:6,DESTROYED:7};function D(n){n.length=0}function o(n,t,i){return Array.prototype.slice.call(n,t,i)}function R(n){return n.bind.apply(n,[null].conc"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "pause",
+        "snippet": "n=\"inactive\",Rn=\"visible\",Cn=\"hidden\",J=\"refresh\",K=\"updated\",jn=\"resize\",Nn=\"resized\",Tn=\"scroll\",V=\"scrolled\",a=\"destroy\",Gn=\"navigation:mounted\",Fn=\"autoplay:play\",Xn=\"autoplay:pause\",Wn=\"lazyload:loaded\",Yn=\"sk\",Un=\"sh\";function Q(n){var i=n?n.event.bus:document.createDocumentFragment(),r=zn();return n&&n.event.on(a,r.destroy),an(r,{bus:i,on:function(n,t){r.b"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "pause",
+        "snippet": "l();u=h(s)}}function l(){f=!0}function d(){u&&cancelAnimationFrame(u),f=!(u=c=0)}return{start:function(n){n||d(),o=e()-(n?c*t:0),f=!1,u=h(s)},rewind:function(){o=e(),c=0,i&&i(c)},pause:l,cancel:d,set:function(n){t=n},isPaused:function(){return f}}}function s(n){var t=n;return{set:function(n){t=n},is:function(n){return b(y(n),t)}}}var n=\"Arrow\",Bn=n+\"Left\",Hn=n+\""
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "pause",
+        "snippet": "(i.interval,n.go.bind(n,\">\"),function(n){var t=l.bar;t&&_(t,\"width\",100*n+\"%\"),f(\"autoplay:playing\",n)}),s=a.isPaused,l=t.Elements,d=(u=t.Elements).root,v=u.toggle,h=i.autoplay,p=\"pause\"===h;function g(){s()&&t.Slides.isEnough()&&(a.start(!i.resetProgress),o=r=p=!1,b(),f(Fn))}function m(n){p=!!(n=void 0===n?!0:n),b(),s()||(a.pause(),f(Xn))}function y(){p||(r||o?m"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "pause",
+        "snippet": ".root,v=u.toggle,h=i.autoplay,p=\"pause\"===h;function g(){s()&&t.Slides.isEnough()&&(a.start(!i.resetProgress),o=r=p=!1,b(),f(Fn))}function m(n){p=!!(n=void 0===n?!0:n),b(),s()||(a.pause(),f(Xn))}function y(){p||(r||o?m(!1):g())}function b(){v&&(A(v,tn,!p),I(v,nn,i.i18n[p?\"play\":\"pause\"]))}function w(n){n=t.Slides.getAt(n);a.set(n&&+z(n.slide,Ct)||i.interval)}retu"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "pause",
+        "snippet": "Progress),o=r=p=!1,b(),f(Fn))}function m(n){p=!!(n=void 0===n?!0:n),b(),s()||(a.pause(),f(Xn))}function y(){p||(r||o?m(!1):g())}function b(){v&&(A(v,tn,!p),I(v,nn,i.i18n[p?\"play\":\"pause\"]))}function w(n){n=t.Slides.getAt(n);a.set(n&&+z(n.slide,Ct)||i.interval)}return{mount:function(){h&&(i.pauseOnHover&&c(d,\"mouseenter mouseleave\",function(n){r=\"mouseenter\"===n.t"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "pause",
+        "snippet": "sin focusout\",function(n){o=\"focusin\"===n.type,y()}),v&&c(v,\"click\",function(){p?g():m(!0)}),e([H,Tn,J],a.rewind),e(H,w),v&&I(v,Kn,l.track.id),p||g(),b())},destroy:a.cancel,play:g,pause:m,isPaused:s}},Cover:function(n,t,i){var r=Q(n).on;function o(i){t.Slides.forEach(function(n){var t=fn(n.container||n.slide,\"img\");t&&t.src&&u(i,t,n)})}function u(n,t,i){i.style(\""
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "pause",
+        "snippet": "er:i+\"spinner\"},i18n:{prev:\"Previous slide\",next:\"Next slide\",first:\"Go to first slide\",last:\"Go to last slide\",slideX:\"Go to slide %s\",pageX:\"Go to page %s\",play:\"Start autoplay\",pause:\"Pause autoplay\",carousel:\"carousel\",slide:\"slide\",select:\"Select a slide to show\",slideLabel:\"%s of %s\"},reducedMotion:{speed:0,rewindSpeed:0,autoplay:\"pause\"}};function Bt(n,t,i"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "Pause",
+        "snippet": "pinner\"},i18n:{prev:\"Previous slide\",next:\"Next slide\",first:\"Go to first slide\",last:\"Go to last slide\",slideX:\"Go to slide %s\",pageX:\"Go to page %s\",play:\"Start autoplay\",pause:\"Pause autoplay\",carousel:\"carousel\",slide:\"slide\",select:\"Select a slide to show\",slideLabel:\"%s of %s\"},reducedMotion:{speed:0,rewindSpeed:0,autoplay:\"pause\"}};function Bt(n,t,i){var r"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "pause",
+        "snippet": "lay:\"Start autoplay\",pause:\"Pause autoplay\",carousel:\"carousel\",slide:\"slide\",select:\"Select a slide to show\",slideLabel:\"%s of %s\"},reducedMotion:{speed:0,rewindSpeed:0,autoplay:\"pause\"}};function Bt(n,t,i){var r=t.Slides;function o(){r.forEach(function(n){n.style(\"transform\",\"translateX(-\"+100*n.index+\"%)\")})}return{mount:function(){Q(n).on([B,J],o)},start:func"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "this.scrollHeight=this.content.scrollHeight,this.scrollWidth=this.content.scrollWidth):(this.scrollHeight=this.wrapper.scrollHeight,this.scrollWidth=this.wrapper.scrollWidth)};get limit(){return{x:this.scrollWidth-this.width,y:this.scrollHeight-this.height}}},s=class{events={};emit(t,...i){let e=this.events[t]||[];for(let t=0,s=e.length;t<s;t++)e[t]?.(...i)}on(t,"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "izontal\"===this.options.gestureOrientation&&(c=i),(!this.options.overscroll||this.options.infinite||this.options.wrapper!==window&&(this.animatedScroll>0&&this.animatedScroll<this.limit||0===this.animatedScroll&&e>0||this.animatedScroll===this.limit&&e<0))&&(s.lenisStopPropagation=!0),s.preventDefault();const p=o&&this.options.syncTouch,d=o&&\"touchend\"===s.type&&"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": ".overscroll||this.options.infinite||this.options.wrapper!==window&&(this.animatedScroll>0&&this.animatedScroll<this.limit||0===this.animatedScroll&&e>0||this.animatedScroll===this.limit&&e<0))&&(s.lenisStopPropagation=!0),s.preventDefault();const p=o&&this.options.syncTouch,d=o&&\"touchend\"===s.type&&Math.abs(c)>5;d&&(c=this.velocity*this.options.touchInertiaMulti"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "d}={}){if(!this.isStopped&&!this.isLocked||c){if(\"string\"==typeof i&&[\"top\",\"left\",\"start\"].includes(i))i=0;else if(\"string\"==typeof i&&[\"bottom\",\"right\",\"end\"].includes(i))i=this.limit;else{let t;if(\"string\"==typeof i?t=document.querySelector(i):i instanceof HTMLElement&&i?.nodeType&&(t=i),t){if(this.options.wrapper!==window){const t=this.rootElement.getBounding"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "izontal?s.left:s.top)+this.animatedScroll}}if(\"number\"==typeof i){if(i+=e,i=Math.round(i),this.options.infinite?p&&(this.targetScroll=this.animatedScroll=this.scroll):i=t(0,i,this.limit),i===this.targetScroll)return h?.(this),void a?.(this);if(this.userData=d??{},s)return this.animatedScroll=this.targetScroll=i,this.setScroll(this.scroll),this.reset(),this.preven"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "nt=!0,requestAnimationFrame((()=>{this._preventNextNativeScrollEvent=!1}))}get rootElement(){return this.options.wrapper===window?document.documentElement:this.options.wrapper}get limit(){return this.options.__experimental__naiveDimensions?this.isHorizontal?this.rootElement.scrollWidth-this.rootElement.clientWidth:this.rootElement.scrollHeight-this.rootElement.cl"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "perimental__naiveDimensions?this.isHorizontal?this.rootElement.scrollWidth-this.rootElement.clientWidth:this.rootElement.scrollHeight-this.rootElement.clientHeight:this.dimensions.limit[this.isHorizontal?\"x\":\"y\"]}get isHorizontal(){return\"horizontal\"===this.options.orientation}get actualScroll(){const t=this.options.wrapper;return this.isHorizontal?t.scrollX??t.s"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "roll(){const t=this.options.wrapper;return this.isHorizontal?t.scrollX??t.scrollLeft:t.scrollY??t.scrollTop}get scroll(){return this.options.infinite?(t=this.animatedScroll,i=this.limit,(t%i+i)%i):this.animatedScroll;var t,i}get progress(){return 0===this.limit?1:this.scroll/this.limit}get isScrolling(){return this._isScrolling}set isScrolling(t){this._isScrollin"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "rollLeft:t.scrollY??t.scrollTop}get scroll(){return this.options.infinite?(t=this.animatedScroll,i=this.limit,(t%i+i)%i):this.animatedScroll;var t,i}get progress(){return 0===this.limit?1:this.scroll/this.limit}get isScrolling(){return this._isScrolling}set isScrolling(t){this._isScrolling!==t&&(this._isScrolling=t,this.updateClassName())}get isStopped(){return t"
+      },
+      {
+        "source_file": "chunks/js_smooth-scrollbar.js",
+        "match": "limit",
+        "snippet": "ollTop}get scroll(){return this.options.infinite?(t=this.animatedScroll,i=this.limit,(t%i+i)%i):this.animatedScroll;var t,i}get progress(){return 0===this.limit?1:this.scroll/this.limit}get isScrolling(){return this._isScrolling}set isScrolling(t){this._isScrolling!==t&&(this._isScrolling=t,this.updateClassName())}get isStopped(){return this._isStopped}set isStop"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "sleep",
+        "snippet": "sapVersions||(h.gsapVersions=[])).push(ze.version),P(i||h.GreenSockGlobals||!h.gsap&&h||{}),At.forEach(wb)),m=\"undefined\"!=typeof requestAnimationFrame&&requestAnimationFrame,p&&g.sleep(),_=m||function(t){return setTimeout(t,D-1e3*g.time+1|0)},c=1,yl(2))},sleep:function sleep(){(m?cancelAnimationFrame:clearTimeout)(p),c=0,_=T},lagSmoothing:function lagSmoothing(t"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "sleep",
+        "snippet": "!h.gsap&&h||{}),At.forEach(wb)),m=\"undefined\"!=typeof requestAnimationFrame&&requestAnimationFrame,p&&g.sleep(),_=m||function(t){return setTimeout(t,D-1e3*g.time+1|0)},c=1,yl(2))},sleep:function sleep(){(m?cancelAnimationFrame:clearTimeout)(p),c=0,_=T},lagSmoothing:function lagSmoothing(t,e){M=t||1/0,C=Math.min(e||33,M)},fps:function fps(t){E=1e3/(t||240),D=1e3*g"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "sleep",
+        "snippet": ",At.forEach(wb)),m=\"undefined\"!=typeof requestAnimationFrame&&requestAnimationFrame,p&&g.sleep(),_=m||function(t){return setTimeout(t,D-1e3*g.time+1|0)},c=1,yl(2))},sleep:function sleep(){(m?cancelAnimationFrame:clearTimeout)(p),c=0,_=T},lagSmoothing:function lagSmoothing(t,e){M=t||1/0,C=Math.min(e||33,M)},fps:function fps(t){E=1e3/(t||240),D=1e3*g.time+E},add:fu"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "return null!=t&&this.seek(t,e),this.reversed(!1).paused(!1)},qt.reverse=function reverse(t,e){return null!=t&&this.seek(t||this.totalDuration(),e),this.reversed(!0).paused(!1)},qt.pause=function pause(t,e){return null!=t&&this.seek(t,e),this.paused(!0)},qt.resume=function resume(){return this.paused(!1)},qt.reversed=function reversed(t){return arguments.length?(!"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "&this.seek(t,e),this.reversed(!1).paused(!1)},qt.reverse=function reverse(t,e){return null!=t&&this.seek(t||this.totalDuration(),e),this.reversed(!0).paused(!1)},qt.pause=function pause(t,e){return null!=t&&this.seek(t,e),this.paused(!0)},qt.resume=function resume(){return this.paused(!1)},qt.reversed=function reversed(t){return arguments.length?(!!t!==this.rever"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "(n._dirty?n.totalDuration():n._tDur)+(w-n._start)*n._ts,e,r||L&&(n._initted||n._startAt)),i!==this._time||!this._ts&&!u){h=0,a&&(v+=this._zTime=w?-X:X);break}}n=a}}if(h&&!e&&(this.pause(),h.render(_<=i?0:-X)._zTime=_<=i?1:-1,this._ts))return this._start=f,Ha(this),this.render(t,e,r);this._onUpdate&&!e&&Ct(this,\"onUpdate\",!0),(v===m&&this._tTime>=this.totalDuratio"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": ".ease||\"none\",lazy:!1,immediateRender:!1,time:n,overwrite:\"auto\",duration:e.duration||Math.abs((n-(a&&\"time\"in a?a.time:i._time))/i.timeScale())||X,onStart:function onStart(){if(i.pause(),!r){var t=e.duration||Math.abs((n-(a&&\"time\"in a?a.time:i._time))/i.timeScale());h._dur!==t&&Ra(h,t,0,1).render(h._time,!0,!0),r=1}s&&s.apply(h,o||[])}},e));return u?h.render(0)"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "sleep",
+        "snippet": "oot(t){if(I._ts&&(na(I,Ga(t,I)),f=Rt.frame),Rt.frame>=mt){mt+=q.autoSleep||120;var e=I._first;if((!e||!e._ts)&&q.autoSleep&&Rt._listeners.length<2){for(;e&&!e._ts;)e=e._next;e||Rt.sleep()}}},Timeline}(Ut);qa(Xt.prototype,{_lock:0,_hasPause:0,_forcing:0});function ac(t,e,i,n,a,o){var u,h,l,f;if(pt[t]&&!1!==(u=new pt[t]).init(a,u.rawVars?e[t]:function _processVars("
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "ouch\")&&!~t.indexOf(\"pointer\")&&\"pointerdown\"===Re[0],ve=A(o),be=o.ownerDocument||ke,me=[0,0,0],ye=[0,0,0],xe=0,we=se.onPress=function(e){df(e,1)||e&&e.button||(se.axis=ae=null,te.pause(),se.isPressed=!0,e=M(e),le=ce=0,se.startX=se.x=e.clientX,se.startY=se.y=e.clientY,se._vx.reset(),se._vy.reset(),B(z?o:be,Re[1],jf,ue,!0),se.deltaX=se.deltaY=0,v&&v(se))},_e=se.on"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": ".isDragging=se.isGesturing=se.isPressed=!1,l&&r&&!z&&te.restart(!0),g&&r&&g(se),b&&b(se,n)}};te=se._dc=Te.delayedCall(c||.25,function onStopFunc(){se._vx.reset(),se._vy.reset(),te.pause(),l&&l(se)}).pause(),se.deltaX=se.deltaY=0,se._vx=L(0,50,!0),se._vy=L(0,50,!0),se.scrollX=fe,se.scrollY=de,se.isDragging=se.isGesturing=se.isPressed=!1,Be(this),se.enable=function"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "sturing=se.isPressed=!1,l&&r&&!z&&te.restart(!0),g&&r&&g(se),b&&b(se,n)}};te=se._dc=Te.delayedCall(c||.25,function onStopFunc(){se._vx.reset(),se._vy.reset(),te.pause(),l&&l(se)}).pause(),se.deltaX=se.deltaY=0,se._vx=L(0,50,!0),se._vy=L(0,50,!0),se.scrollX=fe,se.scrollY=de,se.isDragging=se.isGesturing=se.isPressed=!1,Be(this),se.enable=function(e){return se.isEna"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "+2])}function Ta(e){return\"function\"==typeof e}function Ua(e){return\"number\"==typeof e}function Va(e){return\"object\"==typeof e}function Wa(e,t,r){return e&&e.progress(t?0:1)&&r&&e.pause()}function Xa(e,t){if(e.enabled){var r=e._ctx?e._ctx.add(function(){return t(e)}):t(e);r&&r.totalTime&&(e.callbackAnimation=r)}}function mb(e){return Ne.getComputedStyle(e)}functi"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "e&&e.render&&e.render(-1)}),Ie.forEach(function(e){Ta(e)&&(e.smooth&&requestAnimationFrame(function(){return e.target.style.scrollBehavior=\"smooth\"}),e.rec&&e(e.rec))}),Tb(w,1),c.pause(),kt++,Z(rt=2),Ct.forEach(function(e){return Ta(e.vars.onRefresh)&&e.vars.onRefresh(e)}),rt=ne.isRefreshing=!1,U(\"refresh\")}else wb(ne,\"scrollEnd\",Ob)},Q=0,Et=1,Z=function _update"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "ee&&ee.progress(1).kill(),ee=0)},O&&(O.vars.lazy=!1,O._initted&&!Ce.isReverted||!1!==O.vars.immediateRender&&!1!==M.immediateRender&&O.duration()&&O.render(0,!0,!0),Ce.animation=O.pause(),(O.scrollTrigger=Ce).scrubDuration(P),w=0,a=a||O.vars.id),ue&&(Va(ue)&&!ue.push||(ue={snapTo:ue}),\"scrollBehavior\"in Je.style&&He.set(me?[Je,We]:be,{scrollBehavior:\"auto\"}),Ie.f"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "ate(),Ee=Ae(),O&&(ee?ee.resetTo(\"totalProgress\",n,O._tTime/O._tDur):O.progress(n)),w=_=O&&!ve?O.totalProgress():Ce.progress,h&&h(Ce),d&&d(Ce)}},e,l*N,i-e-l*N),u&&u(Ce,A.tween)}}}).pause()),a&&(St[a]=Ce),o=(o=(oe=Ce.trigger=J(oe||!0!==ae&&ae))&&oe._gsap&&oe._gsap.stRevert)&&o(Ce),ae=!0===ae?oe:J(ae),ct(S)&&(S={targets:oe,className:S}),ae&&(!1===se||se===mt||(se=!("
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "rted=r)},Ce.refresh=function(e,t,r,n){if(!je&&Ce.enabled||t)if(ae&&e&&st)wb(ScrollTrigger,\"scrollEnd\",Ob);else{!rt&&Se&&Se(Ce),je=Ce,A.tween&&!r&&(A.tween.kill(),A.tween=0),ee&&ee.pause(),le&&O&&O.revert({kill:!1}).invalidate(),Ce.isReverted||Ce.revert(!0,!0),Ce._subPinOffset=!1;var i,o,a,s,l,c,u,f,d,p,g,h,v,b=ke(),m=Pe(),y=de?de.duration():Qa(be,he),x=N<=.01,w=0"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "restart(!0),S&&(s||ce&&d&&(d<1||!tt))&&Ve(S.targets).forEach(function(e){return e.classList[n||ce?\"add\":\"remove\"](S.className)}),!C||ve||e||C(Ce),a&&!je?(ve&&(c&&(\"complete\"===o?O.pause().totalProgress(1):\"reset\"===o?O.restart(!0).pause():\"restart\"===o?O.restart(!0):O[o]()),C&&C(Ce)),!s&&tt||(k&&s&&Xa(Ce,k),xe[i]&&Xa(Ce,xe[i]),ce&&(1===d?Ce.kill(!1,1):xe[i]=0),s|"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": ").forEach(function(e){return e.classList[n||ce?\"add\":\"remove\"](S.className)}),!C||ve||e||C(Ce),a&&!je?(ve&&(c&&(\"complete\"===o?O.pause().totalProgress(1):\"reset\"===o?O.restart(!0).pause():\"restart\"===o?O.restart(!0):O[o]()),C&&C(Ce)),!s&&tt||(k&&s&&Xa(Ce,k),xe[i]&&Xa(Ce,xe[i]),ce&&(1===d?Ce.kill(!1,1):xe[i]=0),s||xe[i=1===d?1:3]&&Xa(Ce,xe[i])),pe&&!n&&Math.abs(Ce"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "indexOf(he.d)+1;Z[t]=parseFloat(Z[t])+e+xt,Z[1]=parseFloat(Z[1])+e+xt,Mt(Z)}},Ce.disable=function(e,t){if(Ce.enabled&&(!1!==e&&Ce.revert(!0,!0),Ce.enabled=Ce.isActive=!1,t||ee&&ee.pause(),re=0,n&&(n.uncache=1),Se&&xb(ScrollTrigger,\"refreshInit\",Se),te&&(te.pause(),A.tween&&A.tween.kill()&&(A.tween=0)),!me)){for(var r=Ct.length;r--;)if(Ct[r].scroller===be&&Ct[r]!="
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": ",Ce.disable=function(e,t){if(Ce.enabled&&(!1!==e&&Ce.revert(!0,!0),Ce.enabled=Ce.isActive=!1,t||ee&&ee.pause(),re=0,n&&(n.uncache=1),Se&&xb(ScrollTrigger,\"refreshInit\",Se),te&&(te.pause(),A.tween&&A.tween.kill()&&(A.tween=0)),!me)){for(var r=Ct.length;r--;)if(Ct[r].scroller===be&&Ct[r]!==Ce)return;xb(be,\"resize\",Lb),me||xb(be,\"scroll\",Jb)}},Ce.kill=function(e,t){"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "hstart\",Ha),vb(wb,Xe,\"pointerdown,touchstart,mousedown\",Fa),vb(wb,Xe,\"pointerup,touchend,mouseup\",Ga),f=He.utils.checkPrefix(\"transform\"),ee.push(f),s=at(),c=He.delayedCall(.2,Pt).pause(),g=[Xe,\"visibilitychange\",function(){var e=Ne.innerWidth,t=Ne.innerHeight;Xe.hidden?(d=e,p=t):d===e&&p===t||Lb()},Xe,\"DOMContentLoaded\",Pt,Ne,\"load\",Pt,Ne,\"resize\",Lb],Ra(wb),Ct."
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "ventListener=function(e,t){var r=W[e],n=r&&r.indexOf(t);0<=n&&r.splice(n,1)},ne.batch=function(e,t){function Dp(e,t){var r=[],n=[],i=He.delayedCall(o,function(){t(r,n),r=[],n=[]}).pause();return function(e){r.length||i.restart(!0),r.push(e.trigger),n.push(e),a<=r.length&&i.progress(1)}}var r,n=[],i={},o=t.interval||.016,a=t.batchMax||1e9;for(r in t)i[r]=\"on\"===r."
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "),i=!0}()||1.05<y&&\"touchstart\"!==e.type||n.isGesturing||e.touches&&1<e.touches.length},e.onPress=function(){i=!1;var e=y;y=Ia((Ne.visualViewport&&Ne.visualViewport.scale||1)/x),a.pause(),e!==y&&uc(p,1.01<y||!f&&\"x\"),c=m(),u=b(),Dq(),l=kt},e.onRelease=e.onGestureStart=function(e,t){if(b.offset&&Eq(),t){Ie.cache++;var r,n,i=_();f&&(n=(r=m())+.05*i*-e.velocityX/.22"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "vars.scrollY=S(n),a.invalidate().duration(i).play(.01),(E&&a.vars.scrollY>=o||o-1<=r)&&He.to({},{onUpdate:Kq,duration:i})}else s.restart(!0);d&&d(e)},e.onWheel=function(){a._ts&&a.pause(),1e3<at()-w&&(l=0,w=at())},e.onChange=function(e,t,r,n,i){if(kt!==l&&Dq(),t&&f&&m(C(n[2]===t?c+(e.startX-e.x):m()+t-n[1])),r){b.offset&&Eq();var o=i[2]===r,a=o?u+e.startY-e.y:b()"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "pause",
+        "snippet": "S=E)&&!b()&&b(1),E&&He.ticker.add(Ha),s=n._dc,a=He.to(n,{ease:\"power4\",paused:!0,inherit:!1,scrollX:f?\"+=0.1\":\"+=0\",scrollY:\"+=0.1\",modifiers:{scrollY:pc(b,b(),function(){return a.pause()})},onUpdate:Z,onComplete:s.vars.onComplete}),n}var ie,oe={auto:1,scroll:1},ae=/(input|label|select|textarea)/i,se=function _captureInputs(e){var t=ae.test(e.target.tagName);(t||"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "otect-int__head-success\",document.body.appendChild(t),(e=document.createElement(\"div\")).className=\"btf-protect-int__logo\",t.appendChild(e),(n=document.createElement(\"img\")).src=\"//verify.botfaqtor.ru/botfaqtor_logo.svg\",e.appendChild(n),(r=document.createElement(\"div\")).className=\"btf-protect-int__alert-wrap\",t.appendChild(r),(i=document.createElement(\"div\")).clas"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "btf-protect-int__green\",r.appendChild(i),(a=document.createElement(\"div\")).className=\"btf-protect-int__alert-icon__green\",i.appendChild(a),(c=document.createElement(\"img\")).src=\"//verify.botfaqtor.ru/btf-protect-int__alert-icon__green.svg\",a.appendChild(c),(s=document.createElement(\"div\")).className=\"btf-protect-int__alert-content\",i.appendChild(s),(l=document.cre"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "r.className=\"btf-protect-int__head\"},s.appendChild(u),(p=document.createElement(\"div\")).className=\"btf-protect-int__logo\",r.appendChild(p),(d=document.createElement(\"img\")).src=\"//verify.botfaqtor.ru/botfaqtor_logo.svg\",p.appendChild(d),(f=document.createElement(\"div\")).className=\"btf-protect-int__alert-wrap\",r.appendChild(f),(h=document.createElement(\"div\")).clas"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "btf-protect-int__green\",f.appendChild(h),(m=document.createElement(\"div\")).className=\"btf-protect-int__alert-icon__green\",h.appendChild(m),(v=document.createElement(\"img\")).src=\"//verify.botfaqtor.ru/btf-protect-int__alert-icon__green.svg\",m.appendChild(v),(b=document.createElement(\"div\")).className=\"btf-protect-int__alert-content\",h.appendChild(b),(g=document.cre"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "ame=\"btf-protect-int__head\"},g.appendChild(w);var x=document.createElement(\"div\");x.className=\"btf-protect-int__logo\",v.appendChild(x);var E=document.createElement(\"img\");E.src=\"//verify.botfaqtor.ru/botfaqtor_logo.svg\",x.appendChild(E);var C=document.createElement(\"div\");C.className=\"btf-protect-int__nav\",v.appendChild(C);var I=document.createElement(\"label\");C.a"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "tf-protect-int__alert\",P.appendChild(B);var j=document.createElement(\"div\");j.className=\"btf-protect-int__alert-icon\",B.appendChild(j);var L=document.createElement(\"img\");L.src=\"//verify.botfaqtor.ru/btf-protect-int__alert-icon.svg\",j.appendChild(L);var O=document.createElement(\"div\");O.className=\"btf-protect-int__alert-content\",B.appendChild(O);var T=document.cre"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "leFired||(this.unavailableFired=!0,\"function\"==typeof this.onUnavailable&&this.onUnavailable())},t.prototype.getRandomImgSrc=function(t){return void 0===t&&(t=\"\"),t?this.imgSrc:\"//verify.botfaqtor.ru/\"+(0,o.getRandomNumberByRange)(1,29)},t.prototype.setLoading=function(t){this.loadingContainer.style.display=t?\"\":\"none\",this.sliderContainer.style.pointerEvents=t?\"n"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "seEvent&&e.clientX||e instanceof TouchEvent&&e.changedTouches[0].clientX)===t)return!1;i=n.sliderContainer,a=\"sliderContainerBf1123_active\",i.classList.remove(a),n.trail=o;var c=n.verify(),s=c.spliced,l=c.verified;s?l?(u(n.sliderContainer,\"sliderContainerBf1123_success\"),\"function\"==typeof n.onSuccess&&n.onSuccess()):(u(n.sliderContainer,\"sliderContainerBf1123_fai"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "verify",
+        "snippet": "t\",i),document.addEventListener(\"mousemove\",c),document.addEventListener(\"touchmove\",c),document.addEventListener(\"mouseup\",s),document.addEventListener(\"touchend\",s)},t.prototype.verify=function(){var t=this.trail;if(t&&t.length){var e=t.reduce(o.sum)/t.length,n=t.map(function(t){return t-e}),r=Math.sqrt(n.map(o.square).reduce(o.sum)/t.length),i=parseInt(this.blo"
+      },
+      {
+        "source_file": "chunks/js_splide.js",
+        "match": "region",
+        "snippet": "(!t.Autoplay.isPaused()),I(o,ot,!0),e.textContent=\"…\",r(Fn,R(a,!0)),r(Xn,R(a,!1)),r([Dn,V],R(f,!0)))},disable:a,destroy:function(){P(o,[it,ot,rt]),T(e)}}}}),qt={type:\"slide\",role:\"region\",speed:400,perPage:1,cloneStatus:!0,arrows:!0,pagination:!0,paginationKeyboard:!0,interval:5e3,pauseOnHover:!0,pauseOnFocus:!0,resetProgress:!0,easing:\"cubic-bezier(0.25, 1, 0.5,"
+      },
+      {
+        "source_file": "chunks/js_gsap.js",
+        "match": "github",
+        "snippet": "ollTrigger=ne,e.default=ne;if (typeof(window)===\"undefined\"||window!==e){Object.defineProperty(e,\"__esModule\",{value:!0})} else {delete e.default}}); /** * SplitType * https://github.com/lukePeavey/SplitType * @version 0.3.4 * @author Luke Peavey <lwpeavey@gmail.com> */ !function(t,e){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=e():"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/one.js",
+        "match": "/api/smart-captcha/code/check/",
+        "snippet": "n(t,e){return r(this,void 0,void 0,function(){var n,r,s,l,u;return o(this,function(o){switch(o.label){case 0:return o.trys.push([0,2,,3]),[4,i.Http.get(\"https://server.botfaqtor.ru/api/smart-captcha/code/check/\".concat(t,\"?token=\").concat(encodeURIComponent(e)))];case 1:return n=o.sent(),r=n[0],s=n[1],console.log(\"bfq panel token response:\",r,s),200!==r?[2]:(l=JSON.parse(s)).error||\"bool"
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "/api/websitesgroup/confirm-code-installation",
+        "snippet": "c,s,l,u,p,d,f,h,m,v,b,g,y,w;return o(this,function(o){switch(o.label){case 0:e={SiteId:t},o.label=1;case 1:return o.trys.push([1,3,,4]),[4,a.Http.post_status(\"//server.botfaqtor.ru/api/websitesgroup/confirm-code-installation\",e)];case 2:return o.sent(),[3,4];case 3:return o.sent(),[3,4];case 4:return(n=document.createElement(\"style\")).innerHTML=i.captchaEditStr,document.head.appendChild(n),x=document."
+      },
+      {
+        "source_file": "chunks/one.js",
+        "match": "/api/websitesgroup/target-form",
+        "snippet": "es(p,d)),s={SiteId:e.inf.gid,GoalId:n,TargetForm:a,Url:window.location.href,HasAllSite:r},o.label=1;case 1:return o.trys.push([1,3,,4]),[4,i.Http.post_status(\"//server.botfaqtor.ru/api/websitesgroup/target-form\",s)];case 2:return o.sent(),sessionStorage.removeItem(\"btfr_captcha_edit\"),\"function\"==typeof window.close?window.close():(0,c.showSucessCapchaSettingsPanel)(),[3,4];case 3:return"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://ufo.hosting/",
+      "text": "UFO Hosting - Хостинг Провайдер - Услуги хостинг-провайдера VPS/VDS хостинг Армения Гонконг Израиль Индия Казахстан Россия Турция Финляндия Франция Выделенный сервер Покупка домена Акции Ещё CMS-хостинг WordPress Joomla Drupal Magento MODX October CMS OpenCart PrestaShop 1C-Битрикс Хостинг для сайта VPS для Windows Windows 11 Windows 10 Windows 7 Windows Server 2019 Windows Server 2016 Windows Server 2012 VPS с RDP-доступом Managed VPS Unmanaged VPS Дешёвый Windows VPS Тех. поддержка Вход EN Вход в биллинг Вход в биллинг UFO Хостинг Провайдер Выбрать сервис 001 Надёжный VPS-хостинг для вашего проекта Быстрые и стабильные серверы с выделенными ресурсами. Полный контроль, высокая производительность и круглосуточная поддержка – всё, чтобы ваш сайт работал без сбоев. 001 Надёжный VPS-хостинг для вашего проекта Быстрые и стабильные серверы с выделенными ресурсами. Полный контроль, высокая производительность и круглосуточная поддержка – всё, чтобы ваш сайт работал без сбоев. 001 Надёжный VPS-хостинг для вашего проекта Быстрые и стабильные серверы с выделенными ресурсами. Полный контроль, высокая производительность и круглосуточная поддержка – всё, чтобы ваш сайт работал без сбоев. UFO Хостинг Провайдер 002 Все тарифы VPS/VDS Выделенный сервер Армения Гонконг Израиль Индия Казахстан Россия Турция Финляндия Франция Россия Финляндия Франция 1 месяц 3 месяца -5% 6 месяцев -10% 12 месяцев -15% Тариф Naos Страна Россия 640₽ 577₽ / в месяц null₽ за 3 месяца CPU: vCore x1 RAM: 1 GB ECC SSD: 25 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Haedus Страна Россия 750₽ 677₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 2 GB ECC SSD: 40 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы Linux Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Популярное Тариф Brachium Страна Россия 1080₽ 977₽ / в месяц null₽ за 3 месяца CPU: vCore x2 RAM: 4 GB ECC SSD: 60 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Nembus Страна Россия 1520₽ 1377₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 6 GB ECC SSD: 70 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Diadem Страна Россия 1740₽ 1577₽ / в месяц null₽ за 3 месяца CPU: vCore x4 RAM: 8 GB ECC SSD: 90 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Arcturus Страна Россия 2620₽ 2377₽ / в месяц null₽ за 3 месяца CPU: vCore x6 RAM: 10 GB ECC SSD: 100 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Castor Страна Россия 3170₽ 2877₽ / в месяц null₽ за 3 месяца CPU: vCore x8 RAM: 12 GB ECC SSD: 150 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Sirius Страна Россия 4270₽ 3877₽ / в месяц null₽ за 3 месяца CPU: vCore x10 RAM: 14 GB ECC SSD: 170 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Okul Страна Россия 5500₽ 5000₽ / в месяц null₽ за 3 месяца CPU: vCore x16 RAM: 16 GB ECC SSD: 210 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Alphard Страна Россия 8800₽ 8000₽ / в месяц null₽ за 3 месяца CPU: vCore x20 RAM: 24 GB ECC SSD: 310 GB NVMe Сеть: 10 Gbps* IPv4: 1 Операционные системы ISO Linux Windows Панели управления Vesta Hestia Cyberpanel Virtualmin ISP Manager Выбрать Тариф Electra Страна Россия 12220₽ 11100₽ / в месяц null₽ за 3 месяца CPU: vCore x24 RAM: 32 GB ECC SSD: 410 GB NVMe Сеть: 10 Gbps* IPv4: "
+    }
+  ]
+}

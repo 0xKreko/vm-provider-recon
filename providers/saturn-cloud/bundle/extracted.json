@@ -1,0 +1,608 @@
+{
+  "provider": "Saturn Cloud",
+  "slug": "saturn-cloud",
+  "pages_fetched": [
+    {
+      "url": "https://saturncloud.io/plans/",
+      "file": "page_1.html",
+      "bytes": 84088
+    }
+  ],
+  "docs_saved": [],
+  "chunks_downloaded": [
+    {
+      "url": "https://saturncloud.io/js/library.js",
+      "file": "js_library.js",
+      "bytes": 2954
+    },
+    {
+      "url": "https://code.jquery.com/jquery-3.6.0.min.js",
+      "file": "jquery-3.6.0.min.js",
+      "bytes": 89501
+    },
+    {
+      "url": "https://saturncloud.io/vendor/bootstrap/dist/js/bootstrap.bundle.min.min.js",
+      "file": "vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+      "bytes": 83921
+    },
+    {
+      "url": "https://saturncloud.io/js/tracking.js",
+      "file": "js_tracking.js",
+      "bytes": 1836
+    }
+  ],
+  "match_counts": {
+    "pricing": 58,
+    "specs": 32,
+    "limits": 14,
+    "card_kyc_auth": 6,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "you. Throughput and latency SLA Tuned for your traffic Catalog models, your own models and fine-tunes Talk to an engineer SERVERLESS ENDPOINTS Start on shared GPUs No capacity to plan or reserve. Pay for the tokens you use 11 popular open models Other models priced by size View token prices Pricing DEDICATED ENDPOINTS GPU pricing GPUs reserved for your endpoint"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.10",
+        "snippet": "erve. Pay for the tokens you use 11 popular open models Other models priced by size View token prices Pricing DEDICATED ENDPOINTS GPU pricing GPUs reserved for your endpoint. From $1.10 per GPU-hour Per hour Per month Per month assumes 730 hours, one GPU running around the clock. GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.10",
+        "snippet": "$1.10 per GPU-hour Per hour Per month Per month assumes 730 hours, one GPU running around the clock. GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.25",
+        "snippet": "mes 730 hours, one GPU running around the clock. GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.15",
+        "snippet": "GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.80",
+        "snippet": "odels, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 GPUs Priced per deal SERVERLESS ENDPOINT"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5.95",
+        "snippet": "6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 GPUs Priced per deal SERVERLESS ENDPOINTS Token pricing Price per 1M tokens on sha"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$6.65",
+        "snippet": "25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 GPUs Priced per deal SERVERLESS ENDPOINTS Token pricing Price per 1M tokens on shared GPUs. From $0.0125 per 1M input tokens"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0125",
+        "snippet": "e largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 GPUs Priced per deal SERVERLESS ENDPOINTS Token pricing Price per 1M tokens on shared GPUs. From $0.0125 per 1M input tokens Filter models MODEL INPUT OUTPUT Kimi K3 moonshotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ul"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.75",
+        "snippet": "Priced per deal SERVERLESS ENDPOINTS Token pricing Price per 1M tokens on shared GPUs. From $0.0125 per 1M input tokens Filter models MODEL INPUT OUTPUT Kimi K3 moonshotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.75",
+        "snippet": "per deal SERVERLESS ENDPOINTS Token pricing Price per 1M tokens on shared GPUs. From $0.0125 per 1M input tokens Filter models MODEL INPUT OUTPUT Kimi K3 moonshotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 Mi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.35",
+        "snippet": "Token pricing Price per 1M tokens on shared GPUs. From $0.0125 per 1M input tokens Filter models MODEL INPUT OUTPUT Kimi K3 moonshotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.3"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.10",
+        "snippet": "pricing Price per 1M tokens on shared GPUs. From $0.0125 per 1M input tokens Filter models MODEL INPUT OUTPUT Kimi K3 moonshotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 Deep"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.15",
+        "snippet": "s Filter models MODEL INPUT OUTPUT Kimi K3 moonshotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.60",
+        "snippet": "er models MODEL INPUT OUTPUT Kimi K3 moonshotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.15",
+        "snippet": "hotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.60",
+        "snippet": "Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.075",
+        "snippet": "M-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.30",
+        "snippet": "0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.075",
+        "snippet": "ron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lig"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.30",
+        "snippet": "ltra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.075",
+        "snippet": "0 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.30",
+        "snippet": "eek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Light"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.075",
+        "snippet": "AI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Cod"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.30",
+        "snippet": "Max-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Coder-30B"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.04",
+        "snippet": "eepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Coder-30B-A3B-Instruct $0.0125 $0.05 No listed m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.15",
+        "snippet": "k-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Coder-30B-A3B-Instruct $0.0125 $0.05 No listed model m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0125",
+        "snippet": "ct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Coder-30B-A3B-Instruct $0.0125 $0.05 No listed model matches. Other open models are priced by size below. SERVERLESS ENDPOINTS Pricing by model si"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.05",
+        "snippet": "Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Coder-30B-A3B-Instruct $0.0125 $0.05 No listed model matches. Other open models are priced by size below. SERVERLESS ENDPOINTS Pricing by model size For"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0125",
+        "snippet": "openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Coder-30B-A3B-Instruct $0.0125 $0.05 No listed model matches. Other open models are priced by size below. SERVERLESS ENDPOINTS Pricing by model size For open models not listed above. From $0.025 per 1M tokens,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.05",
+        "snippet": "pt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Coder-30B-A3B-Instruct $0.0125 $0.05 No listed model matches. Other open models are priced by size below. SERVERLESS ENDPOINTS Pricing by model size For open models not listed above. From $0.025 per 1M tokens, input"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.025",
+        "snippet": "B-A3B-Instruct $0.0125 $0.05 No listed model matches. Other open models are priced by size below. SERVERLESS ENDPOINTS Pricing by model size For open models not listed above. From $0.025 per 1M tokens, input and output MODEL SIZE INPUT AND OUTPUT, PER 1M TOKENS Dense, under 4B $0.025 Dense, 4B to 16B $0.05 Dense, over 16B $0.225 Mixture of experts, up to 56B $0.12"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.025",
+        "snippet": "SERVERLESS ENDPOINTS Pricing by model size For open models not listed above. From $0.025 per 1M tokens, input and output MODEL SIZE INPUT AND OUTPUT, PER 1M TOKENS Dense, under 4B $0.025 Dense, 4B to 16B $0.05 Dense, over 16B $0.225 Mixture of experts, up to 56B $0.125 Mixture of experts, 56B to 176B $0.30 Mixture of experts, over 176B On request Estimated workloa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.05",
+        "snippet": "cing by model size For open models not listed above. From $0.025 per 1M tokens, input and output MODEL SIZE INPUT AND OUTPUT, PER 1M TOKENS Dense, under 4B $0.025 Dense, 4B to 16B $0.05 Dense, over 16B $0.225 Mixture of experts, up to 56B $0.125 Mixture of experts, 56B to 176B $0.30 Mixture of experts, over 176B On request Estimated workload costs Most dedicated"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.225",
+        "snippet": "open models not listed above. From $0.025 per 1M tokens, input and output MODEL SIZE INPUT AND OUTPUT, PER 1M TOKENS Dense, under 4B $0.025 Dense, 4B to 16B $0.05 Dense, over 16B $0.225 Mixture of experts, up to 56B $0.125 Mixture of experts, 56B to 176B $0.30 Mixture of experts, over 176B On request Estimated workload costs Most dedicated quotes come in below li"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.125",
+        "snippet": "0.025 per 1M tokens, input and output MODEL SIZE INPUT AND OUTPUT, PER 1M TOKENS Dense, under 4B $0.025 Dense, 4B to 16B $0.05 Dense, over 16B $0.225 Mixture of experts, up to 56B $0.125 Mixture of experts, 56B to 176B $0.30 Mixture of experts, over 176B On request Estimated workload costs Most dedicated quotes come in below list price. Dedicated GPUs Serverless t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.30",
+        "snippet": "ODEL SIZE INPUT AND OUTPUT, PER 1M TOKENS Dense, under 4B $0.025 Dense, 4B to 16B $0.05 Dense, over 16B $0.225 Mixture of experts, up to 56B $0.125 Mixture of experts, 56B to 176B $0.30 Mixture of experts, over 176B On request Estimated workload costs Most dedicated quotes come in below list price. Dedicated GPUs Serverless tokens GPU L40S RTX PRO 6000 H100 H200"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$18",
+        "snippet": "price. Dedicated GPUs Serverless tokens GPU L40S RTX PRO 6000 H100 H200 B200 B300 GB300 NVL72 Number of GPUs 8 Hours per month 730, around the clock ESTIMATED MONTHLY COST AT LIST $18,396 $25.20 per hour for the whole endpoint 8 × H100 × $3.15 per GPU-hour × 730 hours We size the GPUs to your traffic. Talk to an engineer Model Kimi K3 GLM 5.3 NVIDIA Nemotron 3"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$25.20",
+        "snippet": "edicated GPUs Serverless tokens GPU L40S RTX PRO 6000 H100 H200 B200 B300 GB300 NVL72 Number of GPUs 8 Hours per month 730, around the clock ESTIMATED MONTHLY COST AT LIST $18,396 $25.20 per hour for the whole endpoint 8 × H100 × $3.15 per GPU-hour × 730 hours We size the GPUs to your traffic. Talk to an engineer Model Kimi K3 GLM 5.3 NVIDIA Nemotron 3 Ultra DeepS"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.15",
+        "snippet": "000 H100 H200 B200 B300 GB300 NVL72 Number of GPUs 8 Hours per month 730, around the clock ESTIMATED MONTHLY COST AT LIST $18,396 $25.20 per hour for the whole endpoint 8 × H100 × $3.15 per GPU-hour × 730 hours We size the GPUs to your traffic. Talk to an engineer Model Kimi K3 GLM 5.3 NVIDIA Nemotron 3 Ultra DeepSeek R1 MiniMax M3 DeepSeek V4 Flash GLM 4.6 Qwen3"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$750.00",
+        "snippet": "V4 Flash GLM 4.6 Qwen3 235B Instruct gpt-oss-120b NVIDIA Nemotron 3.5 Lightning 30B Qwen3 Coder 30B Input tokens per month 500M Output tokens per month 100M ESTIMATED MONTHLY COST $750.00 $1.25 per 1M tokens, blended 500M input × $0.75 per 1M tokens + 100M output × $3.75 per 1M tokens Need an SLA? Use a dedicated endpoint. See all token prices How Saturn Cloud comp"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.25",
+        "snippet": "GLM 4.6 Qwen3 235B Instruct gpt-oss-120b NVIDIA Nemotron 3.5 Lightning 30B Qwen3 Coder 30B Input tokens per month 500M Output tokens per month 100M ESTIMATED MONTHLY COST $750.00 $1.25 per 1M tokens, blended 500M input × $0.75 per 1M tokens + 100M output × $3.75 per 1M tokens Need an SLA? Use a dedicated endpoint. See all token prices How Saturn Cloud compares L"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.75",
+        "snippet": "NVIDIA Nemotron 3.5 Lightning 30B Qwen3 Coder 30B Input tokens per month 500M Output tokens per month 100M ESTIMATED MONTHLY COST $750.00 $1.25 per 1M tokens, blended 500M input × $0.75 per 1M tokens + 100M output × $3.75 per 1M tokens Need an SLA? Use a dedicated endpoint. See all token prices How Saturn Cloud compares Lower price per GPU-hour $5.95 Saturn Cloud"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.75",
+        "snippet": "en3 Coder 30B Input tokens per month 500M Output tokens per month 100M ESTIMATED MONTHLY COST $750.00 $1.25 per 1M tokens, blended 500M input × $0.75 per 1M tokens + 100M output × $3.75 per 1M tokens Need an SLA? Use a dedicated endpoint. See all token prices How Saturn Cloud compares Lower price per GPU-hour $5.95 Saturn Cloud B200 list price Dedicated inference"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5.95",
+        "snippet": "500M input × $0.75 per 1M tokens + 100M output × $3.75 per 1M tokens Need an SLA? Use a dedicated endpoint. See all token prices How Saturn Cloud compares Lower price per GPU-hour $5.95 Saturn Cloud B200 list price Dedicated inference List price, $ per GPU-hour B200 H100 Saturn Cloud $5.95 Saturn Cloud list, most quotes come in lower Together AI $9.29 together.ai"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5.95",
+        "snippet": "t. See all token prices How Saturn Cloud compares Lower price per GPU-hour $5.95 Saturn Cloud B200 list price Dedicated inference List price, $ per GPU-hour B200 H100 Saturn Cloud $5.95 Saturn Cloud list, most quotes come in lower Together AI $9.29 together.ai/pricing Baseten $9.98 baseten.co/pricing Fireworks AI $13.00 fireworks.ai/pricing More tokens per GPU 2."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9.29",
+        "snippet": "er GPU-hour $5.95 Saturn Cloud B200 list price Dedicated inference List price, $ per GPU-hour B200 H100 Saturn Cloud $5.95 Saturn Cloud list, most quotes come in lower Together AI $9.29 together.ai/pricing Baseten $9.98 baseten.co/pricing Fireworks AI $13.00 fireworks.ai/pricing More tokens per GPU 2.4x GLM-5.3 throughput after tuning GLM-5.3, 16 live sessions To"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9.98",
+        "snippet": "0 list price Dedicated inference List price, $ per GPU-hour B200 H100 Saturn Cloud $5.95 Saturn Cloud list, most quotes come in lower Together AI $9.29 together.ai/pricing Baseten $9.98 baseten.co/pricing Fireworks AI $13.00 fireworks.ai/pricing More tokens per GPU 2.4x GLM-5.3 throughput after tuning GLM-5.3, 16 live sessions Tokens per second per GPU, same four"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$13.00",
+        "snippet": "price, $ per GPU-hour B200 H100 Saturn Cloud $5.95 Saturn Cloud list, most quotes come in lower Together AI $9.29 together.ai/pricing Baseten $9.98 baseten.co/pricing Fireworks AI $13.00 fireworks.ai/pricing More tokens per GPU 2.4x GLM-5.3 throughput after tuning GLM-5.3, 16 live sessions Tokens per second per GPU, same four GB300 GPUs Starting setup 5,371 Before"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "ther.ai/pricing Baseten $9.98 baseten.co/pricing Fireworks AI $13.00 fireworks.ai/pricing More tokens per GPU 2.4x GLM-5.3 throughput after tuning GLM-5.3, 16 live sessions Tokens per second per GPU, same four GB300 GPUs Starting setup 5,371 Before profiling and tuning Tuned 12,755 After tuning on Saturn Cloud List prices from each provider’s public pricing page. What"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "s. Serve a model from our catalog, bring your own, or fine-tune one on your data and serve the result from your dedicated endpoint. Can I try it before I buy? + Yes. Sign up for a free account to try the platform. When you’re ready for dedicated GPU capacity, talk to us. Why are your prices lower than other inference providers? + We partner with neoclouds bringi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "ML('beforebegin',cta)}gtagTrack.forEach(tag=>tag.addEventListener('click',e=>{let url=e.target.href,id=e.target.dataset?.gtag;e.target.textContent.toLowerCase().trim()==='join for free'&&trackEvent(\"join_for_free\")})),window.location.href!='https://saturncloud.io/'&&getBtns.forEach(function(btn){btn.textContent.toLowerCase().trim()==='join for free'&&btn.addEven"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": ")==='join for free'&&trackEvent(\"join_for_free\")})),window.location.href!='https://saturncloud.io/'&&getBtns.forEach(function(btn){btn.textContent.toLowerCase().trim()==='join for free'&&btn.addEventListener('click',function(e){trackEvent(\"join_for_free\")})});let question=document.getElementsByClassName(\"content-faq-question\"),i;for(i=0;i<question.length;i++)que"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "$1",
+        "snippet": "--)l[o]=(s?\"#\"+s:\":scope\")+\" \"+xe(l[o]);c=l.join(\",\")}try{return H.apply(n,f.querySelectorAll(c)),n}catch(e){N(t,!0)}finally{s===S&&e.removeAttribute(\"id\")}}}return g(t.replace($,\"$1\"),e,n,r)}function ue(){var r=[];return function e(t,n){return r.push(t+\" \")>b.cacheLength&&delete e[r.shift()],e[t+\" \"]=n}}function le(e){return e[S]=!0,e}function ce(e){var t=C.c"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "$1",
+        "snippet": "())?le(function(e,t){var n,r=a(e,o),i=r.length;while(i--)e[n=P(e,r[i])]=!(t[n]=r[i])}):function(e){return a(e,0,t)}):a}},pseudos:{not:le(function(e){var r=[],i=[],s=f(e.replace($,\"$1\"));return s[S]?le(function(e,t,n,r){var i,o=s(e,null,r,[]),a=e.length;while(a--)(i=o[a])&&(e[a]=!(t[a]=i))}):function(e,t,n){return r[0]=e,s(r,null,n,i),r[0]=null,!i.pop()}}),has:"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "$1",
+        "snippet": "pe].apply(null,e[s].matches))[S]){for(n=++s;n<r;n++)if(b.relative[e[n].type])break;return Ce(1<s&&we(c),1<s&&xe(e.slice(0,s-1).concat({value:\" \"===e[s-2].type?\"*\":\"\"})).replace($,\"$1\"),t,s<n&&Ee(e.slice(s,n)),n<r&&Ee(e=e.slice(n)),n<r&&xe(e))}c.push(t)}return we(c)}return me.prototype=b.filters=b.pseudos,b.setFilters=new me,h=se.tokenize=function(e,t){var n,r,"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "$1",
+        "snippet": "ta=v.data.replace(Nt,\"+\")):(o=v.url.slice(f.length),v.data&&(v.processData||\"string\"==typeof v.data)&&(f+=(Tt.test(f)?\"&\":\"?\")+v.data,delete v.data),!1===v.cache&&(f=f.replace(Dt,\"$1\"),o=(Tt.test(f)?\"&\":\"?\")+\"_=\"+wt.guid+++o),v.url=f+o),v.ifModified&&(S.lastModified[f]&&T.setRequestHeader(\"If-Modified-Since\",S.lastModified[f]),S.etag[f]&&T.setRequestHeader(\"If"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "$1",
+        "snippet": "ww-form-urlencoded\")&&Ut.test(e.data)&&\"data\");if(a||\"jsonp\"===e.dataTypes[0])return r=e.jsonpCallback=m(e.jsonpCallback)?e.jsonpCallback():e.jsonpCallback,a?e[a]=e[a].replace(Ut,\"$1\"+r):!1!==e.jsonp&&(e.url+=(Tt.test(e.url)?\"&\":\"?\")+e.jsonp+\"=\"+r),e.converters[\"script json\"]=function(){return o||S.error(r+\" was not called\"),o[0]},e.dataTypes[0]=\"json\",i=C[r],"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "MEMORY",
+        "snippet": "cing DEDICATED ENDPOINTS GPU pricing GPUs reserved for your endpoint. From $1.10 per GPU-hour Per hour Per month Per month assumes 730 hours, one GPU running around the clock. GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "GPUs reserved for your endpoint. From $1.10 per GPU-hour Per hour Per month Per month assumes 730 hours, one GPU running around the clock. GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "hour Per month Per month assumes 730 hours, one GPU running around the clock. GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "one GPU running around the clock. GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "D FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "gs and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 GPUs Priced per deal SERVERLESS ENDPOINTS Token pric"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 GPUs Priced per deal SERVERLESS ENDPOINTS Token pricing Price per 1M tokens on shared GPUs. Fr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 GPUs Priced per deal SERVERLESS ENDPOINTS Token pricing Price per 1M tokens on shared GPUs. From $0.0125 per 1M input tokens Filter models MODE"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "9\",source:\"together.ai/pricing\"},{name:\"Baseten\",price:\"6.50\",source:\"baseten.co/pricing\"},{name:\"Fireworks AI\",price:\"8.00\",source:\"fireworks.ai/pricing\"}]}],gpus:[{hourly:\"1.10\",memory:\"48 GB\",name:\"L40S\",use:\"Small models, embeddings and vision\"},{hourly:\"1.25\",memory:\"96 GB\",name:\"RTX PRO 6000\",use:\"Mid-size models on one GPU\"},{hourly:\"3.15\",memory:\"80 GB\",na"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "together.ai/pricing\"},{name:\"Baseten\",price:\"6.50\",source:\"baseten.co/pricing\"},{name:\"Fireworks AI\",price:\"8.00\",source:\"fireworks.ai/pricing\"}]}],gpus:[{hourly:\"1.10\",memory:\"48 GB\",name:\"L40S\",use:\"Small models, embeddings and vision\"},{hourly:\"1.25\",memory:\"96 GB\",name:\"RTX PRO 6000\",use:\"Mid-size models on one GPU\"},{hourly:\"3.15\",memory:\"80 GB\",name:\"H10"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "ing\"},{name:\"Fireworks AI\",price:\"8.00\",source:\"fireworks.ai/pricing\"}]}],gpus:[{hourly:\"1.10\",memory:\"48 GB\",name:\"L40S\",use:\"Small models, embeddings and vision\"},{hourly:\"1.25\",memory:\"96 GB\",name:\"RTX PRO 6000\",use:\"Mid-size models on one GPU\"},{hourly:\"3.15\",memory:\"80 GB\",name:\"H100\",use:\"General production LLM serving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": ":\"Fireworks AI\",price:\"8.00\",source:\"fireworks.ai/pricing\"}]}],gpus:[{hourly:\"1.10\",memory:\"48 GB\",name:\"L40S\",use:\"Small models, embeddings and vision\"},{hourly:\"1.25\",memory:\"96 GB\",name:\"RTX PRO 6000\",use:\"Mid-size models on one GPU\"},{hourly:\"3.15\",memory:\"80 GB\",name:\"H100\",use:\"General production LLM serving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\"H200\",u"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "rly:\"1.10\",memory:\"48 GB\",name:\"L40S\",use:\"Small models, embeddings and vision\"},{hourly:\"1.25\",memory:\"96 GB\",name:\"RTX PRO 6000\",use:\"Mid-size models on one GPU\"},{hourly:\"3.15\",memory:\"80 GB\",name:\"H100\",use:\"General production LLM serving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\"H200\",use:\"Larger models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "memory:\"48 GB\",name:\"L40S\",use:\"Small models, embeddings and vision\"},{hourly:\"1.25\",memory:\"96 GB\",name:\"RTX PRO 6000\",use:\"Mid-size models on one GPU\"},{hourly:\"3.15\",memory:\"80 GB\",name:\"H100\",use:\"General production LLM serving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\"H200\",use:\"Larger models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",us"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": ",{hourly:\"1.25\",memory:\"96 GB\",name:\"RTX PRO 6000\",use:\"Mid-size models on one GPU\"},{hourly:\"3.15\",memory:\"80 GB\",name:\"H100\",use:\"General production LLM serving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\"H200\",use:\"Larger models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",use:\"High-throughput serving\"},{hourly:\"6.65\",memory:\"288 GB\",name:\"B300\",u"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "25\",memory:\"96 GB\",name:\"RTX PRO 6000\",use:\"Mid-size models on one GPU\"},{hourly:\"3.15\",memory:\"80 GB\",name:\"H100\",use:\"General production LLM serving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\"H200\",use:\"Larger models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",use:\"High-throughput serving\"},{hourly:\"6.65\",memory:\"288 GB\",name:\"B300\",use:\"The"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "},{hourly:\"3.15\",memory:\"80 GB\",name:\"H100\",use:\"General production LLM serving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\"H200\",use:\"Larger models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",use:\"High-throughput serving\"},{hourly:\"6.65\",memory:\"288 GB\",name:\"B300\",use:\"The largest open models\"},{memory:\"288 GB per GPU\",name:\"GB300 NVL72\",use:\"Very"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": ".15\",memory:\"80 GB\",name:\"H100\",use:\"General production LLM serving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\"H200\",use:\"Larger models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",use:\"High-throughput serving\"},{hourly:\"6.65\",memory:\"288 GB\",name:\"B300\",use:\"The largest open models\"},{memory:\"288 GB per GPU\",name:\"GB300 NVL72\",use:\"Very large m"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "rving\"},{hourly:\"3.80\",memory:\"141 GB\",name:\"H200\",use:\"Larger models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",use:\"High-throughput serving\"},{hourly:\"6.65\",memory:\"288 GB\",name:\"B300\",use:\"The largest open models\"},{memory:\"288 GB per GPU\",name:\"GB300 NVL72\",use:\"Very large models across 72 GPUs\"}],models:[{id:\"moonshotai/Kimi-K3\",input:\"0."
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "rly:\"3.80\",memory:\"141 GB\",name:\"H200\",use:\"Larger models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",use:\"High-throughput serving\"},{hourly:\"6.65\",memory:\"288 GB\",name:\"B300\",use:\"The largest open models\"},{memory:\"288 GB per GPU\",name:\"GB300 NVL72\",use:\"Very large models across 72 GPUs\"}],models:[{id:\"moonshotai/Kimi-K3\",input:\"0.75\",name"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "er models and longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",use:\"High-throughput serving\"},{hourly:\"6.65\",memory:\"288 GB\",name:\"B300\",use:\"The largest open models\"},{memory:\"288 GB per GPU\",name:\"GB300 NVL72\",use:\"Very large models across 72 GPUs\"}],models:[{id:\"moonshotai/Kimi-K3\",input:\"0.75\",name:\"Kimi K3\",output:\"3.75\"},{id:\"zai-org/GLM-5.3\",inpu"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "d longer context\"},{hourly:\"5.95\",memory:\"180 GB\",name:\"B200\",use:\"High-throughput serving\"},{hourly:\"6.65\",memory:\"288 GB\",name:\"B300\",use:\"The largest open models\"},{memory:\"288 GB per GPU\",name:\"GB300 NVL72\",use:\"Very large models across 72 GPUs\"}],models:[{id:\"moonshotai/Kimi-K3\",input:\"0.75\",name:\"Kimi K3\",output:\"3.75\"},{id:\"zai-org/GLM-5.3\",input:\"0.35\""
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": "d({},r);var i,t,o,a,s=[],u=[],l=-1,c=function(){for(a=a||r.once,o=i=!0;u.length;l=-1){t=u.shift();while(++l<s.length)!1===s[l].apply(t[0],t[1])&&r.stopOnFalse&&(l=s.length,t=!1)}r.memory||(t=!1),i=!1,a&&(s=t?[]:\"\")},f={add:function(){return s&&(t&&!i&&(l=s.length-1,u.push(t)),function n(e){S.each(e,function(e,t){m(t)?r.unique&&f.has(t)||s.push(t):t&&t.length&&\"str"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": "||c()),this},fire:function(){return f.fireWith(this,arguments),this},fired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memo"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": "tion(){return f.fireWith(this,arguments),this},fired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i="
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": "ired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:f"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": ";return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arg"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": ",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arguments).fail(arguments),this},\"catch\":function(e){return a"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": "mory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arguments).fail(arguments),this},\"catch\":function(e){return a.then(null,e)},pipe:functio"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": "elete o.stop,i.call(e,function(){S.dequeue(e,t)},o)),!r&&o&&o.empty.fire()},_queueHooks:function(e,t){var n=t+\"queueHooks\";return Y.get(e,n)||Y.access(e,n,{empty:S.Callbacks(\"once memory\").add(function(){Y.remove(e,[t+\"queue\",n])})})}}),S.fn.extend({queue:function(t,n){var e=2;return\"string\"!=typeof t&&(n=t,t=\"fx\",e--),arguments.length<e?S.queue(this[0],t):void 0="
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "storage",
+        "snippet": "(i[n]?e:r||(r={}))[n]=t[n]);return r&&S.extend(!0,e,r),e}Mt.href=bt.href,S.extend({active:0,lastModified:{},etag:{},ajaxSettings:{url:bt.href,type:\"GET\",isLocal:/^(?:about|app|app-storage|.+-extension|file|res|widget):$/.test(bt.protocol),global:!0,processData:!0,async:!0,contentType:\"application/x-www-form-urlencoded; charset=UTF-8\",accepts:{\"*\":Rt,text:\"text/plai"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "memory",
+        "snippet": "t\"==typeof e&&(t=e,e=void 0),t=t||{};var c,f,p,n,d,r,h,g,i,o,v=S.ajaxSetup({},t),y=v.context||v,m=v.context&&(y.nodeType||y.jquery)?S(y):S.event,x=S.Deferred(),b=S.Callbacks(\"once memory\"),w=v.statusCode||{},a={},s={},u=\"canceled\",T={readyState:0,getResponseHeader:function(e){var t;if(h){if(!n){n={};while(t=qt.exec(p))n[t[1].toLowerCase()+\" \"]=(n[t[1].toLowerCase("
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:inline",
+        "match": "pause",
+        "snippet": "sectionObserver(entries=>{entries.forEach(entry=>{const intersecting=entry.isIntersecting;entry.target=intersecting?playInView.forEach(vid=>vid.play()):playInView.forEach(vid=>vid.pause())})});observer.observe(document.querySelector(\".saturnServicesWrap\")) (function(c,p,d,u,id,i){id='',u='https://tracking.g2crowd.com/attribution_tracking/conversions/'+c+'.js?p='+"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "timeout",
+        "snippet": "T,v)||h))return T.abort();if(u=\"abort\",b.add(v.complete),T.done(v.success),T.fail(v.error),c=Wt(Pt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "timeout",
+        "snippet": "v.complete),T.done(v.success),T.fail(v.error),c=Wt(Pt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||(h=!0,d&&C.clearTimeout(d),c=void 0,p=r||\"\",T"
+      },
+      {
+        "source_file": "chunks/jquery-3.6.0.min.js",
+        "match": "timeout",
+        "snippet": ".done(v.success),T.fail(v.error),c=Wt(Pt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||(h=!0,d&&C.clearTimeout(d),c=void 0,p=r||\"\",T.readyState=0"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": "r=h,i.default.fn.button.noConflict=function(){return i.default.fn.button=c,h._jQueryInterface},p=\"carousel\",m=\".bs.carousel\",g=i.default.fn[p],v={interval:5e3,keyboard:!0,slide:!1,pause:\"hover\",wrap:!0,touch:!0},_={interval:\"(number|boolean)\",keyboard:\"boolean\",slide:\"(boolean|string)\",pause:\"(string|boolean)\",wrap:\"boolean\",touch:\"boolean\"},b={TOUCH:\"touch\",PEN:"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": ",m=\".bs.carousel\",g=i.default.fn[p],v={interval:5e3,keyboard:!0,slide:!1,pause:\"hover\",wrap:!0,touch:!0},_={interval:\"(number|boolean)\",keyboard:\"boolean\",slide:\"(boolean|string)\",pause:\"(string|boolean)\",wrap:\"boolean\",touch:\"boolean\"},b={TOUCH:\"touch\",PEN:\"pen\"},y=function(){function t(t,e){this._items=null,this._interval=null,this._activeElement=null,this._isP"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": "unction(){var t=i.default(this._element);!document.hidden&&t.is(\":visible\")&&\"hidden\"!==t.css(\"visibility\")&&this.next()},e.prev=function(){this._isSliding||this._slide(\"prev\")},e.pause=function(t){t||(this._isPaused=!0),this._element.querySelector(\".carousel-item-next, .carousel-item-prev\")&&(l.triggerTransitionEnd(this._element),this.cycle(!0)),clearInterval(th"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": "mIndex(this._activeElement),!(t>this._items.length-1||t<0))if(this._isSliding)i.default(this._element).one(\"slid.bs.carousel\",function(){return e.to(t)});else{if(n===t)return this.pause(),void this.cycle();o=t>n?\"next\":\"prev\",this._slide(o,this._items[t])}},e.dispose=function(){i.default(this._element).off(m),i.default.removeData(this._element,\"bs.carousel\"),this"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": "t())},e._addEventListeners=function(){var t=this;this._config.keyboard&&i.default(this._element).on(\"keydown.bs.carousel\",function(e){return t._keydown(e)}),\"hover\"===this._config.pause&&i.default(this._element).on(\"mouseenter.bs.carousel\",function(e){return t.pause(e)}).on(\"mouseleave.bs.carousel\",function(e){return t.cycle(e)}),this._config.touch&&this._addTouc"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": "(this._element).on(\"keydown.bs.carousel\",function(e){return t._keydown(e)}),\"hover\"===this._config.pause&&i.default(this._element).on(\"mouseenter.bs.carousel\",function(e){return t.pause(e)}).on(\"mouseleave.bs.carousel\",function(e){return t.cycle(e)}),this._config.touch&&this._addTouchEventListeners()},e._addTouchEventListeners=function(){var t=this,e,n;this._touc"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": "].clientX)},n=function(e){t._pointerEvent&&b[e.originalEvent.pointerType.toUpperCase()]&&(t.touchDeltaX=e.originalEvent.clientX-t.touchStartX),t._handleSwipe(),\"hover\"===t._config.pause&&(t.pause(),t.touchTimeout&&clearTimeout(t.touchTimeout),t.touchTimeout=setTimeout(function(e){return t.cycle(e)},500+t._config.interval))},i.default(this._element.querySelectorAl"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": "},n=function(e){t._pointerEvent&&b[e.originalEvent.pointerType.toUpperCase()]&&(t.touchDeltaX=e.originalEvent.clientX-t.touchStartX),t._handleSwipe(),\"hover\"===t._config.pause&&(t.pause(),t.touchTimeout&&clearTimeout(t.touchTimeout),t.touchTimeout=setTimeout(function(e){return t.cycle(e)},500+t._config.interval))},i.default(this._element.querySelectorAll(\".carous"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": "ight\",o=\"carousel-item-prev\",r=\"right\"),f&&i.default(f).hasClass(\"active\")?this._isSliding=!1:!this._triggerSlideEvent(f,r).isDefaultPrevented()&&s&&f&&(this._isSliding=!0,c&&this.pause(),this._setActiveIndicatorElement(f),this._activeElement=f,h=i.default.Event(\"slid.bs.carousel\",{relatedTarget:f,direction:r,from:u,to:d}),i.default(this._element).hasClass(\"slide"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "pause",
+        "snippet": ".carousel\",n)),\"number\"==typeof e)n.to(e);else if(\"string\"==typeof r){if(\"undefined\"==typeof n[r])throw new TypeError('No method named \"'+r+'\"');n[r]()}else o.interval&&o.ride&&(n.pause(),n.cycle())})},t._dataApiClickHandler=function(e){var n=l.getSelectorFromElement(this),o,r,s;n&&(o=i.default(n)[0],o&&i.default(o).hasClass(\"carousel\")&&(r=a({},i.default(o).data"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "region",
+        "snippet": ", on models that support it Deployment GPUs from our neocloud partners Your own GPUs or cloud account Air-gapped networks Security SOC 2 GPUs dedicated to your endpoint A specific region for data sovereignty How it works 01 Tell us the workload Your model, traffic pattern, latency target and region. 02 Get a price We match GPUs and a region to the workload and sen"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "region",
+        "snippet": "networks Security SOC 2 GPUs dedicated to your endpoint A specific region for data sovereignty How it works 01 Tell us the workload Your model, traffic pattern, latency target and region. 02 Get a price We match GPUs and a region to the workload and send a quote. 03 Go live with an SLA We deploy, tune and benchmark the endpoint, then commit to the measured perform"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "region",
+        "snippet": "our endpoint A specific region for data sovereignty How it works 01 Tell us the workload Your model, traffic pattern, latency target and region. 02 Get a price We match GPUs and a region to the workload and send a quote. 03 Go live with an SLA We deploy, tune and benchmark the endpoint, then commit to the measured performance. FAQ Pricing questions Why is GPU capa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "region",
+        "snippet": "hardware or in my own cloud account? + Yes. The platform only needs a Kubernetes cluster, so it can run on-premises, in your cloud account, in air-gapped networks or in a specific region for data sovereignty. I already have a self-service account. Where are the hourly rates? + Hourly rates for self-service accounts are on the Saturn Cloud Serverless page . Self-se"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "github",
+        "snippet": "/*! * Bootstrap v4.6.0 (https://getbootstrap.com/) * Copyright 2011-2021 The Bootstrap Authors (https://github.com/twbs/bootstrap/graphs/contributors) * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE) */!function(t,e){\"object\"==typeof exports&&\"undefined\"!=type"
+      },
+      {
+        "source_file": "chunks/vendor_bootstrap_dist_js_bootstrap.bundle.min.min.js",
+        "match": "github",
+        "snippet": "Bootstrap v4.6.0 (https://getbootstrap.com/) * Copyright 2011-2021 The Bootstrap Authors (https://github.com/twbs/bootstrap/graphs/contributors) * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE) */!function(t,e){\"object\"==typeof exports&&\"undefined\"!=typeof module?e(exports,require(\"jquery\")):\"function\"==typeof define&&define.amd?de"
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://saturncloud.io/plans/",
+      "text": "Dedicated GPU and Serverless Inference Pricing | Saturn Cloud Models Inference Dedicated endpoints Performance Enterprise Use cases By industry Example projects For GPU Clouds Token Factory Neoclouds Telcos Hyperscalers AI Infrastructure Resources Docs API Blog Consulting Get Help Pricing Login Talk to us PRICING Dedicated and serverless endpoints DEDICATED ENDPOINTS Reserve dedicated GPUs Your model on GPUs reserved for you. Throughput and latency SLA Tuned for your traffic Catalog models, your own models and fine-tunes Talk to an engineer SERVERLESS ENDPOINTS Start on shared GPUs No capacity to plan or reserve. Pay for the tokens you use 11 popular open models Other models priced by size View token prices Pricing DEDICATED ENDPOINTS GPU pricing GPUs reserved for your endpoint. From $1.10 per GPU-hour Per hour Per month Per month assumes 730 hours, one GPU running around the clock. GPU MEMORY GOOD FOR LIST / HOUR L40S 48 GB Small models, embeddings and vision $1.10 RTX PRO 6000 96 GB Mid-size models on one GPU $1.25 H100 80 GB General production LLM serving $3.15 H200 141 GB Larger models and longer context $3.80 B200 180 GB High-throughput serving $5.95 B300 288 GB The largest open models $6.65 GB300 NVL72 288 GB per GPU Very large models across 72 GPUs Priced per deal SERVERLESS ENDPOINTS Token pricing Price per 1M tokens on shared GPUs. From $0.0125 per 1M input tokens Filter models MODEL INPUT OUTPUT Kimi K3 moonshotai/Kimi-K3 $0.75 $3.75 GLM 5.3 zai-org/GLM-5.3 $0.35 $1.10 NVIDIA Nemotron 3 Ultra nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 $0.15 $0.60 DeepSeek R1 deepseek-ai/DeepSeek-R1 $0.15 $0.60 MiniMax M3 MiniMaxAI/MiniMax-M3 $0.075 $0.30 DeepSeek V4 Flash deepseek-ai/DeepSeek-V4-Flash $0.075 $0.30 GLM 4.6 zai-org/GLM-4.6 $0.075 $0.30 Qwen3 235B Instruct Qwen/Qwen3-235B-A22B-Instruct-2507 $0.075 $0.30 gpt-oss-120b openai/gpt-oss-120b $0.04 $0.15 NVIDIA Nemotron 3.5 Lightning 30B nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 $0.0125 $0.05 Qwen3 Coder 30B Qwen/Qwen3-Coder-30B-A3B-Instruct $0.0125 $0.05 No listed model matches. Other open models are priced by size below. SERVERLESS ENDPOINTS Pricing by model size For open models not listed above. From $0.025 per 1M tokens, input and output MODEL SIZE INPUT AND OUTPUT, PER 1M TOKENS Dense, under 4B $0.025 Dense, 4B to 16B $0.05 Dense, over 16B $0.225 Mixture of experts, up to 56B $0.125 Mixture of experts, 56B to 176B $0.30 Mixture of experts, over 176B On request Estimated workload costs Most dedicated quotes come in below list price. Dedicated GPUs Serverless tokens GPU L40S RTX PRO 6000 H100 H200 B200 B300 GB300 NVL72 Number of GPUs 8 Hours per month 730, around the clock ESTIMATED MONTHLY COST AT LIST $18,396 $25.20 per hour for the whole endpoint 8 × H100 × $3.15 per GPU-hour × 730 hours We size the GPUs to your traffic. Talk to an engineer Model Kimi K3 GLM 5.3 NVIDIA Nemotron 3 Ultra DeepSeek R1 MiniMax M3 DeepSeek V4 Flash GLM 4.6 Qwen3 235B Instruct gpt-oss-120b NVIDIA Nemotron 3.5 Lightning 30B Qwen3 Coder 30B Input tokens per month 500M Output tokens per month 100M ESTIMATED MONTHLY COST $750.00 $1.25 per 1M tokens, blended 500M input × $0.75 per 1M tokens + 100M output × $3.75 per 1M tokens Need an SLA? Use a dedicated endpoint. See all token prices How Saturn Cloud compares Lower price per GPU-hour $5.95 Saturn Cloud B200 list price Dedicated inference List price, $ per GPU-hour B200 H100 Saturn Cloud $5.95 Saturn Cloud list, most quotes come in lower Together AI $9.29 together.ai/pricing Baseten $9.98 baseten.co/pricing Fireworks AI $13.00 fireworks.ai/pricing More tokens per GPU 2.4x GLM-5.3 throughput after tuning GLM-5.3, 16 live sessions Tokens per second per GPU, same four GB300 GPUs Starting setup 5,371 Before profiling and tuning Tuned 12,755 After tuning on Saturn Cloud List prices from each provider’s public pricing page. What comes with every dedicated endpoint Performance Workload profiling and tuning Throughput and latency SLA Built on NVI"
+    }
+  ]
+}

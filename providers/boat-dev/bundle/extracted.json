@@ -1,0 +1,1043 @@
+{
+  "provider": "Boat.dev",
+  "slug": "boat-dev",
+  "pages_fetched": [
+    {
+      "url": "https://boat.dev/",
+      "file": "page_1.html",
+      "bytes": 8812
+    },
+    {
+      "url": "https://boat.dev/pricing",
+      "file": "page_2.html",
+      "bytes": 6304
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://boat.dev/llms.txt",
+      "file": "providers\\boat-dev\\docs\\llms.txt",
+      "bytes": 59881
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 115,
+    "specs": 55,
+    "limits": 11,
+    "card_kyc_auth": 13,
+    "api_endpoints": 4
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "e, with our [CLI](https://docs.boat.dev/cli-reference), [API](https://docs.boat.dev/api/v1) or [SDKs](https://docs.boat.dev/sdks/overview). ## Get a VM in seconds, scale with your plan Start, stop and resume a VM. Track the cost by the second. CLI demo - No chargeStep 1 of 3 ### Start a VM `boat new` Ready to startSimulated VM time and cost 0s - $0.000000 4 vCPU"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000000",
+        "snippet": "e with your plan Start, stop and resume a VM. Track the cost by the second. CLI demo - No chargeStep 1 of 3 ### Start a VM `boat new` Ready to startSimulated VM time and cost 0s - $0.000000 4 vCPU - 8 GB - $0.036/h [CLI](https://docs.boat.dev/cli-reference) [API](https://docs.boat.dev/api/v1) [SDKs](https://docs.boat.dev/sdks/overview) [Plans and usage](#pricing) ##"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.036",
+        "snippet": "op and resume a VM. Track the cost by the second. CLI demo - No chargeStep 1 of 3 ### Start a VM `boat new` Ready to startSimulated VM time and cost 0s - $0.000000 4 vCPU - 8 GB - $0.036/h [CLI](https://docs.boat.dev/cli-reference) [API](https://docs.boat.dev/api/v1) [SDKs](https://docs.boat.dev/sdks/overview) [Plans and usage](#pricing) ## Competitive CPU speed b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": ". Runloop112.0 s How the race works StarSling ran the V8 Web Tooling Benchmark. Each lane uses the fastest measured runtime for that provider and VM class. We divide 1,000 by runs per second. The race plays those times at a faster speed. Hosts and regions vary. StarSling tested boat on AMD Ryzen 9 9950X hosts. Your CPU can differ. | Provider | Runs/s | | --- | --- | |"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "dal gVisordefault gVisor runtime | 12.60 | | E2B | 11.08 | | Freestyle | 10.22 | | Runloop | 8.93 | ## Competitive pricing [See all plans](https://boat.dev/pricing) Plans start at $20/month per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "ntime | 12.60 | | E2B | 11.08 | | Freestyle | 10.22 | | Runloop | 8.93 | ## Competitive pricing [See all plans](https://boat.dev/pricing) Plans start at $20/month per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum acros"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "| | Freestyle | 10.22 | | Runloop | 8.93 | ## Competitive pricing [See all plans](https://boat.dev/pricing) Plans start at $20/month per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "Freestyle | 10.22 | | Runloop | 8.93 | ## Competitive pricing [See all plans](https://boat.dev/pricing) Plans start at $20/month per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "(https://boat.dev/pricing) Plans start at $20/month per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.018",
+        "snippet": "at $20/month per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9",
+        "snippet": "h per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra V"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$11",
+        "snippet": "ocs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "# $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill r"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "00 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second. Your"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second. Your VMs sh"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "inimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second. Your VMs share $20 of VM time each"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "$11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second. Your VMs share $20 of VM time each month. Unused VM time e"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "ssion length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second. Your VMs share $20 of VM time each month. Unused VM time expires each month. The pl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "*Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second. Your VMs share $20 of VM time each month. Unused VM time expires each month. The plan allows 100 VMs at once. It includes 200 starts per day. Your wallet covers extra VM time and paid starts. Each e"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second. Your VMs share $20 of VM time each month. Unused VM time expires each month. The plan allows 100 VMs at once. It includes 200 starts per day. Your wallet covers extra VM time and paid starts. Each extra start costs $0.03 to $0.07. This estimate spreads starts evenl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.03",
+        "snippet": "month. Unused VM time expires each month. The plan allows 100 VMs at once. It includes 200 starts per day. Your wallet covers extra VM time and paid starts. Each extra start costs $0.03 to $0.07. This estimate spreads starts evenly. A burst can exceed the minute or hour limit. Extra saved snapshots cost $0.0448 each per day. This estimate excludes them. [See limi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.07",
+        "snippet": "used VM time expires each month. The plan allows 100 VMs at once. It includes 200 starts per day. Your wallet covers extra VM time and paid starts. Each extra start costs $0.03 to $0.07. This estimate spreads starts evenly. A burst can exceed the minute or hour limit. Extra saved snapshots cost $0.0448 each per day. This estimate excludes them. [See limits and wa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0448",
+        "snippet": "extra VM time and paid starts. Each extra start costs $0.03 to $0.07. This estimate spreads starts evenly. A burst can exceed the minute or hour limit. Extra saved snapshots cost $0.0448 each per day. This estimate excludes them. [See limits and wallet charges](https://docs.boat.dev/pricing) Loading provider prices... > \"Boat unblocked my agents so hard that I'm b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "tps://www.morphllm.com) - [Oasis](https://joinoasis.com) - [Olam Labs](https://olamlabs.ai) ## Set sail Spin up your first VMs in minutes. Paste this into your terminal.The [7-day trial](https://docs.boat.dev/free-trial) requires a card. [Read the docs](https://docs.boat.dev/quickstart) ## boat: full text transcript boat gives AI agents full Linux VMs, built for"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "sis](https://joinoasis.com) - [Olam Labs](https://olamlabs.ai) ## Set sail Spin up your first VMs in minutes. Paste this into your terminal.The [7-day trial](https://docs.boat.dev/free-trial) requires a card. [Read the docs](https://docs.boat.dev/quickstart) ## boat: full text transcript boat gives AI agents full Linux VMs, built for agent factories. A sandbox i"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "https://joinoasis.com) - [Olam Labs](https://olamlabs.ai) ## Set sail Spin up your first VMs in minutes. Paste this into your terminal.The [7-day trial](https://docs.boat.dev/free-trial) requires a card. [Read the docs](https://docs.boat.dev/quickstart) ## boat: full text transcript boat gives AI agents full Linux VMs, built for agent factories. A sandbox is a pe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "talled. - Full machine capabilities: full Ubuntu machines that run any devtool, language, or workflow. ### Pricing Pay only for the sandboxes you run, billed by the second, with a $20 minimum per month. The $20 plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes:"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "bilities: full Ubuntu machines that run any devtool, language, or workflow. ### Pricing Pay only for the sandboxes you run, billed by the second, with a $20 minimum per month. The $20 plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "ties: full Ubuntu machines that run any devtool, language, or workflow. ### Pricing Pay only for the sandboxes you run, billed by the second, with a $20 minimum per month. The $20 plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB di"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "Ubuntu machines that run any devtool, language, or workflow. ### Pricing Pay only for the sandboxes you run, billed by the second, with a $20 minimum per month. The $20 plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.018",
+        "snippet": "20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.036",
+        "snippet": "vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.072",
+        "snippet": "Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then pl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$100",
+        "snippet": "es not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "t carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.200",
+        "snippet": "$0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked:"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$250",
+        "snippet": "lt (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "arge (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "$100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "00 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nea"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.036",
+        "snippet": "/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "at offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below about $20"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "$20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full comparison at [http"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full comparison at [https://boat.dev/compare](https://boat.d"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "cing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full comparison at [https://boat.dev/compare](https://boat.dev/co"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "tps://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full comparison at [https://boat.dev/compare](https://boat.dev/compare)."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "an cost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full comparison at [https://boat.dev/compare](https://boat.dev/compare). ### Install the boat CLI macOS and Linux: `curl -fsSL"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "ost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full comparison at [https://boat.dev/compare](https://boat.dev/compare). ### Install the boat CLI macOS and Linux: `curl -fsSL http"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.03",
+        "snippet": "ills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full comparison at [https://boat.dev/compare](https://boat.dev/compare). ### Install the boat CLI macOS and Linux: `curl -fsSL https://boat.dev/install | sh` Win"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.07",
+        "snippet": "busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full comparison at [https://boat.dev/compare](https://boat.dev/compare). ### Install the boat CLI macOS and Linux: `curl -fsSL https://boat.dev/install | sh` Windows: `ir"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "gion. Snapshot copies can be stored outside the EU. - No GPU on any size. Graphics run on the CPU. - 100 to 2,400 concurrent sandboxes, and 200 to 12,000 starts a day included, by plan. Create, fork and resume each count as one start. A start fails with 429 above 3 times the included starts per minute, or 6 times per hour or per day. boat never queues a start. -"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "imes the included starts per minute, or 6 times per hour or per day. boat never queues a start. - Auto-stop defaults to 1 hour. You can set up to 30 days, or turn it off on a paid plan. - A stopped sandbox has no compute charge. boat keeps its disk for at least 14 days. To keep it longer, save a saved snapshot. - boat saves the disk every minute while the sandbo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "[![boat](https://boat.dev/brand/primary-logo-wash.svg)](https://boat.dev/) # Pricing Plan from $20/mo, 7-day free trial. Each plan includes VM time. A bigger plan adds limits and features. ## Plans 1. ### $20/mo per seat - **100** concurrent sandboxes - **12** starts a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$20",
+        "snippet": "/brand/primary-logo-wash.svg)](https://boat.dev/) # Pricing Plan from $20/mo, 7-day free trial. Each plan includes VM time. A bigger plan adds limits and features. ## Plans 1. ### $20/mo per seat - **100** concurrent sandboxes - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "and/primary-logo-wash.svg)](https://boat.dev/) # Pricing Plan from $20/mo, 7-day free trial. Each plan includes VM time. A bigger plan adds limits and features. ## Plans 1. ### $20/mo per seat - **100** concurrent sandboxes - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](h"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$20",
+        "snippet": "ial. Each plan includes VM time. A bigger plan adds limits and features. ## Plans 1. ### $20/mo per seat - **100** concurrent sandboxes - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "1. ### $20/mo per seat - **100** concurrent sandboxes - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the pl"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "trial",
+        "snippet": "# $20/mo per seat - **100** concurrent sandboxes - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the plan pri"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$100",
+        "snippet": "dboxes - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the plan price) - **50** saved snapshots included Eve"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "es - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the plan price) - **50** saved snapshots included Everyt"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$105",
+        "snippet": "small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the plan price) - **50** saved snapshots included Everything in $20, plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshot"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "ee trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the plan price) - **50** saved snapshots included Everything in $20, plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$20",
+        "snippet": "t - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the plan price) - **50** saved snapshots included Everything in $20, plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $2"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$100",
+        "snippet": "price) - **50** saved snapshots included Everything in $20, plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "e) - **50** saved snapshots included Everything in $20, plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% o"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$250",
+        "snippet": "20, plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% over the plan price) - **125** saved snapshots include"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% over the plan price) - **125** saved snapshots included E"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$268",
+        "snippet": "s.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% over the plan price) - **125** saved snapshots included Everything in $100, plus: - [`xlarge` machines](https://docs.boat.dev/machines) - [Webhooks"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "//boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% over the plan price) - **125** saved snapshots included Everything in $100, plus: - [`xlarge` machines](https://docs.boat.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.d"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$100",
+        "snippet": "*672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% over the plan price) - **125** saved snapshots included Everything in $100, plus: - [`xlarge` machines](https://docs.boat.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab="
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$250",
+        "snippet": "ed snapshots included Everything in $100, plus: - [`xlarge` machines](https://docs.boat.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "napshots included Everything in $100, plus: - [`xlarge` machines](https://docs.boat.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% o"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$500",
+        "snippet": "ge` machines](https://docs.boat.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% over the plan price) - **250** saved snapshots include"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "machines](https://docs.boat.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% over the plan price) - **250** saved snapshots included E"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$545",
+        "snippet": ".boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% over the plan price) - **250** saved snapshots included Everything in $250, plus: - [Network controls](https://docs.boat.dev/network-policy) - [AI pro"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "//boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% over the plan price) - **250** saved snapshots included Everything in $250, plus: - [Network controls](https://docs.boat.dev/network-policy) - [AI proxy](https://docs.boat.dev/ai-credentials) -"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$250",
+        "snippet": "*1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% over the plan price) - **250** saved snapshots included Everything in $250, plus: - [Network controls](https://docs.boat.dev/network-policy) - [AI proxy](https://docs.boat.dev/ai-credentials) - [Zero data retention](https://docs.boat.dev/data-retention/z"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$500",
+        "snippet": "roxy](https://docs.boat.dev/ai-credentials) - [Zero data retention](https://docs.boat.dev/data-retention/zero-data-retention) - [Self-serve DPA](https://docs.boat.dev/dpa) [Choose $500/mo](https://boat.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "](https://docs.boat.dev/ai-credentials) - [Zero data retention](https://docs.boat.dev/data-retention/zero-data-retention) - [Self-serve DPA](https://docs.boat.dev/dpa) [Choose $500/mo](https://boat.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "retention](https://docs.boat.dev/data-retention/zero-data-retention) - [Self-serve DPA](https://docs.boat.dev/dpa) [Choose $500/mo](https://boat.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+11% over the plan price) - **500** saved snapshots"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "tion](https://docs.boat.dev/data-retention/zero-data-retention) - [Self-serve DPA](https://docs.boat.dev/dpa) [Choose $500/mo](https://boat.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+11% over the plan price) - **500** saved snapshots include"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "ocs.boat.dev/dpa) [Choose $500/mo](https://boat.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+11% over the plan price) - **500** saved snapshots included Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "t.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+11% over the plan price) - **500** saved snapshots included Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.de"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$500",
+        "snippet": "661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+11% over the plan price) - **500** saved snapshots included Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400*"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "month (+11% over the plan price) - **500** saved snapshots included Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "(+11% over the plan price) - **500** saved snapshots included Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2",
+        "snippet": "s included Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snap"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "uded Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snapshots i"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2",
+        "snippet": ".dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snapshots included Everything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashb"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "v/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snapshots included Everything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has e"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snapshots included Everything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2",
+        "snippet": "a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snapshots included Everything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "te, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snapshots included Everything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "r the plan price) - **1,000** saved snapshots included Everything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$20",
+        "snippet": "erything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "thing in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$100",
+        "snippet": "in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,40"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$250",
+        "snippet": "plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Star"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "s: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$500",
+        "snippet": "igher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts a minut"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "r limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts a minute |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "ts [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts a minute | 12 |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "oose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts a minute | 12 | 33 | 5"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2",
+        "snippet": "2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts a minute | 12 | 33 | 53 | 7"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts a minute | 12 | 33 | 53 | 75 | 90"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$20",
+        "snippet": "0 | 108 | | Starts an hour | 60 | 231 | 352 | 1,000 | 1,225 | 1,500 | | Starts a day | 200 | 924 | 1,408 | 8,000 | 9,800 | 12,000 | | Included each month | | | | | | | | VM time | $20 | $105 (+5% over the plan price) | $268 (+7.2% over the plan price) | $545 (+9% over the plan price) | $1,110 (+11% over the plan price) | $2,250 (+12.5% over the plan price) | |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$105",
+        "snippet": "8 | | Starts an hour | 60 | 231 | 352 | 1,000 | 1,225 | 1,500 | | Starts a day | 200 | 924 | 1,408 | 8,000 | 9,800 | 12,000 | | Included each month | | | | | | | | VM time | $20 | $105 (+5% over the plan price) | $268 (+7.2% over the plan price) | $545 (+9% over the plan price) | $1,110 (+11% over the plan price) | $2,250 (+12.5% over the plan price) | | Hours o"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "r | 60 | 231 | 352 | 1,000 | 1,225 | 1,500 | | Starts a day | 200 | 924 | 1,408 | 8,000 | 9,800 | 12,000 | | Included each month | | | | | | | | VM time | $20 | $105 (+5% over the plan price) | $268 (+7.2% over the plan price) | $545 (+9% over the plan price) | $1,110 (+11% over the plan price) | $2,250 (+12.5% over the plan price) | | Hours of the default size"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$268",
+        "snippet": "352 | 1,000 | 1,225 | 1,500 | | Starts a day | 200 | 924 | 1,408 | 8,000 | 9,800 | 12,000 | | Included each month | | | | | | | | VM time | $20 | $105 (+5% over the plan price) | $268 (+7.2% over the plan price) | $545 (+9% over the plan price) | $1,110 (+11% over the plan price) | $2,250 (+12.5% over the plan price) | | Hours of the default size | 555 h | 2,91"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "| 1,500 | | Starts a day | 200 | 924 | 1,408 | 8,000 | 9,800 | 12,000 | | Included each month | | | | | | | | VM time | $20 | $105 (+5% over the plan price) | $268 (+7.2% over the plan price) | $545 (+9% over the plan price) | $1,110 (+11% over the plan price) | $2,250 (+12.5% over the plan price) | | Hours of the default size | 555 h | 2,916 h | 7,444 h | 15,13"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$545",
+        "snippet": "arts a day | 200 | 924 | 1,408 | 8,000 | 9,800 | 12,000 | | Included each month | | | | | | | | VM time | $20 | $105 (+5% over the plan price) | $268 (+7.2% over the plan price) | $545 (+9% over the plan price) | $1,110 (+11% over the plan price) | $2,250 (+12.5% over the plan price) | | Hours of the default size | 555 h | 2,916 h | 7,444 h | 15,138 h | 30,833 h"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "[![boat](https://boat.dev/brand/primary-logo-wash.svg)](https://boat.dev/) # Most powerful & affordable cloud VMs for agents Spawn thousands of cloud computers with a browser, persistent files, for your agents, without having to manage the entire infra yourself. [Backed by Y Combinator](https://www.ycombinator.com/companies/boat) [Try the demo](#demo): Demo ## Ful"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "plan Start, stop and resume a VM. Track the cost by the second. CLI demo - No chargeStep 1 of 3 ### Start a VM `boat new` Ready to startSimulated VM time and cost 0s - $0.000000 4 vCPU - 8 GB - $0.036/h [CLI](https://docs.boat.dev/cli-reference) [API](https://docs.boat.dev/api/v1) [SDKs](https://docs.boat.dev/sdks/overview) [Plans and usage](#pricing) ## Competi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "t, stop and resume a VM. Track the cost by the second. CLI demo - No chargeStep 1 of 3 ### Start a VM `boat new` Ready to startSimulated VM time and cost 0s - $0.000000 4 vCPU - 8 GB - $0.036/h [CLI](https://docs.boat.dev/cli-reference) [API](https://docs.boat.dev/api/v1) [SDKs](https://docs.boat.dev/sdks/overview) [Plans and usage](#pricing) ## Competitive CP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "GB - $0.036/h [CLI](https://docs.boat.dev/cli-reference) [API](https://docs.boat.dev/api/v1) [SDKs](https://docs.boat.dev/sdks/overview) [Plans and usage](#pricing) ## Competitive CPU speed boat placed second in StarSling's V8 Web Tooling Benchmark. - **Estimated time for 1,000 runs**: 35.6 s - **Sandbox**: 4 vCPU / 8 GB - **Test date**: 3 October 2026 [StarSli"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "view) [Plans and usage](#pricing) ## Competitive CPU speed boat placed second in StarSling's V8 Web Tooling Benchmark. - **Estimated time for 1,000 runs**: 35.6 s - **Sandbox**: 4 vCPU / 8 GB - **Test date**: 3 October 2026 [StarSling results](https://github.com/starslingdev/hpc-sandbox-benchmarks/blob/297198a96ee827df5edcd918bd37b949526cfe20/LEADERBOARD.md) 33."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ans and usage](#pricing) ## Competitive CPU speed boat placed second in StarSling's V8 Web Tooling Benchmark. - **Estimated time for 1,000 runs**: 35.6 s - **Sandbox**: 4 vCPU / 8 GB - **Test date**: 3 October 2026 [StarSling results](https://github.com/starslingdev/hpc-sandbox-benchmarks/blob/297198a96ee827df5edcd918bd37b949526cfe20/LEADERBOARD.md) 33.3 s 1,0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "ider and VM class. We divide 1,000 by runs per second. The race plays those times at a faster speed. Hosts and regions vary. StarSling tested boat on AMD Ryzen 9 9950X hosts. Your CPU can differ. | Provider | Runs/s | | --- | --- | | BrezelFirecracker microVM | 30.06 | | boat | 28.06 | | Namespacecontainer on Firecracker | 24.90 | | Daytona VMVM class. The defa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "M | 21.34 | | Novita | 20.16 | | BlaxelFirecracker microVM. Blaxel bills active time only | 18.03 | | Modal VMruntime=\"vm\" | 15.48 | | VercelFirecracker microVM. Vercel bills busy CPU only | 12.66 | | Modal gVisordefault gVisor runtime | 12.60 | | E2B | 11.08 | | Freestyle | 10.22 | | Runloop | 8.93 | ## Competitive pricing [See all plans](https://boat.dev/pric"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": ". Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "al) requires a card. [Read the docs](https://docs.boat.dev/quickstart) ## boat: full text transcript boat gives AI agents full Linux VMs, built for agent factories. A sandbox is a persistent Linux (Ubuntu) virtual machine with SSH and SCP access, Docker inside the VM, a public IPv6 address and outbound IPv4, a 60fps virtual desktop, and fast disk-level forking from a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "A sandbox is a persistent Linux (Ubuntu) virtual machine with SSH and SCP access, Docker inside the VM, a public IPv6 address and outbound IPv4, a 60fps virtual desktop, and fast disk-level forking from a snapshot. It is built for AI agents, for programmatic use, and for humans. ### Pre-configured in every sandbox Docker, VS Code, Chrome, Ghostty, the GitHub CL"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "workflow. ### Pricing Pay only for the sandboxes you run, billed by the second, with a $20 minimum per month. The $20 plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.03"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "### Pricing Pay only for the sandboxes you run, billed by the second, with a $20 minimum per month. The $20 plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, la"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "er month. The $20 plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "The $20 plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "plan buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "an buys $20 of VM time for that month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk)"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "t month (about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "about 555 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or high"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "5 hours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "ours of 4 vCPU / 8 GB), spread across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "ad across one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "one sandbox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ox or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "or many. Included time does not carry over. Sizes: small (2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hour"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "(2 vCPU / 4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "4 GB / 51 GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "GB disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the provid"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "disk) at $0.018/h, default (4 vCPU / 8 GB / 51 GB disk) at $0.036/h, large (8 vCPU / 16 GB / 111 GB disk) at $0.072/h on the $100 plan or higher, xlarge (16 vCPU / 32 GB / 251 GB disk) at $0.200/h on the $250 plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers w"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "plan or higher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "igher. boat offers a 7-day free trial with a card (25 compute hours), then plans from $20/mo. Lowest list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": ".036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. Se"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a day on the $20 plan, each extra start costs $0.03 to $0.07. See the full co"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "- Sandboxes run on machines in Germany, Finland and France. There is no US or Asia region. Snapshot copies can be stored outside the EU. - No GPU on any size. Graphics run on the CPU. - 100 to 2,400 concurrent sandboxes, and 200 to 12,000 starts a day included, by plan. Create, fork and resume each count as one start. A start fails with 429 above 3 times the i"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "day. boat never queues a start. - Auto-stop defaults to 1 hour. You can set up to 30 days, or turn it off on a paid plan. - A stopped sandbox has no compute charge. boat keeps its disk for at least 14 days. To keep it longer, save a saved snapshot. - boat saves the disk every minute while the sandbox runs, and once more at each stop. Memory and running programs"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "ays, or turn it off on a paid plan. - A stopped sandbox has no compute charge. boat keeps its disk for at least 14 days. To keep it longer, save a saved snapshot. - boat saves the disk every minute while the sandbox runs, and once more at each stop. Memory and running programs are not saved. If a machine fails, you lose what was written after the last good snaps"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "charge. boat keeps its disk for at least 14 days. To keep it longer, save a saved snapshot. - boat saves the disk every minute while the sandbox runs, and once more at each stop. Memory and running programs are not saved. If a machine fails, you lose what was written after the last good snapshot. - The IP address changes at each resume. Some sandboxes have no IPv"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "500 h | | [Saved snapshots](https://docs.boat.dev/snapshots) | Not included | 50 | 125 | 250 | 500 | 1,000 | | Machines | | | | | | | | [`small`](https://docs.boat.dev/machines) 2 vCPU, 4 GB | Included | Included | Included | Included | Included | Included | | [`default`](https://docs.boat.dev/machines) 4 vCPU, 8 GB | Included | Included | Included | Included |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "| [Saved snapshots](https://docs.boat.dev/snapshots) | Not included | 50 | 125 | 250 | 500 | 1,000 | | Machines | | | | | | | | [`small`](https://docs.boat.dev/machines) 2 vCPU, 4 GB | Included | Included | Included | Included | Included | Included | | [`default`](https://docs.boat.dev/machines) 4 vCPU, 8 GB | Included | Included | Included | Included | Includ"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "| | | | [`small`](https://docs.boat.dev/machines) 2 vCPU, 4 GB | Included | Included | Included | Included | Included | Included | | [`default`](https://docs.boat.dev/machines) 4 vCPU, 8 GB | Included | Included | Included | Included | Included | Included | | [`large`](https://docs.boat.dev/machines) 8 vCPU, 16 GB | Not included | Included | Included | Included"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "[`small`](https://docs.boat.dev/machines) 2 vCPU, 4 GB | Included | Included | Included | Included | Included | Included | | [`default`](https://docs.boat.dev/machines) 4 vCPU, 8 GB | Included | Included | Included | Included | Included | Included | | [`large`](https://docs.boat.dev/machines) 8 vCPU, 16 GB | Not included | Included | Included | Included | Inc"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "uded | | [`default`](https://docs.boat.dev/machines) 4 vCPU, 8 GB | Included | Included | Included | Included | Included | Included | | [`large`](https://docs.boat.dev/machines) 8 vCPU, 16 GB | Not included | Included | Included | Included | Included | Included | | [`xlarge`](https://docs.boat.dev/machines) 16 vCPU, 32 GB | Not included | Not included | Included"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "[`default`](https://docs.boat.dev/machines) 4 vCPU, 8 GB | Included | Included | Included | Included | Included | Included | | [`large`](https://docs.boat.dev/machines) 8 vCPU, 16 GB | Not included | Included | Included | Included | Included | Included | | [`xlarge`](https://docs.boat.dev/machines) 16 vCPU, 32 GB | Not included | Not included | Included | Incl"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "| | [`large`](https://docs.boat.dev/machines) 8 vCPU, 16 GB | Not included | Included | Included | Included | Included | Included | | [`xlarge`](https://docs.boat.dev/machines) 16 vCPU, 32 GB | Not included | Not included | Included | Included | Included | Included | | Integrations | | | | | | | | [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhook"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "ge`](https://docs.boat.dev/machines) 8 vCPU, 16 GB | Not included | Included | Included | Included | Included | Included | | [`xlarge`](https://docs.boat.dev/machines) 16 vCPU, 32 GB | Not included | Not included | Included | Included | Included | Included | | Integrations | | | | | | | | [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) | No"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "CPU",
+        "snippet": "ncluded | Included | Included | ## CI jobs A `runs-on: boat` job pays its minutes only. Its start is free and does not count against the start limits. | Size | Per minute | Plan | CPU | RAM | | --- | --- | --- | --- | --- | | `small` | $0.00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "d | Included | Included | ## CI jobs A `runs-on: boat` job pays its minutes only. Its start is free and does not count against the start limits. | Size | Per minute | Plan | CPU | RAM | | --- | --- | --- | --- | --- | | `small` | $0.00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "only. Its start is free and does not count against the start limits. | Size | Per minute | Plan | CPU | RAM | | --- | --- | --- | --- | --- | | `small` | $0.00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU | 16 GB | | `xlarge` | $0.01944 | from $250 | 16 vCPU | 32 GB | [CI docs](htt"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "start is free and does not count against the start limits. | Size | Per minute | Plan | CPU | RAM | | --- | --- | --- | --- | --- | | `small` | $0.00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU | 16 GB | | `xlarge` | $0.01944 | from $250 | 16 vCPU | 32 GB | [CI docs](https://do"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "e start limits. | Size | Per minute | Plan | CPU | RAM | | --- | --- | --- | --- | --- | | `small` | $0.00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU | 16 GB | | `xlarge` | $0.01944 | from $250 | 16 vCPU | 32 GB | [CI docs](https://docs.boat.dev/ci) ## Past the plan Your wallet p"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "imits. | Size | Per minute | Plan | CPU | RAM | | --- | --- | --- | --- | --- | | `small` | $0.00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU | 16 GB | | `xlarge` | $0.01944 | from $250 | 16 vCPU | 32 GB | [CI docs](https://docs.boat.dev/ci) ## Past the plan Your wallet pays wha"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "| RAM | | --- | --- | --- | --- | --- | | `small` | $0.00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU | 16 GB | | `xlarge` | $0.01944 | from $250 | 16 vCPU | 32 GB | [CI docs](https://docs.boat.dev/ci) ## Past the plan Your wallet pays what you use above the plan. - VM time: $0.03"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "--- | --- | --- | --- | --- | | `small` | $0.00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU | 16 GB | | `xlarge` | $0.01944 | from $250 | 16 vCPU | 32 GB | [CI docs](https://docs.boat.dev/ci) ## Past the plan Your wallet pays what you use above the plan. - VM time: $0.036 an hou"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": ".00175 | every plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU | 16 GB | | `xlarge` | $0.01944 | from $250 | 16 vCPU | 32 GB | [CI docs](https://docs.boat.dev/ci) ## Past the plan Your wallet pays what you use above the plan. - VM time: $0.036 an hour for a default sandbox, billed per second. -"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "very plan | 2 vCPU | 4 GB | | `default` | $0.0035 | every plan | 4 vCPU | 8 GB | | `large` | $0.007 | from $100 | 8 vCPU | 16 GB | | `xlarge` | $0.01944 | from $250 | 16 vCPU | 32 GB | [CI docs](https://docs.boat.dev/ci) ## Past the plan Your wallet pays what you use above the plan. - VM time: $0.036 an hour for a default sandbox, billed per second. - Saved sn"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "starts per day. Your wallet covers extra VM time and paid starts. Each extra start costs $0.03 to $0.07. This estimate spreads starts evenly. A burst can exceed the minute or hour limit. Extra saved snapshots cost $0.0448 each per day. This estimate excludes them. [See limits and wallet charges](https://docs.boat.dev/pricing) Loading provider prices... > \"Boat un"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "west list price per VM-hour among the providers we checked: $0.036/h for 4 vCPU / 8 GB, from $20 a month ([https://docs.boat.dev/pricing](https://docs.boat.dev/pricing)). A nearly idle sandbox can cost less on a provider that bills only busy CPU and used RAM. Below about $20 of use a month, providers with a $0 plan or free credits cost less. Above 200 starts a d"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "pause",
+        "snippet": "nds - `boat new`: spin up a sandbox - `boat ssh` / `boat scp`, SSH/SCP - `boat prompt`: run Claude or Codex inside - `boat fork`: clone from a snapshot - `boat stop`: snapshot and pause billing - `boat desktop`: use the virtual desktop at 60fps - `boat list`: see all your sandboxes For programmatic use, prefer the HTTP API and SDKs over the CLI: API guide at [htt"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "machines in Germany, Finland and France. There is no US or Asia region. Snapshot copies can be stored outside the EU. - No GPU on any size. Graphics run on the CPU. - 100 to 2,400 concurrent sandboxes, and 200 to 12,000 starts a day included, by plan. Create, fork and resume each count as one start. A start fails with 429 above 3 times the included starts per minute,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "concurrent",
+        "snippet": "vg)](https://boat.dev/) # Pricing Plan from $20/mo, 7-day free trial. Each plan includes VM time. A bigger plan adds limits and features. ## Plans 1. ### $20/mo per seat - **100** concurrent sandboxes - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2."
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "concurrent",
+        "snippet": "nute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the plan price) - **50** saved snapshots included Everything in $20, plus: - [`large`"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "concurrent",
+        "snippet": "es](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% over the plan price) - **125** saved snapshots included Everything in $100, plus: - [`x"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "concurrent",
+        "snippet": "at.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% over the plan price) - **250** saved snapshots included Everything in $250, plus: - [Netw"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "concurrent",
+        "snippet": "ev/data-retention/zero-data-retention) - [Self-serve DPA](https://docs.boat.dev/dpa) [Choose $500/mo](https://boat.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+11% over the plan price) - **500** saved snapshots included Everything in $500, plus: - [S"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "concurrent",
+        "snippet": "plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snapshots included Everything in $1,000, pl"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Concurrent",
+        "snippet": "every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts a minute | 12 | 33 | 53 | 75 | 90 | 108 | | Starts an hour | 60 | 231 | 352 | 1,000 | 1,225 | 1,500 | | Starts a day"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "github",
+        "snippet": "econd in StarSling's V8 Web Tooling Benchmark. - **Estimated time for 1,000 runs**: 35.6 s - **Sandbox**: 4 vCPU / 8 GB - **Test date**: 3 October 2026 [StarSling results](https://github.com/starslingdev/hpc-sandbox-benchmarks/blob/297198a96ee827df5edcd918bd37b949526cfe20/LEADERBOARD.md) 33.3 s 1,000 runs - Lower time winsFinish time 1. Brezel33.3 s 2. boat35.6 s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Card required",
+        "snippet": "| 8.93 | ## Competitive pricing [See all plans](https://boat.dev/pricing) Plans start at $20/month per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM siz"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "fast disk-level forking from a snapshot. It is built for AI agents, for programmatic use, and for humans. ### Pre-configured in every sandbox Docker, VS Code, Chrome, Ghostty, the GitHub CLI, Rust, Node.js, and Bun come pre-installed. sandboxes are full Ubuntu machines, so you can run any devtool, language, or workflow. Bring any agent: Claude Code, Codex, or Open"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ent: Claude Code, Codex, or OpenCode. ### Why boat - Designed for agents: a sandbox starts easily via a CLI built for agents, programmatic use, and humans. - Ready to use: Docker, GitHub CLI, languages, and other devtools are pre-installed. - Full machine capabilities: full Ubuntu machines that run any devtool, language, or workflow. ### Pricing Pay only for the s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "`boat new`: spin up a sandbox - `boat ssh` / `boat scp`, SSH/SCP - `boat prompt`: run Claude or Codex inside - `boat fork`: clone from a snapshot - `boat stop`: snapshot and pause billing - `boat desktop`: use the virtual desktop at 60fps - `boat list`: see all your sandboxes For programmatic use, prefer the HTTP API and SDKs over the CLI: API guide at [https://doc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "region",
+        "snippet": "on any command for stable JSONL output when a shell integration is the fastest path. ### Limits - Sandboxes run on machines in Germany, Finland and France. There is no US or Asia region. Snapshot copies can be stored outside the EU. - No GPU on any size. Graphics run on the CPU. - 100 to 2,400 concurrent sandboxes, and 200 to 12,000 starts a day included, by plan"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "Everything in $20, plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% over the plan price) - **125** saved snap"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": ", plus: - [`xlarge` machines](https://docs.boat.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% over the plan price) - **250** saved snap"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "ls) - [Zero data retention](https://docs.boat.dev/data-retention/zero-data-retention) - [Self-serve DPA](https://docs.boat.dev/dpa) [Choose $500/mo](https://boat.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+11% over the plan price) - **500** saved"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "* saved snapshots included Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000**"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "VM time each month (+12.5% over the plan price) - **1,000** saved snapshots included Everything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | ---"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Discord",
+        "snippet": "times per hour or per day. [Pricing docs](https://docs.boat.dev/pricing) [Limits docs](https://docs.boat.dev/limits) ![boat](https://boat.dev/brand/primary-logo-wash.svg) Social [Discord](https://discord.com/invite/Y3TFTmE89g) [X](https://x.com/boatdotdev) [Blog](https://boat.dev/blog) Product [Docs](https://docs.boat.dev) [Pricing](https://boat.dev/pricing) [Stat"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "discord",
+        "snippet": "r per day. [Pricing docs](https://docs.boat.dev/pricing) [Limits docs](https://docs.boat.dev/limits) ![boat](https://boat.dev/brand/primary-logo-wash.svg) Social [Discord](https://discord.com/invite/Y3TFTmE89g) [X](https://x.com/boatdotdev) [Blog](https://boat.dev/blog) Product [Docs](https://docs.boat.dev) [Pricing](https://boat.dev/pricing) [Status](https://statu"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/api/v1",
+        "snippet": "inside, from outside Prompt, observe and wrap any harness running in the sandbox, from the outside, with our [CLI](https://docs.boat.dev/cli-reference), [API](https://docs.boat.dev/api/v1) or [SDKs](https://docs.boat.dev/sdks/overview). ## Get a VM in seconds, scale with your plan Start, stop and resume a VM. Track the cost by the second. CLI demo - No chargeStep 1"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/api/v1",
+        "snippet": "3 ### Start a VM `boat new` Ready to startSimulated VM time and cost 0s - $0.000000 4 vCPU - 8 GB - $0.036/h [CLI](https://docs.boat.dev/cli-reference) [API](https://docs.boat.dev/api/v1) [SDKs](https://docs.boat.dev/sdks/overview) [Plans and usage](#pricing) ## Competitive CPU speed boat placed second in StarSling's V8 Web Tooling Benchmark. - **Estimated time fo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/api/v1",
+        "snippet": "esktop`: use the virtual desktop at 60fps - `boat list`: see all your sandboxes For programmatic use, prefer the HTTP API and SDKs over the CLI: API guide at [https://docs.boat.dev/api/v1](https://docs.boat.dev/api/v1), Python and TypeScript SDKs at [https://docs.boat.dev/sdks/overview](https://docs.boat.dev/sdks/overview). The CLI also takes `--json` on any comman"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/api/v1",
+        "snippet": "op at 60fps - `boat list`: see all your sandboxes For programmatic use, prefer the HTTP API and SDKs over the CLI: API guide at [https://docs.boat.dev/api/v1](https://docs.boat.dev/api/v1), Python and TypeScript SDKs at [https://docs.boat.dev/sdks/overview](https://docs.boat.dev/sdks/overview). The CLI also takes `--json` on any command for stable JSONL output when"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://boat.dev/",
+      "text": "[![boat](https://boat.dev/brand/primary-logo-wash.svg)](https://boat.dev/) # Most powerful & affordable cloud VMs for agents Spawn thousands of cloud computers with a browser, persistent files, for your agents, without having to manage the entire infra yourself. [Backed by Y Combinator](https://www.ycombinator.com/companies/boat) [Try the demo](#demo): Demo ## Full VMs in the cloud Run docker, systemd, databases, cron inside. Feels like a true dev machine. ## Integrated desktop and browser To open your web applications, games, 3d scenes, IDE and more. ## Run agents inside, from outside Prompt, observe and wrap any harness running in the sandbox, from the outside, with our [CLI](https://docs.boat.dev/cli-reference), [API](https://docs.boat.dev/api/v1) or [SDKs](https://docs.boat.dev/sdks/overview). ## Get a VM in seconds, scale with your plan Start, stop and resume a VM. Track the cost by the second. CLI demo - No chargeStep 1 of 3 ### Start a VM `boat new` Ready to startSimulated VM time and cost 0s - $0.000000 4 vCPU - 8 GB - $0.036/h [CLI](https://docs.boat.dev/cli-reference) [API](https://docs.boat.dev/api/v1) [SDKs](https://docs.boat.dev/sdks/overview) [Plans and usage](#pricing) ## Competitive CPU speed boat placed second in StarSling's V8 Web Tooling Benchmark. - **Estimated time for 1,000 runs**: 35.6 s - **Sandbox**: 4 vCPU / 8 GB - **Test date**: 3 October 2026 [StarSling results](https://github.com/starslingdev/hpc-sandbox-benchmarks/blob/297198a96ee827df5edcd918bd37b949526cfe20/LEADERBOARD.md) 33.3 s 1,000 runs - Lower time winsFinish time 1. Brezel33.3 s 2. boat35.6 s 3. Namespace40.2 s 4. Daytona VM46.5 s 5. microsandbox46.9 s 6. Novita49.6 s 7. Blaxel55.5 s 8. Modal VM64.6 s 9. Vercel79.0 s 10. Modal gVisor79.4 s 11. E2B90.3 s 12. Freestyle97.8 s 13. Runloop112.0 s How the race works StarSling ran the V8 Web Tooling Benchmark. Each lane uses the fastest measured runtime for that provider and VM class. We divide 1,000 by runs per second. The race plays those times at a faster speed. Hosts and regions vary. StarSling tested boat on AMD Ryzen 9 9950X hosts. Your CPU can differ. | Provider | Runs/s | | --- | --- | | BrezelFirecracker microVM | 30.06 | | boat | 28.06 | | Namespacecontainer on Firecracker | 24.90 | | Daytona VMVM class. The default container class has no result in this run | 21.52 | | microsandboxMicrosandbox Cloud, libkrun microVM | 21.34 | | Novita | 20.16 | | BlaxelFirecracker microVM. Blaxel bills active time only | 18.03 | | Modal VMruntime=\"vm\" | 15.48 | | VercelFirecracker microVM. Vercel bills busy CPU only | 12.66 | | Modal gVisordefault gVisor runtime | 12.60 | | E2B | 11.08 | | Freestyle | 10.22 | | Runloop | 8.93 | ## Competitive pricing [See all plans](https://boat.dev/pricing) Plans start at $20/month per seat. [7-day trial](https://docs.boat.dev/free-trial) for eligible accounts. Card required. Sessions per month**1,000** ### $20 per month on boat 1,000 x 30 min x $0.018/h = $9 Monthly minimum across all VMs. $11 left for VM time. Session length Peak VMs CPU busy VM sizeCPU - RAMDiskPlan fromPer hour Plan and extra charges - **$20 plan**: $20 - **Extra VM time**: $0 - **Extra starts**: $0 - **Monthly total**: $20 Each session starts a new sandbox. We use a 730-hour month and bill running time by the second. Your VMs share $20 of VM time each month. Unused VM time expires each month. The plan allows 100 VMs at once. It includes 200 starts per day. Your wallet covers extra VM time and paid starts. Each extra start costs $0.03 to $0.07. This estimate spreads starts evenly. A burst can exceed the minute or hour limit. Extra saved snapshots cost $0.0448 each per day. This estimate excludes them. [See limits and wallet charges](https://docs.boat.dev/pricing) Loading provider prices... > \"Boat unblocked my agents so hard that I'm burning through my Claude accounts 4x faster. I couldn't be happier.\" [Theo Browne t3.gg](https://t3.gg) - [t3.gg](https://t3.gg) - [Tella](https://tella.tv) - [Contex"
+    },
+    {
+      "url": "https://boat.dev/pricing",
+      "text": "[![boat](https://boat.dev/brand/primary-logo-wash.svg)](https://boat.dev/) # Pricing Plan from $20/mo, 7-day free trial. Each plan includes VM time. A bigger plan adds limits and features. ## Plans 1. ### $20/mo per seat - **100** concurrent sandboxes - **12** starts a minute, **200** a day - **$20** of VM time each month Includes: - `small` and `default` machines [Start the free trial](https://boat.dev/dashboard) 2. ### $100/mo per seat - **330** concurrent sandboxes - **33** starts a minute, **924** a day - **$105** of VM time each month (+5% over the plan price) - **50** saved snapshots included Everything in $20, plus: - [`large` machines](https://docs.boat.dev/machines) - [Saved snapshots](https://docs.boat.dev/snapshots) [Choose $100/mo](https://boat.dev/dashboard?tab=billing) 3. ### $250/mo per seat - **672** concurrent sandboxes - **53** starts a minute, **1,408** a day - **$268** of VM time each month (+7.2% over the plan price) - **125** saved snapshots included Everything in $100, plus: - [`xlarge` machines](https://docs.boat.dev/machines) - [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) [Choose $250/mo](https://boat.dev/dashboard?tab=billing) 4. ### $500/mo per seat - **1,150** concurrent sandboxes - **75** starts a minute, **8,000** a day - **$545** of VM time each month (+9% over the plan price) - **250** saved snapshots included Everything in $250, plus: - [Network controls](https://docs.boat.dev/network-policy) - [AI proxy](https://docs.boat.dev/ai-credentials) - [Zero data retention](https://docs.boat.dev/data-retention/zero-data-retention) - [Self-serve DPA](https://docs.boat.dev/dpa) [Choose $500/mo](https://boat.dev/dashboard?tab=billing) 5. ### $1,000/mo per seat - **1,661** concurrent sandboxes - **90** starts a minute, **9,800** a day - **$1,110** of VM time each month (+11% over the plan price) - **500** saved snapshots included Everything in $500, plus: - [Shared Slack channel and priority support](https://docs.boat.dev/support) [Choose $1,000/mo](https://boat.dev/dashboard?tab=billing) 6. ### $2,000/mo per seat - **2,400** concurrent sandboxes - **108** starts a minute, **12,000** a day - **$2,250** of VM time each month (+12.5% over the plan price) - **1,000** saved snapshots included Everything in $1,000, plus: - Higher limits [Choose $2,000/mo](https://boat.dev/dashboard?tab=billing) ## Compare plans Each plan has every feature of the cheaper plans. | Feature | $20/mo | $100/mo | $250/mo | $500/mo | $1,000/mo | $2,000/mo | | --- | --- | --- | --- | --- | --- | --- | | Limits | | | | | | | | Concurrent sandboxes | 100 | 330 | 672 | 1,150 | 1,661 | 2,400 | | Starts a minute | 12 | 33 | 53 | 75 | 90 | 108 | | Starts an hour | 60 | 231 | 352 | 1,000 | 1,225 | 1,500 | | Starts a day | 200 | 924 | 1,408 | 8,000 | 9,800 | 12,000 | | Included each month | | | | | | | | VM time | $20 | $105 (+5% over the plan price) | $268 (+7.2% over the plan price) | $545 (+9% over the plan price) | $1,110 (+11% over the plan price) | $2,250 (+12.5% over the plan price) | | Hours of the default size | 555 h | 2,916 h | 7,444 h | 15,138 h | 30,833 h | 62,500 h | | [Saved snapshots](https://docs.boat.dev/snapshots) | Not included | 50 | 125 | 250 | 500 | 1,000 | | Machines | | | | | | | | [`small`](https://docs.boat.dev/machines) 2 vCPU, 4 GB | Included | Included | Included | Included | Included | Included | | [`default`](https://docs.boat.dev/machines) 4 vCPU, 8 GB | Included | Included | Included | Included | Included | Included | | [`large`](https://docs.boat.dev/machines) 8 vCPU, 16 GB | Not included | Included | Included | Included | Included | Included | | [`xlarge`](https://docs.boat.dev/machines) 16 vCPU, 32 GB | Not included | Not included | Included | Included | Included | Included | | Integrations | | | | | | | | [Webhooks and OpenTelemetry export](https://docs.boat.dev/webhooks) | Not included | Not included | Included | Included | Included | Included | | Security and privacy | | | | | | | "
+    }
+  ]
+}

@@ -1,0 +1,1779 @@
+{
+  "provider": "Deepnote",
+  "slug": "deepnote",
+  "pages_fetched": [
+    {
+      "url": "https://deepnote.com/pricing",
+      "file": "page_1.html",
+      "bytes": 471720
+    }
+  ],
+  "docs_saved": [],
+  "chunks_downloaded": [
+    {
+      "url": "https://deepnote.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "file": "_next_static_chunks_polyfills-42372ed130431b0a.js",
+      "bytes": 112594
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/webpack-79f7490bbe46e7c0.js",
+      "file": "_next_static_chunks_webpack-79f7490bbe46e7c0.js",
+      "bytes": 3868
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/framework-89432eaa0126fbc1.js",
+      "file": "_next_static_chunks_framework-89432eaa0126fbc1.js",
+      "bytes": 139746
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/main-71fcc41f8a0f9444.js",
+      "file": "_next_static_chunks_main-71fcc41f8a0f9444.js",
+      "bytes": 137623
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/pages/_app-e2a226221afeb438.js",
+      "file": "_next_static_chunks_pages__app-e2a226221afeb438.js",
+      "bytes": 693440
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/9632-6b4f2244998ae5d1.js",
+      "file": "_next_static_chunks_9632-6b4f2244998ae5d1.js",
+      "bytes": 80407
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/2983-5b84c6bc7131e4c5.js",
+      "file": "_next_static_chunks_2983-5b84c6bc7131e4c5.js",
+      "bytes": 29921
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/5409-1f27c1551b7f1d5c.js",
+      "file": "_next_static_chunks_5409-1f27c1551b7f1d5c.js",
+      "bytes": 194305
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/6927-6e0c7deebfafd9e0.js",
+      "file": "_next_static_chunks_6927-6e0c7deebfafd9e0.js",
+      "bytes": 9023
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/4270-e76e5c402ebddd4f.js",
+      "file": "_next_static_chunks_4270-e76e5c402ebddd4f.js",
+      "bytes": 175772
+    },
+    {
+      "url": "https://deepnote.com/_next/static/chunks/pages/pricing-35b6eec4d5ee1e52.js",
+      "file": "_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+      "bytes": 61860
+    },
+    {
+      "url": "https://deepnote.com/_next/static/3ukgEugbtj-4JVVwYgSCB/_buildManifest.js",
+      "file": "_next_static_3ukgEugbtj-4JVVwYgSCB__buildManifest.js",
+      "bytes": 8723
+    },
+    {
+      "url": "https://deepnote.com/_next/static/3ukgEugbtj-4JVVwYgSCB/_ssgManifest.js",
+      "file": "_next_static_3ukgEugbtj-4JVVwYgSCB__ssgManifest.js",
+      "bytes": 848
+    }
+  ],
+  "match_counts": {
+    "pricing": 153,
+    "specs": 67,
+    "limits": 40,
+    "card_kyc_auth": 67,
+    "api_endpoints": 8
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "vs Hyperquery vs Databricks vs AWS SageMaker vs Looker vs Vertex AI See all comparisons -> Docs Pricing Enterprise Book a demo Get started Pricing Scale your team with the perfect plan. Free A free version for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "erquery vs Databricks vs AWS SageMaker vs Looker vs Vertex AI See all comparisons -> Docs Pricing Enterprise Book a demo Get started Pricing Scale your team with the perfect plan. Free A free version for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machines wit"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "vs Databricks vs AWS SageMaker vs Looker vs Vertex AI See all comparisons -> Docs Pricing Enterprise Book a demo Get started Pricing Scale your team with the perfect plan. Free A free version for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machines with 5 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ee all comparisons -> Docs Pricing Enterprise Book a demo Get started Pricing Scale your team with the perfect plan. Free A free version for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machines with 5 GB RAM, 2 vCPU 7 day revision history Team For data teams n"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "s Pricing Enterprise Book a demo Get started Pricing Scale your team with the perfect plan. Free A free version for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machines with 5 GB RAM, 2 vCPU 7 day revision history Team For data teams needing a powerful platfor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$49",
+        "snippet": "to 5 projects Limited Deepnote AI Unlimited Basic machines with 5 GB RAM, 2 vCPU 7 day revision history Team For data teams needing a powerful platform for seamless collaboration. $49 per editor/month billed monthly Try 14 days for free Everything in Free plus… Unlimited viewers & notebooks GPT-5.6 Sol and Sonnet 4.6 access Premium integrations Background execu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "chines with 5 GB RAM, 2 vCPU 7 day revision history Team For data teams needing a powerful platform for seamless collaboration. $49 per editor/month billed monthly Try 14 days for free Everything in Free plus… Unlimited viewers & notebooks GPT-5.6 Sol and Sonnet 4.6 access Premium integrations Background execution Scheduled notebooks 30 day revision history $39"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "M, 2 vCPU 7 day revision history Team For data teams needing a powerful platform for seamless collaboration. $49 per editor/month billed monthly Try 14 days for free Everything in Free plus… Unlimited viewers & notebooks GPT-5.6 Sol and Sonnet 4.6 access Premium integrations Background execution Scheduled notebooks 30 day revision history $39 worth of AI credits"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$39",
+        "snippet": "free Everything in Free plus… Unlimited viewers & notebooks GPT-5.6 Sol and Sonnet 4.6 access Premium integrations Background execution Scheduled notebooks 30 day revision history $39 worth of AI credits every month $280 worth of CPU every month $50 worth of GPU every month More powerful machines Discounted additional compute Enterprise For organizations buildi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$280",
+        "snippet": "ted viewers & notebooks GPT-5.6 Sol and Sonnet 4.6 access Premium integrations Background execution Scheduled notebooks 30 day revision history $39 worth of AI credits every month $280 worth of CPU every month $50 worth of GPU every month More powerful machines Discounted additional compute Enterprise For organizations building secure and auditable workspaces fo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "6 Sol and Sonnet 4.6 access Premium integrations Background execution Scheduled notebooks 30 day revision history $39 worth of AI credits every month $280 worth of CPU every month $50 worth of GPU every month More powerful machines Discounted additional compute Enterprise For organizations building secure and auditable workspaces for humans and agents. Custom T"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "imited AI Permission groups SSO & directory sync Private docker images Bring your own LLM Audit logs Federated Authentication Single-tenancy Volume machine discounts Compare plans Free Team Enterprise Get started Try for free Try 14 days for free Talk to us Members Editors Free 3 Team Unlimited Enterprise Unlimited Viewers Free Unlimited Team Unlimited Enterpris"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ry sync Private docker images Bring your own LLM Audit logs Federated Authentication Single-tenancy Volume machine discounts Compare plans Free Team Enterprise Get started Try for free Try 14 days for free Talk to us Members Editors Free 3 Team Unlimited Enterprise Unlimited Viewers Free Unlimited Team Unlimited Enterprise Unlimited Projects Number of projects F"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "r images Bring your own LLM Audit logs Federated Authentication Single-tenancy Volume machine discounts Compare plans Free Team Enterprise Get started Try for free Try 14 days for free Talk to us Members Editors Free 3 Team Unlimited Enterprise Unlimited Viewers Free Unlimited Team Unlimited Enterprise Unlimited Projects Number of projects Free 5 Team Unlimited"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "t logs Federated Authentication Single-tenancy Volume machine discounts Compare plans Free Team Enterprise Get started Try for free Try 14 days for free Talk to us Members Editors Free 3 Team Unlimited Enterprise Unlimited Viewers Free Unlimited Team Unlimited Enterprise Unlimited Projects Number of projects Free 5 Team Unlimited Enterprise Unlimited Deepnote AI"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "me machine discounts Compare plans Free Team Enterprise Get started Try for free Try 14 days for free Talk to us Members Editors Free 3 Team Unlimited Enterprise Unlimited Viewers Free Unlimited Team Unlimited Enterprise Unlimited Projects Number of projects Free 5 Team Unlimited Enterprise Unlimited Deepnote AI AI code completion Free 10 completions per month T"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "e Try 14 days for free Talk to us Members Editors Free 3 Team Unlimited Enterprise Unlimited Viewers Free Unlimited Team Unlimited Enterprise Unlimited Projects Number of projects Free 5 Team Unlimited Enterprise Unlimited Deepnote AI AI code completion Free 10 completions per month Team Enterprise Deepnote Agent Free 5 calls per month Team Enterprise Generate c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "terprise Unlimited Viewers Free Unlimited Team Unlimited Enterprise Unlimited Projects Number of projects Free 5 Team Unlimited Enterprise Unlimited Deepnote AI AI code completion Free 10 completions per month Team Enterprise Deepnote Agent Free 5 calls per month Team Enterprise Generate code Free 5 calls per month Team Enterprise Edit code Free 5 calls per mont"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "rprise Unlimited Projects Number of projects Free 5 Team Unlimited Enterprise Unlimited Deepnote AI AI code completion Free 10 completions per month Team Enterprise Deepnote Agent Free 5 calls per month Team Enterprise Generate code Free 5 calls per month Team Enterprise Edit code Free 5 calls per month Team Enterprise Explain code Free 5 calls per month Team En"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "eam Unlimited Enterprise Unlimited Deepnote AI AI code completion Free 10 completions per month Team Enterprise Deepnote Agent Free 5 calls per month Team Enterprise Generate code Free 5 calls per month Team Enterprise Edit code Free 5 calls per month Team Enterprise Explain code Free 5 calls per month Team Enterprise Bring your own LLM Free Team Enterprise Core"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "code completion Free 10 completions per month Team Enterprise Deepnote Agent Free 5 calls per month Team Enterprise Generate code Free 5 calls per month Team Enterprise Edit code Free 5 calls per month Team Enterprise Explain code Free 5 calls per month Team Enterprise Bring your own LLM Free Team Enterprise Core capabilities Code blocks Free Team Enterprise SQ"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Enterprise Deepnote Agent Free 5 calls per month Team Enterprise Generate code Free 5 calls per month Team Enterprise Edit code Free 5 calls per month Team Enterprise Explain code Free 5 calls per month Team Enterprise Bring your own LLM Free Team Enterprise Core capabilities Code blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "rprise Generate code Free 5 calls per month Team Enterprise Edit code Free 5 calls per month Team Enterprise Explain code Free 5 calls per month Team Enterprise Bring your own LLM Free Team Enterprise Core capabilities Code blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "terprise Edit code Free 5 calls per month Team Enterprise Explain code Free 5 calls per month Team Enterprise Bring your own LLM Free Team Enterprise Core capabilities Code blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enter"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "per month Team Enterprise Explain code Free 5 calls per month Team Enterprise Bring your own LLM Free Team Enterprise Core capabilities Code blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterpr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "code Free 5 calls per month Team Enterprise Bring your own LLM Free Team Enterprise Core capabilities Code blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team E"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Enterprise Bring your own LLM Free Team Enterprise Core capabilities Code blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashb"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Team Enterprise Core capabilities Code blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ode blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterpr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "e SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterprise Folders Free Team Enterpri"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterprise Folders Free Team Enterprise Notebook API Free Team Enterprise Wh"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterprise Folders Free Team Enterprise Notebook API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collabor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "heduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterprise Folders Free Team Enterprise Notebook API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterpr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "rise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterprise Folders Free Team Enterprise Notebook API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Ente"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterprise Folders Free Team Enterprise Notebook API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Enterprise Public projects Free Team E"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "active apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterprise Folders Free Team Enterprise Notebook API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Enterprise Public projects Free Team Enterprise Public apps Free Team Enterprise Re"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "rt as .ipynb Free Team Enterprise Folders Free Team Enterprise Notebook API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Enterprise Public projects Free Team Enterprise Public apps Free Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimite"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "e Folders Free Team Enterprise Notebook API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Enterprise Public projects Free Team Enterprise Public apps Free Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimited Access controls Free Team Ente"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ok API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Enterprise Public projects Free Team Enterprise Public apps Free Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Ente"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Enterprise Public projects Free Team Enterprise Public apps Free Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Fr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "e Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Enterprise Public projects Free Team Enterprise Public apps Free Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ommenting Free Team Enterprise Public projects Free Team Enterprise Public apps Free Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "projects Free Team Enterprise Public apps Free Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Tea"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ee Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared envir"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise Private docker imag"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "terprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise Private docker images (Docker Hub) Free Team Enterprise Private docker images (G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise Private docker images (Docker Hub) Free Team Enterprise Private docker images (GAR, ECR) Free Team Enterprise Inactivity p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise Private docker images (Docker Hub) Free Team Enterprise Private docker images (GAR, ECR) Free Team Enterprise Inactivity period Free 15 minutes Team 24 hours Enter"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise Private docker images (Docker Hub) Free Team Enterprise Private docker images (GAR, ECR) Free Team Enterprise Inactivity period Free 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "erprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise Private docker images (Docker Hub) Free Team Enterprise Private docker images (GAR, ECR) Free Team Enterprise Inactivity period Free 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Fre"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Enterprise Build docker images Free Team Enterprise Private docker images (Docker Hub) Free Team Enterprise Private docker images (GAR, ECR) Free Team Enterprise Inactivity period Free 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RA"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "e Private docker images (Docker Hub) Free Team Enterprise Private docker images (GAR, ECR) Free Team Enterprise Inactivity period Free 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$112",
+        "snippet": "er images (Docker Hub) Free Team Enterprise Private docker images (GAR, ECR) Free Team Enterprise Inactivity period Free 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Hub) Free Team Enterprise Private docker images (GAR, ECR) Free Team Enterprise Inactivity period Free 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enter"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ree Team Enterprise Inactivity period Free 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Cu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Fr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "nth worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Type II Free Team Ent"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Type II Free Team Enterprise Encrypted data Free Team Enterprise Static I"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "se Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Type II Free Team Enterprise Encrypted data Free Team Enterprise Static IPs Free Team Enterprise HIPAA Complia"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$1",
+        "snippet": "return 8!==i(function(){},\"length\",{value:8}).length}),h=String(String).split(\"String\"),p=t.exports=function(t,n,a){\"Symbol(\"===s(o(n),0,7)&&(n=\"[\"+c(o(n),/^Symbol\\(([^)]*)\\).*$/,\"$1\")+\"]\"),a&&a.getter&&(n=\"get \"+n),a&&a.setter&&(n=\"set \"+n),(!ut(t,\"name\")||e&&t.name!==n)&&(u?i(t,\"name\",{value:n,configurable:!0}):t.name=n),l&&a&&ut(a,\"arity\")&&t.length!==a.ari"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$1",
+        "snippet": "\\ufeff\",Li=b(\"\".replace),Ui=RegExp(\"^[\"+Mi+\"]+\"),Ni=RegExp(\"(^|[^\"+Mi+\"])[\"+Mi+\"]+$\"),Ci=function(t){return function(e){var r=Wr(j(e));return 1&t&&(r=Li(r,Ui,\"\")),2&t&&(r=Li(r,Ni,\"$1\")),r}},_i={start:Ci(1),end:Ci(2),trim:Ci(3)},Fi=Oe.f,Bi=Rt.f,Di=Ct.f,zi=_i.trim,Wi=\"Number\",qi=i[Wi],Hi=qi.prototype,$i=i.TypeError,Ki=b(\"\".slice),Gi=b(\"\".charCodeAt),Vi=Ue(Wi,!qi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$0",
+        "snippet": "d 0===n[l-1]?bc(s,1):n[l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$0",
+        "snippet": "l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$0",
+        "snippet": "===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[functi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$0",
+        "snippet": "==/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[function(t,r){var n=j(this),o=P(t)?void 0:Q(t,Rc);return o?f(o,t,n,r):f(e,Wr(n),t,r)},function(t,o){var i=kt(this),a=Wr(t);if(\"string\"==typeof o&&-1===Ic(o,n)&&-1===Ic(o,\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$1",
+        "snippet": "^Symbol\\((.*)\\)[^)]+$/,Rh=b(\"\".replace),Ph=b(\"\".slice);so(mh,\"description\",{configurable:!0,get:function(){var t=Eh(this);if(ut(bh,t))return\"\";var e=Oh(t),r=Sh?Ph(e,7,-1):Rh(e,xh,\"$1\");return\"\"===r?void 0:r}}),Ce({global:!0,constructor:!0,forced:!0},{Symbol:wh})}bl(\"hasInstance\"),bl(\"isConcatSpreadable\"),bl(\"iterator\"),bl(\"match\"),bl(\"matchAll\"),bl(\"replace\"),"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$1",
+        "snippet": "=!1,p=!1,v=!1;for(t=Wr(t),e||(s.scheme=\"\",s.username=\"\",s.password=\"\",s.host=null,s.port=null,s.path=[],s.query=null,s.fragment=null,s.cannotBeABaseURL=!1,t=Pd(t,Hd,\"\"),t=Pd(t,$d,\"$1\")),t=Pd(t,Kd,\"\"),n=Wn(t);f<=n.length;){switch(o=n[f],c){case ng:if(!o||!Sd(Nd,o)){if(e)return Md;c=ig;continue}l+=Id(o),c=og;break;case og:if(o&&(Sd(Cd,o)||\"+\"===o||\"-\"===o||\".\"=="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "$1",
+        "snippet": "string\"==typeof e&&!!(/\\/\\(\\.{1,3}\\):[^/\\s]+/.test(e)||/:[a-zA-Z_][a-zA-Z0-9_]*:[a-zA-Z_][a-zA-Z0-9_]*/.test(e))}function i(e){let t=e;return(t=t.replace(/(\\([^)]*\\)):([^/\\s]+)/g,`$1${a}:$2`)).replace(/:([^:/\\s)]+)(?=:)/g,`:$1${a}`)}function s(e){return e.map(e=>\"object\"==typeof e&&null!==e&&\"modifier\"in e&&(\"*\"===e.modifier||\"+\"===e.modifier)&&\"prefix\"in e&&\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "$2",
+        "snippet": "==typeof e&&!!(/\\/\\(\\.{1,3}\\):[^/\\s]+/.test(e)||/:[a-zA-Z_][a-zA-Z0-9_]*:[a-zA-Z_][a-zA-Z0-9_]*/.test(e))}function i(e){let t=e;return(t=t.replace(/(\\([^)]*\\)):([^/\\s]+)/g,`$1${a}:$2`)).replace(/:([^:/\\s)]+)(?=:)/g,`:$1${a}`)}function s(e){return e.map(e=>\"object\"==typeof e&&null!==e&&\"modifier\"in e&&(\"*\"===e.modifier||\"+\"===e.modifier)&&\"prefix\"in e&&\"suffix\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "$1",
+        "snippet": "/.test(e)||/:[a-zA-Z_][a-zA-Z0-9_]*:[a-zA-Z_][a-zA-Z0-9_]*/.test(e))}function i(e){let t=e;return(t=t.replace(/(\\([^)]*\\)):([^/\\s]+)/g,`$1${a}:$2`)).replace(/:([^:/\\s)]+)(?=:)/g,`:$1${a}`)}function s(e){return e.map(e=>\"object\"==typeof e&&null!==e&&\"modifier\"in e&&(\"*\"===e.modifier||\"+\"===e.modifier)&&\"prefix\"in e&&\"suffix\"in e&&\"\"===e.prefix&&\"\"===e.suffix?{."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "$1",
+        "snippet": "e].split(r.prefix+r.suffix).map(function(e){return a(e,r)}):s[r.name]=a(n[e],r)}}(u);return{path:o,index:i,params:s}}}function a(e){return e.replace(/([.+*?=^!:${}()[\\]|/\\\\])/g,\"\\\\$1\")}function o(e){return e&&e.sensitive?\"\":\"i\"}function i(e,t,r){void 0===r&&(r={});for(var n=r.strict,i=void 0!==n&&n,s=r.start,u=r.end,l=r.encode,c=void 0===l?function(e){return e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "$1",
+        "snippet": "of t)r(a)===e&&(void 0===n||0>u(n,a))&&(n=a);if(void 0===n)throw Error(`Invariant: no direct app page entry found for ${e}`);return n}function f(e){return e.replace(/\\.rsc($|\\?)/,\"$1\")}},72878:(e,t,r)=>{\"use strict\";Object.defineProperty(t,\"__esModule\",{value:!0});var n={formatUrl:function(){return s},formatWithValidation:function(){return l},urlObjectKeys:fun"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$100",
+        "snippet": ")\",\"translateY(var(--chakra-translate-y, 0))\",...p].join(\" \"):\"auto-gpu\"===e?[\"translate3d(var(--chakra-translate-x, 0), var(--chakra-translate-y, 0), 0)\",...p].join(\" \"):e,vh:e=>\"$100vh\"===e?\"var(--chakra-vh)\":e,px(e){let t,r;if(null==e)return e;let{unitless:n}=(t=parseFloat(e.toString()),{unitless:!(r=e.toString().replace(String(t),\"\")),value:t,unit:r});return"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": ",parse:d,createTransformer:p,getAnimatableNone:function(e){let t=d(e);return p(e)(t.map(h))}}},10857:(e,t,r)=>{\"use strict\";r.d(t,{I:()=>n});let n=e=>e.replace(/([a-z])([A-Z])/gu,\"$1-$2\").toLowerCase()},10950:e=>{\"use strict\";var t=RegExp(\"[\\\\u200d\\\\ud800-\\\\udfff\\\\u0300-\\\\u036f\\\\ufe20-\\\\ufe2f\\\\u20d0-\\\\u20ff\\\\ufe0e\\\\ufe0f]\");e.exports=function(e){return t.test("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "rse:d,createTransformer:p,getAnimatableNone:function(e){let t=d(e);return p(e)(t.map(h))}}},10857:(e,t,r)=>{\"use strict\";r.d(t,{I:()=>n});let n=e=>e.replace(/([a-z])([A-Z])/gu,\"$1-$2\").toLowerCase()},10950:e=>{\"use strict\";var t=RegExp(\"[\\\\u200d\\\\ud800-\\\\udfff\\\\u0300-\\\\u036f\\\\ufe20-\\\\ufe2f\\\\u20d0-\\\\u20ff\\\\ufe0e\\\\ufe0f]\");e.exports=function(e){return t.test(e)}"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "TypeError(\"Argument must be a Buffer\");return this===e||0===s.compare(this,e)},s.prototype.inspect=function(){let e=\"\",r=t.IS;return e=this.toString(\"hex\",0,r).replace(/(.{2})/g,\"$1 \").trim(),this.length>r&&(e+=\" ... \"),\"<Buffer \"+e+\">\"},o&&(s.prototype[o]=s.prototype.inspect),s.prototype.compare=function(e,t,r,n,i){if(D(e,Uint8Array)&&(e=s.from(e,e.offset,e."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "credit",
+        "snippet": "e\",cidrv6:\"IPv6 range\",base64:\"base64-encoded string\",base64url:\"base64url-encoded string\",json_string:\"JSON string\",e164:\"E.164 number\",currency_code:\"currency code\",credit_card:\"credit card number\",iban:\"IBAN\",jwt:\"JWT\",template_literal:\"input\"},r={nan:\"NaN\"};function n(e,t){return\"number\"!==e||\"number\"!=typeof t||Number.isFinite(t)?r[e]??e:String(t)}return r=>{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$7",
+        "snippet": "on(e,t,r){var n=-1,i=e.length;t<0&&(t=-t>i?0:i+t),(r=r>i?i:r)<0&&(r+=i),i=t>r?0:r-t>>>0,t>>>=0;for(var o=Array(i);++n<i;)o[n]=e[n+t];return o}},41204:(e,t,r)=>{\"use strict\";r.d(t,{$7:()=>it,w4:()=>ie});var n=r(38257),i=r(20563);let{definePartsStyle:o,defineMultiStyleConfig:a}=(0,i.YU)(n.aH.keys),s=a({baseStyle:o({container:(0,i.H2)({borderTopWidth:\"1px\",border"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$100",
+        "snippet": "crollBehavior:t}=e;return{px:\"6\",py:\"2\",flex:\"1\",overflow:\"inside\"===t?\"auto\":void 0}}),tQ=(0,i.H2)({px:\"6\",py:\"4\"});function t0(e){return\"full\"===e?tY({dialog:{maxW:\"100vw\",minH:\"$100vh\",my:\"0\",borderRadius:\"0\"}}):tY({dialog:{maxW:e}})}let t1=tH({baseStyle:tY(e=>({overlay:tG,dialogContainer:z(tJ,e),dialog:z(tq,e),header:tZ,closeButton:tK,body:z(tX,e),footer:tQ}"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "if(this._initBody(o),(\"GET\"===this.method||\"HEAD\"===this.method)&&(\"no-store\"===r.cache||\"no-cache\"===r.cache)){var a=/([?&])_=[^&]*/;a.test(this.url)?this.url=this.url.replace(a,\"$1_=\"+new Date().getTime()):this.url+=(/\\?/.test(this.url)?\"&\":\"?\")+\"_=\"+new Date().getTime()}}function b(e){var t=new FormData;return e.trim().split(\"&\").forEach(function(e){if(e){v"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "se 4246:case 4810:case 6968:case 2756:return T+t+E+t+A+t+t;case 6828:case 4268:return T+t+A+t+t;case 6165:return T+t+A+\"flex-\"+t+t;case 5187:return T+t+s(t,/(\\w+).+(:[^]+)/,T+\"box-$1$2\"+A+\"flex-$1$2\")+t;case 5443:return T+t+A+\"flex-item-\"+s(t,/flex-|-self/,\"\")+t;case 4675:return T+t+A+\"flex-line-pack\"+s(t,/align-content|flex-|-self/,\"\")+t;case 5548:return T+t+"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "4246:case 4810:case 6968:case 2756:return T+t+E+t+A+t+t;case 6828:case 4268:return T+t+A+t+t;case 6165:return T+t+A+\"flex-\"+t+t;case 5187:return T+t+s(t,/(\\w+).+(:[^]+)/,T+\"box-$1$2\"+A+\"flex-$1$2\")+t;case 5443:return T+t+A+\"flex-item-\"+s(t,/flex-|-self/,\"\")+t;case 4675:return T+t+A+\"flex-line-pack\"+s(t,/align-content|flex-|-self/,\"\")+t;case 5548:return T+t+A+"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "810:case 6968:case 2756:return T+t+E+t+A+t+t;case 6828:case 4268:return T+t+A+t+t;case 6165:return T+t+A+\"flex-\"+t+t;case 5187:return T+t+s(t,/(\\w+).+(:[^]+)/,T+\"box-$1$2\"+A+\"flex-$1$2\")+t;case 5443:return T+t+A+\"flex-item-\"+s(t,/flex-|-self/,\"\")+t;case 4675:return T+t+A+\"flex-line-pack\"+s(t,/align-content|flex-|-self/,\"\")+t;case 5548:return T+t+A+s(t,\"shrink\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "0:case 6968:case 2756:return T+t+E+t+A+t+t;case 6828:case 4268:return T+t+A+t+t;case 6165:return T+t+A+\"flex-\"+t+t;case 5187:return T+t+s(t,/(\\w+).+(:[^]+)/,T+\"box-$1$2\"+A+\"flex-$1$2\")+t;case 5443:return T+t+A+\"flex-item-\"+s(t,/flex-|-self/,\"\")+t;case 4675:return T+t+A+\"flex-line-pack\"+s(t,/align-content|flex-|-self/,\"\")+t;case 5548:return T+t+A+s(t,\"shrink\",\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "ve\")+t;case 5292:return T+t+A+s(t,\"basis\",\"preferred-size\")+t;case 6060:return T+\"box-\"+s(t,\"-grow\",\"\")+T+t+A+s(t,\"grow\",\"positive\")+t;case 4554:return T+s(t,/([^-])(transform)/g,\"$1\"+T+\"$2\")+t;case 6187:return s(s(s(t,/(zoom-|grab)/,T+\"$1\"),/(image-set)/,T+\"$1\"),t,\"\")+t;case 5495:case 3959:return s(t,/(image-set\\([^]*)/,T+\"$1$`$1\");case 4968:return s(s(t,/(.+"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "case 5292:return T+t+A+s(t,\"basis\",\"preferred-size\")+t;case 6060:return T+\"box-\"+s(t,\"-grow\",\"\")+T+t+A+s(t,\"grow\",\"positive\")+t;case 4554:return T+s(t,/([^-])(transform)/g,\"$1\"+T+\"$2\")+t;case 6187:return s(s(s(t,/(zoom-|grab)/,T+\"$1\"),/(image-set)/,T+\"$1\"),t,\"\")+t;case 5495:case 3959:return s(t,/(image-set\\([^]*)/,T+\"$1$`$1\");case 4968:return s(s(t,/(.+:)(flex"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "\")+t;case 6060:return T+\"box-\"+s(t,\"-grow\",\"\")+T+t+A+s(t,\"grow\",\"positive\")+t;case 4554:return T+s(t,/([^-])(transform)/g,\"$1\"+T+\"$2\")+t;case 6187:return s(s(s(t,/(zoom-|grab)/,T+\"$1\"),/(image-set)/,T+\"$1\"),t,\"\")+t;case 5495:case 3959:return s(t,/(image-set\\([^]*)/,T+\"$1$`$1\");case 4968:return s(s(t,/(.+:)(flex-)?(.*)/,T+\"box-pack:$3\"+A+\"flex-pack:$3\"),/s.+-b["
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "T+\"box-\"+s(t,\"-grow\",\"\")+T+t+A+s(t,\"grow\",\"positive\")+t;case 4554:return T+s(t,/([^-])(transform)/g,\"$1\"+T+\"$2\")+t;case 6187:return s(s(s(t,/(zoom-|grab)/,T+\"$1\"),/(image-set)/,T+\"$1\"),t,\"\")+t;case 5495:case 3959:return s(t,/(image-set\\([^]*)/,T+\"$1$`$1\");case 4968:return s(s(t,/(.+:)(flex-)?(.*)/,T+\"box-pack:$3\"+A+\"flex-pack:$3\"),/s.+-b[^;]+/,\"justify\")+T+t+t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "eturn T+s(t,/([^-])(transform)/g,\"$1\"+T+\"$2\")+t;case 6187:return s(s(s(t,/(zoom-|grab)/,T+\"$1\"),/(image-set)/,T+\"$1\"),t,\"\")+t;case 5495:case 3959:return s(t,/(image-set\\([^]*)/,T+\"$1$`$1\");case 4968:return s(s(t,/(.+:)(flex-)?(.*)/,T+\"box-pack:$3\"+A+\"flex-pack:$3\"),/s.+-b[^;]+/,\"justify\")+T+t+t;case 4095:case 3583:case 4068:case 2532:return s(t,/(.+)-inline(.+"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "n T+s(t,/([^-])(transform)/g,\"$1\"+T+\"$2\")+t;case 6187:return s(s(s(t,/(zoom-|grab)/,T+\"$1\"),/(image-set)/,T+\"$1\"),t,\"\")+t;case 5495:case 3959:return s(t,/(image-set\\([^]*)/,T+\"$1$`$1\");case 4968:return s(s(t,/(.+:)(flex-)?(.*)/,T+\"box-pack:$3\"+A+\"flex-pack:$3\"),/s.+-b[^;]+/,\"justify\")+T+t+t;case 4095:case 3583:case 4068:case 2532:return s(t,/(.+)-inline(.+)/,T"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$3",
+        "snippet": "s(s(s(t,/(zoom-|grab)/,T+\"$1\"),/(image-set)/,T+\"$1\"),t,\"\")+t;case 5495:case 3959:return s(t,/(image-set\\([^]*)/,T+\"$1$`$1\");case 4968:return s(s(t,/(.+:)(flex-)?(.*)/,T+\"box-pack:$3\"+A+\"flex-pack:$3\"),/s.+-b[^;]+/,\"justify\")+T+t+t;case 4095:case 3583:case 4068:case 2532:return s(t,/(.+)-inline(.+)/,T+\"$1$2\")+t;case 8116:case 7059:case 5753:case 5535:case 5445"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$3",
+        "snippet": "grab)/,T+\"$1\"),/(image-set)/,T+\"$1\"),t,\"\")+t;case 5495:case 3959:return s(t,/(image-set\\([^]*)/,T+\"$1$`$1\");case 4968:return s(s(t,/(.+:)(flex-)?(.*)/,T+\"box-pack:$3\"+A+\"flex-pack:$3\"),/s.+-b[^;]+/,\"justify\")+T+t+t;case 4095:case 3583:case 4068:case 2532:return s(t,/(.+)-inline(.+)/,T+\"$1$2\")+t;case 8116:case 7059:case 5753:case 5535:case 5445:case 5701:case 4"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": ";case 4968:return s(s(t,/(.+:)(flex-)?(.*)/,T+\"box-pack:$3\"+A+\"flex-pack:$3\"),/s.+-b[^;]+/,\"justify\")+T+t+t;case 4095:case 3583:case 4068:case 2532:return s(t,/(.+)-inline(.+)/,T+\"$1$2\")+t;case 8116:case 7059:case 5753:case 5535:case 5445:case 5701:case 4933:case 4677:case 5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "ase 4968:return s(s(t,/(.+:)(flex-)?(.*)/,T+\"box-pack:$3\"+A+\"flex-pack:$3\"),/s.+-b[^;]+/,\"justify\")+T+t+t;case 4095:case 3583:case 4068:case 2532:return s(t,/(.+)-inline(.+)/,T+\"$1$2\")+t;case 8116:case 7059:case 5753:case 5535:case 5445:case 5701:case 4933:case 4677:case 5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r+4"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "e 5445:case 5701:case 4933:case 4677:case 5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r+4))break;case 102:return s(t,/(.+:)(.+)-([^]+)/,\"$1\"+T+\"$2-$3$1\"+E+(108==c(t,r+3)?\"$3\":\"$2-$3\"))+t;case 115:return~l(t,\"stretch\")?e(s(t,\"stretch\",\"fill-available\"),r)+t:t}break;case 4949:if(115!==c(t,r+1))break;case 6444:switch(c(t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "case 5701:case 4933:case 4677:case 5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r+4))break;case 102:return s(t,/(.+:)(.+)-([^]+)/,\"$1\"+T+\"$2-$3$1\"+E+(108==c(t,r+3)?\"$3\":\"$2-$3\"))+t;case 115:return~l(t,\"stretch\")?e(s(t,\"stretch\",\"fill-available\"),r)+t:t}break;case 4949:if(115!==c(t,r+1))break;case 6444:switch(c(t,d(t)-3"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$3",
+        "snippet": "e 5701:case 4933:case 4677:case 5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r+4))break;case 102:return s(t,/(.+:)(.+)-([^]+)/,\"$1\"+T+\"$2-$3$1\"+E+(108==c(t,r+3)?\"$3\":\"$2-$3\"))+t;case 115:return~l(t,\"stretch\")?e(s(t,\"stretch\",\"fill-available\"),r)+t:t}break;case 4949:if(115!==c(t,r+1))break;case 6444:switch(c(t,d(t)-3-(~"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "5701:case 4933:case 4677:case 5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r+4))break;case 102:return s(t,/(.+:)(.+)-([^]+)/,\"$1\"+T+\"$2-$3$1\"+E+(108==c(t,r+3)?\"$3\":\"$2-$3\"))+t;case 115:return~l(t,\"stretch\")?e(s(t,\"stretch\",\"fill-available\"),r)+t:t}break;case 4949:if(115!==c(t,r+1))break;case 6444:switch(c(t,d(t)-3-(~l("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$3",
+        "snippet": "77:case 5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r+4))break;case 102:return s(t,/(.+:)(.+)-([^]+)/,\"$1\"+T+\"$2-$3$1\"+E+(108==c(t,r+3)?\"$3\":\"$2-$3\"))+t;case 115:return~l(t,\"stretch\")?e(s(t,\"stretch\",\"fill-available\"),r)+t:t}break;case 4949:if(115!==c(t,r+1))break;case 6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10)))"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "se 5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r+4))break;case 102:return s(t,/(.+:)(.+)-([^]+)/,\"$1\"+T+\"$2-$3$1\"+E+(108==c(t,r+3)?\"$3\":\"$2-$3\"))+t;case 115:return~l(t,\"stretch\")?e(s(t,\"stretch\",\"fill-available\"),r)+t:t}break;case 4949:if(115!==c(t,r+1))break;case 6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$3",
+        "snippet": "5533:case 5789:case 5021:case 4765:if(d(t)-1-r>6)switch(c(t,r+1)){case 109:if(45!==c(t,r+4))break;case 102:return s(t,/(.+:)(.+)-([^]+)/,\"$1\"+T+\"$2-$3$1\"+E+(108==c(t,r+3)?\"$3\":\"$2-$3\"))+t;case 115:return~l(t,\"stretch\")?e(s(t,\"stretch\",\"fill-available\"),r)+t:t}break;case 4949:if(115!==c(t,r+1))break;case 6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 10"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "r)+t:t}break;case 4949:if(115!==c(t,r+1))break;case 6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 107:return s(t,\":\",\":\"+T)+t;case 101:return s(t,/(.+:)([^;!]+)(;|!.+)?/,\"$1\"+T+(45===c(t,14)?\"inline-\":\"\")+\"box$3$1\"+T+\"$2$3$1\"+A+\"$2box$3\")+t}break;case 5936:switch(c(t,r+11)){case 114:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb\")+t;case 108:return T+t+A+s"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$3",
+        "snippet": "1))break;case 6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 107:return s(t,\":\",\":\"+T)+t;case 101:return s(t,/(.+:)([^;!]+)(;|!.+)?/,\"$1\"+T+(45===c(t,14)?\"inline-\":\"\")+\"box$3$1\"+T+\"$2$3$1\"+A+\"$2box$3\")+t}break;case 5936:switch(c(t,r+11)){case 114:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb\")+t;case 108:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb-rl\")+t;cas"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": ")break;case 6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 107:return s(t,\":\",\":\"+T)+t;case 101:return s(t,/(.+:)([^;!]+)(;|!.+)?/,\"$1\"+T+(45===c(t,14)?\"inline-\":\"\")+\"box$3$1\"+T+\"$2$3$1\"+A+\"$2box$3\")+t}break;case 5936:switch(c(t,r+11)){case 114:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb\")+t;case 108:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb-rl\")+t;case"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "case 6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 107:return s(t,\":\",\":\"+T)+t;case 101:return s(t,/(.+:)([^;!]+)(;|!.+)?/,\"$1\"+T+(45===c(t,14)?\"inline-\":\"\")+\"box$3$1\"+T+\"$2$3$1\"+A+\"$2box$3\")+t}break;case 5936:switch(c(t,r+11)){case 114:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb\")+t;case 108:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb-rl\")+t;case 45:retu"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$3",
+        "snippet": "se 6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 107:return s(t,\":\",\":\"+T)+t;case 101:return s(t,/(.+:)([^;!]+)(;|!.+)?/,\"$1\"+T+(45===c(t,14)?\"inline-\":\"\")+\"box$3$1\"+T+\"$2$3$1\"+A+\"$2box$3\")+t}break;case 5936:switch(c(t,r+11)){case 114:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb\")+t;case 108:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb-rl\")+t;case 45:return"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "6444:switch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 107:return s(t,\":\",\":\"+T)+t;case 101:return s(t,/(.+:)([^;!]+)(;|!.+)?/,\"$1\"+T+(45===c(t,14)?\"inline-\":\"\")+\"box$3$1\"+T+\"$2$3$1\"+A+\"$2box$3\")+t}break;case 5936:switch(c(t,r+11)){case 114:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb\")+t;case 108:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb-rl\")+t;case 45:return T"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "witch(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 107:return s(t,\":\",\":\"+T)+t;case 101:return s(t,/(.+:)([^;!]+)(;|!.+)?/,\"$1\"+T+(45===c(t,14)?\"inline-\":\"\")+\"box$3$1\"+T+\"$2$3$1\"+A+\"$2box$3\")+t}break;case 5936:switch(c(t,r+11)){case 114:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb\")+t;case 108:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb-rl\")+t;case 45:return T+t+A+s("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$3",
+        "snippet": "(c(t,d(t)-3-(~l(t,\"!important\")&&10))){case 107:return s(t,\":\",\":\"+T)+t;case 101:return s(t,/(.+:)([^;!]+)(;|!.+)?/,\"$1\"+T+(45===c(t,14)?\"inline-\":\"\")+\"box$3$1\"+T+\"$2$3$1\"+A+\"$2box$3\")+t}break;case 5936:switch(c(t,r+11)){case 114:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb\")+t;case 108:return T+t+A+s(t,/[svh]\\w+-[tblr]{2}/,\"tb-rl\")+t;case 45:return T+t+A+s(t,/[s"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "r i,o;return i=e.props,o=function(t){var r;switch(r=t,(r=/(::plac\\w+|:read-\\w+)/.exec(r))?r[0]:r){case\":read-only\":case\":read-write\":return z([x(e,{props:[s(t,/:(read-\\w+)/,\":\"+E+\"$1\")]})],n);case\"::placeholder\":return z([x(e,{props:[s(t,/:(plac\\w+)/,\":\"+T+\"input-$1\")]}),x(e,{props:[s(t,/:(plac\\w+)/,\":\"+E+\"$1\")]}),x(e,{props:[s(t,/:(plac\\w+)/,A+\"input-$1\")]})]"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "c(r))?r[0]:r){case\":read-only\":case\":read-write\":return z([x(e,{props:[s(t,/:(read-\\w+)/,\":\"+E+\"$1\")]})],n);case\"::placeholder\":return z([x(e,{props:[s(t,/:(plac\\w+)/,\":\"+T+\"input-$1\")]}),x(e,{props:[s(t,/:(plac\\w+)/,\":\"+E+\"$1\")]}),x(e,{props:[s(t,/:(plac\\w+)/,A+\"input-$1\")]})],n)}return\"\"},i.map(o).join(\"\")}}}],Y=function(e){var t,r,i,a,m,x=e.key;if(\"css\"===x"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "ite\":return z([x(e,{props:[s(t,/:(read-\\w+)/,\":\"+E+\"$1\")]})],n);case\"::placeholder\":return z([x(e,{props:[s(t,/:(plac\\w+)/,\":\"+T+\"input-$1\")]}),x(e,{props:[s(t,/:(plac\\w+)/,\":\"+E+\"$1\")]}),x(e,{props:[s(t,/:(plac\\w+)/,A+\"input-$1\")]})],n)}return\"\"},i.map(o).join(\"\")}}}],Y=function(e){var t,r,i,a,m,x=e.key;if(\"css\"===x){var A=document.querySelectorAll(\"style[dat"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": ":\"+E+\"$1\")]})],n);case\"::placeholder\":return z([x(e,{props:[s(t,/:(plac\\w+)/,\":\"+T+\"input-$1\")]}),x(e,{props:[s(t,/:(plac\\w+)/,\":\"+E+\"$1\")]}),x(e,{props:[s(t,/:(plac\\w+)/,A+\"input-$1\")]})],n)}return\"\"},i.map(o).join(\"\")}}}],Y=function(e){var t,r,i,a,m,x=e.key;if(\"css\"===x){var A=document.querySelectorAll(\"style[data-emotion]:not([data-s])\");Array.prototype.for"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "}`));let _=f?\"2\":\"1\",w=(b?_:\"\")+s;if(e&&(w+=\" \"+p(e.replace(/ ?[\\r\\n]+/g,\" \")),o&&o()),!m){let e=r.replace(/\\n+/g,\"\\n$&\").replace(/(?:^|\\n)([\\t ].*)(?:([\\n\\t ]*)\\n(?![\\n\\t ]))?/g,\"$1$2\").replace(/\\n+/g,`$&${f}`),n=!1,o=Q(i,!0);\"folded\"!==d&&t!==N.BLOCK_FOLDED&&(o.onOverflow=()=>{n=!0});let a=K(`${x}${e}${g}`,f,q,o);if(!n)return`>${w} ${f}${a}`}return r=r.repla"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$2",
+        "snippet": "));let _=f?\"2\":\"1\",w=(b?_:\"\")+s;if(e&&(w+=\" \"+p(e.replace(/ ?[\\r\\n]+/g,\" \")),o&&o()),!m){let e=r.replace(/\\n+/g,\"\\n$&\").replace(/(?:^|\\n)([\\t ].*)(?:([\\n\\t ]*)\\n(?![\\n\\t ]))?/g,\"$1$2\").replace(/\\n+/g,`$&${f}`),n=!1,o=Q(i,!0);\"folded\"!==d&&t!==N.BLOCK_FOLDED&&(o.onOverflow=()=>{n=!0});let a=K(`${x}${e}${g}`,f,q,o);if(!n)return`>${w} ${f}${a}`}return r=r.replace"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": ".)*?)\\2)\\]|(?=(?:\\.|\\[\\])(?:\\.|\\[\\]|$))/g,o=/\\\\(\\\\)?/g;e.exports=n(function(e){var t=[];return 46===e.charCodeAt(0)&&t.push(\"\"),e.replace(i,function(e,r,n,i){t.push(n?i.replace(o,\"$1\"):r||e)}),t})},75979:(e,t,r)=>{\"use strict\";r.d(t,{_:()=>s});var n=r(80263),i=r(19914),o=r(63016),a=r(54966);function s(e){let{status:t}=(0,o.ZM)(),r=(0,o.cR)(t),s=(0,o.mC)(),l=\"l"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "ype,c=Function.prototype.toString,u=l.hasOwnProperty,d=RegExp(\"^\"+c.call(u).replace(/[\\\\^$.*+?()[\\]{}|]/g,\"\\\\$&\").replace(/hasOwnProperty|(function).*?(?=\\\\\\()| for .+?(?=\\\\\\])/g,\"$1.*?\")+\"$\");e.exports=function(e){return!(!o(e)||i(e))&&(n(e)?d:s).test(a(e))}},77398:e=>{\"use strict\";var t=/\\s/;e.exports=function(e){for(var r=e.length;r--&&t.test(e.charAt(r));)"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "trial",
+        "snippet": "?.launchedProjectId&&e?.workspaceId?`/onboarding?launchedProject=${e.launchedProjectId}&workspace=${e.workspaceId}`:\"/onboarding\",onboardingWithTeamTrialParam:(e,t)=>`${e}?is-team-trial=${t}`,createFirstWorkspace:()=>\"/onboarding?createWorkspace=true\",joinWorkspace:()=>\"/join-workspace\",workspaceRoot:()=>\"/workspace\",workspaceRootAfterSignup:()=>\"/workspace?welco"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "plan",
+        "snippet": "ce:(e,t)=>a.createNewWorkspacePath(n(e,t)),workspacePath:e=>`/workspace/${e}`,workspace:(e,t)=>a.workspacePath(n(e,t)),welcomeToEduWorkspacePath:e=>`/workspace/${e}?welcome-to-edu-plan=true`,welcomeToEduWorkspace:(e,t)=>a.welcomeToEduWorkspacePath(n(e,t)),workspaceCategoryPath:(e,t)=>`/workspace/${e}/projects/${t}`,workspaceCategory:(e,t,r)=>a.workspaceCategoryP"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$7",
+        "snippet": ",t,r,i){return(s(e)||s(t))&&Object.prototype.hasOwnProperty.call(i,r)?(...r)=>a({},s(e)?e(...r):e,s(t)?t(...r):t,d):(0,n.Gv)(e)&&(0,n.cy)(t)||(0,n.cy)(e)&&(0,n.Gv)(t)?t:void 0}l(o.$7)},98356:(e,t)=>{\"use strict\";t.byteLength=function(e){var t=l(e),r=t[0],n=t[1];return(r+n)*3/4-n},t.toByteArray=function(e){var t,r,o=l(e),a=o[0],s=o[1],c=new i((a+s)*3/4-s),u=0,d"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "$1",
+        "snippet": "?\"Symbol(src)_1.\"+c:\"\",D=I.toString,L=M.call(Object),B=RegExp(\"^\"+M.call($).replace(/[\\\\^$.*+?()[\\]{}|]/g,\"\\\\$&\").replace(/hasOwnProperty|(function).*?(?=\\\\\\()| for .+?(?=\\\\\\])/g,\"$1.*?\")+\"$\"),U=A?k.Buffer:void 0,N=k.Symbol,F=k.Uint8Array,H=U?U.allocUnsafe:void 0,Y=(u=Object.getPrototypeOf,d=Object,function(e){return u(d(e))}),V=Object.create,W=I.propertyIsEnu"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_9632-6b4f2244998ae5d1.js",
+        "match": "$100",
+        "snippet": "ontent\",n),b=(0,a.x5)(),x=(0,o.H2)({display:\"flex\",flexDirection:\"column\",position:\"relative\",width:\"100%\",outline:0,...b.dialog}),w=(0,o.H2)({display:\"flex\",width:\"100vw\",height:\"$100vh\",position:\"fixed\",left:0,top:0,...b.dialogContainer}),{motionPreset:E}=(0,a.k3)();return(0,r.jsx)(u.u,{children:(0,r.jsx)(m.B.div,{...v,className:\"chakra-modal__content-containe"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "free",
+        "snippet": ",c.useCallback)(i=>{i.preventDefault(),(0,n.GA)(e)},[e]);return(0,t.jsx)(s.$,{as:\"a\",href:o.J.signUp(),variant:\"primary\",size:i||\"lg\",onClick:C,\"aria-label\":l||\"Get started – it’s free\",children:l||(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(\"span\",{children:\"Get started\"}),(0,t.jsx)(r.B.small,{fontSize:a||\"md\",color:\"fg.onAccentPrimary.secondary\",display:{base:\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "free",
+        "snippet": "ldren:[(0,t.jsx)(\"span\",{children:\"Get started\"}),(0,t.jsx)(r.B.small,{fontSize:a||\"md\",color:\"fg.onAccentPrimary.secondary\",display:{base:\"none\",sm:\"inline\"},children:\"\\xa0– it’s free\"})]})})}function C({source:e,size:i=\"lg\",text:a}){let[o,n]=(0,c.useState)(!1);return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(s.$,{size:i,as:\"div\",cursor:\"pointer\",variant:\"outli"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "trial",
+        "snippet": "N_6=6]=\"VERSION_6\",o[o.VERSION_7=7]=\"VERSION_7\",o),B=((l={}).STANDARD=\"standard\",l.PRO=\"pro\",l.PERSONAL=\"personal\",l.ACADEMIA=\"academia\",l.ENTERPRISE=\"enterprise\",l.PRO_TRIAL=\"pro-trial\",l.ENTERPRISE_TRIAL=\"enterprise-trial\",l.AI_USAGE_SUBSCRIPTION=\"ai-usage-subscription\",l.HW_SUBSCRIPTION=\"hw-subscription\",l),j=((n={})[n.PAID_HARDWARE=0]=\"PAID_HARDWARE\",n[n.USE_"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "trial",
+        "snippet": "ERSION_7\",o),B=((l={}).STANDARD=\"standard\",l.PRO=\"pro\",l.PERSONAL=\"personal\",l.ACADEMIA=\"academia\",l.ENTERPRISE=\"enterprise\",l.PRO_TRIAL=\"pro-trial\",l.ENTERPRISE_TRIAL=\"enterprise-trial\",l.AI_USAGE_SUBSCRIPTION=\"ai-usage-subscription\",l.HW_SUBSCRIPTION=\"hw-subscription\",l),j=((n={})[n.PAID_HARDWARE=0]=\"PAID_HARDWARE\",n[n.USE_TEAM=1]=\"USE_TEAM\",n[n.UNLIMITED_COLLA"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$15",
+        "snippet": "={[B.STANDARD]:[\"Up to 3\\xa0editors\",\"Up to 5\\xa0projects\",\"Limited Deepnote AI\",\"Unlimited Basic machines with 5\\xa0GB\\xa0RAM, 2\\xa0vCPU\",\"7 day revision history\"],[B.PERSONAL]:[\"$15 in AI credits/month\",\"GPT-5.6 Sol and Sonnet 4.6 access\",\"Background execution\",\"Scheduled notebooks\",\"More powerful machines\",(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{chi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$65",
+        "snippet": "credits/month\",\"GPT-5.6 Sol and Sonnet 4.6 access\",\"Background execution\",\"Scheduled notebooks\",\"More powerful machines\",(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$65\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$50\"}),\" worth of GPU every month\"]},\"gpu-bonus\"),\"Discounted additional c"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$50",
+        "snippet": "l machines\",(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$65\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$50\"}),\" worth of GPU every month\"]},\"gpu-bonus\"),\"Discounted additional compute\"],[B.PRO]:[\"Unlimited viewers & notebooks\",\"GPT-5.6 Sol and Sonnet 4.6 access\",\"Premium integrations\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$39",
+        "snippet": "Sol and Sonnet 4.6 access\",\"Premium integrations\",\"Background execution\",\"Scheduled notebooks\",\"30 day revision history\",(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$39\"}),\" worth of AI credits every month\"]},\"ai-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$280\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$280",
+        "snippet": "tory\",(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$39\"}),\" worth of AI credits every month\"]},\"ai-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$280\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$50\"}),\" worth of GPU every month\"]},\"gpu-bonus\"),\"More powerful machines\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$50",
+        "snippet": "ai-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$280\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$50\"}),\" worth of GPU every month\"]},\"gpu-bonus\"),\"More powerful machines\",\"Discounted additional compute\"],[B.ENTERPRISE]:[\"Custom contract & invoice\",\"Priority support\",\"Dedicated s"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "free",
+        "snippet": "1.3556 10.9829 11.5175 11.1448 11.6019 11.3485C11.6161 11.383 11.6383 11.4551 11.6513 11.6451C11.6647 11.8425 11.6652 12.1004 11.6652 12.5001V17.4985Z\",fill:\"currentColor\"})}),ec={free:{name:\"Free\",description:\"A free version for aspiring data analysts and scientists.\",featuresHeading:\"Free includes…\",features:k(B.STANDARD),price:{month:\"Free\",year:\"Free\",descri"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "Free",
+        "snippet": "29 11.5175 11.1448 11.6019 11.3485C11.6161 11.383 11.6383 11.4551 11.6513 11.6451C11.6647 11.8425 11.6652 12.1004 11.6652 12.5001V17.4985Z\",fill:\"currentColor\"})}),ec={free:{name:\"Free\",description:\"A free version for aspiring data analysts and scientists.\",featuresHeading:\"Free includes…\",features:k(B.STANDARD),price:{month:\"Free\",year:\"Free\",description:\"forev"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "free",
+        "snippet": ".6019 11.3485C11.6161 11.383 11.6383 11.4551 11.6513 11.6451C11.6647 11.8425 11.6652 12.1004 11.6652 12.5001V17.4985Z\",fill:\"currentColor\"})}),ec={free:{name:\"Free\",description:\"A free version for aspiring data analysts and scientists.\",featuresHeading:\"Free includes…\",features:k(B.STANDARD),price:{month:\"Free\",year:\"Free\",description:\"forever\"},action:{label:\"G"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "Free",
+        "snippet": "25 11.6652 12.1004 11.6652 12.5001V17.4985Z\",fill:\"currentColor\"})}),ec={free:{name:\"Free\",description:\"A free version for aspiring data analysts and scientists.\",featuresHeading:\"Free includes…\",features:k(B.STANDARD),price:{month:\"Free\",year:\"Free\",description:\"forever\"},action:{label:\"Get started\",href:en.J.signUp(),onClick:()=>(0,ea.w)(\"pricing-free-plan\")},"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "Free",
+        "snippet": "rrentColor\"})}),ec={free:{name:\"Free\",description:\"A free version for aspiring data analysts and scientists.\",featuresHeading:\"Free includes…\",features:k(B.STANDARD),price:{month:\"Free\",year:\"Free\",description:\"forever\"},action:{label:\"Get started\",href:en.J.signUp(),onClick:()=>(0,ea.w)(\"pricing-free-plan\")},icon:er},team:{name:\"Team\",description:\"For data team"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "Free",
+        "snippet": ")}),ec={free:{name:\"Free\",description:\"A free version for aspiring data analysts and scientists.\",featuresHeading:\"Free includes…\",features:k(B.STANDARD),price:{month:\"Free\",year:\"Free\",description:\"forever\"},action:{label:\"Get started\",href:en.J.signUp(),onClick:()=>(0,ea.w)(\"pricing-free-plan\")},icon:er},team:{name:\"Team\",description:\"For data teams needing a"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "free",
+        "snippet": "Heading:\"Free includes…\",features:k(B.STANDARD),price:{month:\"Free\",year:\"Free\",description:\"forever\"},action:{label:\"Get started\",href:en.J.signUp(),onClick:()=>(0,ea.w)(\"pricing-free-plan\")},icon:er},team:{name:\"Team\",description:\"For data teams needing a powerful platform for seamless collaboration.\",featuresHeading:\"Everything in Free plus…\",features:k(B.PRO"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "plan",
+        "snippet": "ng:\"Free includes…\",features:k(B.STANDARD),price:{month:\"Free\",year:\"Free\",description:\"forever\"},action:{label:\"Get started\",href:en.J.signUp(),onClick:()=>(0,ea.w)(\"pricing-free-plan\")},icon:er},team:{name:\"Team\",description:\"For data teams needing a powerful platform for seamless collaboration.\",featuresHeading:\"Everything in Free plus…\",features:k(B.PRO),pri"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "Free",
+        "snippet": "k:()=>(0,ea.w)(\"pricing-free-plan\")},icon:er},team:{name:\"Team\",description:\"For data teams needing a powerful platform for seamless collaboration.\",featuresHeading:\"Everything in Free plus…\",features:k(B.PRO),price:{month:\"$49\",year:\"$39\",discount:`-${((e,i)=>{switch(i){case B.PERSONAL:return 20;case B.PRO:if(e>v.VERSION_6)return 20;if(e>=v.VERSION_5)return 34;"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$49",
+        "snippet": "},team:{name:\"Team\",description:\"For data teams needing a powerful platform for seamless collaboration.\",featuresHeading:\"Everything in Free plus…\",features:k(B.PRO),price:{month:\"$49\",year:\"$39\",discount:`-${((e,i)=>{switch(i){case B.PERSONAL:return 20;case B.PRO:if(e>v.VERSION_6)return 20;if(e>=v.VERSION_5)return 34;return 20;default:return 0}})(F,B.PRO)}%`,d"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$39",
+        "snippet": "e:\"Team\",description:\"For data teams needing a powerful platform for seamless collaboration.\",featuresHeading:\"Everything in Free plus…\",features:k(B.PRO),price:{month:\"$49\",year:\"$39\",discount:`-${((e,i)=>{switch(i){case B.PERSONAL:return 20;case B.PRO:if(e>v.VERSION_6)return 20;if(e>=v.VERSION_5)return 34;return 20;default:return 0}})(F,B.PRO)}%`,description:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "free",
+        "snippet": "0;case B.PRO:if(e>v.VERSION_6)return 20;if(e>=v.VERSION_5)return 34;return 20;default:return 0}})(F,B.PRO)}%`,description:\"per editor/month billed\"},action:{label:\"Try 14 days for free\",labelShort:\"Try for free\",primary:!0,href:en.J.signUp(),onClick:()=>(0,ea.w)(\"pricing-team-plan\")},icon:es},enterprise:{name:\"Enterprise\",description:\"For organizations building"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "free",
+        "snippet": "N_6)return 20;if(e>=v.VERSION_5)return 34;return 20;default:return 0}})(F,B.PRO)}%`,description:\"per editor/month billed\"},action:{label:\"Try 14 days for free\",labelShort:\"Try for free\",primary:!0,href:en.J.signUp(),onClick:()=>(0,ea.w)(\"pricing-team-plan\")},icon:es},enterprise:{name:\"Enterprise\",description:\"For organizations building secure and auditable works"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "plan",
+        "snippet": "(F,B.PRO)}%`,description:\"per editor/month billed\"},action:{label:\"Try 14 days for free\",labelShort:\"Try for free\",primary:!0,href:en.J.signUp(),onClick:()=>(0,ea.w)(\"pricing-team-plan\")},icon:es},enterprise:{name:\"Enterprise\",description:\"For organizations building secure and auditable workspaces for humans and agents.\",featuresHeading:\"Everything in Team plus…"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "Free",
+        "snippet": "mName:\"Inactivity period\",itemTooltip:\"Keep your machine turned on while you’re away, so you never lose your progress.\",planValues:[\"15 minutes\",\"24 hours\",\"24 hours\"]},{itemName:\"Free compute ($112/month worth)\",itemTooltip:\"All plans have access to free machine hours. Free plans have access to Basic machines, while paid plans have additional access to Plus mac"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "$112",
+        "snippet": "ity period\",itemTooltip:\"Keep your machine turned on while you’re away, so you never lose your progress.\",planValues:[\"15 minutes\",\"24 hours\",\"24 hours\"]},{itemName:\"Free compute ($112/month worth)\",itemTooltip:\"All plans have access to free machine hours. Free plans have access to Basic machines, while paid plans have additional access to Plus machines, which h"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "free",
+        "snippet": "e you’re away, so you never lose your progress.\",planValues:[\"15 minutes\",\"24 hours\",\"24 hours\"]},{itemName:\"Free compute ($112/month worth)\",itemTooltip:\"All plans have access to free machine hours. Free plans have access to Basic machines, while paid plans have additional access to Plus machines, which have more memory and computation power.\",planValues:[\"Basi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "Free",
+        "snippet": "u never lose your progress.\",planValues:[\"15 minutes\",\"24 hours\",\"24 hours\"]},{itemName:\"Free compute ($112/month worth)\",itemTooltip:\"All plans have access to free machine hours. Free plans have access to Basic machines, while paid plans have additional access to Plus machines, which have more memory and computation power.\",planValues:[\"Basic\",\"Plus\",\"Plus\"]},{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "free",
+        "snippet": "hich have more memory and computation power.\",planValues:[\"Basic\",\"Plus\",\"Plus\"]},{itemName:(0,r.jsx)(\"strong\",{children:\"Pay-as-you-go machines\"}),itemTooltip:\"In addition to the free compute, you can purchase more machine hours to suit your needs.\",planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Performance\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutra"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "plan",
+        "snippet": "(0,r.jsxs)(c.m,{p:0,pt:24,mb:16,gap:8,display:\"flex\",flexDirection:\"column\",alignItems:\"center\",children:[(0,r.jsx)(R.A,{title:\"Pricing\",subtitle:\"Scale your team with the perfect plan.\"}),!1]}),(0,r.jsx)(c.m,{children:(0,r.jsx)(eb,{billingPeriod:i})}),(0,r.jsx)(eS,{}),(0,r.jsx)(C.wi,{})]})}},42294:(e,i,t)=>{(window.__NEXT_P=window.__NEXT_P||[]).push([\"/pricing\""
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ree version for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machines with 5 GB RAM, 2 vCPU 7 day revision history Team For data teams needing a powerful platform for seamless collaboration. $49 per editor/month billed monthly Try 14 days for free Everything"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "version for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machines with 5 GB RAM, 2 vCPU 7 day revision history Team For data teams needing a powerful platform for seamless collaboration. $49 per editor/month billed monthly Try 14 days for free Everything in F"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "n for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machines with 5 GB RAM, 2 vCPU 7 day revision history Team For data teams needing a powerful platform for seamless collaboration. $49 per editor/month billed monthly Try 14 days for free Everything in Free plus"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "notebooks GPT-5.6 Sol and Sonnet 4.6 access Premium integrations Background execution Scheduled notebooks 30 day revision history $39 worth of AI credits every month $280 worth of CPU every month $50 worth of GPU every month More powerful machines Discounted additional compute Enterprise For organizations building secure and auditable workspaces for humans and"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "e 7 days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public d"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docke"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "eam 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ise Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise P"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Shared datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise Priva"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "datasets Free Team Enterprise Sync notebooks with git Free Team Enterprise Machines Basic (5 GB RAM, 2 vCPU) Free Unlimited Team Unlimited Enterprise Unlimited Plus (16 GB RAM, 4 vCPU) Free Team Unlimited Enterprise Unlimited Shared environments Free Team Enterprise Public docker images Free Team Enterprise Build docker images Free Team Enterprise Private docke"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Free 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ee 15 minutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "nutes Team 24 hours Enterprise 24 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discou"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "4 hours Free compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "compute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Ty"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "mpute ($112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Type I"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "112/month worth) Free Basic Team Plus Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Type II Free Te"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "us Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Type II Free Team Enterprise Encrypted data Free"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Enterprise Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Type II Free Team Enterprise Encrypted data Free Tea"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "se Plus Pay-as-you-go machines Free Team Enterprise Performance (64 GB RAM, 16 vCPU) Free Team Enterprise High memory (128 GB RAM, 16 vCPU) Free Team Enterprise GPU (60 GB RAM, 12 GB K80 GPU) Free Team Enterprise Custom machines Free Team Enterprise Volume discounts Free Team Enterprise Security SOC 2 Type II Free Team Enterprise Encrypted data Free Team Enter"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "eam Enterprise SQL Server / Azure SQL Free Team Enterprise MongoDB Free Team Enterprise Databricks Free Team Enterprise Trino Free Team Enterprise Dremio Free Team Enterprise File storage & collaboration Google Drive Free Team Enterprise GitHub Free Team Enterprise GitLab Free Team Enterprise Amazon S3 Free Team Enterprise Google Cloud Storage (GCS) Free Team Enter"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "Team Enterprise File storage & collaboration Google Drive Free Team Enterprise GitHub Free Team Enterprise GitLab Free Team Enterprise Amazon S3 Free Team Enterprise Google Cloud Storage (GCS) Free Team Enterprise Support Live chat support Free Team Enterprise Dedicated success manager Free Team Enterprise Custom contract and invoicing Free Team Enterprise Unified"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "gb",
+        "snippet": "h||(self.fetch=hb,self.Headers=tb,self.Request=ub,self.Response=cb);var pb=Object.getOwnPropertySymbols,vb=Object.prototype.hasOwnProperty,db=Object.prototype.propertyIsEnumerable,gb=function(){try{if(!Object.assign)return!1;var t=new String(\"abc\");if(t[5]=\"de\",\"5\"===Object.getOwnPropertyNames(t)[0])return!1;for(var e={},r=0;r<10;r++)e[\"_\"+String.fromCharCode("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "gb",
+        "snippet": "nts.length;i++){for(var a in r=Object(arguments[i]))vb.call(r,a)&&(o[a]=r[a]);if(pb){n=pb(r);for(var u=0;u<n.length;u++)db.call(r,n[u])&&(o[n[u]]=r[n[u]])}}return o};Object.assign=gb}();"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "storage",
+        "snippet": ".l.positive[800],string:n.l.critical[700],numeric:n.l.positive[600],keyword:n.l.accentOne[700],operator:n.l.accentOne[400],module:n.l.accentOne[600],storageType:n.l.attention[600],storage:n.l.positive[600],classVariant:n.l.attention[800],function:n.l.critical[800],typeUserDefined:n.l.accentTwo[500],typeClassName:n.l.accentTwo[700]}},effects:{shadow:{neutral:i.e.sha"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "memory",
+        "snippet": "BOUNDS;throw new E.ERR_OUT_OF_RANGE(r||\"offset\",`>= ${+!!r} and <= ${t}`,e)}T(\"ERR_BUFFER_OUT_OF_BOUNDS\",function(e){return e?`${e} is outside of buffer bounds`:\"Attempt to access memory outside buffer bounds\"},RangeError),T(\"ERR_INVALID_ARG_TYPE\",function(e,t){return`The \"${e}\" argument must be of type number. Received type ${typeof t}`},TypeError),T(\"ERR_OUT_OF_"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Storage",
+        "snippet": "t to your BigQuery warehouse via generated service account. Query your data using Deepnote SQL blocks.\",howToTitle:\"Use BigQuery DataFrames with BigQuery\"},gcs:{name:\"Google Cloud Storage\",link:o.J.docsPage(\"google-cloud-storage\"),description:\"Mount a Google bucket into the filesystem and use it for both reading data or writing to it\",howToTitle:\"Learn more about c"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "storage",
+        "snippet": "d service account. Query your data using Deepnote SQL blocks.\",howToTitle:\"Use BigQuery DataFrames with BigQuery\"},gcs:{name:\"Google Cloud Storage\",link:o.J.docsPage(\"google-cloud-storage\"),description:\"Mount a Google bucket into the filesystem and use it for both reading data or writing to it\",howToTitle:\"Learn more about connecting to Google Cloud Storage\"},snowf"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Storage",
+        "snippet": "e-cloud-storage\"),description:\"Mount a Google bucket into the filesystem and use it for both reading data or writing to it\",howToTitle:\"Learn more about connecting to Google Cloud Storage\"},snowflake:{name:\"Snowflake\",link:o.J.docsPage(\"snowflake\"),description:\"Use your credentials to connect to your Snowflake warehouse.\",howToTitle:\"Learn more about connecting to"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "storage",
+        "snippet": ":\"InfluxDB\",link:o.J.docsPage(\"influxdb\"),description:\"\",howToTitle:\"\"},onedrive:{name:\"Microsoft OneDrive\",link:o.J.docsPage(\"onedrive\"),description:\"\",howToTitle:\"\"},\"azure-blob-storage\":{name:\"Microsoft Azure Blob Storage\",link:o.J.docsPage(\"azure-blob-storage\"),description:\"\",howToTitle:\"\"},\"deepnote-identity\":{name:\"Deepnote identity\",link:o.J.docsPage(\"deepno"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Storage",
+        "snippet": "db\"),description:\"\",howToTitle:\"\"},onedrive:{name:\"Microsoft OneDrive\",link:o.J.docsPage(\"onedrive\"),description:\"\",howToTitle:\"\"},\"azure-blob-storage\":{name:\"Microsoft Azure Blob Storage\",link:o.J.docsPage(\"azure-blob-storage\"),description:\"\",howToTitle:\"\"},\"deepnote-identity\":{name:\"Deepnote identity\",link:o.J.docsPage(\"deepnote-identity\"),description:\"Gives SQL"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "storage",
+        "snippet": "rive:{name:\"Microsoft OneDrive\",link:o.J.docsPage(\"onedrive\"),description:\"\",howToTitle:\"\"},\"azure-blob-storage\":{name:\"Microsoft Azure Blob Storage\",link:o.J.docsPage(\"azure-blob-storage\"),description:\"\",howToTitle:\"\"},\"deepnote-identity\":{name:\"Deepnote identity\",link:o.J.docsPage(\"deepnote-identity\"),description:\"Gives SQL blocks the email and user groups of the"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "persistent",
+        "snippet": "hub.docker.com/mcp/server/python-interpreter\",modalDescription:\"Use this integration to expose Python Interpreter MCP tools to Deepnote agent blocks. Execute code iteratively with persistent state.\",category:\"MCP_TOOLS\",authField:{key:\"apiKey\",label:\"API key or bearer token\",placeholder:\"********\",helperText:\"The bearer token used to authenticate against the Python In"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Storage",
+        "snippet": ",namePlaceholder:\"e.g. AWS services\"},{type:\"google-cloud-mcp\",name:\"Google Cloud MCP\",mcpUrl:null,description:\"Access Google Cloud services (BigQuery, Firestore, Cloud SQL, Cloud Storage) via MCP.\",docsLink:\"https://github.com/google/mcp\",modalDescription:\"Use this integration to expose Google Cloud MCP tools to Deepnote agent blocks.\",category:\"MCP_TOOLS\",authFie"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_2983-5b84c6bc7131e4c5.js",
+        "match": "persistent",
+        "snippet": ",B=\"y\"===b?\"height\":\"width\",S=y[b],L=S+m[W],T=S-m[A],H=c?-O[B]/2:0,M=v===Y?x[B]:O[B],_=v===Y?-O[B]:-x[B],N=t.elements.arrow,I=c&&N?z(N):{width:0,height:0},U=t.modifiersData[\"arrow#persistent\"]?t.modifiersData[\"arrow#persistent\"].padding:ev(),X=U[W],Z=U[A],G=ey(0,x[B],I[B]),J=g?x[B]/2-H-G-X-E.mainAxis:M-G-X-E.mainAxis,K=g?-x[B]/2+H+G+Z+E.mainAxis:_+G+Z+E.mainAxis,Q=t.e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_2983-5b84c6bc7131e4c5.js",
+        "match": "persistent",
+        "snippet": "=S+m[W],T=S-m[A],H=c?-O[B]/2:0,M=v===Y?x[B]:O[B],_=v===Y?-O[B]:-x[B],N=t.elements.arrow,I=c&&N?z(N):{width:0,height:0},U=t.modifiersData[\"arrow#persistent\"]?t.modifiersData[\"arrow#persistent\"].padding:ev(),X=U[W],Z=U[A],G=ey(0,x[B],I[B]),J=g?x[B]/2-H-G-X-E.mainAxis:M-G-X-E.mainAxis,K=g?-x[B]/2+H+G+Z+E.mainAxis:_+G+Z+E.mainAxis,Q=t.elements.arrow&&V(t.elements.arrow),e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "storage",
+        "snippet": "se:{...ed.IV.supabase,icon:X,iconBgColor:\"#e25a1c\"},influxdb:{...ed.IV.influxdb,icon:X,iconBgColor:\"#e25a1c\"},onedrive:{...ed.IV.onedrive,icon:X,iconBgColor:\"#e25a1c\"},\"azure-blob-storage\":{...ed.IV[\"azure-blob-storage\"],icon:X,iconBgColor:\"#e25a1c\"},\"deepnote-api\":{...ed.IV[\"deepnote-api\"],icon:X,iconBgColor:\"#e25a1c\"},\"deepnote-identity\":{...ed.IV[\"deepnote-ident"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "storage",
+        "snippet": "onBgColor:\"#e25a1c\"},influxdb:{...ed.IV.influxdb,icon:X,iconBgColor:\"#e25a1c\"},onedrive:{...ed.IV.onedrive,icon:X,iconBgColor:\"#e25a1c\"},\"azure-blob-storage\":{...ed.IV[\"azure-blob-storage\"],icon:X,iconBgColor:\"#e25a1c\"},\"deepnote-api\":{...ed.IV[\"deepnote-api\"],icon:X,iconBgColor:\"#e25a1c\"},\"deepnote-identity\":{...ed.IV[\"deepnote-identity\"],icon:X,iconBgColor:\"#e25a"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "Storage",
+        "snippet": "ing-launch/integrations/airtable.svg\",imageIsText:!1,isBuiltIn:!1,isSmall:!0,category:[\"collaboration-and-productivity-in-jupyter-compatible-data-notebooks\"]},{title:\"Google Cloud Storage\",text:\"Files\",link:l.J.docsPage(\"google-cloud-storage\"),isNewWindowLink:!0,image:\"/static/landing-launch/integrations/gcs.svg\",imageIsText:!1,isBuiltIn:!0,isSmall:!0,category:[\"lo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "storage",
+        "snippet": "sBuiltIn:!1,isSmall:!0,category:[\"collaboration-and-productivity-in-jupyter-compatible-data-notebooks\"]},{title:\"Google Cloud Storage\",text:\"Files\",link:l.J.docsPage(\"google-cloud-storage\"),isNewWindowLink:!0,image:\"/static/landing-launch/integrations/gcs.svg\",imageIsText:!1,isBuiltIn:!0,isSmall:!0,category:[\"local-files-and-file-hosting-in-jupyter-compatible-data-"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "Storage",
+        "snippet": "ing-launch/integrations/trino.svg\",imageIsText:!0,isBuiltIn:!0,isSmall:!0,category:[\"data-warehouses-and-lakes-in-jupyter-compatible-data-notebooks\"]},{title:\"Microsoft Azure Blob Storage\",text:\"Files\",link:l.J.docsPage(\"azure-blob-storage\"),isNewWindowLink:!0,image:\"/static/landing-launch/integrations/azure-blob-storage.svg\",imageIsText:!1,isBuiltIn:!1,isSmall:!0,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "storage",
+        "snippet": "BuiltIn:!0,isSmall:!0,category:[\"data-warehouses-and-lakes-in-jupyter-compatible-data-notebooks\"]},{title:\"Microsoft Azure Blob Storage\",text:\"Files\",link:l.J.docsPage(\"azure-blob-storage\"),isNewWindowLink:!0,image:\"/static/landing-launch/integrations/azure-blob-storage.svg\",imageIsText:!1,isBuiltIn:!1,isSmall:!0,category:[\"local-files-and-file-hosting-in-jupyter-c"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "storage",
+        "snippet": "ta-notebooks\"]},{title:\"Microsoft Azure Blob Storage\",text:\"Files\",link:l.J.docsPage(\"azure-blob-storage\"),isNewWindowLink:!0,image:\"/static/landing-launch/integrations/azure-blob-storage.svg\",imageIsText:!1,isBuiltIn:!1,isSmall:!0,category:[\"local-files-and-file-hosting-in-jupyter-compatible-data-notebooks\",\"azure-data-stack-in-jupyter-compatible-notebooks\"]},{tit"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "storage",
+        "snippet": "books\",detailText:(0,t.jsxs)(\"div\",{children:[(0,t.jsx)(s.E,{variant:\"paragraph\",children:\"Snowflake is an enterprise-ready data warehouse that lets you separate your compute from storage.\"}),(0,t.jsx)(s.E,{variant:\"paragraph\",children:\"When connected to a Deepnote notebook, you can read, update or delete any data directly with Snowflake SQL queries. The query resu"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "CPU",
+        "snippet": "T-5.6 Sol and Sonnet 4.6 access\",\"Background execution\",\"Scheduled notebooks\",\"More powerful machines\",(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$65\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$50\"}),\" worth of GPU every month\"]},\"gpu-bonus\"),\"Discounted additional compute\"],[B.PRO]:["
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "cpu",
+        "snippet": "4.6 access\",\"Background execution\",\"Scheduled notebooks\",\"More powerful machines\",(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$65\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$50\"}),\" worth of GPU every month\"]},\"gpu-bonus\"),\"Discounted additional compute\"],[B.PRO]:[\"Unlimited viewers &"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "CPU",
+        "snippet": "pan\",{children:[(0,r.jsx)(\"strong\",{children:\"$39\"}),\" worth of AI credits every month\"]},\"ai-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$280\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$50\"}),\" worth of GPU every month\"]},\"gpu-bonus\"),\"More powerful machines\",\"Discounted addit"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "cpu",
+        "snippet": ".jsx)(\"strong\",{children:\"$39\"}),\" worth of AI credits every month\"]},\"ai-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$280\"}),\" worth of CPU every month\"]},\"cpu-bonus\"),(0,r.jsxs)(\"span\",{children:[(0,r.jsx)(\"strong\",{children:\"$50\"}),\" worth of GPU every month\"]},\"gpu-bonus\"),\"More powerful machines\",\"Discounted additional compute\"],[B.E"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "GB",
+        "snippet": "ull,planValues:[\"\",a,a]}]},{sectionName:\"Machines\",icon:V,items:[{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Basic\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(5 GB RAM, 2 vCPU)\"})]}),itemTooltip:null,planValues:[\"Unlimited\",\"Unlimited\",\"Unlimited\"]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Plus\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primar"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "RAM",
+        "snippet": ",planValues:[\"\",a,a]}]},{sectionName:\"Machines\",icon:V,items:[{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Basic\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(5 GB RAM, 2 vCPU)\"})]}),itemTooltip:null,planValues:[\"Unlimited\",\"Unlimited\",\"Unlimited\"]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Plus\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",m"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "vCPU",
+        "snippet": "lues:[\"\",a,a]}]},{sectionName:\"Machines\",icon:V,items:[{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Basic\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(5 GB RAM, 2 vCPU)\"})]}),itemTooltip:null,planValues:[\"Unlimited\",\"Unlimited\",\"Unlimited\"]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Plus\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,chil"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "GB",
+        "snippet": "emTooltip:null,planValues:[\"Unlimited\",\"Unlimited\",\"Unlimited\"]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Plus\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(16 GB RAM, 4 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",\"Unlimited\",\"Unlimited\"]},{itemName:\"Shared environments\",itemTooltip:\"Reuse the same libraries and packages throughout your tea"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "RAM",
+        "snippet": "ooltip:null,planValues:[\"Unlimited\",\"Unlimited\",\"Unlimited\"]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Plus\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(16 GB RAM, 4 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",\"Unlimited\",\"Unlimited\"]},{itemName:\"Shared environments\",itemTooltip:\"Reuse the same libraries and packages throughout your team.\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "vCPU",
+        "snippet": "null,planValues:[\"Unlimited\",\"Unlimited\",\"Unlimited\"]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Plus\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(16 GB RAM, 4 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",\"Unlimited\",\"Unlimited\"]},{itemName:\"Shared environments\",itemTooltip:\"Reuse the same libraries and packages throughout your team.\",planValu"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "memory",
+        "snippet": "rth)\",itemTooltip:\"All plans have access to free machine hours. Free plans have access to Basic machines, while paid plans have additional access to Plus machines, which have more memory and computation power.\",planValues:[\"Basic\",\"Plus\",\"Plus\"]},{itemName:(0,r.jsx)(\"strong\",{children:\"Pay-as-you-go machines\"}),itemTooltip:\"In addition to the free compute, you can"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "GB",
+        "snippet": "e machine hours to suit your needs.\",planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Performance\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(64 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"High memory\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(12"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "RAM",
+        "snippet": "achine hours to suit your needs.\",planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Performance\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(64 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"High memory\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(128 GB"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "vCPU",
+        "snippet": "ours to suit your needs.\",planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"Performance\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(64 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"High memory\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(128 GB RAM, 16"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "memory",
+        "snippet": "nce\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(64 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"High memory\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(128 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"GPU\",\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "GB",
+        "snippet": "AM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"High memory\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(128 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"GPU\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(60 GB RAM,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "RAM",
+        "snippet": "16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"High memory\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(128 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"GPU\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(60 GB RAM, 12"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "vCPU",
+        "snippet": ")\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"High memory\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(128 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"GPU\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(60 GB RAM, 12 GB K80 GP"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "GB",
+        "snippet": "(128 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"GPU\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(60 GB RAM, 12 GB K80 GPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"Custom machines\",itemTooltip:null,planValues:[\"\",\"\",a]},{itemName:\"Volume discounts\",itemTooltip:null,pl"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "RAM",
+        "snippet": "8 GB RAM, 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"GPU\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(60 GB RAM, 12 GB K80 GPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"Custom machines\",itemTooltip:null,planValues:[\"\",\"\",a]},{itemName:\"Volume discounts\",itemTooltip:null,planVa"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "GB",
+        "snippet": ", 16 vCPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsxs)(r.Fragment,{children:[\"GPU\",\" \",(0,r.jsx)(L.E,{color:\"fg.neutral.primary\",mb:0,children:\"(60 GB RAM, 12 GB K80 GPU)\"})]}),itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"Custom machines\",itemTooltip:null,planValues:[\"\",\"\",a]},{itemName:\"Volume discounts\",itemTooltip:null,planValues:[\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "storage",
+        "snippet": ",planValues:[\"\",a,a]},{itemName:\"Trino\",itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"Dremio\",itemTooltip:null,planValues:[\"\",a,a]},{itemName:(0,r.jsx)(\"strong\",{children:\"File storage & collaboration\"}),itemTooltip:null,planValues:[]},{itemName:\"Google Drive\",itemTooltip:null,planValues:[a,a,a]},{itemName:\"GitHub\",itemTooltip:null,planValues:[\"\",a,a]},{itemName"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "Storage",
+        "snippet": ",itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"GitLab\",itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"Amazon S3\",itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"Google Cloud Storage (GCS)\",itemTooltip:null,planValues:[\"\",a,a]}]},{sectionName:\"Support\",icon:T,items:[{itemName:\"Live chat support\",itemTooltip:null,planValues:[a,a,a]},{itemName:\"Dedicated success"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "MAX_VALUE",
+        "snippet": "tion(){Ti(e)})?Io(Object(r),this,Yi):r};Yi.prototype=Hi,Vi&&(Hi.constructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\")"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "tructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\"),o=0;n.length>o;o++)ut(e,r=n[o])&&!ut(t,r)&&Di(t,r,Bi(e,r))}(Yn[Wi],qi),Ce("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "});var Zi=Math.abs;Ce({target:\"Number\",stat:!0},{isSafeInteger:function(t){return Qi(t)&&Zi(t)<=9007199254740991}}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MAX_SAFE_INTEGER:9007199254740991}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MIN_SAFE_INTEGER:-9007199254740991});var ta=_i.trim,ea=b(\"\".charAt),ra=i.parseFloat,na=i.Symbol,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_webpack-79f7490bbe46e7c0.js",
+        "match": "timeout",
+        "snippet": "),d=0;d<c.length;d++){var l=c[d];if(l.getAttribute(\"src\")==e||l.getAttribute(\"data-webpack\")==\"_N_E:\"+r){a=l;break}}a||(i=!0,(a=document.createElement(\"script\")).charset=\"utf-8\",a.timeout=120,u.nc&&a.setAttribute(\"nonce\",u.nc),a.setAttribute(\"data-webpack\",\"_N_E:\"+r),a.src=u.tu(e)),o[e]=[t];var f=(t,r)=>{a.onerror=a.onload=null,clearTimeout(s);var n=o[e];if(delete"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_webpack-79f7490bbe46e7c0.js",
+        "match": "timeout",
+        "snippet": "error=a.onload=null,clearTimeout(s);var n=o[e];if(delete o[e],a.parentNode&&a.parentNode.removeChild(a),n&&n.forEach(e=>e(r)),t)return t(r)},s=setTimeout(f.bind(null,void 0,{type:\"timeout\",target:a}),12e4);a.onerror=f.bind(null,a.onerror),a.onload=f.bind(null,a.onload),i&&document.head.appendChild(a)},u.r=e=>{\"u\">typeof Symbol&&Symbol.toStringTag&&Object.defineProp"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_framework-89432eaa0126fbc1.js",
+        "match": "pause",
+        "snippet": "\"dragend\":case\"dragstart\":case\"drop\":case\"focusin\":case\"focusout\":case\"input\":case\"invalid\":case\"keydown\":case\"keypress\":case\"keyup\":case\"mousedown\":case\"mouseup\":case\"paste\":case\"pause\":case\"play\":case\"pointercancel\":case\"pointerdown\":case\"pointerup\":case\"ratechange\":case\"reset\":case\"resize\":case\"seeked\":case\"submit\":case\"touchcancel\":case\"touchend\":case\"touchst"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_framework-89432eaa0126fbc1.js",
+        "match": "Pause",
+        "snippet": "\"OS\",Menu:\"ContextMenu\",Apps:\"ContextMenu\",Scroll:\"ScrollLock\",MozPrintableKey:\"Unidentified\"},tn={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowUp\",39:\"ArrowRight\",40:\"ArrowDown\",45:\"Insert\",46:\"Delete\",112:\"F1\",113:\"F2\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_framework-89432eaa0126fbc1.js",
+        "match": "pause",
+        "snippet": "ended error gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_framework-89432eaa0126fbc1.js",
+        "match": "suspend",
+        "snippet": "ut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel\".split(\" \");function t8(e,n){t3.set(e,n),m(n,[e])}for(var t5=0;t5<t4.length;t5++){var"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_framework-89432eaa0126fbc1.js",
+        "match": "pause",
+        "snippet": "update focusout keydown keypress keyup mousedown\".split(\" \"));var t9=\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),t7=new Set(\"cancel close invalid load scroll toggle\".split(\" \")."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_framework-89432eaa0126fbc1.js",
+        "match": "suspend",
+        "snippet": "\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),t7=new Set(\"cancel close invalid load scroll toggle\".split(\" \").concat(t9));function re(e,n,t){var r=e.type||\"unknown-event\";e.currentT"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "MAX_LENGTH",
+        "snippet": "ACHE_REVALIDATED_TAGS_HEADER:function(){return b},NEXT_CACHE_REVALIDATE_TAG_TOKEN_HEADER:function(){return v},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return w},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return A},NEXT_CACHE_TAGS_HEADER:function(){return E},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return T},NEXT_DATA_SUFFIX:func"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "MAX_ITEMS",
+        "snippet": "nction(){return v},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return w},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return A},NEXT_CACHE_TAGS_HEADER:function(){return E},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return T},NEXT_DATA_SUFFIX:function(){return m},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return u},NEXT_META_SUFFIX:fun"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "MAX_LENGTH",
+        "snippet": "D:function(){return w},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return A},NEXT_CACHE_TAGS_HEADER:function(){return E},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return T},NEXT_DATA_SUFFIX:function(){return m},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return u},NEXT_META_SUFFIX:function(){return g},NEXT_NAV_DEPLOYMENT_ID_HEADER"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "MAX_RECONNECTIONS",
+        "snippet": "E_HEADER:function(){return a},UNSTABLE_REVALIDATE_RENAME_ERROR:function(){return er},WEBPACK_LAYERS:function(){return ec},WEBPACK_RESOURCE_QUERIES:function(){return ef},WEB_SOCKET_MAX_RECONNECTIONS:function(){return eu}};for(var n in r)Object.defineProperty(t,n,{enumerable:!0,get:r[n]});let a=\"text/plain\",o=\"text/html; charset=utf-8\",i=\"application/json; charset=utf-8\",s=\"nx"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "idle",
+        "snippet": "s extends S{constructor(e){super(e),this.holdTime=null,this.cancelTime=null,this.currentTime=0,this.playbackSpeed=1,this.pendingPlayState=\"running\",this.startTime=null,this.state=\"idle\",this.stop=()=>{if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.teardown();let{onStop:e}=this.options;e&&e()};let{name:t,motionValue:r,element:n,keyfra"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "idle",
+        "snippet": "Time=null,this.currentTime=0,this.playbackSpeed=1,this.pendingPlayState=\"running\",this.startTime=null,this.state=\"idle\",this.stop=()=>{if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.teardown();let{onStop:e}=this.options;e&&e()};let{name:t,motionValue:r,element:n,keyframes:i}=this.options,o=(null==n?void 0:n.KeyframeResolver)||b.h,a=("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": ",resolvedDuration:p,totalDuration:p*(o+1)-a}}onPostResolved(){let{autoplay:e=!0}=this.options;this.play(),\"paused\"!==this.pendingPlayState&&e?this.state=this.pendingPlayState:this.pause()}tick(e,t=!1){let{resolved:r}=this;if(!r){let{keyframes:e}=this.options;return{done:!0,value:e[e.length-1]}}let{finalKeyframe:n,generator:i,mirroredGenerator:o,mapPercentToKeyfra"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": "ime=null!=r?r:this.calcStartTime(),\"finished\"===this.state&&this.updateFinishedPromise(),this.cancelTime=this.startTime,this.holdTime=null,this.state=\"running\",this.driver.start()}pause(){var e;if(!this._resolved){this.pendingPlayState=\"paused\";return}this.state=\"paused\",this.holdTime=null!=(e=this.currentTime)?e:0}complete(){\"running\"!==this.state&&this.play(),t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "idle",
+        "snippet": "te=\"finished\";let{onComplete:e}=this.options;e&&e()}cancel(){null!==this.cancelTime&&this.tick(this.cancelTime),this.teardown(),this.updateFinishedPromise()}teardown(){this.state=\"idle\",this.stopDriver(),this.resolveFinishedPromise(),this.updateFinishedPromise(),this.startTime=this.cancelTime=null,this.resolver.cancel()}stopDriver(){this.driver&&(this.driver.sto"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "idle",
+        "snippet": ")return 1;let{animation:t}=e;return t.playbackRate}set speed(e){let{resolved:t}=this;if(!t)return;let{animation:r}=t;r.playbackRate=e}get state(){let{resolved:e}=this;if(!e)return\"idle\";let{animation:t}=e;return t.playState}get startTime(){let{resolved:e}=this;if(!e)return null;let{animation:t}=e;return t.startTime}attachTimeline(e){if(this._resolved){let{resolv"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": "s.pendingTimeline=e;return s.l}play(){if(this.isStopped)return;let{resolved:e}=this;if(!e)return;let{animation:t}=e;\"finished\"===t.playState&&this.updateFinishedPromise(),t.play()}pause(){let{resolved:e}=this;if(!e)return;let{animation:t}=e;t.pause()}stop(){if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.resolveFinishedPromise(),this.u"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": "let{resolved:e}=this;if(!e)return;let{animation:t}=e;\"finished\"===t.playState&&this.updateFinishedPromise(),t.play()}pause(){let{resolved:e}=this;if(!e)return;let{animation:t}=e;t.pause()}stop(){if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.resolveFinishedPromise(),this.updateFinishedPromise();let{resolved:e}=this;if(!e)return;let{an"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "idle",
+        "snippet": "ed\"===t.playState&&this.updateFinishedPromise(),t.play()}pause(){let{resolved:e}=this;if(!e)return;let{animation:t}=e;t.pause()}stop(){if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.resolveFinishedPromise(),this.updateFinishedPromise();let{resolved:e}=this;if(!e)return;let{animation:t,keyframes:r,duration:n,type:o,ease:a,times:s}=e;i"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "idle",
+        "snippet": "=this.state)return;this.resolveFinishedPromise(),this.updateFinishedPromise();let{resolved:e}=this;if(!e)return;let{animation:t,keyframes:r,duration:n,type:o,ease:a,times:s}=e;if(\"idle\"===t.playState||\"finished\"===t.playState)return;if(this.time){let{motionValue:e,onUpdate:t,onComplete:l,element:c,...u}=this.options,d=new es({...u,keyframes:r,duration:n,type:o,e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": "se strict\";for(var r=\"u\">typeof window&&/Mac|iPod|iPhone|iPad/.test(window.navigator.platform),n={alt:\"altKey\",control:\"ctrlKey\",meta:\"metaKey\",shift:\"shiftKey\"},i={add:\"+\",break:\"pause\",cmd:\"meta\",command:\"meta\",ctl:\"control\",ctrl:\"control\",del:\"delete\",down:\"arrowdown\",esc:\"escape\",ins:\"insert\",left:\"arrowleft\",mod:r?\"meta\":\"control\",opt:\"alt\",option:\"alt\",retu"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": "l\",opt:\"alt\",option:\"alt\",return:\"enter\",right:\"arrowright\",space:\" \",spacebar:\" \",up:\"arrowup\",win:\"meta\",windows:\"meta\"},o={backspace:8,tab:9,enter:13,shift:16,control:17,alt:18,pause:19,capslock:20,escape:27,\" \":32,pageup:33,pagedown:34,end:35,home:36,arrowleft:37,arrowup:38,arrowright:39,arrowdown:40,insert:45,delete:46,meta:91,numlock:144,scrolllock:145,\";\":"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "timeout",
+        "snippet": "tyState)e();else{let i=w(e),o=-1,a=()=>{n(o),i()};addEventListener(\"visibilitychange\",a,{once:!0,capture:!0}),o=r(()=>{removeEventListener(\"visibilitychange\",a,{capture:!0}),i()},{timeout:t})}},R=[200,500],D=(e,r={})=>{if(!globalThis.PerformanceEventTiming||!(\"interactionId\"in PerformanceEventTiming.prototype))return;let n=f();S(()=>{\"interactionCount\"in performanc"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Timeout",
+        "snippet": ");let n=new Set([\"width\",\"height\",\"top\",\"left\",\"right\",\"bottom\",...r(34272).U])},17532:e=>{\"use strict\";var t;(t=function(){Error.call(this),this.stack=Error().stack,this.message=\"Timeout\"}).prototype=Object.create(Error.prototype),t.prototype.name=\"TimeoutError\"},17625:(e,t,r)=>{\"use strict\";function n(e,t){-1===e.indexOf(t)&&e.push(t)}function i(e,t){let r=e.inde"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "ng\"==typeof e?`\"${e}\"`:`${e}`}function I(e){return Object.keys(e).filter(t=>void 0!==e[t]._zod.optin&&\"optional\"===e[t]._zod.optout)}let z={safeint:[Number.MIN_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},M={int64:[BigInt(\"-9223372"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "MAX_VALUE",
+        "snippet": "afeint:[Number.MIN_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},M={int64:[BigInt(\"-9223372036854775808\"),BigInt(\"9223372036854775807\")],uint64:[BigInt(0),BigInt(\"18446744073709551615\")]};function $(e,t){let r=e._zod.def,n=r."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "MAX_VALUE",
+        "snippet": "N_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},M={int64:[BigInt(\"-9223372036854775808\"),BigInt(\"9223372036854775807\")],uint64:[BigInt(0),BigInt(\"18446744073709551615\")]};function $(e,t){let r=e._zod.def,n=r.checks;if(n&&n.le"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": "r,0,t,this.visualElement,!1))}stopAnimation(){ee(e=>this.getAxisMotionValue(e).stop())}pauseAnimation(){ee(e=>{var t;return null==(t=this.getAxisMotionValue(e).animation)?void 0:t.pause()})}getAnimationState(e){var t;return null==(t=this.getAxisMotionValue(e).animation)?void 0:t.state}getAxisMotionValue(e){let t=`_drag${e.toUpperCase()}`,r=this.visualElement.getP"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": ".push({expected:n,format:t.format,code:\"invalid_type\",continue:!1,input:a,inst:e});if(!Number.isSafeInteger(a))return void(a>0?o.issues.push({input:a,code:\"too_big\",maximum:Number.MAX_SAFE_INTEGER,note:\"Integers must be within the safe integer range.\",inst:e,origin:n,inclusive:!0,continue:!t.abort}):o.issues.push({input:a,code:\"too_small\",minimum:Number.MIN_SAFE_INTEGER,not"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "max_length",
+        "snippet": "imum\",t.value),less_than:(e,t)=>ts(e,t.inclusive?\"maximum\":\"exclusiveMaximum\",t.value),multiple_of:(e,t)=>tc(e,t.value),number_format:tm(h.zH),bigint_format:tm(h.NR),min_length:th,max_length:tf,length_equals:(e,t)=>tl(e,t.length),min_size:th,max_size:tf,size_equals:(e,t)=>tl(e,t.size),string_format:(e,t)=>{tp(e,t.format),t.pattern&&tu(e,t.pattern),(\"base64\"===t.format"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "max_size",
+        "snippet": "clusiveMaximum\",t.value),multiple_of:(e,t)=>tc(e,t.value),number_format:tm(h.zH),bigint_format:tm(h.NR),min_length:th,max_length:tf,length_equals:(e,t)=>tl(e,t.length),min_size:th,max_size:tf,size_equals:(e,t)=>tl(e,t.size),string_format:(e,t)=>{tp(e,t.format),t.pattern&&tu(e,t.pattern),(\"base64\"===t.format||\"base64url\"===t.format)&&(e.contentEncoding=t.format),(t.l"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "max_length",
+        "snippet": "new n.J_({check:\"greater_than\",...o.A2(t),value:e,inclusive:!0})}function W(e,t){return new n.Jk({check:\"multiple_of\",...o.A2(t),value:e})}function G(e,t){return new n.Yk({check:\"max_length\",...o.A2(t),maximum:e})}function J(e,t){return new n.Kk({check:\"min_length\",...o.A2(t),minimum:e})}function q(e,t){return new n.RM({check:\"length_equals\",...o.A2(t),length:e})}fun"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "max_value",
+        "snippet": "ote_variable_value:i.YjP().default(\"0\"),deepnote_variable_default_value:i.vkY(e=>null===e?void 0:e,i.YjP().optional()),deepnote_slider_min_value:i.aig().default(0),deepnote_slider_max_value:i.aig().default(100),deepnote_slider_step:i.aig().default(1)}).prefault({})}),tr=i.Ikc({...eN,type:i.euz(\"input-date\"),content:i.YjP().optional(),metadata:eB.extend({deepnote_vari"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": "s.animations.length;t++)e=Math.max(e,this.animations[t].duration);return e}runAll(e){this.animations.forEach(t=>t[e]())}flatten(){this.runAll(\"flatten\")}play(){this.runAll(\"play\")}pause(){this.runAll(\"pause\")}cancel(){this.runAll(\"cancel\")}complete(){this.runAll(\"complete\")}}class l extends s{then(e,t){return Promise.all(this.animations).then(e).catch(t)}}functio"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "pause",
+        "snippet": "++)e=Math.max(e,this.animations[t].duration);return e}runAll(e){this.animations.forEach(t=>t[e]())}flatten(){this.runAll(\"flatten\")}play(){this.runAll(\"play\")}pause(){this.runAll(\"pause\")}cancel(){this.runAll(\"cancel\")}complete(){this.runAll(\"complete\")}}class l extends s{then(e,t){return Promise.all(this.animations).then(e).catch(t)}}function c(e,t){return e?e[t"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "MongoDB Free Team Enterprise Databricks Free Team Enterprise Trino Free Team Enterprise Dremio Free Team Enterprise File storage & collaboration Google Drive Free Team Enterprise GitHub Free Team Enterprise GitLab Free Team Enterprise Amazon S3 Free Team Enterprise Google Cloud Storage (GCS) Free Team Enterprise Support Live chat support Free Team Enterprise Dedi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "(GCS) Free Team Enterprise Support Live chat support Free Team Enterprise Dedicated success manager Free Team Enterprise Custom contract and invoicing Free Team Enterprise Unified billing across multiple workspaces Free Team Enterprise Priority support Free Team Enterprise Footer Solutions Python notebook SQL notebook R notebook Data apps Machine learning Data team"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "owser you are using does not support the ResizeObserver API. Please consider add polyfill for this API to avoid potential layout shifts or upgrade your browser. Read more: https://github.com/shuding/react-wrap-balancer#browser-support-information\"))}; {\"props\":{\"pageProps\":{}},\"page\":\"/pricing\",\"query\":{},\"buildId\":\"3ukgEugbtj-4JVVwYgSCB\",\"nextExport\":true,\"autoEx"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "github",
+        "snippet": "e-js_shared__\",r=t.exports=i[e]||et(e,{});(r.versions||(r.versions=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))}"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "github",
+        "snippet": "=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))},at=b({}.hasOwnProperty),ut=Object.hasOwn||function(t,e){return at"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_main-71fcc41f8a0f9444.js",
+        "match": "device",
+        "snippet": "),i=r(52137),s=r(80263),u=i._(r(53239)),l=o._(r(31686)),c=r(305);function f(){return[(0,s.jsx)(\"meta\",{charSet:\"utf-8\"},\"charset\"),(0,s.jsx)(\"meta\",{name:\"viewport\",content:\"width=device-width\"},\"viewport\")]}function d(e,t){return\"string\"==typeof t||\"number\"==typeof t?e:t.type===u.default.Fragment?e.concat(u.default.Children.toArray(t.props.children).reduce((e,t)="
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "credit card",
+        "snippet": "e\",cidrv6:\"IPv6 range\",base64:\"base64-encoded string\",base64url:\"base64url-encoded string\",json_string:\"JSON string\",e164:\"E.164 number\",currency_code:\"currency code\",credit_card:\"credit card number\",iban:\"IBAN\",jwt:\"JWT\",template_literal:\"input\"},r={nan:\"NaN\"};function n(e,t){return\"number\"!==e||\"number\"!=typeof t||Number.isFinite(t)?r[e]??e:String(t)}return r=>{switc"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "o.J.docsPage(\"amazon-athena\"),description:\"Connect to Amazon Athena and use SQL directly from notebooks.\",howToTitle:\"Learn more about connecting to Athena\"},github_package:{name:\"GitHub\",link:o.J.docsPage(\"github\"),description:\"Integrate Deepnote with your GitHub repositories.\",howToTitle:\"Learn more about GitHub integration\",modalDescriptionTitle:\"Github files\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "\"),description:\"Connect to Amazon Athena and use SQL directly from notebooks.\",howToTitle:\"Learn more about connecting to Athena\"},github_package:{name:\"GitHub\",link:o.J.docsPage(\"github\"),description:\"Integrate Deepnote with your GitHub repositories.\",howToTitle:\"Learn more about GitHub integration\",modalDescriptionTitle:\"Github files\",modalDescription:\"Use this"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "L directly from notebooks.\",howToTitle:\"Learn more about connecting to Athena\"},github_package:{name:\"GitHub\",link:o.J.docsPage(\"github\"),description:\"Integrate Deepnote with your GitHub repositories.\",howToTitle:\"Learn more about GitHub integration\",modalDescriptionTitle:\"Github files\",modalDescription:\"Use this integration to import your files, modules or packag"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "about connecting to Athena\"},github_package:{name:\"GitHub\",link:o.J.docsPage(\"github\"),description:\"Integrate Deepnote with your GitHub repositories.\",howToTitle:\"Learn more about GitHub integration\",modalDescriptionTitle:\"Github files\",modalDescription:\"Use this integration to import your files, modules or packages from GitHub. When connected, the repository will"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Github",
+        "snippet": ":{name:\"GitHub\",link:o.J.docsPage(\"github\"),description:\"Integrate Deepnote with your GitHub repositories.\",howToTitle:\"Learn more about GitHub integration\",modalDescriptionTitle:\"Github files\",modalDescription:\"Use this integration to import your files, modules or packages from GitHub. When connected, the repository will show up in your project filesystem. To ver"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "ories.\",howToTitle:\"Learn more about GitHub integration\",modalDescriptionTitle:\"Github files\",modalDescription:\"Use this integration to import your files, modules or packages from GitHub. When connected, the repository will show up in your project filesystem. To version your notebooks, use GitHub sync.\"},gitlab_package:{name:\"GitLab\",link:o.J.docsPage(\"gitlab\"),de"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "\"Use this integration to import your files, modules or packages from GitHub. When connected, the repository will show up in your project filesystem. To version your notebooks, use GitHub sync.\"},gitlab_package:{name:\"GitLab\",link:o.J.docsPage(\"gitlab\"),description:\"Integrate Deepnote with your GitLab repositories.\",howToTitle:\"Learn more about GitLab integration\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "ent blocks\",modalDescription:\"Use this integration to expose Linear MCP tools to Deepnote agent blocks. The Linear endpoint is managed by Linear; you only provide your API key.\"},\"github-mcp\":{name:\"GitHub MCP\",link:\"https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md\",description:\"Connect GitHub as an MCP server so agent blocks can manage"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "scription:\"Use this integration to expose Linear MCP tools to Deepnote agent blocks. The Linear endpoint is managed by Linear; you only provide your API key.\"},\"github-mcp\":{name:\"GitHub MCP\",link:\"https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md\",description:\"Connect GitHub as an MCP server so agent blocks can manage issues, PRs, and re"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "ation to expose Linear MCP tools to Deepnote agent blocks. The Linear endpoint is managed by Linear; you only provide your API key.\"},\"github-mcp\":{name:\"GitHub MCP\",link:\"https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md\",description:\"Connect GitHub as an MCP server so agent blocks can manage issues, PRs, and repositories.\",howToTitle:\"L"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "pose Linear MCP tools to Deepnote agent blocks. The Linear endpoint is managed by Linear; you only provide your API key.\"},\"github-mcp\":{name:\"GitHub MCP\",link:\"https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md\",description:\"Connect GitHub as an MCP server so agent blocks can manage issues, PRs, and repositories.\",howToTitle:\"Learn more a"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "near MCP tools to Deepnote agent blocks. The Linear endpoint is managed by Linear; you only provide your API key.\"},\"github-mcp\":{name:\"GitHub MCP\",link:\"https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md\",description:\"Connect GitHub as an MCP server so agent blocks can manage issues, PRs, and repositories.\",howToTitle:\"Learn more about th"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "by Linear; you only provide your API key.\"},\"github-mcp\":{name:\"GitHub MCP\",link:\"https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md\",description:\"Connect GitHub as an MCP server so agent blocks can manage issues, PRs, and repositories.\",howToTitle:\"Learn more about the GitHub MCP server\",modalDescriptionTitle:\"GitHub tools for agent block"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "cp-server/blob/main/docs/remote-server.md\",description:\"Connect GitHub as an MCP server so agent blocks can manage issues, PRs, and repositories.\",howToTitle:\"Learn more about the GitHub MCP server\",modalDescriptionTitle:\"GitHub tools for agent blocks\",modalDescription:\"Use this integration to expose GitHub MCP tools to Deepnote agent blocks. The endpoint is hoste"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": ",description:\"Connect GitHub as an MCP server so agent blocks can manage issues, PRs, and repositories.\",howToTitle:\"Learn more about the GitHub MCP server\",modalDescriptionTitle:\"GitHub tools for agent blocks\",modalDescription:\"Use this integration to expose GitHub MCP tools to Deepnote agent blocks. The endpoint is hosted by GitHub; you only provide a personal a"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "PRs, and repositories.\",howToTitle:\"Learn more about the GitHub MCP server\",modalDescriptionTitle:\"GitHub tools for agent blocks\",modalDescription:\"Use this integration to expose GitHub MCP tools to Deepnote agent blocks. The endpoint is hosted by GitHub; you only provide a personal access token.\"},\"custom-mcp\":{name:\"Custom MCP\",link:\"https://modelcontextprotoco"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "GitHub",
+        "snippet": "server\",modalDescriptionTitle:\"GitHub tools for agent blocks\",modalDescription:\"Use this integration to expose GitHub MCP tools to Deepnote agent blocks. The endpoint is hosted by GitHub; you only provide a personal access token.\"},\"custom-mcp\":{name:\"Custom MCP\",link:\"https://modelcontextprotocol.io/introduction\",description:\"Connect a custom remote MCP server an"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Oauth",
+        "snippet": "auth,n.$J.ServiceAccount,n.Ir.IndividualCredentials,n.Ir.UsernameAndPassword,n.fV.AzureAd,n.fV.KeyPair,n.fV.NativeSnowflake,n.fV.Okta,n.fV.Password,n.fV.ServiceAccountKeyPair,n.Xw.Oauth,n.Xw.Password,n.fV.KeyPair,n.fV.Okta,n.fV.NativeSnowflake,n.fV.AzureAd,n.$J.GoogleOauth,n.Ir.IndividualCredentials,n.Xw.Oauth;let o=[\"linear-mcp\",\"github-mcp\",\"custom-mcp\",...i.VC"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Oauth",
+        "snippet": "fV.Okta,n.fV.Password,n.fV.ServiceAccountKeyPair,n.Xw.Oauth,n.Xw.Password,n.fV.KeyPair,n.fV.Okta,n.fV.NativeSnowflake,n.fV.AzureAd,n.$J.GoogleOauth,n.Ir.IndividualCredentials,n.Xw.Oauth;let o=[\"linear-mcp\",\"github-mcp\",\"custom-mcp\",...i.VC];[...i.VC],[...o]},56691:(e,t,r)=>{\"use strict\";r.d(t,{T:()=>a,n:()=>s});var n=r(68471),i=r(99218),o=r(44202);let a=[n.ai,i.p"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "ServiceAccountKeyPair,n.Xw.Oauth,n.Xw.Password,n.fV.KeyPair,n.fV.Okta,n.fV.NativeSnowflake,n.fV.AzureAd,n.$J.GoogleOauth,n.Ir.IndividualCredentials,n.Xw.Oauth;let o=[\"linear-mcp\",\"github-mcp\",\"custom-mcp\",...i.VC];[...i.VC],[...o]},56691:(e,t,r)=>{\"use strict\";r.d(t,{T:()=>a,n:()=>s});var n=r(68471),i=r(99218),o=r(44202);let a=[n.ai,i.px,i.KN,i.uj,i.vw,i.vh,{test:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "OAuth",
+        "snippet": "ks. Requires a Snowflake-managed MCP endpoint.\",category:\"MCP_TOOLS\",authField:{key:\"apiKey\",label:\"Snowflake API key\",placeholder:\"********\",helperText:\"Your Snowflake API key or OAuth token for the MCP server.\"},namePlaceholder:\"e.g. Production warehouse\"},{type:\"bigquery-mcp\",name:\"BigQuery MCP\",mcpUrl:\"https://bigquery.googleapis.com/mcp\",description:\"Query B"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": ",{type:\"google-cloud-mcp\",name:\"Google Cloud MCP\",mcpUrl:null,description:\"Access Google Cloud services (BigQuery, Firestore, Cloud SQL, Cloud Storage) via MCP.\",docsLink:\"https://github.com/google/mcp\",modalDescription:\"Use this integration to expose Google Cloud MCP tools to Deepnote agent blocks.\",category:\"MCP_TOOLS\",authField:{key:\"apiKey\",label:\"Google Cloud"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "OAuth",
+        "snippet": "ssages, search channels, and manage conversations.\",category:\"MCP_TOOLS\",authField:{key:\"apiKey\",label:\"Slack bot token\",placeholder:\"xoxb-*******\",helperText:\"Your Slack bot user OAuth token from the Slack app settings.\"},namePlaceholder:\"e.g. Team communication\"},{type:\"atlassian-mcp\",name:\"Atlassian MCP\",mcpUrl:\"https://mcp.atlassian.com/v1/mcp\",description:\"T"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "OAuth",
+        "snippet": "cks. Connect to a Salesforce-hosted MCP endpoint for your org.\",category:\"MCP_TOOLS\",authField:{key:\"apiKey\",label:\"Salesforce bearer token\",placeholder:\"********\",helperText:\"The OAuth access token or bearer token used to authenticate against the Salesforce MCP endpoint.\"},namePlaceholder:\"e.g. Sales CRM\"},{type:\"airtable-mcp\",name:\"Airtable MCP\",mcpUrl:\"https:/"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "oauth",
+        "snippet": "r:\"key-pair\",ServiceAccountKeyPair:\"service-account-key-pair\",NativeSnowflake:\"snowflake\",Okta:\"okta\",Password:\"password\"},tp={ServiceAccount:\"service-account\",GoogleOauth:\"google-oauth\"},th={Password:\"password\",Oauth:\"trino-oauth\"},tf={UsernameAndPassword:\"username-and-password\",IndividualCredentials:\"individual-credentials\"};td.Okta,td.NativeSnowflake,td.AzureA"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Oauth",
+        "snippet": "ir:\"service-account-key-pair\",NativeSnowflake:\"snowflake\",Okta:\"okta\",Password:\"password\"},tp={ServiceAccount:\"service-account\",GoogleOauth:\"google-oauth\"},th={Password:\"password\",Oauth:\"trino-oauth\"},tf={UsernameAndPassword:\"username-and-password\",IndividualCredentials:\"individual-credentials\"};td.Okta,td.NativeSnowflake,td.AzureAd,td.KeyPair,tp.GoogleOauth,tf.I"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "oauth",
+        "snippet": "ccount-key-pair\",NativeSnowflake:\"snowflake\",Okta:\"okta\",Password:\"password\"},tp={ServiceAccount:\"service-account\",GoogleOauth:\"google-oauth\"},th={Password:\"password\",Oauth:\"trino-oauth\"},tf={UsernameAndPassword:\"username-and-password\",IndividualCredentials:\"individual-credentials\"};td.Okta,td.NativeSnowflake,td.AzureAd,td.KeyPair,tp.GoogleOauth,tf.IndividualCred"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Oauth",
+        "snippet": "nameAndPassword:\"username-and-password\",IndividualCredentials:\"individual-credentials\"};td.Okta,td.NativeSnowflake,td.AzureAd,td.KeyPair,tp.GoogleOauth,tf.IndividualCredentials,th.Oauth;let tm=i.Ikc({access_key_id:i.YjP(),region:i.YjP(),s3_output_path:i.YjP(),secret_access_key:i.YjP(),workgroup:i.YjP().optional()}),tg=i.gMt(\"authMethod\",[i.Ikc({authMethod:i.euz(t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "region",
+        "snippet": "dividualCredentials:\"individual-credentials\"};td.Okta,td.NativeSnowflake,td.AzureAd,td.KeyPair,tp.GoogleOauth,tf.IndividualCredentials,th.Oauth;let tm=i.Ikc({access_key_id:i.YjP(),region:i.YjP(),s3_output_path:i.YjP(),secret_access_key:i.YjP(),workgroup:i.YjP().optional()}),tg=i.gMt(\"authMethod\",[i.Ikc({authMethod:i.euz(tp.ServiceAccount).optional(),service_accoun"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "Oauth",
+        "snippet": "e:i.YjP().optional(),caCertificateText:i.YjP().optional()}),tC=tT.extend({authMethod:i.euz(th.Password).nullish(),user:i.YjP(),password:i.YjP()}),tO=tT.extend({authMethod:i.euz(th.Oauth),clientId:i.YjP(),clientSecret:i.YjP(),authUrl:i.YjP().url(),tokenUrl:i.YjP().url()}),tj=i.gMt(\"authMethod\",[tC,tO]),tI=i.Ikc({host:i.YjP(),user:i.YjP(),password:i.YjP(),database:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "oauth",
+        "snippet": "\"),metadata:tL.athena,federated_auth_method:i.chJ().optional()}),tB.extend({type:i.euz(\"big-query\"),metadata:tL[\"big-query\"],federated_auth_method:i.k5n([\"service-account\",\"google-oauth\"]).optional().nullable()}),tB.extend({type:i.euz(\"clickhouse\"),metadata:tL.clickhouse,federated_auth_method:i.chJ().optional()}),tB.extend({type:i.euz(\"cloud-sql\"),metadata:tL[\"cl"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "oauth",
+        "snippet": "{type:i.euz(\"sql-server\"),metadata:tL[\"sql-server\"],federated_auth_method:i.chJ().optional()}),tB.extend({type:i.euz(\"trino\"),metadata:tL.trino,federated_auth_method:i.k5n([\"trino-oauth\",\"password\"]).optional().nullable()})]),tN=[\"alloydb\",\"athena\",\"big-query\",\"clickhouse\",\"cloud-sql\",\"databricks\",\"dremio\",\"mariadb\",\"materialize\",\"mindsdb\",\"mysql\",\"pandas-datafra"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "billing",
+        "snippet": "y`,workspaceSettingsAiPath:e=>`/workspace/${e}/settings/ai`,workspaceSettingsAi:(e,t)=>`/workspace/${n(e,t)}/settings/ai`,workspaceSettingsBillingPath:e=>`/workspace/${e}/settings/billing`,workspaceSettingsBilling:(e,t)=>`/workspace/${n(e,t)}/settings/billing`,workspaceSettingsBillingAfterCheckout:(e,t)=>`/workspace/${n(e,t)}/settings/billing?checkout=true`,workspa"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "billing",
+        "snippet": "tingsAi:(e,t)=>`/workspace/${n(e,t)}/settings/ai`,workspaceSettingsBillingPath:e=>`/workspace/${e}/settings/billing`,workspaceSettingsBilling:(e,t)=>`/workspace/${n(e,t)}/settings/billing`,workspaceSettingsBillingAfterCheckout:(e,t)=>`/workspace/${n(e,t)}/settings/billing?checkout=true`,workspaceSettingsUpgradePath:e=>`/workspace/${e}/settings/upgrade`,workspaceSet"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "billing",
+        "snippet": "orkspace/${e}/settings/billing`,workspaceSettingsBilling:(e,t)=>`/workspace/${n(e,t)}/settings/billing`,workspaceSettingsBillingAfterCheckout:(e,t)=>`/workspace/${n(e,t)}/settings/billing?checkout=true`,workspaceSettingsUpgradePath:e=>`/workspace/${e}/settings/upgrade`,workspaceSettingsUpgrade:(e,t,r)=>`/workspace/${n(e,t)}/settings/upgrade${function(e){if(!e)retur"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "pricing:()=>\"/pricing\",education:()=>\"/education\",aws:()=>\"/aws\",googleCloud:()=>\"/google-cloud\",snowflake:()=>\"/snowflake\",appDownload:()=>\"/app-download\",githubStudentPack:()=>\"/github-student-pack\",createNewWorkspacePathWithoutWorkspace:()=>\"/workspace/create-new-workspace\",changelog:({page:e}={})=>`/changelog${e?`/page/${e}`:\"\"}`,changelogDetail:e=>`/changelog"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "&!e)return eA();let i=(e=e||{}).random??e.rng?.()??function(){if(!n){if(\"u\"<typeof crypto||!crypto.getRandomValues)throw Error(\"crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported\");n=crypto.getRandomValues.bind(crypto)}return n(eE)}();if(i.length<16)throw Error(\"Random bytes length must be >= 16\");if(i[6]=15&i["
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "region",
+        "snippet": ")(g.Z.subscribe,g.Z.getState,g.Z.getState),{motionVariants:r,component:i=m,portalProps:s,animatePresenceProps:l}=e,c=Object.keys(t).map(e=>{let a=t[e];return(0,n.jsx)(\"div\",{role:\"region\",\"aria-live\":\"polite\",\"aria-label\":`Notifications-${e}`,\"aria-hidden\":!a.length,id:`chakra-toast-manager-${e}`,style:(0,p.V1)(e),children:(0,n.jsx)(o.N,{...l,initial:!1,children:a"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "github",
+        "snippet": "le\",{value:!0});let n=new Uint8Array(16);t.default=function(){if(!r){if(\"u\"<typeof crypto||!crypto.getRandomValues)throw Error(\"crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported\");r=crypto.getRandomValues.bind(crypto)}return r(n)}},94935:(e,t)=>{\"use strict\";let r,n;Object.defineProperty(t,\"__esModule\",{value:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_9632-6b4f2244998ae5d1.js",
+        "match": "github",
+        "snippet": "nction(e,t,n){void 0===n&&(n={});var r=e7(e,t);if(!tt&&r){if(te>2){console.error(\"FocusLock: focus-fighting detected. Only one focus management system could be active. See https://github.com/theKashey/focus-lock/#focus-fighting\"),tt=!0,setTimeout(function(){tt=!1},1);return}te++,eX(r.node,n.focusOptions),te--}};function tr(e){if(!e)return null;if(\"u\"<typeof WeakRe"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "github",
+        "snippet": "ayName:e,viewBox:\"0 0 24 24\",path:(0,t.jsx)(\"image\",{href:a,width:\"24\",height:\"24\",preserveAspectRatio:\"xMidYMid meet\"})})}let V={\"linear-mcp\":B(\"LinearMcpIcon\",\"linear-mcp.svg\"),\"github-mcp\":f.N,\"custom-mcp\":M,\"postgresql-mcp\":n,\"mongodb-mcp\":o,\"snowflake-mcp\":w.Q,\"bigquery-mcp\":p.A,\"clickhouse-mcp\":s.c,\"redis-mcp\":B(\"RedisMcpIcon\",\"redis-mcp.svg\"),\"neon-mcp\":B(\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "github",
+        "snippet": ",iconBgColor:\"rgba(0, 0, 0, 0.05)\"},\"linear-mcp\":{...ed.IV[\"linear-mcp\"],icon:V[\"linear-mcp\"]??M,iconBgColor:\"rgba(99, 102, 241, 0.08)\",usageType:\"Built-in\",category:\"MCP tools\"},\"github-mcp\":{...ed.IV[\"github-mcp\"],icon:f.N,iconBgColor:\"rgba(0, 0, 0, 0.05)\",usageType:\"Built-in\",category:\"MCP tools\"},\"custom-mcp\":{...ed.IV[\"custom-mcp\"],icon:D.t,iconBgColor:\"rgba("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "github",
+        "snippet": ", 0, 0.05)\"},\"linear-mcp\":{...ed.IV[\"linear-mcp\"],icon:V[\"linear-mcp\"]??M,iconBgColor:\"rgba(99, 102, 241, 0.08)\",usageType:\"Built-in\",category:\"MCP tools\"},\"github-mcp\":{...ed.IV[\"github-mcp\"],icon:f.N,iconBgColor:\"rgba(0, 0, 0, 0.05)\",usageType:\"Built-in\",category:\"MCP tools\"},\"custom-mcp\":{...ed.IV[\"custom-mcp\"],icon:D.t,iconBgColor:\"rgba(0, 0, 0, 0.05)\",usageTy"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "GitHub",
+        "snippet": "age:\"/static/landing-launch/integrations/snowflake.svg\",imageIsText:!1,isBuiltIn:!0,isSmall:!0,category:[\"data-warehouses-and-lakes-in-jupyter-compatible-data-notebooks\"]},{title:\"GitHub\",text:\"Version control\",link:l.J.integrationDetail(\"github\"),isNewWindowLink:!1,image:\"/static/landing-launch/integrations/github.svg\",imageIsText:!1,isBuiltIn:!0,isSmall:!0,categ"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "github",
+        "snippet": "geIsText:!1,isBuiltIn:!0,isSmall:!0,category:[\"data-warehouses-and-lakes-in-jupyter-compatible-data-notebooks\"]},{title:\"GitHub\",text:\"Version control\",link:l.J.integrationDetail(\"github\"),isNewWindowLink:!1,image:\"/static/landing-launch/integrations/github.svg\",imageIsText:!1,isBuiltIn:!0,isSmall:!0,category:[\"version-control-in-jupyter-compatible-data-notebooks\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "github",
+        "snippet": "s-in-jupyter-compatible-data-notebooks\"]},{title:\"GitHub\",text:\"Version control\",link:l.J.integrationDetail(\"github\"),isNewWindowLink:!1,image:\"/static/landing-launch/integrations/github.svg\",imageIsText:!1,isBuiltIn:!0,isSmall:!0,category:[\"version-control-in-jupyter-compatible-data-notebooks\"]},{title:\"dbt\",text:\"Data processing\",link:l.J.docsPage(\"dbt\"),isNewWi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "github",
+        "snippet": "ill be mounted along with the notebook's filesystem. Then you can easily reference, upload, delete or update any file from your Drive.\"})]}),docsLink:l.J.docsPage(\"google-drive\")},github:{type:\"github_package\",title:\"Connect any GitHub repository to your project\",description:\"Attach a public or private GitHub repository to your Deepnote project. Browse all the fil"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "GitHub",
+        "snippet": "em. Then you can easily reference, upload, delete or update any file from your Drive.\"})]}),docsLink:l.J.docsPage(\"google-drive\")},github:{type:\"github_package\",title:\"Connect any GitHub repository to your project\",description:\"Attach a public or private GitHub repository to your Deepnote project. Browse all the files and easily use git commands like pull, commit,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "GitHub",
+        "snippet": "our Drive.\"})]}),docsLink:l.J.docsPage(\"google-drive\")},github:{type:\"github_package\",title:\"Connect any GitHub repository to your project\",description:\"Attach a public or private GitHub repository to your Deepnote project. Browse all the files and easily use git commands like pull, commit, push or others.\",detailTitle:\"GitHub in Jupyter notebooks\",detailText:(0,t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "GitHub",
+        "snippet": "scription:\"Attach a public or private GitHub repository to your Deepnote project. Browse all the files and easily use git commands like pull, commit, push or others.\",detailTitle:\"GitHub in Jupyter notebooks\",detailText:(0,t.jsxs)(\"div\",{children:[(0,t.jsx)(s.E,{variant:\"paragraph\",children:\"GitHub is a version control solution built on top of Git.\"}),(0,t.jsx)(s."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "GitHub",
+        "snippet": "use git commands like pull, commit, push or others.\",detailTitle:\"GitHub in Jupyter notebooks\",detailText:(0,t.jsxs)(\"div\",{children:[(0,t.jsx)(s.E,{variant:\"paragraph\",children:\"GitHub is a version control solution built on top of Git.\"}),(0,t.jsx)(s.E,{variant:\"paragraph\",children:\"When connected to a Deepnote project, your GitHub repository will appear in the"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "GitHub",
+        "snippet": "{variant:\"paragraph\",children:\"GitHub is a version control solution built on top of Git.\"}),(0,t.jsx)(s.E,{variant:\"paragraph\",children:\"When connected to a Deepnote project, your GitHub repository will appear in the project's files. If you want to commit back to the repository, you can use a Deepnote terminal with all available git commands, like commit or push.\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_4270-e76e5c402ebddd4f.js",
+        "match": "github",
+        "snippet": "e project's files. If you want to commit back to the repository, you can use a Deepnote terminal with all available git commands, like commit or push.\"})]}),docsLink:l.J.docsPage(\"github\")},s3:{type:\"s3\",title:\"Connect to an S3 bucket directly in your notebook\",description:\"Mount an AWS S3 bucket into your notebook and browse files just like do on your computer. Y"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "OAuth",
+        "snippet": "\"\",a]},{itemName:\"Enforced SSO provider\",itemTooltip:null,planValues:[\"\",\"\",a]},{itemName:\"Federated warehouse authentication\",itemTooltip:\"Give every user unique credentials with OAuth for Snowflake and BigQuery\",planValues:[\"\",\"\",a]},{itemName:\"Single-tenant deployments\",itemTooltip:null,planValues:[\"\",\"\",(0,r.jsx)(b.N,{onClick:()=>window.open(f.k,\"_blank\"),chi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "GitHub",
+        "snippet": "]},{itemName:(0,r.jsx)(\"strong\",{children:\"File storage & collaboration\"}),itemTooltip:null,planValues:[]},{itemName:\"Google Drive\",itemTooltip:null,planValues:[a,a,a]},{itemName:\"GitHub\",itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"GitLab\",itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"Amazon S3\",itemTooltip:null,planValues:[\"\",a,a]},{itemName:\"Google Cloud"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages_pricing-35b6eec4d5ee1e52.js",
+        "match": "billing",
+        "snippet": "]},{itemName:\"Dedicated success manager\",itemTooltip:null,planValues:[\"\",\"\",a]},{itemName:\"Custom contract and invoicing\",itemTooltip:null,planValues:[\"\",\"\",a]},{itemName:\"Unified billing across multiple workspaces\",itemTooltip:null,planValues:[\"\",\"\",a]},{itemName:\"Priority support\",itemTooltip:null,planValues:[\"\",\"\",a]}]}];function eu(){return(0,r.jsx)(s.B.header,"
+      },
+      {
+        "source_file": "chunks/_next_static_3ukgEugbtj-4JVVwYgSCB__buildManifest.js",
+        "match": "github",
+        "snippet": "b96478ce2f.js\"],\"/explore\":[s,a,c,e,_,\"static/chunks/pages/explore-ce9080a61919b3ab.js\"],\"/explore/[slug]\":[s,i,n,a,c,e,\"static/chunks/pages/explore/[slug]-cb70f4a05fbe2aa3.js\"],\"/github-student-pack\":[s,a,c,e,\"static/chunks/pages/github-student-pack-26bd494a96d229cf.js\"],\"/google-cloud\":[s,t,a,c,e,p,d,o,b,\"static/chunks/pages/google-cloud-681530a8a37739ea.js\"],\"/"
+      },
+      {
+        "source_file": "chunks/_next_static_3ukgEugbtj-4JVVwYgSCB__buildManifest.js",
+        "match": "github",
+        "snippet": "s/pages/explore-ce9080a61919b3ab.js\"],\"/explore/[slug]\":[s,i,n,a,c,e,\"static/chunks/pages/explore/[slug]-cb70f4a05fbe2aa3.js\"],\"/github-student-pack\":[s,a,c,e,\"static/chunks/pages/github-student-pack-26bd494a96d229cf.js\"],\"/google-cloud\":[s,t,a,c,e,p,d,o,b,\"static/chunks/pages/google-cloud-681530a8a37739ea.js\"],\"/guides\":[s,t,i,n,a,c,e,u,x,\"static/chunks/pages/gui"
+      },
+      {
+        "source_file": "chunks/_next_static_3ukgEugbtj-4JVVwYgSCB__buildManifest.js",
+        "match": "us-7505187ef248b8e1",
+        "snippet": "ges/integrations-866555286f8320ff.js\"],\"/integrations/[slug]\":[s,a,c,e,\"static/chunks/pages/integrations/[slug]-7c27e1d1caaaf249.js\"],\"/join-us\":[s,a,c,e,\"static/chunks/pages/join-us-7505187ef248b8e1.js\"],\"/manifesto\":[s,\"static/chunks/6239-ad8517d330de07eb.js\",a,c,e,\"static/chunks/pages/manifesto-5b0f74537f8e5020.js\"],\"/pricing\":[s,t,a,c,e,\"static/chunks/pages/pricing-35b6eec"
+      },
+      {
+        "source_file": "chunks/_next_static_3ukgEugbtj-4JVVwYgSCB__buildManifest.js",
+        "match": "github",
+        "snippet": "slug]\",\"/data-processing-addendum\",\"/docs\",\"/docs/api-reference\",\"/docs/api-reference/[tag]\",\"/docs/[...slug]\",\"/docs-old/[[...path]]\",\"/enterprise\",\"/explore\",\"/explore/[slug]\",\"/github-student-pack\",\"/google-cloud\",\"/guides\",\"/guides/[categorySlug]/[slug]\",\"/home\",\"/integration/[slug]\",\"/integrations\",\"/integrations/[slug]\",\"/join-us\",\"/manifesto\",\"/pricing\",\"/p"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "/api/action",
+        "snippet": "),t.workspaceId||r.allowNullWorkspaceId||(0,n.H)(Error(`Event tracked without workspaceId (${e})`),\"warning\",{eventName:e});let i=window.__posthogInstance?.get_session_id?.();o()(\"/api/action\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},credentials:\"include\",keepalive:!0,body:JSON.stringify({event:e,properties:{...t,...i?{$session_id:i}:{}},tracking_sour"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "/api/action/web-vitals",
+        "snippet": "s:{allowNullWorkspaceId:r.allowNullWorkspaceId??!1}})}).then(()=>{r.callback&&r.callback()}).catch(e=>{(0,n.H)(e,\"warning\")})},l=(e,t)=>{if(!window.__IS_TRACKING_DISABLED)try{o()(\"/api/action/web-vitals\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({source:t,metricName:e.name,metricId:e.id,value:e.value,delta:\"delta\"in e?e.delta:null,attribution:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "/v3/polyfill",
+        "snippet": "script', 'https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '2029643020478734'); fbq('track', 'PageView'); `,intersectionObserver:\"https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=IntersectionObserver\",wistiaEmbed:\"//fast.wistia.com/embed/medias/zwkmm54qep.jsonp\",wistiaAssets:\"//fast.wistia.com/assets/external/E-v1.js\"}},15599:(e,t,r)=>{\"use"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "/v6/postgres/integrations/mcp-server",
+        "snippet": "ostgres MCP\",mcpUrl:\"https://mcp.prisma.io/mcp\",description:\"Access PostgreSQL databases through Prisma ORM with automated migrations via MCP.\",docsLink:\"https://www.prisma.io/docs/v6/postgres/integrations/mcp-server\",modalDescription:\"Use this integration to expose Prisma Postgres MCP tools to Deepnote agent blocks.\",category:\"MCP_TOOLS\",authField:{key:\"apiKey\",label:\"API key or bearer token\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "/v2/mcp",
+        "snippet": "authenticate against the YouTube Transcripts MCP server.\"},namePlaceholder:\"e.g. Video transcription\"},{type:\"firecrawl-mcp\",name:\"Firecrawl MCP\",mcpUrl:\"https://mcp.firecrawl.dev/v2/mcp\",description:\"Powerful web scraping and search for LLM clients via MCP.\",docsLink:\"https://docs.firecrawl.dev/mcp\",modalDescription:\"Use this integration to expose Firecrawl MCP t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "/v1/mcp",
+        "snippet": "ur Slack bot user OAuth token from the Slack app settings.\"},namePlaceholder:\"e.g. Team communication\"},{type:\"atlassian-mcp\",name:\"Atlassian MCP\",mcpUrl:\"https://mcp.atlassian.com/v1/mcp\",description:\"Tools for Jira, Confluence, and Compass - manage projects, docs, and services via MCP.\",docsLink:\"https://support.atlassian.com/atlassian-rovo-mcp-server/docs/gettin"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "https://api.salesforce.com/platform/mcp/v1/platform/sobject-all",
+        "snippet": ":\"Generate an API token from id.atlassian.com/manage-profile/security/api-tokens.\"},namePlaceholder:\"e.g. Project management\"},{type:\"salesforce-mcp\",name:\"Salesforce MCP\",mcpUrl:\"https://api.salesforce.com/platform/mcp/v1/platform/sobject-all\",description:\"Access Salesforce data, actions, and automation through hosted MCP servers.\",docsLink:\"https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_pages__app-e2a226221afeb438.js",
+        "match": "/api/action/data",
+        "snippet": "id\")??null,fbclid:e.get(\"fbclid\")??null,igshid:e.get(\"igshid\")??null,twclid:e.get(\"twclid\")??null,msclkid:e.get(\"msclkid\")??null,li_fat_id:e.get(\"li_fat_id\")??null},r=await fetch(\"/api/action/data\",{method:\"POST\",credentials:\"include\",headers:{Accept:\"application/json\",\"Content-Type\":\"application/json\"},body:JSON.stringify({data:t})});r.status>=500&&(0,eP.H)(Error(\"Failed t"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://deepnote.com/pricing",
+      "text": "Deepnote Pricing Best model for proactive agents? Explore our benchmark Platform The notebook manifesto Read about the future of data platforms Read the manifesto → Data analytics Deepnote AI Hot Improve productivity Data apps & dashboards Share your insights Python & SQL Advanced analytics Alerts Monitor your metrics Semantic layer Modules, LookML and dbt Integrations Work with any data source Data engineering ETL/ELT pipelines Data transformation Data catalog Document data assets Spark and Snowpark High perf. computing Code reviews Catch bugs early History & versioning Go back in time Security & auditing SOC2, HIPAA, and more Machine learning Model training Build new models Model serving Serve from a notebook Model monitoring And analytics GPUs Powerful hardware We ship fast, see what's on our roadmap -> Customers By industry See more case studies -> Fintech & Finance Biotechnology Gaming Enterprise Startups Research Use cases See the most common ways 600,000+ data pros use Deepnote to solve hardest problems. See more -> See how to use Deepnote in education Resources Research Insights on agents & AI Changelog We ship fast ⚡ Roadmap What's coming next? Blog Thoughts on data Data apps Explore what you can build Webinars Live sessions & recordings Guides Tutorials & how-tos About Company, founder & key facts Compare Deepnote... vs Jupyter vs Google Colab vs Hyperquery vs Databricks vs AWS SageMaker vs Looker vs Vertex AI See all comparisons -> Docs Pricing Enterprise Book a demo Get started Pricing Scale your team with the perfect plan. Free A free version for aspiring data analysts and scientists. Free forever Get started Free includes… Up to 3 editors Up to 5 projects Limited Deepnote AI Unlimited Basic machines with 5 GB RAM, 2 vCPU 7 day revision history Team For data teams needing a powerful platform for seamless collaboration. $49 per editor/month billed monthly Try 14 days for free Everything in Free plus… Unlimited viewers & notebooks GPT-5.6 Sol and Sonnet 4.6 access Premium integrations Background execution Scheduled notebooks 30 day revision history $39 worth of AI credits every month $280 worth of CPU every month $50 worth of GPU every month More powerful machines Discounted additional compute Enterprise For organizations building secure and auditable workspaces for humans and agents. Custom Talk to us Everything in Team plus… Custom contract & invoice Priority support Dedicated success manager Unlimited AI Permission groups SSO & directory sync Private docker images Bring your own LLM Audit logs Federated Authentication Single-tenancy Volume machine discounts Compare plans Free Team Enterprise Get started Try for free Try 14 days for free Talk to us Members Editors Free 3 Team Unlimited Enterprise Unlimited Viewers Free Unlimited Team Unlimited Enterprise Unlimited Projects Number of projects Free 5 Team Unlimited Enterprise Unlimited Deepnote AI AI code completion Free 10 completions per month Team Enterprise Deepnote Agent Free 5 calls per month Team Enterprise Generate code Free 5 calls per month Team Enterprise Edit code Free 5 calls per month Team Enterprise Explain code Free 5 calls per month Team Enterprise Bring your own LLM Free Team Enterprise Core capabilities Code blocks Free Team Enterprise SQL blocks Free Team Enterprise Text blocks Free Team Enterprise Chart blocks Free Team Enterprise Autocomplete Free Team Enterprise Scheduled runs Free Team Enterprise Terminal Free Team Enterprise Variable explorer Free Team Enterprise Interactive apps & dashboards Free Team Enterprise Import & export as .ipynb Free Team Enterprise Folders Free Team Enterprise Notebook API Free Team Enterprise White-labeled notebooks Free Team Enterprise Collaboration Real-time collaboration Free Team Enterprise Commenting Free Team Enterprise Public projects Free Team Enterprise Public apps Free Team Enterprise Revision history Free 7 days Team 30 days Enterprise Unlimited Access controls Free Team Enterprise Shared datasets Free"
+    }
+  ]
+}

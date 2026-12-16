@@ -1,0 +1,70 @@
+[
+  {
+    "provider": "Lightning AI Studios",
+    "url": "https://lightning.ai/pricing"
+  },
+  {
+    "provider": "Upstash Box",
+    "url": "https://upstash.com/docs/box/overall/pricing"
+  },
+  {
+    "provider": "CircleCI",
+    "url": "https://circleci.com/pricing/"
+  },
+  {
+    "provider": "Ona (formerly Gitpod)",
+    "url": "https://ona.com/pricing"
+  },
+  {
+    "provider": "FreeVPS.edu.pl",
+    "url": "https://freevps.edu.pl/"
+  },
+  {
+    "provider": "Beam Cloud",
+    "url": "https://www.beam.cloud/pricing"
+  },
+  {
+    "provider": "Hugging Face Spaces",
+    "url": "https://huggingface.co/pricing"
+  },
+  {
+    "provider": "exe.dev",
+    "url": "https://exe.dev"
+  },
+  {
+    "provider": "Evolution Host",
+    "url": "https://evolution-host.com/free-vps.php"
+  },
+  {
+    "provider": "UFO Hosting",
+    "url": "https://ufo.hosting/"
+  },
+  {
+    "provider": "Saturn Cloud",
+    "url": "https://saturncloud.io/plans/"
+  },
+  {
+    "provider": "Deepnote",
+    "url": "https://deepnote.com/pricing"
+  },
+  {
+    "provider": "Boat.dev",
+    "url": "https://boat.dev"
+  },
+  {
+    "provider": "Maritime",
+    "url": "https://maritime.sh"
+  },
+  {
+    "provider": "E2B",
+    "url": "https://e2b.dev/pricing"
+  },
+  {
+    "provider": "Superserve",
+    "url": "https://www.superserve.ai/pricing/"
+  },
+  {
+    "provider": "Runloop",
+    "url": "https://runloop.ai/pricing"
+  }
+]

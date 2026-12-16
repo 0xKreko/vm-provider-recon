@@ -4,34 +4,1862 @@
   "pages_fetched": [
     {
       "url": "https://e2b.dev/pricing",
-      "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      "file": "page_1.html",
+      "bytes": 240993
     }
   ],
   "docs_saved": [
     {
       "url": "https://e2b.dev/pricing.md",
-      "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
-    },
-    {
-      "url": "https://docs.e2b.dev/llms.txt",
-      "file": "providers\\e2b\\docs\\llms.txt",
-      "bytes": 50774
+      "file": "providers\\e2b\\docs\\pricing.md",
+      "bytes": 4990
     }
   ],
-  "chunks_downloaded": [],
+  "chunks_downloaded": [
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/1-9epudqj2trk.js",
+      "file": "_next_static_immutable_chunks_1-9epudqj2trk.js",
+      "bytes": 35111
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/34eh_ct_aoadl.js",
+      "file": "_next_static_immutable_chunks_34eh_ct_aoadl.js",
+      "bytes": 236254
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/1qjkyxarshk6i.js",
+      "file": "_next_static_immutable_chunks_1qjkyxarshk6i.js",
+      "bytes": 163865
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/turbopack-35u-62ruoxs7i.js",
+      "file": "_next_static_immutable_chunks_turbopack-35u-62ruoxs7i.js",
+      "bytes": 11642
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/3ko_gf_60t13o.js",
+      "file": "_next_static_immutable_chunks_3ko_gf_60t13o.js",
+      "bytes": 14371
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/1s66mlnrdkgvd.js",
+      "file": "_next_static_immutable_chunks_1s66mlnrdkgvd.js",
+      "bytes": 1149
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/0u0r4pc-k6bzp.js",
+      "file": "_next_static_immutable_chunks_0u0r4pc-k6bzp.js",
+      "bytes": 17837
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/2s2507v25r83u.js",
+      "file": "_next_static_immutable_chunks_2s2507v25r83u.js",
+      "bytes": 30262
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/2l7dzuxkdhe2z.js",
+      "file": "_next_static_immutable_chunks_2l7dzuxkdhe2z.js",
+      "bytes": 28502
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/2-wmp0du6xmhc.js",
+      "file": "_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+      "bytes": 29678
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/1sv6wqt_p5g0i.js",
+      "file": "_next_static_immutable_chunks_1sv6wqt_p5g0i.js",
+      "bytes": 131254
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/1n9he-sng_ao2.js",
+      "file": "_next_static_immutable_chunks_1n9he-sng_ao2.js",
+      "bytes": 32119
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/0-mlnba_ban2r.js",
+      "file": "_next_static_immutable_chunks_0-mlnba_ban2r.js",
+      "bytes": 47163
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/00bg2qsh9engt.js",
+      "file": "_next_static_immutable_chunks_00bg2qsh9engt.js",
+      "bytes": 30135
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/1jyn03-tsnuaw.js",
+      "file": "_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+      "bytes": 139806
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/0sthq9pswrkcg.js",
+      "file": "_next_static_immutable_chunks_0sthq9pswrkcg.js",
+      "bytes": 33176
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/0tf6uhm6oqfbd.js",
+      "file": "_next_static_immutable_chunks_0tf6uhm6oqfbd.js",
+      "bytes": 18122
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/21qpifz31joub.js",
+      "file": "_next_static_immutable_chunks_21qpifz31joub.js",
+      "bytes": 77507
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/1g65kmkcn43hz.js",
+      "file": "_next_static_immutable_chunks_1g65kmkcn43hz.js",
+      "bytes": 27126
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/2py3btxcp0m8m.js",
+      "file": "_next_static_immutable_chunks_2py3btxcp0m8m.js",
+      "bytes": 39327
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/2v-z9qj02ebmq.js",
+      "file": "_next_static_immutable_chunks_2v-z9qj02ebmq.js",
+      "bytes": 33522
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/0pfk6mhj73vwj.js",
+      "file": "_next_static_immutable_chunks_0pfk6mhj73vwj.js",
+      "bytes": 42844
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/3zbn-317taxtc.js",
+      "file": "_next_static_immutable_chunks_3zbn-317taxtc.js",
+      "bytes": 17776
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "file": "_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+      "bytes": 112594
+    },
+    {
+      "url": "https://e2b.dev/_next/static/immutable/chunks/0wx48_l475bo-.js",
+      "file": "_next_static_immutable_chunks_0wx48_l475bo-.js",
+      "bytes": 10248
+    }
+  ],
   "match_counts": {
-    "pricing": 0,
-    "specs": 0,
-    "limits": 0,
-    "card_kyc_auth": 0,
-    "api_endpoints": 0
+    "pricing": 162,
+    "specs": 62,
+    "limits": 65,
+    "card_kyc_auth": 37,
+    "api_endpoints": 13
   },
   "extracted_matches": {
-    "pricing": [],
-    "specs": [],
-    "limits": [],
-    "card_kyc_auth": [],
-    "api_endpoints": []
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ing | E2B — The AI Agent Cloud Skip to main content Enterprise Resources Company Pricing Docs 15.3K Sign up Sign in Console Book a Demo pricing Pay for What You Run. Nothing More. Free Hobby tier, and paid upgrades to cover all needs. Separate usage costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-ti"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "The AI Agent Cloud Skip to main content Enterprise Resources Company Pricing Docs 15.3K Sign up Sign in Console Book a Demo pricing Pay for What You Run. Nothing More. Free Hobby tier, and paid upgrades to cover all needs. Separate usage costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-time usage cr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "FREE",
+        "snippet": "Sign in Console Book a Demo pricing Pay for What You Run. Nothing More. Free Hobby tier, and paid upgrades to cover all needs. Separate usage costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$100",
+        "snippet": "nsole Book a Demo pricing Pay for What You Run. Nothing More. Free Hobby tier, and paid upgrades to cover all needs. Separate usage costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$100",
+        "snippet": "More. Free Hobby tier, and paid upgrades to cover all needs. Separate usage costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "er, and paid upgrades to cover all needs. Separate usage costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "sions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required* pro $150 /month (+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 hours 100 concurrent sandboxe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required* pro $150 /month (+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 hours 100 concurrent sandboxes, expandable"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$150",
+        "snippet": "oxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required* pro $150 /month (+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 hours 100 concurrent sandboxes, expandable to 1,100 Up to 32 vCPUs"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$300",
+        "snippet": "ployment SSO and SCIM included Talk to an engineer ($) Custom deployment and billing Add-ons Single sign-on (SSO) One price per workspace, no per‑seat fee. Hobby — Unavailable Pro $300/month Enterprise Included Single sign-on (SSO) One price per workspace, no per‑seat fee. Hobby Unavailable Pro $300/month Enterprise Included Extra concurrency +500 sandboxes per"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$300",
+        "snippet": "e price per workspace, no per‑seat fee. Hobby — Unavailable Pro $300/month Enterprise Included Single sign-on (SSO) One price per workspace, no per‑seat fee. Hobby Unavailable Pro $300/month Enterprise Included Extra concurrency +500 sandboxes per pack, up to 1,100. Hobby — Unavailable Pro $500/month Enterprise Included Extra concurrency +500 sandboxes per pack,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$500",
+        "snippet": "SSO) One price per workspace, no per‑seat fee. Hobby Unavailable Pro $300/month Enterprise Included Extra concurrency +500 sandboxes per pack, up to 1,100. Hobby — Unavailable Pro $500/month Enterprise Included Extra concurrency +500 sandboxes per pack, up to 1,100. Hobby Unavailable Pro $500/month Enterprise Included Usage costs Workload pricing estimator We ch"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$500",
+        "snippet": "currency +500 sandboxes per pack, up to 1,100. Hobby — Unavailable Pro $500/month Enterprise Included Extra concurrency +500 sandboxes per pack, up to 1,100. Hobby Unavailable Pro $500/month Enterprise Included Usage costs Workload pricing estimator We charge per second of a running sandbox. See a detailed breakdown below. Compute Configuration vCPUs RAM (GiB) R"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "h Enterprise Included Extra concurrency +500 sandboxes per pack, up to 1,100. Hobby Unavailable Pro $500/month Enterprise Included Usage costs Workload pricing estimator We charge per second of a running sandbox. See a detailed breakdown below. Compute Configuration vCPUs RAM (GiB) Run Hours / Month Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs ="
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$500",
+        "snippet": "onth Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Ma"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1",
+        "snippet": "time. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 En"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterpris"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$300",
+        "snippet": ",000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 conc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "urrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent in"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$109",
+        "snippet": "Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$150",
+        "snippet": "concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need mor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "o+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need more compute? Pick a tim"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$259",
+        "snippet": "nt +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need more compute? Pick a time Bigger sandboxes,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need more compute? Pick a time Bigger sandboxes, mor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$2",
+        "snippet": "e sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need more compute? Pick a time Bigger sandboxes, more concurrency, or E2B in your own cloud. Book thirty mi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need more compute? Pick a time Bigger sandboxes, more concurrency, or E2B in your own cloud. Book thirty minutes a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "hly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Rates Pricing guide We charge per second of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "y costs Estimate your monthly costs Estimate your monthly costs Rates Pricing guide We charge per second of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000014",
+        "snippet": "thly costs Estimate your monthly costs Rates Pricing guide We charge per second of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterp"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000028",
+        "snippet": "onthly costs Rates Pricing guide We charge per second of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000056",
+        "snippet": "guide We charge per second of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000084",
+        "snippet": "d of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000112",
+        "snippet": "e a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobb"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000224",
+        "snippet": "vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000448",
+        "snippet": "Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on requ"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00000225",
+        "snippet": "Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / E"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000045",
+        "snippet": "bby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000090",
+        "snippet": "o (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000180",
+        "snippet": "$0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 v"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000360",
+        "snippet": "uest) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per san"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000720",
+        "snippet": "an Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Def"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0001440",
+        "snippet": "/ Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "bby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 Gi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5",
+        "snippet": "PU / 8 GiB. 3B+ sandboxes started Give every agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm i e2b *Some accounts are asked to verify with a one-time $5 card payment to help prevent abuse. The $5 is added to your project as usage credits and is non-refundable. Follow us on: SOC 2 · HIPAA Trust center Company About Careers Contact"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5",
+        "snippet": "y agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm i e2b *Some accounts are asked to verify with a one-time $5 card payment to help prevent abuse. The $5 is added to your project as usage credits and is non-refundable. Follow us on: SOC 2 · HIPAA Trust center Company About Careers Contact Security Brand assets E2B for Research E2B"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "d machines.\",\"url\":\"https://e2b.dev/pricing\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Cloud, Linux\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Hobby\",\"description\":\"Free tier with a one-time $100 of usage credits.\",\"url\":\"https://console.e2b.dev\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "tier",
+        "snippet": "hines.\",\"url\":\"https://e2b.dev/pricing\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Cloud, Linux\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Hobby\",\"description\":\"Free tier with a one-time $100 of usage credits.\",\"url\":\"https://console.e2b.dev\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\":\"Pro"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$100",
+        "snippet": "//e2b.dev/pricing\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Cloud, Linux\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Hobby\",\"description\":\"Free tier with a one-time $100 of usage credits.\",\"url\":\"https://console.e2b.dev\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"For"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "s.\",\"url\":\"https://e2b.dev/contact\"}]} {\"@context\":\"https://schema.org\",\"@type\":\"OfferCatalog\",\"name\":\"E2B Plans\",\"itemListElement\":[{\"@type\":\"Offer\",\"name\":\"Hobby\",\"description\":\"Free tier with a one-time $100 of usage credits.\",\"url\":\"https://console.e2b.dev\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "tier",
+        "snippet": "url\":\"https://e2b.dev/contact\"}]} {\"@context\":\"https://schema.org\",\"@type\":\"OfferCatalog\",\"name\":\"E2B Plans\",\"itemListElement\":[{\"@type\":\"Offer\",\"name\":\"Hobby\",\"description\":\"Free tier with a one-time $100 of usage credits.\",\"url\":\"https://console.e2b.dev\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\":\"Pro"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$100",
+        "snippet": "/contact\"}]} {\"@context\":\"https://schema.org\",\"@type\":\"OfferCatalog\",\"name\":\"E2B Plans\",\"itemListElement\":[{\"@type\":\"Offer\",\"name\":\"Hobby\",\"description\":\"Free tier with a one-time $100 of usage credits.\",\"url\":\"https://console.e2b.dev\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"For"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "untimeModuleIds\":[94553]}); (self.__next_f=self.__next_f||[]).push([0]) self.__next_f.push([1,\"1:\"$Sreact.fragment\" 2:\"/_next/static/immutable/chunks/3ko_gf_60t13o.js\" 3:I[39756,[\"$2\"],\"default\"] 4:I[37457,[\"$2\"],\"default\"] d:\"ViewportBoundary\" e:I[97367,[\"$2\"],\"$d\"] 10:\"MetadataBoundary\" 11:I[97367,[\"$2\"],\"$10\"] 12:\"$Sreact.suspense\" 14:I[68027,[],\"default\",1"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "(self.__next_f=self.__next_f||[]).push([0]) self.__next_f.push([1,\"1:\"$Sreact.fragment\" 2:\"/_next/static/immutable/chunks/3ko_gf_60t13o.js\" 3:I[39756,[\"$2\"],\"default\"] 4:I[37457,[\"$2\"],\"default\"] d:\"ViewportBoundary\" e:I[97367,[\"$2\"],\"$d\"] 10:\"MetadataBoundary\" 11:I[97367,[\"$2\"],\"$10\"] 12:\"$Sreact.suspense\" 14:I[68027,[],\"default\",1] :HL[\"/_next/static/immutab"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "__next_f.push([1,\"1:\"$Sreact.fragment\" 2:\"/_next/static/immutable/chunks/3ko_gf_60t13o.js\" 3:I[39756,[\"$2\"],\"default\"] 4:I[37457,[\"$2\"],\"default\"] d:\"ViewportBoundary\" e:I[97367,[\"$2\"],\"$d\"] 10:\"MetadataBoundary\" 11:I[97367,[\"$2\"],\"$10\"] 12:\"$Sreact.suspense\" 14:I[68027,[],\"default\",1] :HL[\"/_next/static/immutable/chunks/0fg81ymhcwy-j.css\",\"style\"] :HL[\"/_next"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "xt/static/immutable/chunks/3ko_gf_60t13o.js\" 3:I[39756,[\"$2\"],\"default\"] 4:I[37457,[\"$2\"],\"default\"] d:\"ViewportBoundary\" e:I[97367,[\"$2\"],\"$d\"] 10:\"MetadataBoundary\" 11:I[97367,[\"$2\"],\"$10\"] 12:\"$Sreact.suspense\" 14:I[68027,[],\"default\",1] :HL[\"/_next/static/immutable/chunks/0fg81ymhcwy-j.css\",\"style\"] :HL[\"/_next/static/immutable/chunks/2nhb9to4htxcr.css\",\"s"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$10",
+        "snippet": "tic/immutable/chunks/3ko_gf_60t13o.js\" 3:I[39756,[\"$2\"],\"default\"] 4:I[37457,[\"$2\"],\"default\"] d:\"ViewportBoundary\" e:I[97367,[\"$2\"],\"$d\"] 10:\"MetadataBoundary\" 11:I[97367,[\"$2\"],\"$10\"] 12:\"$Sreact.suspense\" 14:I[68027,[],\"default\",1] :HL[\"/_next/static/immutable/chunks/0fg81ymhcwy-j.css\",\"style\"] :HL[\"/_next/static/immutable/chunks/2nhb9to4htxcr.css\",\"style\"]"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "5sp.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/_next/static/immutable/chunks/387q_ga12ttzc.css\",\"style\"] 5:X a:[[\"children\",{\"s\":\"__PAGE__\",\"h\":160,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[\"$Lb\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/387q_ga12ttzc.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$und"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\",{\"src\":\"/_next/static/immutable/chunks/0pfk6mhj73vwj.js\",\"async\":true,\"nonce\":\"$undefined\"}]],\"$Lc\"]}],\"p\":false,\"v\":null}}]] 9:[[\"children\",{\"s\":\"pricing\",\"h\":96,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$5",
+        "snippet": "\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Qa\"}]] 8:[[\"children\",{\"s\":\"(pages)\",\"h\":64,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$u"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Qa\"}]] 8:[[\"children\",{\"s\":\"(pages)\",\"h\":64,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "p-customers.xml\",\"sitemap-integrations.xml\",\"sitemap-legal.xml\",\"sitemap-resources.xml\",\"sitemap-static.xml\",\"sitemap.md\",\"sitemap.xml\",\"sitemap_index.xml\"]},\"h\":48,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/0fg81ymhcwy-j.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "rkcg.js\",\"async\":true,\"nonce\":\"$undefined\"}]],\"$L7\"]}],\"p\":false,\"v\":null},\"c\":\"$Q8\"}]] 0:{\"P\":null,\"c\":[\"\",\"en\",\"pricing\"],\"q\":\"\",\"i\":false,\"t\":{\"t\":{\"s\":\"\",\"h\":80,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$5",
+        "snippet": ",\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Q6\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$Le\",null,{\"children\":\"$Lf\"}],[\"$\",\"$L11\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$12\",null,{"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Q6\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$Le\",null,{\"children\":\"$Lf\"}],[\"$\",\"$L11\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$12\",null,{\"name\":\"Next.Metadata\",\"childre"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$12",
+        "snippet": "lse,\"v\":\"$5\"},\"c\":\"$Q6\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$Le\",null,{\"children\":\"$Lf\"}],[\"$\",\"$L11\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$12\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L13\"}]}],null]}],null]}],\"p\":false,\"v\":null}},\"m\":\"$undefined\",\"G\":[\"$14\",[]],\"S\":true,\"r\":\"$undefined\",\"s\":\"$undefined\",\"a\":\"$undefined"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$14",
+        "snippet": "ll,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$12\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L13\"}]}],null]}],null]}],\"p\":false,\"v\":null}},\"m\":\"$undefined\",\"G\":[\"$14\",[]],\"S\":true,\"r\":\"$undefined\",\"s\":\"$undefined\",\"a\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\"} 15:I[97367,[\"$2\"],\"OutletBoundary\"] 5:C c:[\"$\",\"$L15\",null,{\"c"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "],\"p\":false,\"v\":null}},\"m\":\"$undefined\",\"G\":[\"$14\",[]],\"S\":true,\"r\":\"$undefined\",\"s\":\"$undefined\",\"a\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\"} 15:I[97367,[\"$2\"],\"OutletBoundary\"] 5:C c:[\"$\",\"$L15\",null,{\"children\":[\"$\",\"$12\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@16\"}]}] 17:\"/_next/static/immutable/chunks/1s66mlnrdkgvd.js\" 18:"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$12",
+        "snippet": "\"r\":\"$undefined\",\"s\":\"$undefined\",\"a\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\"} 15:I[97367,[\"$2\"],\"OutletBoundary\"] 5:C c:[\"$\",\"$L15\",null,{\"children\":[\"$\",\"$12\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@16\"}]}] 17:\"/_next/static/immutable/chunks/1s66mlnrdkgvd.js\" 18:\"/_next/static/immutable/chunks/0u0r4pc-k6bzp.js\" 19:\"/_next/stat"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$17",
+        "snippet": "an2r.js\" 1f:\"/_next/static/immutable/chunks/00bg2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$18",
+        "snippet": "s\" 1f:\"/_next/static/immutable/chunks/00bg2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$19",
+        "snippet": "\"/_next/static/immutable/chunks/00bg2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "t/static/immutable/chunks/00bg2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "ic/immutable/chunks/00bg2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "utable/chunks/00bg2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "/chunks/00bg2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "s/00bg2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "2qsh9engt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "ngt.js\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$21",
+        "snippet": "\" 20:\"/_next/static/immutable/chunks/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$17",
+        "snippet": "/1jyn03-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$1"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$18",
+        "snippet": "3-tsnuaw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$1"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$19",
+        "snippet": "aw.js\" 21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "21:\"/_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "_next/static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "static/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "/immutable/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "able/chunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "hunks/0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "0sthq9pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$2"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$21",
+        "snippet": "pswrkcg.js\" 22:I[5959,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"H"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$17",
+        "snippet": "\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[394"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$18",
+        "snippet": "\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$19",
+        "snippet": "\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"$1f\",\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "\"$20\",\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$21",
+        "snippet": "\"$21\"],\"HeadBootstrap\"] 24:I[79520,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$17",
+        "snippet": "20,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"PlainClipboard\"] 23:"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$18",
+        "snippet": "17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"PlainClipboard\"] 23:T59d,("
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$19",
+        "snippet": "18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"PlainClipboard\"] 23:T59d,(functi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"\"] 25:I[63690,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"ThemeSync\"] 26:I[57813,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"HydrationFlag\"] 27:I[39434,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\",\"$1d\",\"$1e\",\"$1f\",\"$20\",\"$21\"],\"PlainClipboard\"] 23:T59d,(function(){"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1qjkyxarshk6i.js",
+        "match": "$1",
+        "snippet": "of t)r(a)===e&&(void 0===n||0>i(n,a))&&(n=a);if(void 0===n)throw Error(`Invariant: no direct app page entry found for ${e}`);return n}function f(e){return e.replace(/\\.rsc($|\\?)/,\"$1\")}},86051,(e,t,r)=>{\"use strict\";Object.defineProperty(r,\"__esModule\",{value:!0});var n={computeCacheBustingSearchParam:function(){return s},computeLegacyCacheBustingSearchParam:f"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "plan",
+        "snippet": ",[0,4],[2,0],[3,0],[1,0]]},\"enterprise-security-data\":{name:\"Enterprise security data\",cells:[[4,3],[1,4],[2,4],[3,4],[2,2],[4,2],[2,1],[2,0],[2,3],[0,3],[0,2],[0,1]]},\"enterprise-plan-standard\":{name:\"Enterprise standard plan\",cells:[[2,2],[0,1],[1,0],[0,0]],mutedCells:[[3,0],[4,0],[4,1],[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-rl-burst\":{name:\"En"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "plan",
+        "snippet": "urity-data\":{name:\"Enterprise security data\",cells:[[4,3],[1,4],[2,4],[3,4],[2,2],[4,2],[2,1],[2,0],[2,3],[0,3],[0,2],[0,1]]},\"enterprise-plan-standard\":{name:\"Enterprise standard plan\",cells:[[2,2],[0,1],[1,0],[0,0]],mutedCells:[[3,0],[4,0],[4,1],[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-rl-burst\":{name:\"Enterprise RL burst plan\",cells:[[2,2],[4,1]"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "plan",
+        "snippet": "[0,1]]},\"enterprise-plan-standard\":{name:\"Enterprise standard plan\",cells:[[2,2],[0,1],[1,0],[0,0]],mutedCells:[[3,0],[4,0],[4,1],[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-rl-burst\":{name:\"Enterprise RL burst plan\",cells:[[2,2],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-persistent\":{name:\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "plan",
+        "snippet": "Enterprise standard plan\",cells:[[2,2],[0,1],[1,0],[0,0]],mutedCells:[[3,0],[4,0],[4,1],[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-rl-burst\":{name:\"Enterprise RL burst plan\",cells:[[2,2],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-persistent\":{name:\"Enterprise persistent plan\",cells:[[3,4],["
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "plan",
+        "snippet": "[4,4]]},\"enterprise-plan-rl-burst\":{name:\"Enterprise RL burst plan\",cells:[[2,2],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-persistent\":{name:\"Enterprise persistent plan\",cells:[[3,4],[2,2],[4,3],[4,4],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[0,4],[1,4]]},\"enterprise-plan-variable\":{name"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "plan",
+        "snippet": "rprise RL burst plan\",cells:[[2,2],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-persistent\":{name:\"Enterprise persistent plan\",cells:[[3,4],[2,2],[4,3],[4,4],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[0,4],[1,4]]},\"enterprise-plan-variable\":{name:\"Enterprise variable usage plan\",cells:[[0,0]"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "plan",
+        "snippet": "]]},\"enterprise-plan-persistent\":{name:\"Enterprise persistent plan\",cells:[[3,4],[2,2],[4,3],[4,4],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[0,4],[1,4]]},\"enterprise-plan-variable\":{name:\"Enterprise variable usage plan\",cells:[[0,0],[1,0],[3,0],[4,0],[0,1],[4,1],[2,2],[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-quote\":{name:\"Enterprise quote\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "plan",
+        "snippet": "se persistent plan\",cells:[[3,4],[2,2],[4,3],[4,4],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[0,4],[1,4]]},\"enterprise-plan-variable\":{name:\"Enterprise variable usage plan\",cells:[[0,0],[1,0],[3,0],[4,0],[0,1],[4,1],[2,2],[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-quote\":{name:\"Enterprise quote\",grid:[4,3],cells:[[0,1],[1,0],[2,1],[3,0],[0,2]"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "]))},localeDetection:!1,localeCookie:!1,alternateLinks:!1});e.s([\"f\",0,S],88217)},65134,e=>{\"use strict\";let t=\"CEO|CTO|COO|CPO|CFO|Co-founder|Founder\",n=[[/(\\d) ([-–—]) (?=\\d)/g,\"$1 $2⁠ \"],[/ ([·/|•–—-]) /g,\" $1 \"],[/([\\p{L}\\d])([-–])(?=\\d)/gu,\"$1$2⁠\"],[/(\\d)-(?=\\p{L})/gu,\"$1-⁠\"],[RegExp(`\\\\b(${t}) & (?=${t})`,\"g\"),\"$1 & \"],[/\\bCo-(?=founder)/g,\"Co-⁠\"],[RegEx"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$2",
+        "snippet": "},localeDetection:!1,localeCookie:!1,alternateLinks:!1});e.s([\"f\",0,S],88217)},65134,e=>{\"use strict\";let t=\"CEO|CTO|COO|CPO|CFO|Co-founder|Founder\",n=[[/(\\d) ([-–—]) (?=\\d)/g,\"$1 $2⁠ \"],[/ ([·/|•–—-]) /g,\" $1 \"],[/([\\p{L}\\d])([-–])(?=\\d)/gu,\"$1$2⁠\"],[/(\\d)-(?=\\p{L})/gu,\"$1-⁠\"],[RegExp(`\\\\b(${t}) & (?=${t})`,\"g\"),\"$1 & \"],[/\\bCo-(?=founder)/g,\"Co-⁠\"],[RegExp(\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "Cookie:!1,alternateLinks:!1});e.s([\"f\",0,S],88217)},65134,e=>{\"use strict\";let t=\"CEO|CTO|COO|CPO|CFO|Co-founder|Founder\",n=[[/(\\d) ([-–—]) (?=\\d)/g,\"$1 $2⁠ \"],[/ ([·/|•–—-]) /g,\" $1 \"],[/([\\p{L}\\d])([-–])(?=\\d)/gu,\"$1$2⁠\"],[/(\\d)-(?=\\p{L})/gu,\"$1-⁠\"],[RegExp(`\\\\b(${t}) & (?=${t})`,\"g\"),\"$1 & \"],[/\\bCo-(?=founder)/g,\"Co-⁠\"],[RegExp(\"(\\\\d[\\\\d.,]*\\\\+?) (ms|(?:mi"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "f\",0,S],88217)},65134,e=>{\"use strict\";let t=\"CEO|CTO|COO|CPO|CFO|Co-founder|Founder\",n=[[/(\\d) ([-–—]) (?=\\d)/g,\"$1 $2⁠ \"],[/ ([·/|•–—-]) /g,\" $1 \"],[/([\\p{L}\\d])([-–])(?=\\d)/gu,\"$1$2⁠\"],[/(\\d)-(?=\\p{L})/gu,\"$1-⁠\"],[RegExp(`\\\\b(${t}) & (?=${t})`,\"g\"),\"$1 & \"],[/\\bCo-(?=founder)/g,\"Co-⁠\"],[RegExp(\"(\\\\d[\\\\d.,]*\\\\+?) (ms|(?:milli|micro|nano)?seconds?|secs?|times"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$2",
+        "snippet": ",0,S],88217)},65134,e=>{\"use strict\";let t=\"CEO|CTO|COO|CPO|CFO|Co-founder|Founder\",n=[[/(\\d) ([-–—]) (?=\\d)/g,\"$1 $2⁠ \"],[/ ([·/|•–—-]) /g,\" $1 \"],[/([\\p{L}\\d])([-–])(?=\\d)/gu,\"$1$2⁠\"],[/(\\d)-(?=\\p{L})/gu,\"$1-⁠\"],[RegExp(`\\\\b(${t}) & (?=${t})`,\"g\"),\"$1 & \"],[/\\bCo-(?=founder)/g,\"Co-⁠\"],[RegExp(\"(\\\\d[\\\\d.,]*\\\\+?) (ms|(?:milli|micro|nano)?seconds?|secs?|times|m"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "e strict\";let t=\"CEO|CTO|COO|CPO|CFO|Co-founder|Founder\",n=[[/(\\d) ([-–—]) (?=\\d)/g,\"$1 $2⁠ \"],[/ ([·/|•–—-]) /g,\" $1 \"],[/([\\p{L}\\d])([-–])(?=\\d)/gu,\"$1$2⁠\"],[/(\\d)-(?=\\p{L})/gu,\"$1-⁠\"],[RegExp(`\\\\b(${t}) & (?=${t})`,\"g\"),\"$1 & \"],[/\\bCo-(?=founder)/g,\"Co-⁠\"],[RegExp(\"(\\\\d[\\\\d.,]*\\\\+?) (ms|(?:milli|micro|nano)?seconds?|secs?|times|mins?|minutes?|hrs?|hours?|d"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "der|Founder\",n=[[/(\\d) ([-–—]) (?=\\d)/g,\"$1 $2⁠ \"],[/ ([·/|•–—-]) /g,\" $1 \"],[/([\\p{L}\\d])([-–])(?=\\d)/gu,\"$1$2⁠\"],[/(\\d)-(?=\\p{L})/gu,\"$1-⁠\"],[RegExp(`\\\\b(${t}) & (?=${t})`,\"g\"),\"$1 & \"],[/\\bCo-(?=founder)/g,\"Co-⁠\"],[RegExp(\"(\\\\d[\\\\d.,]*\\\\+?) (ms|(?:milli|micro|nano)?seconds?|secs?|times|mins?|minutes?|hrs?|hours?|days?|weeks?|months?|years?|[KMGT]i?B|vCPUs?|"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "Co-⁠\"],[RegExp(\"(\\\\d[\\\\d.,]*\\\\+?) (ms|(?:milli|micro|nano)?seconds?|secs?|times|mins?|minutes?|hrs?|hours?|days?|weeks?|months?|years?|[KMGT]i?B|vCPUs?|CPUs?|cores?|GHz)\\\\b\",\"g\"),\"$1 $2\"],[/\\b(?!(?:A|About|After|All|Almost|Around|At|Before|By|Every|For|From|In|Just|Nearly|Of|On|Only|Over|Raised|Run|Since|The|To|Under|Until|Up|With|Within)\\b)(\\p{Lu}[\\p{L}]*) (?"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$2",
+        "snippet": "⁠\"],[RegExp(\"(\\\\d[\\\\d.,]*\\\\+?) (ms|(?:milli|micro|nano)?seconds?|secs?|times|mins?|minutes?|hrs?|hours?|days?|weeks?|months?|years?|[KMGT]i?B|vCPUs?|CPUs?|cores?|GHz)\\\\b\",\"g\"),\"$1 $2\"],[/\\b(?!(?:A|About|After|All|Almost|Around|At|Before|By|Every|For|From|In|Just|Nearly|Of|On|Only|Over|Raised|Run|Since|The|To|Under|Until|Up|With|Within)\\b)(\\p{Lu}[\\p{L}]*) (?=\\d"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "fter|All|Almost|Around|At|Before|By|Every|For|From|In|Just|Nearly|Of|On|Only|Over|Raised|Run|Since|The|To|Under|Until|Up|With|Within)\\b)(\\p{Lu}[\\p{L}]*) (?=\\d(?![\\d.,]*[%x×]))/gu,\"$1 \"],[/(\\d), (?=\\d{4}\\b)/g,\"$1, \"],[/ \\[at\\] /g,\" [at] \"],[/\\+(\\d+) \\((\\d+)\\) (?=\\d)/g,\"+$1 ($2) \"]],r=/\\b(?:https?:\\/\\/|www\\.)\\S+/g,l=/(?<![\\w-])--?[a-z][\\w-]*/g,i=/(?<![\\w-])[a-z]"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "ore|By|Every|For|From|In|Just|Nearly|Of|On|Only|Over|Raised|Run|Since|The|To|Under|Until|Up|With|Within)\\b)(\\p{Lu}[\\p{L}]*) (?=\\d(?![\\d.,]*[%x×]))/gu,\"$1 \"],[/(\\d), (?=\\d{4}\\b)/g,\"$1, \"],[/ \\[at\\] /g,\" [at] \"],[/\\+(\\d+) \\((\\d+)\\) (?=\\d)/g,\"+$1 ($2) \"]],r=/\\b(?:https?:\\/\\/|www\\.)\\S+/g,l=/(?<![\\w-])--?[a-z][\\w-]*/g,i=/(?<![\\w-])[a-z][a-z\\d]*(?:-[a-z\\d]+)+(?![\\w-"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$1",
+        "snippet": "un|Since|The|To|Under|Until|Up|With|Within)\\b)(\\p{Lu}[\\p{L}]*) (?=\\d(?![\\d.,]*[%x×]))/gu,\"$1 \"],[/(\\d), (?=\\d{4}\\b)/g,\"$1, \"],[/ \\[at\\] /g,\" [at] \"],[/\\+(\\d+) \\((\\d+)\\) (?=\\d)/g,\"+$1 ($2) \"]],r=/\\b(?:https?:\\/\\/|www\\.)\\S+/g,l=/(?<![\\w-])--?[a-z][\\w-]*/g,i=/(?<![\\w-])[a-z][a-z\\d]*(?:-[a-z\\d]+)+(?![\\w-])/g,o=e=>e.replace(/-(?=\\S)/g,\"-⁠\"),a=e=>n.reduce((e,[t,n])="
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0sthq9pswrkcg.js",
+        "match": "$2",
+        "snippet": "ince|The|To|Under|Until|Up|With|Within)\\b)(\\p{Lu}[\\p{L}]*) (?=\\d(?![\\d.,]*[%x×]))/gu,\"$1 \"],[/(\\d), (?=\\d{4}\\b)/g,\"$1, \"],[/ \\[at\\] /g,\" [at] \"],[/\\+(\\d+) \\((\\d+)\\) (?=\\d)/g,\"+$1 ($2) \"]],r=/\\b(?:https?:\\/\\/|www\\.)\\S+/g,l=/(?<![\\w-])--?[a-z][\\w-]*/g,i=/(?<![\\w-])[a-z][a-z\\d]*(?:-[a-z\\d]+)+(?![\\w-])/g,o=e=>e.replace(/-(?=\\S)/g,\"-⁠\"),a=e=>n.reduce((e,[t,n])=>e.r"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0tf6uhm6oqfbd.js",
+        "match": "plan",
+        "snippet": "-small\",children:i})]}),o[3]=i,o[4]=n):n=o[4],o[5]!==g||o[6]!==b||o[7]!==u||o[8]!==m){let e;o[10]!==g||o[11]!==b.length||o[12]!==u||o[13]!==m?(e=(e,l)=>{let a=e.plans.map((e,t)=>({plan:u[t]??\"\",value:e}));return(0,t.jsxs)(\"li\",{className:(0,c.f)(\"py-5\",l<b.length-1&&\"tablet-lg:border-line tablet-lg:border-b\"),children:[(0,t.jsxs)(\"div\",{className:\"flex tablet-lg"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0tf6uhm6oqfbd.js",
+        "match": "plan",
+        "snippet": "s)(\"div\",{className:\"flex items-center justify-between gap-4 border-line border-t py-2\",children:[(0,t.jsx)(\"dt\",{className:\"text-fg-muted text-mono-tags-small\",children:(0,x.v)(e.plan)}),e.value===m?(0,t.jsxs)(\"dd\",{className:\"text-body text-copy-small\",children:[(0,t.jsx)(\"span\",{\"aria-hidden\":\"true\",children:\"—\"}),(0,t.jsx)(\"span\",{className:\"sr-only\",childre"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0tf6uhm6oqfbd.js",
+        "match": "plan",
+        "snippet": "n:[(0,t.jsx)(\"span\",{\"aria-hidden\":\"true\",children:\"—\"}),(0,t.jsx)(\"span\",{className:\"sr-only\",children:(0,x.v)(e.value)})]}):(0,t.jsx)(h,{value:e.value,included:e.value===g})]},e.plan))})]}),(0,t.jsxs)(\"div\",{className:\"tablet-lg:grid hidden grid-cols-[minmax(0,1fr)_repeat(3,10rem)] items-center gap-x-6\",children:[(0,t.jsx)(p,{addon:e}),a.map(e=>(0,t.jsxs)(\"dl\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0tf6uhm6oqfbd.js",
+        "match": "plan",
+        "snippet": "ldren:[(0,t.jsx)(p,{addon:e}),a.map(e=>(0,t.jsxs)(\"dl\",{className:\"flex flex-col gap-1\",children:[(0,t.jsx)(\"dt\",{className:\"text-fg-muted text-mono-tags-small\",children:(0,x.v)(e.plan)}),(0,t.jsx)(h,{value:e.value,included:e.value===g,muted:e.value===m})]},e.plan))]})]},e.id)},o[10]=g,o[11]=b.length,o[12]=u,o[13]=m,o[14]=e):e=o[14],s=b.map(e),o[5]=g,o[6]=b,o[7]"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0tf6uhm6oqfbd.js",
+        "match": "plan",
+        "snippet": "gap-1\",children:[(0,t.jsx)(\"dt\",{className:\"text-fg-muted text-mono-tags-small\",children:(0,x.v)(e.plan)}),(0,t.jsx)(h,{value:e.value,included:e.value===g,muted:e.value===m})]},e.plan))]})]},e.id)},o[10]=g,o[11]=b.length,o[12]=u,o[13]=m,o[14]=e):e=o[14],s=b.map(e),o[5]=g,o[6]=b,o[7]=u,o[8]=m,o[9]=s}else s=o[9];return o[15]!==s?(r=(0,t.jsx)(\"ul\",{className:\"mt-2"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0tf6uhm6oqfbd.js",
+        "match": "plan",
+        "snippet": "o[12]!==i||o[13]!==r?(d=(0,t.jsxs)(\"span\",{className:a,children:[i,r]}),o[11]=a,o[12]=i,o[13]=r,o[14]=d):d=o[14],d}function z(e){let i,n,s,u,m,g,p,h,b,v,j,y,S,L,z,C,F=(0,l.c)(45),{plan:M}=e,I=!!M.isHighlighted;F[0]!==M.features?(i=M.features??[],F[0]=M.features,F[1]=i):i=F[1];let O=i,R=M.calculatorLink,B=\"string\"==typeof R?.label?R.label:\"\";F[2]!==R?(n=R?.link?("
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0tf6uhm6oqfbd.js",
+        "match": "plan",
+        "snippet": "gap-4 tablet:gap-8 rounded-m border border-raised-line bg-raised p-6 tablet-lg:p-8 text-fg\",children:[b,z]}),F[42]=z,F[43]=b,F[44]=C):C=F[44],C}function C(e,l){return(0,t.jsx)(z,{plan:e},e.price??l.toString())}e.s([\"PricingCards\",0,function(e){let r,d,o,x,f,u,m,p,h,b,v,j=(0,l.c)(33);j[0]!==e.plans?(r=e.plans??[],j[0]=e.plans,j[1]=r):r=j[1];let y=r,N=e.startDela"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_21qpifz31joub.js",
+        "match": "free",
+        "snippet": "sident.com\",\"force9.co.uk\",\"forfree.at\",\"forgetmail.com\",\"fornow.eu\",\"forpresident.com\",\"fortuncity.com\",\"fortunecity.com\",\"forum.dk\",\"foxmail.com\",\"fr33mail.info\",\"francemel.fr\",\"free-email.ga\",\"free-online.net\",\"free-org.com\",\"free.com.pe\",\"free.fr\",\"freeaccess.nl\",\"freeaccount.com\",\"freeandsingle.com\",\"freedom.usa.com\",\"freedomlover.com\",\"freegates.be\",\"freeg"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_21qpifz31joub.js",
+        "match": "free",
+        "snippet": "ce9.co.uk\",\"forfree.at\",\"forgetmail.com\",\"fornow.eu\",\"forpresident.com\",\"fortuncity.com\",\"fortunecity.com\",\"forum.dk\",\"foxmail.com\",\"fr33mail.info\",\"francemel.fr\",\"free-email.ga\",\"free-online.net\",\"free-org.com\",\"free.com.pe\",\"free.fr\",\"freeaccess.nl\",\"freeaccount.com\",\"freeandsingle.com\",\"freedom.usa.com\",\"freedomlover.com\",\"freegates.be\",\"freeghana.com\",\"freel"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_21qpifz31joub.js",
+        "match": "free",
+        "snippet": "e.at\",\"forgetmail.com\",\"fornow.eu\",\"forpresident.com\",\"fortuncity.com\",\"fortunecity.com\",\"forum.dk\",\"foxmail.com\",\"fr33mail.info\",\"francemel.fr\",\"free-email.ga\",\"free-online.net\",\"free-org.com\",\"free.com.pe\",\"free.fr\",\"freeaccess.nl\",\"freeaccount.com\",\"freeandsingle.com\",\"freedom.usa.com\",\"freedomlover.com\",\"freegates.be\",\"freeghana.com\",\"freelance-france.eu\",\"f"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_21qpifz31joub.js",
+        "match": "free",
+        "snippet": "il.com\",\"fornow.eu\",\"forpresident.com\",\"fortuncity.com\",\"fortunecity.com\",\"forum.dk\",\"foxmail.com\",\"fr33mail.info\",\"francemel.fr\",\"free-email.ga\",\"free-online.net\",\"free-org.com\",\"free.com.pe\",\"free.fr\",\"freeaccess.nl\",\"freeaccount.com\",\"freeandsingle.com\",\"freedom.usa.com\",\"freedomlover.com\",\"freegates.be\",\"freeghana.com\",\"freelance-france.eu\",\"freeler.nl\",\"fre"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_21qpifz31joub.js",
+        "match": "free",
+        "snippet": "w.eu\",\"forpresident.com\",\"fortuncity.com\",\"fortunecity.com\",\"forum.dk\",\"foxmail.com\",\"fr33mail.info\",\"francemel.fr\",\"free-email.ga\",\"free-online.net\",\"free-org.com\",\"free.com.pe\",\"free.fr\",\"freeaccess.nl\",\"freeaccount.com\",\"freeandsingle.com\",\"freedom.usa.com\",\"freedomlover.com\",\"freegates.be\",\"freeghana.com\",\"freelance-france.eu\",\"freeler.nl\",\"freemail.c3.hu\",\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_21qpifz31joub.js",
+        "match": "free",
+        "snippet": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;m.s([\"f\",0,function(m){let c=m.trim().toLowerCase();if(!a.test(c))return{ok:!1,reason:\"invalid\"};let i=c.split(\"@\")[1];return i?o.has(i)?{ok:!1,reason:\"free-domain\"}:{ok:!0,email:c}:{ok:!1,reason:\"invalid\"}}])}]); //# chunkId=9fc5ce7e-df91-5468-b719-1a7314daa272"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "/mo",
+        "snippet": ":h,enterpriseMonthly:b,tag:g,savingPercent:y,includedConcurrency:v,includedAddons:j,children:N}=e,w=(0,r.f)(\"Pricing\"),S=\"saves\"===f,M=x.startsAt??\"Enterprise starts at a {minimum}/mo commit, {concurrency} concurrent included.\";if(m[0]!==v||m[1]!==p||m[2]!==M){let e,t,l;m[4]!==p?(e=()=>eh.format(p),m[4]=p,m[5]=e):e=m[5],m[6]===Symbol.for(\"react.memo_cache_senti"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "tier",
+        "snippet": ":h,\"data-quote-bar\":b,className:n,children:[i,s]}),d[12]=h,d[13]=b,d[14]=n,d[15]=i,d[16]=s,d[17]=c):c=d[17],c}function eD(e){let a,i,o,c,d,u,m,f,x,p,h,b,g,y=(0,l.c)(43),{tierKey:v,tier:j,value:N,price:w,includedLabel:S,isSelected:M,onValueChange:C}=e,_=(0,r.f)(\"Pricing\"),P=j.name??\"Custom\",k=M?\"text-bg\":\"text-fg\";y[0]!==k?(a=(0,er.f)(\"relative grid w-full grid-c"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "tier",
+        "snippet": "nValueChange:eG,className:\"flex flex-col gap-2\",children:X.map((e,l)=>{let r=eP(l),a=e===eY;if(eN(e)){let l=G.indexOf(e),n=ez[l]??e.minConcurrency??0;return(0,t.jsx)(eD,{tierKey:r,tier:e,value:n,price:ew(e,n),includedLabel:O.includedLabel??\"Included\",isSelected:a,onValueChange:e=>{eG(r),eH(t=>({...t,[l]:e}))}},r)}return(0,t.jsx)(s.f,{asChild:!0,size:null,variant"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "Plan",
+        "snippet": "p-8\",children:[(0,t.jsxs)(\"div\",{className:\"flex flex-col gap-5\",\"aria-live\":\"polite\",children:[(0,t.jsx)(\"p\",{className:\"text-body text-copy-medium\",children:q.sectionTitle??\"Pro Plan Monthly Cost\"}),(0,t.jsxs)(\"div\",{className:\"flex flex-col gap-3\",children:[(0,t.jsx)(eA,{label:q.usageCost??\"Usage Cost\",value:p}),e0>0?(0,t.jsx)(eA,{label:q.planBase??\"Plan Base"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "Plan",
+        "snippet": "\"Pro Plan Monthly Cost\"}),(0,t.jsxs)(\"div\",{className:\"flex flex-col gap-3\",children:[(0,t.jsx)(eA,{label:q.usageCost??\"Usage Cost\",value:p}),e0>0?(0,t.jsx)(eA,{label:q.planBase??\"Plan Base\",value:eh.format(e0)}):null,(0,t.jsx)(eA,{label:q.addon??\"Concurrency Addon\",value:eh.format(eQ)}),eW.map(eM)]}),h,(0,t.jsxs)(\"div\",{className:\"flex flex-wrap items-baseline"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0pfk6mhj73vwj.js",
+        "match": "free",
+        "snippet": "ooking\"),[S,D]=(0,s.useState)(!1),T=(0,s.useRef)(null);(0,s.useEffect)(()=>{n&&T.current?.focus()},[n]);let R=async t=>{t.preventDefault();let a=(0,L.f)(f);if(!a.ok)return void x(\"free-domain\"===a.reason?e.freeEmailErrorMessage??\"Please use a work email address.\":e.invalidEmailErrorMessage??\"Please enter a valid email address.\");x(null),(0,j.p)({cta_id:\"book_cal"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0pfk6mhj73vwj.js",
+        "match": "free",
+        "snippet": "sage??\"Please enter a valid email address.\",eq=M.submitLabel??\"Book a call\",eV=async e=>{if(e.preventDefault(),eW.current||\"email\"!==Z)return;let t=(0,N.f)(V);if(!t.ok){ei(!1),e$(\"free-domain\"===t.reason?eH:eZ),ey.current?.focus();return}eA.current=!1,eA.current||(0,u.p)({cta_id:\"book_call\",cta_label:eq,cta_destination:\"\"}),eW.current=!0,eF.current=!1;let a=++eC"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0pfk6mhj73vwj.js",
+        "match": "free",
+        "snippet": "ue),ei(!1),ea&&el(null),window.clearTimeout(eG.current),eG.current=window.setTimeout(()=>{ei((0,N.f)(t).ok)},450)},onBlur:()=>{if(!V||\"email\"!==Z)return;let e=(0,N.f)(V);e.ok||e$(\"free-domain\"===e.reason?eH:eZ)},onFocus:()=>{(0,x.a)().catch(()=>void 0)},placeholder:M.inputPlaceholder??\"\",required:!0,\"aria-invalid\":ea?\"true\":\"false\",\"aria-describedby\":[F&&`${$}-h"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$1",
+        "snippet": "return 8!==i(function(){},\"length\",{value:8}).length}),h=String(String).split(\"String\"),p=t.exports=function(t,n,a){\"Symbol(\"===s(o(n),0,7)&&(n=\"[\"+c(o(n),/^Symbol\\(([^)]*)\\).*$/,\"$1\")+\"]\"),a&&a.getter&&(n=\"get \"+n),a&&a.setter&&(n=\"set \"+n),(!ut(t,\"name\")||e&&t.name!==n)&&(u?i(t,\"name\",{value:n,configurable:!0}):t.name=n),l&&a&&ut(a,\"arity\")&&t.length!==a.ari"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$1",
+        "snippet": "\\ufeff\",Li=b(\"\".replace),Ui=RegExp(\"^[\"+Mi+\"]+\"),Ni=RegExp(\"(^|[^\"+Mi+\"])[\"+Mi+\"]+$\"),Ci=function(t){return function(e){var r=Wr(j(e));return 1&t&&(r=Li(r,Ui,\"\")),2&t&&(r=Li(r,Ni,\"$1\")),r}},_i={start:Ci(1),end:Ci(2),trim:Ci(3)},Fi=Oe.f,Bi=Rt.f,Di=Ct.f,zi=_i.trim,Wi=\"Number\",qi=i[Wi],Hi=qi.prototype,$i=i.TypeError,Ki=b(\"\".slice),Gi=b(\"\".charCodeAt),Vi=Ue(Wi,!qi"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$0",
+        "snippet": "d 0===n[l-1]?bc(s,1):n[l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$0",
+        "snippet": "l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$0",
+        "snippet": "===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[functi"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$0",
+        "snippet": "==/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[function(t,r){var n=j(this),o=P(t)?void 0:Q(t,Rc);return o?f(o,t,n,r):f(e,Wr(n),t,r)},function(t,o){var i=kt(this),a=Wr(t);if(\"string\"==typeof o&&-1===Ic(o,n)&&-1===Ic(o,\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$1",
+        "snippet": "^Symbol\\((.*)\\)[^)]+$/,Rh=b(\"\".replace),Ph=b(\"\".slice);so(mh,\"description\",{configurable:!0,get:function(){var t=Eh(this);if(ut(bh,t))return\"\";var e=Oh(t),r=Sh?Ph(e,7,-1):Rh(e,xh,\"$1\");return\"\"===r?void 0:r}}),Ce({global:!0,constructor:!0,forced:!0},{Symbol:wh})}bl(\"hasInstance\"),bl(\"isConcatSpreadable\"),bl(\"iterator\"),bl(\"match\"),bl(\"matchAll\"),bl(\"replace\"),"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$1",
+        "snippet": "=!1,p=!1,v=!1;for(t=Wr(t),e||(s.scheme=\"\",s.username=\"\",s.password=\"\",s.host=null,s.port=null,s.path=[],s.query=null,s.fragment=null,s.cannotBeABaseURL=!1,t=Pd(t,Hd,\"\"),t=Pd(t,$d,\"$1\")),t=Pd(t,Kd,\"\"),n=Wn(t);f<=n.length;){switch(o=n[f],c){case ng:if(!o||!Sd(Nd,o)){if(e)return Md;c=ig;continue}l+=Id(o),c=og;break;case og:if(o&&(Sd(Cd,o)||\"+\"===o||\"-\"===o||\".\"=="
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "$100 one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required* pro $150 /month (+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required* pro $150 /month (+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 ho"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "(+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 hours 100 concurrent sandboxes, expandable to 1,100 Up to 32 vCPUs and 32 GiB RAM on request SSO add-on Choose Pro (S) Billed through Stripe Enterprise CUSTOM (+usage costs) See our cost calculator Committed usage, custom billing Multi-day and persistent se"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "sage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 hours 100 concurrent sandboxes, expandable to 1,100 Up to 32 vCPUs and 32 GiB RAM on request SSO add-on Choose Pro (S) Billed through Stripe Enterprise CUSTOM (+usage costs) See our cost calculator Committed usage, custom billing Multi-day and persistent sessio"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "Us and 32 GiB RAM on request SSO add-on Choose Pro (S) Billed through Stripe Enterprise CUSTOM (+usage costs) See our cost calculator Committed usage, custom billing Multi-day and persistent sessions Tens of thousands of concurrent sandboxes Up to 32 vCPUs and 32 GiB RAM Optional BYOC deployment SSO and SCIM included Talk to an engineer ($) Custom deployment and billi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ise CUSTOM (+usage costs) See our cost calculator Committed usage, custom billing Multi-day and persistent sessions Tens of thousands of concurrent sandboxes Up to 32 vCPUs and 32 GiB RAM Optional BYOC deployment SSO and SCIM included Talk to an engineer ($) Custom deployment and billing Add-ons Single sign-on (SSO) One price per workspace, no per‑seat fee. Hob"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "CUSTOM (+usage costs) See our cost calculator Committed usage, custom billing Multi-day and persistent sessions Tens of thousands of concurrent sandboxes Up to 32 vCPUs and 32 GiB RAM Optional BYOC deployment SSO and SCIM included Talk to an engineer ($) Custom deployment and billing Add-ons Single sign-on (SSO) One price per workspace, no per‑seat fee. Hobby —"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "le Pro $500/month Enterprise Included Usage costs Workload pricing estimator We charge per second of a running sandbox. See a detailed breakdown below. Compute Configuration vCPUs RAM (GiB) Run Hours / Month Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "o $500/month Enterprise Included Usage costs Workload pricing estimator We charge per second of a running sandbox. See a detailed breakdown below. Compute Configuration vCPUs RAM (GiB) Run Hours / Month Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 6"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ate your monthly costs Estimate your monthly costs Estimate your monthly costs Rates Pricing guide We charge per second of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enter"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Disk",
+        "snippet": "your monthly costs Estimate your monthly costs Estimate your monthly costs Rates Pricing guide We charge per second of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "$0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / En"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "8/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterpr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Disk",
+        "snippet": "0045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interp"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "$0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started Give"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "nterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started Give every agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "lan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started Give every agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm i e2b *Some accounts are asked to v"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started Give every agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm i e2b *Some accounts are asked to verify wi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started Give every agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm i e2b *Some accounts are asked to verify with a one-time $5"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ee Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started Give every agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm i e2b *Some accounts are asked to verify with a one-time $5 card pa"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "enied\",\"functionality_storage\":\"denied\",\"personalization_storage\":\"denied\",\"security_storage\":\"granted\",\"region\":[\"AT\",\"BE\",\"BG\",\"BR\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GG\",\"GR\",\"HR\",\"HU\",\"IE\",\"IM\",\"IS\",\"IT\",\"JE\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500});g(\"consent\",\"default\",{\"ad_personalization\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "redit\"},{\"text\":\"Sessions up to 1 hour\"},{\"text\":\"10 concurrent sandboxes\",\"tooltip\":\"The maximum number of sandboxes that can run at the same time.\"},{\"text\":\"Up to 8 vCPUs and 8 GiB RAM\\ per sandbox\"}]},{\"badgeLabel\":\"pro\",\"price\":\"$$150\",\"priceSuffix\":\"/month\",\"priceMetaLabel\":\"(+usage costs)\",\"isHighlighted\":true,\"calculatorLink\":{\"id\":\"pricing_calculator\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "t\"},{\"text\":\"Sessions up to 1 hour\"},{\"text\":\"10 concurrent sandboxes\",\"tooltip\":\"The maximum number of sandboxes that can run at the same time.\"},{\"text\":\"Up to 8 vCPUs and 8 GiB RAM\\ per sandbox\"}]},{\"badgeLabel\":\"pro\",\"price\":\"$$150\",\"priceSuffix\":\"/month\",\"priceMetaLabel\":\"(+usage costs)\",\"isHighlighted\":true,\"calculatorLink\":{\"id\":\"pricing_calculator\",\"lab"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "text\":\"Everything in Hobby, usage billed by the second\"},{\"text\":\"Sessions up to 24 hours\"},{\"text\":\"100 concurrent sandboxes, expandable to 1,100\"},{\"text\":\"Up to 32 vCPUs and 32 GiB RAM\\ on request\"},{\"text\":\"SSO add-on\"}]},{\"badgeLabel\":\"Enterprise\",\"price\":\"CUSTOM\",\"priceMetaLabel\":\"(+usage costs)\",\"isHighlighted\":false,\"features\":[{\"text\":\"Committed usage,"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "\":\"Everything in Hobby, usage billed by the second\"},{\"text\":\"Sessions up to 24 hours\"},{\"text\":\"100 concurrent sandboxes, expandable to 1,100\"},{\"text\":\"Up to 32 vCPUs and 32 GiB RAM\\ on request\"},{\"text\":\"SSO add-on\"}]},{\"badgeLabel\":\"Enterprise\",\"price\":\"CUSTOM\",\"priceMetaLabel\":\"(+usage costs)\",\"isHighlighted\":false,\"features\":[{\"text\":\"Committed usage, cus"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "persistent",
+        "snippet": "},{\"badgeLabel\":\"Enterprise\",\"price\":\"CUSTOM\",\"priceMetaLabel\":\"(+usage costs)\",\"isHighlighted\":false,\"features\":[{\"text\":\"Committed usage, custom billing\"},{\"text\":\"Multi-day and persistent sessions\"},{\"text\":\"Tens of thousands of concurrent sandboxes\"},{\"text\":\"Up to 32 vCPUs and 32 GiB RAM\"},{\"text\":\"Optional BYOC deployment\"},{\"text\":\"SSO and SCIM included\"}],\"cal"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "tures\":[{\"text\":\"Committed usage, custom billing\"},{\"text\":\"Multi-day and persistent sessions\"},{\"text\":\"Tens of thousands of concurrent sandboxes\"},{\"text\":\"Up to 32 vCPUs and 32 GiB RAM\"},{\"text\":\"Optional BYOC deployment\"},{\"text\":\"SSO and SCIM included\"}],\"calculatorLink\":{\"id\":\"pricing_calculator\",\"label\":\"See our cost calculator\",\"variant\":\"line\",\"showIco"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "s\":[{\"text\":\"Committed usage, custom billing\"},{\"text\":\"Multi-day and persistent sessions\"},{\"text\":\"Tens of thousands of concurrent sandboxes\"},{\"text\":\"Up to 32 vCPUs and 32 GiB RAM\"},{\"text\":\"Optional BYOC deployment\"},{\"text\":\"SSO and SCIM included\"}],\"calculatorLink\":{\"id\":\"pricing_calculator\",\"label\":\"See our cost calculator\",\"variant\":\"line\",\"showIcon\":f"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "ram",
+        "snippet": ":\"Single sign-on (SSO)\",\"summaryLabel\":\"SSO Addon\",\"includedLabel\":\"SSO included\",\"priceMonthly\":300}],\"labels\":{\"compute\":{\"sectionTitle\":\"Compute Configuration\",\"vcpus\":\"vCPUs\",\"ram\":\"RAM (GiB)\",\"runHours\":\"Run Hours / Month\",\"runHoursHelp\":\"Run Hours = total sandbox runtime.\\ Example: **100 sandboxes × 10 hrs = 1,000 hrs**\"},\"concurrency\":{\"sectionTitle\":\"Co"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "le sign-on (SSO)\",\"summaryLabel\":\"SSO Addon\",\"includedLabel\":\"SSO included\",\"priceMonthly\":300}],\"labels\":{\"compute\":{\"sectionTitle\":\"Compute Configuration\",\"vcpus\":\"vCPUs\",\"ram\":\"RAM (GiB)\",\"runHours\":\"Run Hours / Month\",\"runHoursHelp\":\"Run Hours = total sandbox runtime.\\ Example: **100 sandboxes × 10 hrs = 1,000 hrs**\"},\"concurrency\":{\"sectionTitle\":\"Concurre"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "gn-on (SSO)\",\"summaryLabel\":\"SSO Addon\",\"includedLabel\":\"SSO included\",\"priceMonthly\":300}],\"labels\":{\"compute\":{\"sectionTitle\":\"Compute Configuration\",\"vcpus\":\"vCPUs\",\"ram\":\"RAM (GiB)\",\"runHours\":\"Run Hours / Month\",\"runHoursHelp\":\"Run Hours = total sandbox runtime.\\ Example: **100 sandboxes × 10 hrs = 1,000 hrs**\"},\"concurrency\":{\"sectionTitle\":\"Concurrency\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "s\":[\"8\",\"Hobby / Pro\",\"$$0.000112/s\"]},{\"cells\":[\"16\",\"Pro (on request) / Enterprise\",\"$$0.000224/s\"]},{\"cells\":[\"32\",\"Pro (on request) / Enterprise\",\"$$0.000448/s\"]}]}},{\"label\":\"RAM\",\"icon\":\"sandboxes\",\"table\":{\"rows\":[{\"cells\":[\"Memory (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"0.5\",\"Hobby / Pro\",\"$$0.00000225/s\"]},{\"cells\":[\"1\",\"Hobby / Pro\",\"$$0.0000045/s\"]},{\"cel"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Memory",
+        "snippet": "\",\"Pro (on request) / Enterprise\",\"$$0.000224/s\"]},{\"cells\":[\"32\",\"Pro (on request) / Enterprise\",\"$$0.000448/s\"]}]}},{\"label\":\"RAM\",\"icon\":\"sandboxes\",\"table\":{\"rows\":[{\"cells\":[\"Memory (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"0.5\",\"Hobby / Pro\",\"$$0.00000225/s\"]},{\"cells\":[\"1\",\"Hobby / Pro\",\"$$0.0000045/s\"]},{\"cells\":[\"2\",\"Hobby / Pro\",\"$$0.0000090/s\"]},{\"cells\":[\"4\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "on request) / Enterprise\",\"$$0.000224/s\"]},{\"cells\":[\"32\",\"Pro (on request) / Enterprise\",\"$$0.000448/s\"]}]}},{\"label\":\"RAM\",\"icon\":\"sandboxes\",\"table\":{\"rows\":[{\"cells\":[\"Memory (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"0.5\",\"Hobby / Pro\",\"$$0.00000225/s\"]},{\"cells\":[\"1\",\"Hobby / Pro\",\"$$0.0000045/s\"]},{\"cells\":[\"2\",\"Hobby / Pro\",\"$$0.0000090/s\"]},{\"cells\":[\"4\",\"Hobb"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Disk",
+        "snippet": "[\"8\",\"Hobby / Pro\",\"$$0.0000360/s\"]},{\"cells\":[\"16\",\"Pro (on request) / Enterprise\",\"$$0.0000720/s\"]},{\"cells\":[\"32\",\"Pro (on request) / Enterprise\",\"$$0.0001440/s\"]}]}},{\"label\":\"Disk\",\"icon\":\"storage\",\"table\":{\"rows\":[{\"cells\":[\"Disk (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"10\",\"Hobby\",\"Free\"]},{\"cells\":[\"20\",\"Pro\",\"Free\"]}]}}],\"footnote\":\"Up to 32 vCPUs and 32 GiB"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "Pro\",\"$$0.0000360/s\"]},{\"cells\":[\"16\",\"Pro (on request) / Enterprise\",\"$$0.0000720/s\"]},{\"cells\":[\"32\",\"Pro (on request) / Enterprise\",\"$$0.0001440/s\"]}]}},{\"label\":\"Disk\",\"icon\":\"storage\",\"table\":{\"rows\":[{\"cells\":[\"Disk (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"10\",\"Hobby\",\"Free\"]},{\"cells\":[\"20\",\"Pro\",\"Free\"]}]}}],\"footnote\":\"Up to 32 vCPUs and 32 GiB RAM per sandbox o"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Disk",
+        "snippet": ",\"Pro (on request) / Enterprise\",\"$$0.0000720/s\"]},{\"cells\":[\"32\",\"Pro (on request) / Enterprise\",\"$$0.0001440/s\"]}]}},{\"label\":\"Disk\",\"icon\":\"storage\",\"table\":{\"rows\":[{\"cells\":[\"Disk (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"10\",\"Hobby\",\"Free\"]},{\"cells\":[\"20\",\"Pro\",\"Free\"]}]}}],\"footnote\":\"Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ([on request](mailto:hello@e"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "(on request) / Enterprise\",\"$$0.0000720/s\"]},{\"cells\":[\"32\",\"Pro (on request) / Enterprise\",\"$$0.0001440/s\"]}]}},{\"label\":\"Disk\",\"icon\":\"storage\",\"table\":{\"rows\":[{\"cells\":[\"Disk (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"10\",\"Hobby\",\"Free\"]},{\"cells\":[\"20\",\"Pro\",\"Free\"]}]}}],\"footnote\":\"Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ([on request](mailto:hello@e2b.de"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "Disk\",\"icon\":\"storage\",\"table\":{\"rows\":[{\"cells\":[\"Disk (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"10\",\"Hobby\",\"Free\"]},{\"cells\":[\"20\",\"Pro\",\"Free\"]}]}}],\"footnote\":\"Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ([on request](mailto:hello@e2b.dev)) and Enterprise.\\ Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB.\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "\",\"icon\":\"storage\",\"table\":{\"rows\":[{\"cells\":[\"Disk (GiB)\",\"Plan\",\"Costs\"]},{\"cells\":[\"10\",\"Hobby\",\"Free\"]},{\"cells\":[\"20\",\"Pro\",\"Free\"]}]}}],\"footnote\":\"Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ([on request](mailto:hello@e2b.dev)) and Enterprise.\\ Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB.\"}]}]"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": "},{\"cells\":[\"20\",\"Pro\",\"Free\"]}]}}],\"footnote\":\"Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ([on request](mailto:hello@e2b.dev)) and Enterprise.\\ Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB.\"}]}] 31:[\"$\",\"div\",null,{\"id\":\"$undefined\",\"data-section\":true,\"data-surface\":\"base\",\"className\":\"text-fg\",\"chi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": ",\"footnote\":\"Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ([on request](mailto:hello@e2b.dev)) and Enterprise.\\ Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB.\"}]}] 31:[\"$\",\"div\",null,{\"id\":\"$undefined\",\"data-section\":true,\"data-surface\":\"base\",\"className\":\"text-fg\",\"children\":[\"$\",\"section\",null,{\"classN"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "e\":\"Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ([on request](mailto:hello@e2b.dev)) and Enterprise.\\ Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB.\"}]}] 31:[\"$\",\"div\",null,{\"id\":\"$undefined\",\"data-section\":true,\"data-surface\":\"base\",\"className\":\"text-fg\",\"children\":[\"$\",\"section\",null,{\"className\":\"re"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": "PUs and 32 GiB RAM per sandbox on Pro ([on request](mailto:hello@e2b.dev)) and Enterprise.\\ Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB.\"}]}] 31:[\"$\",\"div\",null,{\"id\":\"$undefined\",\"data-section\":true,\"data-surface\":\"base\",\"className\":\"text-fg\",\"children\":[\"$\",\"section\",null,{\"className\":\"relative mt-auto o"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "2 GiB RAM per sandbox on Pro ([on request](mailto:hello@e2b.dev)) and Enterprise.\\ Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB.\"}]}] 31:[\"$\",\"div\",null,{\"id\":\"$undefined\",\"data-section\":true,\"data-surface\":\"base\",\"className\":\"text-fg\",\"children\":[\"$\",\"section\",null,{\"className\":\"relative mt-auto overflow-"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2s2507v25r83u.js",
+        "match": "cpu",
+        "snippet": "y\":ey()}],\"scale-z\":[{\"scale-z\":ey()}],\"scale-3d\":[\"scale-3d\"],skew:[{skew:ev()}],\"skew-x\":[{\"skew-x\":ev()}],\"skew-y\":[{\"skew-y\":ev()}],transform:[{transform:[D,B,\"\",\"none\",\"gpu\",\"cpu\"]}],\"transform-origin\":[{origin:w()}],\"transform-style\":[{transform:[\"3d\",\"flat\"]}],translate:[{translate:ew()}],\"translate-x\":[{\"translate-x\":ew()}],\"translate-y\":[{\"translate-y\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "storage",
+        "snippet": ":9,cells:[[3,0],[4,0],[5,0],[2,1],[6,1],[2,2],[6,2],[0,3],[2,3],[6,3],[8,3],[0,4],[2,4],[6,4],[8,4],[0,5],[3,5],[4,5],[5,5],[8,5],[1,6],[7,6],[2,7],[3,7],[4,7],[5,7],[6,7],[4,8]]},storage:{name:\"Storage\",cells:[[1,0],[2,0],[3,0],[0,2],[1,2],[2,2],[3,2],[4,2],[1,4],[2,4],[3,4]]},\"lower-costs-2\":{name:\"Lower Costs\",cells:[[2,4],[2,2],[3,3],[2,1],[2,0],[1,3],[4,2],[0,"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "Storage",
+        "snippet": ",[4,0],[5,0],[2,1],[6,1],[2,2],[6,2],[0,3],[2,3],[6,3],[8,3],[0,4],[2,4],[6,4],[8,4],[0,5],[3,5],[4,5],[5,5],[8,5],[1,6],[7,6],[2,7],[3,7],[4,7],[5,7],[6,7],[4,8]]},storage:{name:\"Storage\",cells:[[1,0],[2,0],[3,0],[0,2],[1,2],[2,2],[3,2],[4,2],[1,4],[2,4],[3,4]]},\"lower-costs-2\":{name:\"Lower Costs\",cells:[[2,4],[2,2],[3,3],[2,1],[2,0],[1,3],[4,2],[0,2]]},code:{name"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "persistent",
+        "snippet": "]},\"enterprise-plan-rl-burst\":{name:\"Enterprise RL burst plan\",cells:[[2,2],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-persistent\":{name:\"Enterprise persistent plan\",cells:[[3,4],[2,2],[4,3],[4,4],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[0,4],[1,4]]},\"enterprise-plan-variable\":{name:\"Enterpris"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "persistent",
+        "snippet": "{name:\"Enterprise RL burst plan\",cells:[[2,2],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[4,3],[0,4],[1,4],[3,4],[4,4]]},\"enterprise-plan-persistent\":{name:\"Enterprise persistent plan\",cells:[[3,4],[2,2],[4,3],[4,4],[4,1],[0,1],[3,0],[4,0],[1,0],[0,0]],mutedCells:[[0,3],[0,4],[1,4]]},\"enterprise-plan-variable\":{name:\"Enterprise variable usage plan\",cells:["
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "storage",
+        "snippet": "odule\",{value:!0}),Object.defineProperty(r,\"workAsyncStorageInstance\",{enumerable:!0,get:function(){return n}});let n=(0,e.r(90317).getOrCreateGlobalAsyncLocalStorage)(\"work-async-storage\")},63599,(e,t,r)=>{\"use strict\";Object.defineProperty(r,\"__esModule\",{value:!0}),Object.defineProperty(r,\"workAsyncStorage\",{enumerable:!0,get:function(){return n.workAsyncStorage"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1n9he-sng_ao2.js",
+        "match": "storage",
+        "snippet": "atchMedia(l),t=()=>{\"system\"===f()&&g(\"system\")},r=e=>{(e.key===o||null===e.key)&&g(p())},i=e=>{e.persisted&&g(p())};return e.addEventListener(\"change\",t),window.addEventListener(\"storage\",r),window.addEventListener(\"pageshow\",i),()=>{e.removeEventListener(\"change\",t),window.removeEventListener(\"storage\",r),window.removeEventListener(\"pageshow\",i)}},\"i\",0,function("
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1n9he-sng_ao2.js",
+        "match": "storage",
+        "snippet": "return e.addEventListener(\"change\",t),window.addEventListener(\"storage\",r),window.addEventListener(\"pageshow\",i),()=>{e.removeEventListener(\"change\",t),window.removeEventListener(\"storage\",r),window.removeEventListener(\"pageshow\",i)}},\"i\",0,function(){return(0,t.useSyncExternalStore)(m,c,v)},\"k\",0,function(){return(0,t.useSyncExternalStore)(m,f,w)}],56518)},47985,e"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0-mlnba_ban2r.js",
+        "match": "GB",
+        "snippet": "],ER:[\"h\",\"H\"],ES:[\"H\",\"hB\",\"h\",\"hb\"],ET:[\"hB\",\"hb\",\"h\",\"H\"],FI:[\"H\"],FJ:[\"h\",\"hb\",\"H\",\"hB\"],FK:[\"H\",\"h\",\"hb\",\"hB\"],FM:[\"h\",\"hb\",\"H\",\"hB\"],FO:[\"H\",\"h\"],FR:[\"H\",\"hB\"],GA:[\"H\",\"hB\"],GB:[\"H\",\"h\",\"hb\",\"hB\"],GD:[\"h\",\"hb\",\"H\",\"hB\"],GE:[\"H\",\"hB\",\"h\"],GF:[\"H\",\"hB\"],GG:[\"H\",\"h\",\"hb\",\"hB\"],GH:[\"h\",\"H\"],GI:[\"H\",\"h\",\"hb\",\"hB\"],GL:[\"H\",\"h\"],GM:[\"h\",\"hb\",\"H\",\"hB\"],GN:[\"H\",\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "ram",
+        "snippet": "x tablet:flex-row flex-col gap-4\",children:[(0,t.jsx)(eT,{id:`${eV}-vcpus`,label:V.vcpus??\"vCPUs\",value:ee,fallback:_??0,min:1,max:128,step:1,onChange:et}),(0,t.jsx)(eT,{id:`${eV}-ram`,label:V.ram??\"RAM (GB)\",value:el,fallback:P??0,min:0,max:128,step:.5,onChange:en}),(0,t.jsx)(eT,{id:`${eV}-hours`,label:V.runHours??\"Run Hours / Month\",value:ea,fallback:k??0,min"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "ram",
+        "snippet": "-row flex-col gap-4\",children:[(0,t.jsx)(eT,{id:`${eV}-vcpus`,label:V.vcpus??\"vCPUs\",value:ee,fallback:_??0,min:1,max:128,step:1,onChange:et}),(0,t.jsx)(eT,{id:`${eV}-ram`,label:V.ram??\"RAM (GB)\",value:el,fallback:P??0,min:0,max:128,step:.5,onChange:en}),(0,t.jsx)(eT,{id:`${eV}-hours`,label:V.runHours??\"Run Hours / Month\",value:ea,fallback:k??0,min:0,max:1e5,st"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "RAM",
+        "snippet": "lex-col gap-4\",children:[(0,t.jsx)(eT,{id:`${eV}-vcpus`,label:V.vcpus??\"vCPUs\",value:ee,fallback:_??0,min:1,max:128,step:1,onChange:et}),(0,t.jsx)(eT,{id:`${eV}-ram`,label:V.ram??\"RAM (GB)\",value:el,fallback:P??0,min:0,max:128,step:.5,onChange:en}),(0,t.jsx)(eT,{id:`${eV}-hours`,label:V.runHours??\"Run Hours / Month\",value:ea,fallback:k??0,min:0,max:1e5,step:10,"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "GB",
+        "snippet": "ol gap-4\",children:[(0,t.jsx)(eT,{id:`${eV}-vcpus`,label:V.vcpus??\"vCPUs\",value:ee,fallback:_??0,min:1,max:128,step:1,onChange:et}),(0,t.jsx)(eT,{id:`${eV}-ram`,label:V.ram??\"RAM (GB)\",value:el,fallback:P??0,min:0,max:128,step:.5,onChange:en}),(0,t.jsx)(eT,{id:`${eV}-hours`,label:V.runHours??\"Run Hours / Month\",value:ea,fallback:k??0,min:0,max:1e5,step:10,onCh"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "gb",
+        "snippet": "h||(self.fetch=hb,self.Headers=tb,self.Request=ub,self.Response=cb);var pb=Object.getOwnPropertySymbols,vb=Object.prototype.hasOwnProperty,db=Object.prototype.propertyIsEnumerable,gb=function(){try{if(!Object.assign)return!1;var t=new String(\"abc\");if(t[5]=\"de\",\"5\"===Object.getOwnPropertyNames(t)[0])return!1;for(var e={},r=0;r<10;r++)e[\"_\"+String.fromCharCode("
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "gb",
+        "snippet": "nts.length;i++){for(var a in r=Object(arguments[i]))vb.call(r,a)&&(o[a]=r[a]);if(pb){n=pb(r);for(var u=0;u<n.length;u++)db.call(r,n[u])&&(o[n[u]]=r[n[u]])}}return o};Object.assign=gb}();"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "ll needs. Separate usage costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required* pro $150 /month (+usag"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "dbox Start for Free (✓) No credit card required* pro $150 /month (+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 hours 100 concurrent sandboxes, expandable to 1,100 Up to 32 vCPUs and 32 GiB RAM on request SSO add-on Choose Pro (S) Billed through Stripe Enterprise CUSTOM (+usage costs) See our cost calculator Co"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "hoose Pro (S) Billed through Stripe Enterprise CUSTOM (+usage costs) See our cost calculator Committed usage, custom billing Multi-day and persistent sessions Tens of thousands of concurrent sandboxes Up to 32 vCPUs and 32 GiB RAM Optional BYOC deployment SSO and SCIM included Talk to an engineer ($) Custom deployment and billing Add-ons Single sign-on (SSO) One price"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "iled breakdown below. Compute Configuration vCPUs RAM (GiB) Run Hours / Month Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "Configuration vCPUs RAM (GiB) Run Hours / Month Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concur"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "un Hours / Month Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 10"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Concurrent",
+        "snippet": "ro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need more compute? Pick a time Bigger sandboxes, more concurrency,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "/mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need more compute? Pick a time Bigger sandboxes, more concurrency, or E2B in your own cloud. Book thirty minutes and we'll size it with y"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "\"https://console.e2b.dev\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\":\"Pro\",\"description\":\"For production workloads: 100 concurrent sandboxes, expandable to 1,100 with add-ons, sessions up to 24 hours, and support.\",\"url\":\"https://console.e2b.dev\",\"price\":\"150\",\"priceCurrency\":\"USD\",\"availability\":\"https://sch"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "\\\\\"priceCurrency\\\\\":\\\\\"USD\\\\\",\\\\\"availability\\\\\":\\\\\"https://schema.org/InStock\\\\\"},{\\\\\"@type\\\\\":\\\\\"Offer\\\\\",\\\\\"name\\\\\":\\\\\"Pro\\\\\",\\\\\"description\\\\\":\\\\\"For production workloads: 100 concurrent sandboxes, expandable to 1,100 with add-ons, sessions up to 24 hours, and support.\\\\\",\\\\\"url\\\\\":\\\\\"https://console.e2b.dev\\\\\",\\\\\"price\\\\\":\\\\\"150\\\\\",\\\\\"priceCurrency\\\\\":\\\\\"USD\\\\\",\\"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "source=pricing_hobby\",\"newTab\":false}},\"ctaFootnote\":\"(✓) No credit card required*\",\"features\":[{\"text\":\"$$100 one-time usage credit\"},{\"text\":\"Sessions up to 1 hour\"},{\"text\":\"10 concurrent sandboxes\",\"tooltip\":\"The maximum number of sandboxes that can run at the same time.\"},{\"text\":\"Up to 8 vCPUs and 8 GiB RAM\\ per sandbox\"}]},{\"badgeLabel\":\"pro\",\"price\":\"$$150\",\"p"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "\",\"newTab\":false}},\"ctaFootnote\":\"(S) Billed through Stripe\",\"features\":[{\"text\":\"Everything in Hobby, usage billed by the second\"},{\"text\":\"Sessions up to 24 hours\"},{\"text\":\"100 concurrent sandboxes, expandable to 1,100\"},{\"text\":\"Up to 32 vCPUs and 32 GiB RAM\\ on request\"},{\"text\":\"SSO add-on\"}]},{\"badgeLabel\":\"Enterprise\",\"price\":\"CUSTOM\",\"priceMetaLabel\":\"(+usage"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "MetaLabel\":\"(+usage costs)\",\"isHighlighted\":false,\"features\":[{\"text\":\"Committed usage, custom billing\"},{\"text\":\"Multi-day and persistent sessions\"},{\"text\":\"Tens of thousands of concurrent sandboxes\"},{\"text\":\"Up to 32 vCPUs and 32 GiB RAM\"},{\"text\":\"Optional BYOC deployment\"},{\"text\":\"SSO and SCIM included\"}],\"calculatorLink\":{\"id\":\"pricing_calculator\",\"label\":\"See"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Concurrent",
+        "snippet": "onTitle\":\"Add-ons\",\"requiresPaidPlan\":\"Requires Pro\"},\"summary\":{\"sectionTitle\":\"Pro Plan Monthly Cost\",\"planBase\":\"Pro Plan Base\",\"addon\":\"Concurrency Addon\",\"maxConcurrent\":\"Max Concurrent Sandboxes\",\"usageCost\":\"Usage Cost\",\"total\":\"Total Monthly\"},\"enterprise\":{\"title\":\"Enterprise\",\"startsAt\":\"Enterprise starts at a {minimum}/mo commit, {concurrency} concurrent in"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "ax Concurrent Sandboxes\",\"usageCost\":\"Usage Cost\",\"total\":\"Total Monthly\"},\"enterprise\":{\"title\":\"Enterprise\",\"startsAt\":\"Enterprise starts at a {minimum}/mo commit, {concurrency} concurrent included.\",\"save\":\"Save\",\"times\":\"{multiple}× the concurrency\",\"timesOn\":\"{multiple}× the concurrency on Enterprise\",\"included\":\"concurrent included\",\"savings\":\"instant savings\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "at a {minimum}/mo commit, {concurrency} concurrent included.\",\"save\":\"Save\",\"times\":\"{multiple}× the concurrency\",\"timesOn\":\"{multiple}× the concurrency on Enterprise\",\"included\":\"concurrent included\",\"savings\":\"instant savings\",\"saves\":\"Enterprise saves\"}},\"pricePerVcpuSecond\":0.000014,\"pricePerGbSecond\":0.0000045,\"planBaseMonthly\":150,\"enterpriseMinimumMonthly\":2000"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Pause",
+        "snippet": "} other {{category} use cases}}\"},\"Homepage\":{\"labsUnderNda\":\"Labs under NDA\",\"moreCustomersNda\":\"More customers, labs under NDA\",\"narrativeScenes\":\"Narrative scenes\",\"pauseDemo\":\"Pause the demo\",\"resumeDemo\":\"Resume the demo\",\"forkSandbox\":\"Fork the sandbox\",\"viewSession\":\"View {session}\",\"narrativeSession\":\"the narrative session\",\"packageOn\":\"{name} on {registr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "\"Retry calendar\",\"openInNewTab\":\"Open in new tab\",\"loadingAvailability\":\"Loading availability…\",\"schedulerTitle\":\"Schedule a meeting\"},\"Pricing\":{\"perMonth\":\"/mo\",\"perYear\":\"/yr\",\"concurrent\":\"concurrent\"},\"Prefooter\":{\"copied\":\"Copied\",\"copiedValue\":\"Copied {value}\",\"clickToCopy\":\"Click to copy\",\"copyValue\":\"Copy {value} to clipboard\"},\"Cookbook\":{\"searchPlaceholder\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "concurrent",
+        "snippet": "ar\",\"openInNewTab\":\"Open in new tab\",\"loadingAvailability\":\"Loading availability…\",\"schedulerTitle\":\"Schedule a meeting\"},\"Pricing\":{\"perMonth\":\"/mo\",\"perYear\":\"/yr\",\"concurrent\":\"concurrent\"},\"Prefooter\":{\"copied\":\"Copied\",\"copiedValue\":\"Copied {value}\",\"clickToCopy\":\"Click to copy\",\"copyValue\":\"Copy {value} to clipboard\"},\"Cookbook\":{\"searchPlaceholder\":\"Type here t"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "timeout",
+        "snippet": "pRequest;return p._isReexecution=!0,p.open(c,i,!0),p.setRequestHeader(\"x-is-human\",JSON.stringify(d)),p.setRequestHeader(\"x-path\",u.pathname),p.setRequestHeader(\"x-method\",c),this.timeout&&(p.timeout=this.timeout),this.responseType&&(p.responseType=this.responseType),this.withCredentials&&(p.withCredentials=this.withCredentials),p.onreadystatechange=()=>{Object.def"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "timeout",
+        "snippet": "urn p._isReexecution=!0,p.open(c,i,!0),p.setRequestHeader(\"x-is-human\",JSON.stringify(d)),p.setRequestHeader(\"x-path\",u.pathname),p.setRequestHeader(\"x-method\",c),this.timeout&&(p.timeout=this.timeout),this.responseType&&(p.responseType=this.responseType),this.withCredentials&&(p.withCredentials=this.withCredentials),p.onreadystatechange=()=>{Object.defineProperty("
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "timeout",
+        "snippet": "ecution=!0,p.open(c,i,!0),p.setRequestHeader(\"x-is-human\",JSON.stringify(d)),p.setRequestHeader(\"x-path\",u.pathname),p.setRequestHeader(\"x-method\",c),this.timeout&&(p.timeout=this.timeout),this.responseType&&(p.responseType=this.responseType),this.withCredentials&&(p.withCredentials=this.withCredentials),p.onreadystatechange=()=>{Object.defineProperty(this,\"readySt"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "Pause",
+        "snippet": "\"OS\",Menu:\"ContextMenu\",Apps:\"ContextMenu\",Scroll:\"ScrollLock\",MozPrintableKey:\"Unidentified\"},no={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowUp\",39:\"ArrowRight\",40:\"ArrowDown\",45:\"Insert\",46:\"Delete\",112:\"F1\",113:\"F2\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "pause",
+        "snippet": "screenError gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel t"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "suspend",
+        "snippet": "ut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel\".split(\" \");function ri(e,t){ra.set(e,t),tr(t,[e])}ro.push(\"scrollEnd\");var ru=0;func"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "pause",
+        "snippet": "update focusout keydown keypress keyup mousedown\".split(\" \"));var s4=\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),s6=new Set(\"beforetoggle cancel close invalid load scroll scroll"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "suspend",
+        "snippet": "\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),s6=new Set(\"beforetoggle cancel close invalid load scroll scrollend toggle\".split(\" \").concat(s4));function s8(e,t){t=0!=(4&t);for(var"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "pause",
+        "snippet": "\"dragend\":case\"dragstart\":case\"drop\":case\"focusin\":case\"focusout\":case\"input\":case\"invalid\":case\"keydown\":case\"keypress\":case\"keyup\":case\"mousedown\":case\"mouseup\":case\"paste\":case\"pause\":case\"play\":case\"pointercancel\":case\"pointerdown\":case\"pointerup\":case\"ratechange\":case\"reset\":case\"seeked\":case\"submit\":case\"toggle\":case\"touchcancel\":case\"touchend\":case\"touchst"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1qjkyxarshk6i.js",
+        "match": "MAX_LENGTH",
+        "snippet": "ACHE_REVALIDATED_TAGS_HEADER:function(){return P},NEXT_CACHE_REVALIDATE_TAG_TOKEN_HEADER:function(){return E},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return M},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return R},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:func"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1qjkyxarshk6i.js",
+        "match": "MAX_ITEMS",
+        "snippet": "nction(){return E},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return M},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return R},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:function(){return v},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return c},NEXT_META_SUFFIX:fun"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1qjkyxarshk6i.js",
+        "match": "MAX_LENGTH",
+        "snippet": "D:function(){return M},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return w},NEXT_CACHE_TAGS_HEADER:function(){return R},NEXT_CACHE_TAG_MAX_ITEMS:function(){return O},NEXT_CACHE_TAG_MAX_LENGTH:function(){return A},NEXT_DATA_SUFFIX:function(){return v},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return c},NEXT_META_SUFFIX:function(){return _},NEXT_NAV_DEPLOYMENT_ID_HEADER"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1qjkyxarshk6i.js",
+        "match": "MAX_RECONNECTIONS",
+        "snippet": "E_HEADER:function(){return l},UNSTABLE_REVALIDATE_RENAME_ERROR:function(){return en},WEBPACK_LAYERS:function(){return ef},WEBPACK_RESOURCE_QUERIES:function(){return ed},WEB_SOCKET_MAX_RECONNECTIONS:function(){return ec}};for(var a in n)Object.defineProperty(r,a,{enumerable:!0,get:n[a]});let l=\"text/plain\",u=\"text/html; charset=utf-8\",o=\"application/json; charset=utf-8\",i=\"nx"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2l7dzuxkdhe2z.js",
+        "match": "pause",
+        "snippet": ">{let{loop:s=!1,trapped:m=!1,onMountAutoFocus:h,onUnmountAutoFocus:g,...y}=e,[b,w]=n.useState(null),E=(0,a.f)(h),C=(0,a.f)(g),S=n.useRef(null),_=(0,r.f)(t,w),x=n.useRef({paused:!1,pause(){this.paused=!0},resume(){this.paused=!1}}).current;n.useEffect(()=>{if(m){let e=function(e){if(x.paused||!b)return;let t=e.target;b.contains(t)?S.current=t:p(S.current,{select:!"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2l7dzuxkdhe2z.js",
+        "match": "pause",
+        "snippet": "activeElement;e.focus({preventScroll:!0}),e!==r&&(n=e)instanceof HTMLInputElement&&\"select\"in n&&t&&e.select()}}s.displayName=\"FocusScope\";var v=(t=[],{add(e){let n=t[0];e!==n&&n?.pause(),(t=m(t,e)).unshift(e)},remove(e){t=m(t,e),t[0]?.resume()}});function m(e,t){let n=[...e],r=n.indexOf(t);return -1!==r&&n.splice(r,1),n}e.s([\"f\",0,s])},59411,e=>{\"use strict\";var"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "timeout",
+        "snippet": "t(l),l=null)}},a=()=>{if(t)return;t=!0,i();let e=[...o];for(let t of(o.clear(),e))t()},s=()=>{!t&&r&&(\"function\"==typeof window.requestIdleCallback?n=window.requestIdleCallback(a,{timeout:1500}):l=window.setTimeout(a,800))},{subscribe:e=>{if(t)return f;if(o.add(e),!t&&!r&&\"u\">typeof document){for(let e of(r=!0,u))window.addEventListener(e,a,d);\"complete\"===document"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1sv6wqt_p5g0i.js",
+        "match": "pause",
+        "snippet": "nf(function(e,t){let{loop:r=!1,trapped:o=!1,onMountAutoFocus:a,onUnmountAutoFocus:l,...s}=e,[u,c]=i.useState(null),d=t4(a),f=t4(l),m=i.useRef(null),p=tS(t,c),h=i.useRef({paused:!1,pause(){this.paused=!0},resume(){this.paused=!1}}).current;i.useEffect(()=>{if(o){let e=function(e){if(h.paused||!u)return;let t=e.target;u.contains(t)?m.current=t:nE(m.current,{select:"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1sv6wqt_p5g0i.js",
+        "match": "pause",
+        "snippet": "(nx,\"getTabbableCandidates\"),nf(ny,\"findVisible\"),nf(nw,\"isHidden\"),nf(nj,\"isSelectableInput\"),nf(nE,\"focus\");var nC=nS();function nS(){let e=[];return{add(t){let n=e[0];t!==n&&n?.pause(),(e=nN(e,t)).unshift(t)},remove(t){e=nN(e,t),e[0]?.resume()}}}function nN(e,t){let n=[...e],r=n.indexOf(t);return -1!==r&&n.splice(r,1),n}function nR(e){return e.filter(e=>\"A\"!=="
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "pause",
+        "snippet": "animation.startTime}attachTimeline(t){return this._animation?this.stopTimeline=this.animation.attachTimeline(t):this.pendingTimeline=t,()=>this.stop()}play(){this.animation.play()}pause(){this.animation.pause()}complete(){this.animation.complete()}cancel(){this._animation&&this.animation.cancel(),this.keyframeResolver?.cancel()}}t.s([\"f\",0,y],42062)},83352,t=>{\"u"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "pause",
+        "snippet": "achTimeline(t){return this._animation?this.stopTimeline=this.animation.attachTimeline(t):this.pendingTimeline=t,()=>this.stop()}play(){this.animation.play()}pause(){this.animation.pause()}complete(){this.animation.complete()}cancel(){this._animation&&this.animation.cancel(),this.keyframeResolver?.cancel()}}t.s([\"f\",0,y],42062)},83352,t=>{\"use strict\";var e=t.i(38"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "idle",
+        "snippet": "3163),o=t.i(69308),a=t.i(29462),l=t.i(68514),h=t.i(66857),u=t.i(12008),c=t.i(14229),f=t.i(44573),d=t.i(79294);let p=t=>t/100;class m extends d.f{constructor(t){super(),this.state=\"idle\",this.startTime=null,this.isStopped=!1,this.currentTime=0,this.holdTime=null,this.playbackSpeed=1,this.delayState={done:!1,value:void 0},this.stop=()=>{let{motionValue:t}=this.opt"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "idle",
+        "snippet": "null,this.playbackSpeed=1,this.delayState={done:!1,value:void 0},this.stop=()=>{let{motionValue:t}=this.options;t&&t.updatedAt!==n.f.now()&&this.tick(n.f.now()),this.isStopped=!0,\"idle\"!==this.state&&(this.teardown(),this.options.onStop?.())},this.options=t,this.initAnimation(),this.play(),!1===t.autoplay&&this.pause()}initAnimation(){let{options:t}=this;(0,f.f)"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "pause",
+        "snippet": "now()&&this.tick(n.f.now()),this.isStopped=!0,\"idle\"!==this.state&&(this.teardown(),this.options.onStop?.())},this.options=t,this.initAnimation(),this.play(),!1===t.autoplay&&this.pause()}initAnimation(){let{options:t}=this;(0,f.f)(t);let{type:i=l.f,repeat:s=0,repeatDelay:n=0,repeatType:o,velocity:a=0}=t,{keyframes:u}=t,c=i||l.f;c!==l.f&&\"number\"!=typeof u[0]&&(t"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "pause",
+        "snippet": ":this.startTime||(this.startTime=e??i),\"finished\"===this.state&&this.speed<0&&(this.startTime+=this.calculatedDuration),this.holdTime=null,this.state=\"running\",this.driver.start()}pause(){this.state=\"paused\",this.updateTime(n.f.now()),this.holdTime=this.currentTime}complete(){\"running\"!==this.state&&this.play(),this.state=\"finished\",this.holdTime=null}finish(){th"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "idle",
+        "snippet": "down(),this.state=\"finished\",this.options.onComplete?.()}cancel(){this.holdTime=null,this.startTime=0,this.tick(0),this.teardown(),this.options.onCancel?.()}teardown(){this.state=\"idle\",this.stopDriver(),this.startTime=this.holdTime=null}stopDriver(){this.driver&&(this.driver.stop(),this.driver=void 0)}sample(t){return this.startTime=0,this.tick(t,!0)}attachTime"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "pause",
+        "snippet": "){return(0,u.f)(t)&&(0,h.f)()?t.applyToOptions(e):(e.duration??(e.duration=300),e.ease??(e.ease=\"easeOut\"),e)}(t);this.animation=(0,l.f)(i,s,r,p,a),!1===p.autoplay&&this.animation.pause(),this.animation.onfinish=()=>{if(this.finishedTime=this.time,!a){let t=(0,o.f)(r,this.options,f,this.speed);this.updateMotionValue&&this.updateMotionValue(t),(0,n.f)(i,s,t),this."
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "pause",
+        "snippet": "i,s,t),this.animation.cancel()}d?.(),this.notifyFinished()}}play(){this.isStopped||(this.manualStartTime=null,this.animation.play(),\"finished\"===this.state&&this.updateFinished())}pause(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "pause",
+        "snippet": "ancel()}d?.(),this.notifyFinished()}}play(){this.isStopped||(this.manualStartTime=null,this.animation.play(),\"finished\"===this.state&&this.updateFinished())}pause(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\"idle\"!==t&&\"finished\"!="
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "idle",
+        "snippet": "(){this.animation.pause()}complete(){this.animation.finish?.()}cancel(){try{this.animation.cancel()}catch(t){}}stop(){if(this.isStopped)return;this.isStopped=!0;let{state:t}=this;\"idle\"!==t&&\"finished\"!==t&&(this.updateMotionValue?this.updateMotionValue():this.commitStyles(),this.isPseudoElement||this.cancel())}commitStyles(){let t=this.options?.element;!this.is"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "pause",
+        "snippet": "this.animation.currentTime)||0)}set time(t){let e=null!==this.finishedTime;this.manualStartTime=null,this.finishedTime=null,this.animation.currentTime=(0,i.Z)(t),e&&this.animation.pause()}get speed(){return this.animation.playbackRate}set speed(t){t<0&&(this.finishedTime=null),this.animation.playbackRate=t}get state(){return null!==this.finishedTime?\"finished\":th"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1jyn03-tsnuaw.js",
+        "match": "limit",
+        "snippet": "s:s,damping:r}}else{let r=function({duration:t=800,bounce:n=.3,velocity:r=0,mass:o=1}){let a,l;(0,s.w)(t<=(0,e.Z)(10),\"Spring duration must be 10 seconds or less\",\"spring-duration-limit\");let h=1-n;h=(0,i.f)(.05,1,h),t=(0,i.f)(.01,10,(0,e.q)(t)),h<1?(a=e=>{let i=e*h,s=i*t;return .001-(i-r)/c(e,h)*Math.exp(-s)},l=e=>{let i=e*h*t,s=Math.pow(h,2)*Math.pow(e,2)*t,n=M"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "concurrent",
+        "snippet": ":g,savingPercent:y,includedConcurrency:v,includedAddons:j,children:N}=e,w=(0,r.f)(\"Pricing\"),S=\"saves\"===f,M=x.startsAt??\"Enterprise starts at a {minimum}/mo commit, {concurrency} concurrent included.\";if(m[0]!==v||m[1]!==p||m[2]!==M){let e,t,l;m[4]!==p?(e=()=>eh.format(p),m[4]=p,m[5]=e):e=m[5],m[6]===Symbol.for(\"react.memo_cache_sentinel\")?(t=/\\{concurrency\\}/,m[6]=t"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "concurrent",
+        "snippet": "00px]:block flex flex-col gap-1 text-fg-muted text-mono-tags-small tabular-nums\",children:[(0,t.jsxs)(\"span\",{className:\"whitespace-nowrap\",children:[eb.format(v),\" \",x.included??\"concurrent included\"]}),j.map(eR),y>0?(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(\"span\",{className:\"@min-[400px]:inline hidden\",children:\" · \"}),(0,t.jsxs)(\"span\",{className:\"whitespace-nowr"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "concurrent",
+        "snippet": "aised-line)]\"),children:(0,t.jsxs)(n.M,{value:r,children:[(0,t.jsxs)(\"span\",{className:\"min-w-0 flex-1 whitespace-normal\",children:[e.name,\" · \",eb.format(e.concurrency??0),\" \",w(\"concurrent\")]}),(0,t.jsx)(\"span\",{className:(0,er.f)(\"shrink-0 text-right\",{\"text-bg\":a,\"text-fg\":!a&&!!e.addonPriceMonthly,\"text-fg-muted\":!(a||e.addonPriceMonthly)}),children:ev(e.addonPri"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2py3btxcp0m8m.js",
+        "match": "Concurrent",
+        "snippet": "iv\",{className:\"flex items-center gap-2 rounded bg-raised-line px-4 py-2.5\",children:[(0,t.jsx)(\"span\",{className:\"flex-1 text-body text-copy-small\",children:q.maxConcurrent??\"Max Concurrent Sandboxes\"}),(0,t.jsx)(\"span\",{className:\"text-body text-copy-small tabular-nums\",children:eb.format(eZ)})]})]}),\"off\"===e6?null:(0,t.jsx)(ek,{state:e6,labels:Y,minimumMonthly:e4,"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2v-z9qj02ebmq.js",
+        "match": "limit",
+        "snippet": "]}),E[48]=i,E[49]=o,E[50]=S,E[51]=s,E[52]=u,E[53]=y,E[54]=v,E[55]=b,E[56]=w,E[57]=C):C=E[57],C)}e.s([\"LogoTiles\",0,function(e){let n,l,a,c,f,d,g,h,p=(0,r.c)(36),{tiles:x,columns:N,limit:C,showAllLabel:E,showFewerLabel:_,ariaLabel:k,ctaId:L,rotate:R,className:T}=e,P=void 0===N?2:N,[M,O]=(0,s.useState)(!1),H=(0,s.useId)(),W=(0,s.useRef)(null),I=y[P],F=void 0!==C&&x"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2v-z9qj02ebmq.js",
+        "match": "pause",
+        "snippet": "u):(l=I(u),i=u.target?O(u.offset):void 0,a=u.target?c(u.target)&&!!i:c(),e.attachTimeline({timeline:a?l:void 0,...i&&a&&{rangeStart:i.rangeStart,rangeEnd:i.rangeEnd},observe:e=>(e.pause(),s(t=>{e.time=e.iterationDuration*t},l))}))}var B=e.i(47414),D=e.i(74008);let A=()=>({scrollX:(0,n.o)(0),scrollY:(0,n.o)(0),scrollXProgress:(0,n.o)(0),scrollYProgress:(0,n.o)(0)}"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0pfk6mhj73vwj.js",
+        "match": "timeout",
+        "snippet": "ate)(a),x=(0,s.useRef)(m),g=(0,s.useRef)(null);u[3]===Symbol.for(\"react.memo_cache_sentinel\")?(l=()=>{g.current&&(cancelAnimationFrame(g.current.raf),window.clearTimeout(g.current.timeout),g.current=null)},u[3]=l):l=u[3];let b=l;if(u[4]===Symbol.for(\"react.memo_cache_sentinel\")?(r=()=>b,n=[b],u[4]=r,u[5]=n):(r=u[4],n=u[5]),(0,s.useEffect)(r,n),u[6]!==f||u[7]!==m?(i"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0pfk6mhj73vwj.js",
+        "match": "timeout",
+        "snippet": "()=>{p(e=>e.map(e=>e.key===m?{...e,phase:\"enter-active\"}:{...e,phase:\"exit-active\"}))}),t=window.setTimeout(()=>{g.current=null,p(e=>e.filter(e=>e.key===m))},270);g.current={raf:e,timeout:t}},o=[m,f,b],u[6]=f,u[7]=m,u[8]=i,u[9]=o):(i=u[8],o=u[9]),(0,s.useEffect)(i,o),u[10]!==h){let e;u[12]!==h.length?(e=(e,a)=>(0,t.jsx)(M,{frame:e,stacked:a>0,transitioning:h.length"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0pfk6mhj73vwj.js",
+        "match": "timeout",
+        "snippet": "ction(e,t,{onStatus:a,onBooked:l,trace:r}){let s=new URL(t).origin,n=performance.now(),i=new Set,o=!1,c=!1;a(\"loading\");let d=window.setTimeout(()=>{r?.record(\"scheduler_ready\",n,\"timeout\"),a(\"error\")},12e3),u=()=>{i.has(\"iframe_load\")||(i.add(\"iframe_load\"),r?.record(\"iframe_load\",n))},m=()=>{c||(window.clearTimeout(d),r?.record(\"scheduler_ready\",n,\"error\"),a(\"err"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "MAX_VALUE",
+        "snippet": "tion(){Ti(e)})?Io(Object(r),this,Yi):r};Yi.prototype=Hi,Vi&&(Hi.constructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\")"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "tructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\"),o=0;n.length>o;o++)ut(e,r=n[o])&&!ut(t,r)&&Di(t,r,Bi(e,r))}(Yn[Wi],qi),Ce("
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "});var Zi=Math.abs;Ce({target:\"Number\",stat:!0},{isSafeInteger:function(t){return Qi(t)&&Zi(t)<=9007199254740991}}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MAX_SAFE_INTEGER:9007199254740991}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MIN_SAFE_INTEGER:-9007199254740991});var ta=_i.trim,ea=b(\"\".charAt),ra=i.parseFloat,na=i.Symbol,"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0wx48_l475bo-.js",
+        "match": "timeout",
+        "snippet": "&(e.opt_in_capturing({captureEventName:!1}),e.capture(\"$pageview\")),o?.(e)}).catch(()=>{n=!1}))},d=()=>{\"function\"==typeof window.requestIdleCallback?window.requestIdleCallback(l,{timeout:2e3}):window.setTimeout(l,1e3)};(0,t.Y)(e=>{e?.statistics?i?i.has_opted_out_capturing()&&i.opt_in_capturing({captureEventName:!1}):d():i?.opt_out_capturing()}),window.addEventList"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required* pro $150 /month (+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 hours 100 concurrent sandboxes, expandable to 1,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "to 1,100 Up to 32 vCPUs and 32 GiB RAM on request SSO add-on Choose Pro (S) Billed through Stripe Enterprise CUSTOM (+usage costs) See our cost calculator Committed usage, custom billing Multi-day and persistent sessions Tens of thousands of concurrent sandboxes Up to 32 vCPUs and 32 GiB RAM Optional BYOC deployment SSO and SCIM included Talk to an engineer ($) Cu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "stent sessions Tens of thousands of concurrent sandboxes Up to 32 vCPUs and 32 GiB RAM Optional BYOC deployment SSO and SCIM included Talk to an engineer ($) Custom deployment and billing Add-ons Single sign-on (SSO) One price per workspace, no per‑seat fee. Hobby — Unavailable Pro $300/month Enterprise Included Single sign-on (SSO) One price per workspace, no per‑"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "verify",
+        "snippet": "U / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started Give every agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm i e2b *Some accounts are asked to verify with a one-time $5 card payment to help prevent abuse. The $5 is added to your project as usage credits and is non-refundable. Follow us on: SOC 2 · HIPAA Trust center Company Abo"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "region",
+        "snippet": "enied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"personalization_storage\":\"denied\",\"security_storage\":\"granted\",\"region\":[\"AT\",\"BE\",\"BG\",\"BR\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GG\",\"GR\",\"HR\",\"HU\",\"IE\",\"IM\",\"IS\",\"IT\",\"JE\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"S"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "region",
+        "snippet": "ed\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"granted\",\"functionality_storage\":\"granted\",\"personalization_storage\":\"granted\",\"security_storage\":\"granted\",\"region\":[\"CA\"],\"wait_for_update\":500});g(\"consent\",\"default\",{\"ad_personalization\":\"granted\",\"ad_storage\":\"granted\",\"ad_user_data\":\"granted\",\"analytics_storage\":\"granted\",\"functionality_"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "ck-l.svg\",\"description\":\"Open-source sandbox platform that gives AI agents isolated machines.\",\"foundingDate\":\"2023\",\"sameAs\":[\"https://www.linkedin.com/company/e2b-dev/\",\"https://github.com/e2b-dev\",\"https://x.com/e2b\",\"https://www.youtube.com/@e2b-dev\",\"https://hub.docker.com/u/e2bdev\",\"https://www.crunchbase.com/organization/e2b-1c91\",\"https://www.wikidata.org/"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "ode\":\"MON\",\"unitText\":\"MONTH\",\"referenceQuantity\":{\"@type\":\"QuantitativeValue\",\"value\":1,\"unitCode\":\"MON\"}}},{\"@type\":\"Offer\",\"name\":\"Enterprise\",\"description\":\"Custom pricing and billing options for enterprise needs.\",\"url\":\"https://e2b.dev/contact\"}]} {\"@context\":\"https://schema.org\",\"@type\":\"OfferCatalog\",\"name\":\"E2B Plans\",\"itemListElement\":[{\"@type\":\"Offer\",\"n"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "\":\\\\\"Open-source sandbox platform that gives AI agents isolated machines.\\\\\",\\\\\"foundingDate\\\\\":\\\\\"2023\\\\\",\\\\\"sameAs\\\\\":[\\\\\"https://www.linkedin.com/company/e2b-dev/\\\\\",\\\\\"https://github.com/e2b-dev\\\\\",\\\\\"https://x.com/e2b\\\\\",\\\\\"https://www.youtube.com/@e2b-dev\\\\\",\\\\\"https://hub.docker.com/u/e2bdev\\\\\",\\\\\"https://www.crunchbase.com/organization/e2b-1c91\\\\\",\\\\\"https"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "tity\\\\\":{\\\\\"@type\\\\\":\\\\\"QuantitativeValue\\\\\",\\\\\"value\\\\\":1,\\\\\"unitCode\\\\\":\\\\\"MON\\\\\"}}},{\\\\\"@type\\\\\":\\\\\"Offer\\\\\",\\\\\"name\\\\\":\\\\\"Enterprise\\\\\",\\\\\"description\\\\\":\\\\\"Custom pricing and billing options for enterprise needs.\\\\\",\\\\\"url\\\\\":\\\\\"https://e2b.dev/contact\\\\\"}]}\"}}],[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\\\"@context\\"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit card",
+        "snippet": "bby\",\"label\":\"Start for Free\",\"variant\":\"line\",\"showIcon\":false,\"link\":{\"href\":\"https://console.e2b.dev/sign-up?signup_source=pricing_hobby\",\"newTab\":false}},\"ctaFootnote\":\"(✓) No credit card required*\",\"features\":[{\"text\":\"$$100 one-time usage credit\"},{\"text\":\"Sessions up to 1 hour\"},{\"text\":\"10 concurrent sandboxes\",\"tooltip\":\"The maximum number of sandboxes that ca"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "request\"},{\"text\":\"SSO add-on\"}]},{\"badgeLabel\":\"Enterprise\",\"price\":\"CUSTOM\",\"priceMetaLabel\":\"(+usage costs)\",\"isHighlighted\":false,\"features\":[{\"text\":\"Committed usage, custom billing\"},{\"text\":\"Multi-day and persistent sessions\"},{\"text\":\"Tens of thousands of concurrent sandboxes\"},{\"text\":\"Up to 32 vCPUs and 32 GiB RAM\"},{\"text\":\"Optional BYOC deployment\"},{\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "calculator\"}},\"cta\":{\"id\":\"pricing_enterprise\",\"label\":\"Talk to an engineer\",\"variant\":\"line\",\"showIcon\":false,\"link\":{\"href\":\"/contact\"}},\"ctaFootnote\":\"($) Custom deployment and billing\"}],\"addons\":{\"label\":\"Add-ons\",\"planLabels\":[\"Hobby\",\"Pro\",\"Enterprise\"],\"unavailableLabel\":\"Unavailable\",\"includedLabel\":\"Included\",\"items\":[{\"id\":\"sso\",\"name\":\"Single sign-on (S"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "verify",
+        "snippet": "\"text-fg bg-bg border-raised-line border-t py-s\",\"children\":[\"$\",\"p\",null,{\"className\":\"b-layout-block text-copy-very-small text-fg-subtle\",\"children\":\"*Some accounts are asked to verify with a one-time $5 card payment to help prevent abuse. The $5 is added to your project as usage credits and is non-refundable.\"}]}] 46:I[83453,[\"$17\",\"$18\",\"$19\",\"$1a\",\"$1b\",\"$1c\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "\"skipToContent\":\"Skip to main content\",\"home\":\"Home\",\"e2bHome\":\"E2B home\",\"mainNavigation\":\"Main navigation\",\"openMenu\":\"Open menu\",\"closeMenu\":\"Close menu\",\"githubStars\":\"{count} GitHub stars on e2b-dev/E2B\",\"trustCenter\":\"Trust center\",\"dismissAnnouncement\":\"Dismiss announcement\",\"dismiss\":\"Dismiss\",\"cookieSettings\":\"Cookie settings\",\"doNotSell\":\"Do Not Sell or"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "ouncement\",\"dismiss\":\"Dismiss\",\"cookieSettings\":\"Cookie settings\",\"doNotSell\":\"Do Not Sell or Share My Personal Information\",\"navigationMenu\":\"Navigation menu\",\"githubStarsLabel\":\"GitHub stars\"},\"ThemeSwitch\":{\"label\":\"Color theme\",\"system\":\"System\",\"dark\":\"Dark\",\"light\":\"Light\"},\"LanguageSwitch\":{\"label\":\"Language\"},\"LogoMenu\":{\"copyAs\":\"Copy {target, select, sym"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "\",null,{\"className\":\"text-footer-eyebrow text-mono-tags-small\",\"children\":\"Follow us on:\"}],[\"$\",\"div\",null,{\"className\":\"flex items-center gap-1 text-fg\",\"children\":[[\"$\",\"$L43\",\"github\",{\"href\":\"https://github.com/e2b-dev\",\"aria-label\":\"GitHub\",\"className\":\"inline-flex size-11 items-center justify-center text-fg transition-colors duration-150 hover:text-interfac"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "-footer-eyebrow text-mono-tags-small\",\"children\":\"Follow us on:\"}],[\"$\",\"div\",null,{\"className\":\"flex items-center gap-1 text-fg\",\"children\":[[\"$\",\"$L43\",\"github\",{\"href\":\"https://github.com/e2b-dev\",\"aria-label\":\"GitHub\",\"className\":\"inline-flex size-11 items-center justify-center text-fg transition-colors duration-150 hover:text-interface-orange\",\"children\":[\"$\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "ll\",\"children\":\"Follow us on:\"}],[\"$\",\"div\",null,{\"className\":\"flex items-center gap-1 text-fg\",\"children\":[[\"$\",\"$L43\",\"github\",{\"href\":\"https://github.com/e2b-dev\",\"aria-label\":\"GitHub\",\"className\":\"inline-flex size-11 items-center justify-center text-fg transition-colors duration-150 hover:text-interface-orange\",\"children\":[\"$\",\"svg\",null,{\"viewBox\":\"0 0 15 14\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "[\"$\",\"svg\",null,{\"viewBox\":\"0 0 15 14\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"fill\":\"currentColor\",\"className\":\"size-[21px] fill-current\",\"children\":[[\"$\",\"title\",null,{\"children\":\"GitHub\"}],[\"$\",\"path\",null,{\"fillRule\":\"evenodd\",\"clipRule\":\"evenodd\",\"d\":\"$60\"}],[\"$\",\"path\",null,{\"d\":\"$61\"}]]}]}],[\"$\",\"$L43\",\"x\",{\"href\":\"https://x.com/e2b\",\"aria-label\":\"X\",\"classNa"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "discord",
+        "snippet": "46576 9.21941 6.59528C9.21941 5.72479 9.85366 5.00873 10.6578 5.00873C11.462 5.00873 12.1101 5.72354 12.0962 6.59528C12.0962 7.46576 11.462 8.18059 10.6578 8.18059Z64:[\"$\",\"$L43\",\"discord\",{\"href\":\"https://discord.gg/e2b\",\"aria-label\":\"Discord\",\"className\":\"inline-flex size-11 items-center justify-center text-fg transition-colors duration-150 hover:text-interface-o"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "discord",
+        "snippet": "941 5.72479 9.85366 5.00873 10.6578 5.00873C11.462 5.00873 12.1101 5.72354 12.0962 6.59528C12.0962 7.46576 11.462 8.18059 10.6578 8.18059Z64:[\"$\",\"$L43\",\"discord\",{\"href\":\"https://discord.gg/e2b\",\"aria-label\":\"Discord\",\"className\":\"inline-flex size-11 items-center justify-center text-fg transition-colors duration-150 hover:text-interface-orange\",\"children\":[\"$\",\"sv"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Discord",
+        "snippet": ".6578 5.00873C11.462 5.00873 12.1101 5.72354 12.0962 6.59528C12.0962 7.46576 11.462 8.18059 10.6578 8.18059Z64:[\"$\",\"$L43\",\"discord\",{\"href\":\"https://discord.gg/e2b\",\"aria-label\":\"Discord\",\"className\":\"inline-flex size-11 items-center justify-center text-fg transition-colors duration-150 hover:text-interface-orange\",\"children\":[\"$\",\"svg\",null,{\"viewBox\":\"0 0 16 12\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Discord",
+        "snippet": "[\"$\",\"svg\",null,{\"viewBox\":\"0 0 16 12\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"fill\":\"currentColor\",\"className\":\"size-[21px] fill-current\",\"children\":[[\"$\",\"title\",null,{\"children\":\"Discord\"}],[\"$\",\"path\",null,{\"d\":\"$6e\"}]]}]}] 65:[\"$\",\"li\",\"Docs\",{\"children\":[\"$\",\"$L43\",null,{\"href\":\"https://docs.e2b.dev\",\"target\":\"_self\",\"rel\":\"$undefined\",\"className\":\"inline-flex"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "nk transition-colors duration-150 hover:text-fg\",\"textLink\":true,\"children\":\"Talks\"}]}] f:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"color-scheme\",\"content\":\"dark light\"}]] 6f:I[27201,[\"$2\"],\"IconMark\"] 13:[[\"$\",\"title\",\"0\",{\"children\":\"Pricing | E2B — The AI A"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "h E2B in orange, over a grey dithered pattern on black\"}}},{\"title\":\"Open source\",\"icon\":\"code\",\"link\":{\"href\":\"/open-source\"},\"featuredRepo\":{\"name\":\"e2b-dev/E2B\",\"href\":\"https://github.com/e2b-dev/E2B\",\"title\":\"Runtime, SDKs, and control plane under Apache-2.0\",\"stars\":\"15K+\",\"thumbnail\":{\"src\":\"/images/navbar/featured-6.png\",\"width\":732,\"height\":760}}}]}],\"feat"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0u0r4pc-k6bzp.js",
+        "match": "GitHub",
+        "snippet": ",e=>{\"use strict\";var t=e.i(43476),r=e.i(932);e.s([\"f\",0,function(e){let n,o,i,l,a=(0,r.c)(5);return a[0]===Symbol.for(\"react.memo_cache_sentinel\")?(n=(0,t.jsx)(\"title\",{children:\"GitHub\"}),o=(0,t.jsx)(\"path\",{fillRule:\"evenodd\",clipRule:\"evenodd\",d:\"M7.30423 0C3.27062 0 0 3.21327 0 7.17721C0 10.3482 2.093 13.0385 4.99496 13.9875C5.36014 14.0541 5.49426 13.8319 5."
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0u0r4pc-k6bzp.js",
+        "match": "github",
+        "snippet": "ation-fg underline-offset-4 transition-opacity hover:opacity-80\"])},20486,e=>{\"use strict\";e.s([\"W\",0,\"e2b-dev/E2B\",\"O\",0,function(e){try{let{hostname:t,pathname:r}=new URL(e);if(\"github.com\"!==t&&!t.endsWith(\".github.com\"))return null;let[n,o]=r.split(\"/\").filter(Boolean);return n&&o?`${n}/${o}`:null}catch{return null}}])},53640,e=>{\"use strict\";e.s([\"f\",0,e=>{le"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0u0r4pc-k6bzp.js",
+        "match": "github",
+        "snippet": "nsition-opacity hover:opacity-80\"])},20486,e=>{\"use strict\";e.s([\"W\",0,\"e2b-dev/E2B\",\"O\",0,function(e){try{let{hostname:t,pathname:r}=new URL(e);if(\"github.com\"!==t&&!t.endsWith(\".github.com\"))return null;let[n,o]=r.split(\"/\").filter(Boolean);return n&&o?`${n}/${o}`:null}catch{return null}}])},53640,e=>{\"use strict\";e.s([\"f\",0,e=>{let t=e?.href||\"#\",r=t.startsWith"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "discord",
+        "snippet": "\",cells:[[1,0],[0,3],[0,4],[1,4],[2,4],[2,0],[3,0],[4,1],[2,2],[3,4],[4,4],[4,3],[0,1]]},\"lock-2\":{name:\"Lock\",cells:[[1,0],[1,2],[3,2],[0,4],[2,4],[3,0],[3,1],[4,4],[2,3],[1,1]]},discord:{name:\"Discord\",cells:[[0,2],[0,3],[0,4],[1,1],[1,3],[2,0],[2,1],[2,2],[2,3],[3,1],[3,3],[4,2],[4,3],[4,4]]},email:{name:\"Email\",cells:[[0,0],[0,2],[0,3],[0,4],[1,1],[1,4],[2,2],["
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "Discord",
+        "snippet": "[0,3],[0,4],[1,4],[2,4],[2,0],[3,0],[4,1],[2,2],[3,4],[4,4],[4,3],[0,1]]},\"lock-2\":{name:\"Lock\",cells:[[1,0],[1,2],[3,2],[0,4],[2,4],[3,0],[3,1],[4,4],[2,3],[1,1]]},discord:{name:\"Discord\",cells:[[0,2],[0,3],[0,4],[1,1],[1,3],[2,0],[2,1],[2,2],[2,3],[3,1],[3,3],[4,2],[4,3],[4,4]]},email:{name:\"Email\",cells:[[0,0],[0,2],[0,3],[0,4],[1,1],[1,4],[2,2],[2,4],[3,1],[3,4"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2-wmp0du6xmhc.js",
+        "match": "region",
+        "snippet": ":o.triggerId,...a,...n,ref:t})})});Y.displayName=X;var Q=\"AccordionContent\",J=t.forwardRef((e,t)=>{let{__scopeAccordion:r,...n}=e,l=F(k,r),o=K(Q,r),i=E(r);return(0,d.jsx)(x,{role:\"region\",\"aria-labelledby\":o.triggerId,\"data-orientation\":l.orientation,...i,...n,ref:t,style:{\"--radix-accordion-content-height\":\"var(--radix-collapsible-content-height)\",\"--radix-accord"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1sv6wqt_p5g0i.js",
+        "match": "github",
+        "snippet": "n\",{className:\"translate-y-px text-copy-very-small text-inherit tabular-nums\",children:u}),s[6]=u,s[7]=a):a=s[7],s[8]!==t||s[9]!==i||s[10]!==a?(l=(0,n.jsxs)(eC.Link,{href:\"https://github.com/e2b-dev/E2B\",\"aria-label\":t,className:i,children:[o,a]}),s[8]=t,s[9]=i,s[10]=a,s[11]=l):l=s[11],l}var eB=e.i(7489);function eW(e){let t,i,o,a,l=(0,r.c)(9);l[0]!==e?({cta:t,..."
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1n9he-sng_ao2.js",
+        "match": "device",
+        "snippet": "9),a=e.r(43476),s=l._(e.r(71645)),d=o._(e.r(98879)),u=e.r(26027);function c(){return[(0,a.jsx)(\"meta\",{charSet:\"utf-8\"},\"charset\"),(0,a.jsx)(\"meta\",{name:\"viewport\",content:\"width=device-width\"},\"viewport\")]}function f(e,t){return\"string\"==typeof t||\"number\"==typeof t?e:t.type===s.default.Fragment?e.concat(s.default.Children.toArray(t.props.children).reduce((e,t)="
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0-mlnba_ban2r.js",
+        "match": "region",
+        "snippet": "itch(r){case\"h24\":return\"k\";case\"h23\":return\"H\";case\"h12\":return\"h\";case\"h11\":return\"K\";default:throw Error(\"Invalid hourCycle\")}let n=e.language;return\"root\"!==n&&(t=e.maximize().region),(L[`${n}-${t}`]||L[t||\"\"]||L[n||\"\"]||L[`${n}-001`]||L[\"001\"])[0].charAt(0)}(t);for((\"H\"==a||\"k\"==a)&&(h=0);h-- >0;)r+=\"a\";for(;o-- >0;)r=a+r}else\"J\"===i?r+=\"H\":r+=i}return r}(t,t"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "github",
+        "snippet": "e-js_shared__\",r=t.exports=i[e]||et(e,{});(r.versions||(r.versions=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))}"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "github",
+        "snippet": "=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))},at=b({}.hasOwnProperty),ut=Object.hasOwn||function(t,e){return at"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/calendly/book",
+        "snippet": "od\",c);let h={...r,headers:p};return u.loaded||0!==d.b?t(n,h):1===d.d||f?.advancedOptions?.checkLevel===\"deepAnalysis\"?(await u.load(),window.fetch(n,h)):t(n,h)}}({protect:[{path:\"/api/calendly/book\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/default/booking\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/newsletter\",method:\"POST\",advance"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/default/booking",
+        "snippet": "cedOptions?.checkLevel===\"deepAnalysis\"?(await u.load(),window.fetch(n,h)):t(n,h)}}({protect:[{path:\"/api/calendly/book\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/default/booking\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/newsletter\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/newsletter/confirm\",method:\"POST\",adva"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/newsletter",
+        "snippet": "}}({protect:[{path:\"/api/calendly/book\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/default/booking\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/newsletter\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/newsletter/confirm\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/apply\",method:\"POST\","
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/newsletter/confirm",
+        "snippet": "Level:\"basic\"}},{path:\"/api/default/booking\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/newsletter\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/newsletter/confirm\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/research/apply\",method:\"POST\",adva"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/startups/apply",
+        "snippet": "el:\"basic\"}},{path:\"/api/newsletter\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/newsletter/confirm\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/research/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/yc/apply\",method:\"POST\",a"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/research/apply",
+        "snippet": "basic\"}},{path:\"/api/newsletter/confirm\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/research/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/yc/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/speedrun/apply\",method"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/startups/yc/apply",
+        "snippet": "el:\"basic\"}},{path:\"/api/startups/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/research/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/yc/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/speedrun/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/antler/apply\",me"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/startups/speedrun/apply",
+        "snippet": "\"basic\"}},{path:\"/api/research/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/yc/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/speedrun/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/antler/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/tntso/apply\",metho"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/startups/antler/apply",
+        "snippet": ",{path:\"/api/startups/yc/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/speedrun/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/antler/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/tntso/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/south-park-commons/"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/startups/tntso/apply",
+        "snippet": "th:\"/api/startups/speedrun/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/antler/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/tntso/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/south-park-commons/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}}]}),\"u\">typeof document&&nul"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_34eh_ct_aoadl.js",
+        "match": "/api/startups/south-park-commons/apply",
+        "snippet": "{path:\"/api/startups/antler/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/tntso/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}},{path:\"/api/startups/south-park-commons/apply\",method:\"POST\",advancedOptions:{checkLevel:\"basic\"}}]}),\"u\">typeof document&&null===document.documentElement.getAttribute(\"data-webgl\")&&(0,u.f)()&&document.documentElement.setAtt"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_1sv6wqt_p5g0i.js",
+        "match": "/api/status",
+        "snippet": ")=>{if(!(d&&y))return;let e=p.current;if(e)return function({element:e,onStatus:t}){let n=new AbortController,r=!1,i=async()=>{if(!r&&!n.signal.aborted){r=!0;try{let e=await fetch(\"/api/status\",{signal:n.signal});if(!e.ok||n.signal.aborted)return;let r=await e.json(),i=r?.status;i&&\"string\"==typeof i.description&&i.description.length>0&&\"string\"==typeof i.indicator&&Obj"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0pfk6mhj73vwj.js",
+        "match": "/api/default/booking",
+        "snippet": "il:s,endTimeLabel:p?g.format(p):null,meetingId:i,name:m,startTime:h?f.toISOString():null,timeLabel:h?g.format(f):null}},\"a\",0,o,\"_\",0,({booking:e,leadSource:t,timezone:a})=>fetch(\"/api/default/booking\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},keepalive:!0,body:JSON.stringify({email:e.email,leadSource:t,page:window.location.pathname,timezone:a,startTime:e.start"
+      }
+    ]
   },
-  "plain_text_excerpt": []
+  "plain_text_excerpt": [
+    {
+      "url": "https://e2b.dev/pricing",
+      "text": "Pricing | E2B — The AI Agent Cloud Skip to main content Enterprise Resources Company Pricing Docs 15.3K Sign up Sign in Console Book a Demo pricing Pay for What You Run. Nothing More. Free Hobby tier, and paid upgrades to cover all needs. Separate usage costs. ↓ calculate your costs ↓ Hobby FREE with $100 in credits (+usage costs) See our cost calculator $100 one-time usage credit Sessions up to 1 hour 10 concurrent sandboxes 10 concurrent sandboxes The maximum number of sandboxes that can run at the same time. Up to 8 vCPUs and 8 GiB RAM per sandbox Start for Free (✓) No credit card required* pro $150 /month (+usage costs) See our cost calculator Everything in Hobby, usage billed by the second Sessions up to 24 hours 100 concurrent sandboxes, expandable to 1,100 Up to 32 vCPUs and 32 GiB RAM on request SSO add-on Choose Pro (S) Billed through Stripe Enterprise CUSTOM (+usage costs) See our cost calculator Committed usage, custom billing Multi-day and persistent sessions Tens of thousands of concurrent sandboxes Up to 32 vCPUs and 32 GiB RAM Optional BYOC deployment SSO and SCIM included Talk to an engineer ($) Custom deployment and billing Add-ons Single sign-on (SSO) One price per workspace, no per‑seat fee. Hobby — Unavailable Pro $300/month Enterprise Included Single sign-on (SSO) One price per workspace, no per‑seat fee. Hobby Unavailable Pro $300/month Enterprise Included Extra concurrency +500 sandboxes per pack, up to 1,100. Hobby — Unavailable Pro $500/month Enterprise Included Extra concurrency +500 sandboxes per pack, up to 1,100. Hobby Unavailable Pro $500/month Enterprise Included Usage costs Workload pricing estimator We charge per second of a running sandbox. See a detailed breakdown below. Compute Configuration vCPUs RAM (GiB) Run Hours / Month Run Hours = total sandbox runtime. Example: 100 sandboxes × 10 hrs = 1,000 hrs Concurrency Hobby · 10 concurrent Included Pro · 100 concurrent Included Pro+ · 600 concurrent +$500/mo Pro++ · 1,100 concurrent +$1,000/mo Add-ons Single sign-on (SSO) + $300 /mo Pro Plan Monthly Cost Usage Cost $109 Pro Plan Base $150 Concurrency Addon $0 Total Monthly $259 /mo Max Concurrent Sandboxes 100 Enterprise starts at a $2,000/mo commit, 500 concurrent included. Get a quote Contact Step 2 of 2 Need more compute? Pick a time Bigger sandboxes, more concurrency, or E2B in your own cloud. Book thirty minutes and we'll size it with you. Thirty minutes, on video. The invite goes to . Change Work email Book a call Book a call No time that works? Email enterprise@e2b.dev with a few options. Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Estimate your monthly costs Rates Pricing guide We charge per second of a running sandbox. See a detailed breakdown below. vCPUs RAM Disk vCPUs Plan Costs 1 Hobby / Pro $0.000014/s 2 Hobby / Pro $0.000028/s 4 Hobby / Pro $0.000056/s 6 Hobby / Pro $0.000084/s 8 Hobby / Pro $0.000112/s 16 Pro (on request) / Enterprise $0.000224/s 32 Pro (on request) / Enterprise $0.000448/s Memory (GiB) Plan Costs 0.5 Hobby / Pro $0.00000225/s 1 Hobby / Pro $0.0000045/s 2 Hobby / Pro $0.0000090/s 4 Hobby / Pro $0.0000180/s 8 Hobby / Pro $0.0000360/s 16 Pro (on request) / Enterprise $0.0000720/s 32 Pro (on request) / Enterprise $0.0001440/s Disk (GiB) Plan Costs 10 Hobby Free 20 Pro Free Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro ( on request ) and Enterprise. Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB. 3B+ sandboxes started Give every agent a machine Start Building Talk to an engineer $ pip install e2b // $ npm i e2b *Some accounts are asked to verify with a one-time $5 card payment to help prevent abuse. The $5 is added to your p"
+    }
+  ]
 }

@@ -1,0 +1,994 @@
+{
+  "provider": "FreeVPS.edu.pl",
+  "slug": "freevps-edu-pl",
+  "pages_fetched": [
+    {
+      "url": "https://freevps.edu.pl/",
+      "file": "page_1.html",
+      "bytes": 102870
+    }
+  ],
+  "docs_saved": [],
+  "chunks_downloaded": [
+    {
+      "url": "https://clickiocmp.com/t/consent_250826.js",
+      "file": "t_consent_250826.js",
+      "bytes": 270522
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/i/pub-8152840531772958?ers=1",
+      "file": "i_pub-8152840531772958",
+      "bytes": 22879
+    },
+    {
+      "url": "https://analytics.ahrefs.com/analytics.js",
+      "file": "analytics.js",
+      "bytes": 10965
+    }
+  ],
+  "match_counts": {
+    "pricing": 62,
+    "specs": 70,
+    "limits": 18,
+    "card_kyc_auth": 33,
+    "api_endpoints": 5
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Free VPS Server Hosting | Windows Cloud RDP NVMe FreeVPS.edu Home Mastery Hubs ▾ 01. Linux Basics 02. Docker Mastery 03. Web Server Pro 04. Security Shield 05. AI Dev Lab 06. Ops Cente"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Hosting | Windows Cloud RDP NVMe FreeVPS.edu Home Mastery Hubs ▾ 01. Linux Basics 02. Docker Mastery 03. Web Server Pro 04. Security Shield 05. AI Dev Lab 06. Ops Center Features Free Plan Student Guide Why Us FAQ Home Linux Basics Docker Mastery Web Server Pro Security Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students &"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "ing | Windows Cloud RDP NVMe FreeVPS.edu Home Mastery Hubs ▾ 01. Linux Basics 02. Docker Mastery 03. Web Server Pro 04. Security Shield 05. AI Dev Lab 06. Ops Center Features Free Plan Student Guide Why Us FAQ Home Linux Basics Docker Mastery Web Server Pro Security Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students & Devel"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ity Shield 05. AI Dev Lab 06. Ops Center Features Free Plan Student Guide Why Us FAQ Home Linux Basics Docker Mastery Web Server Pro Security Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students & Developers No Credit Card Instant Activation Student Verified Launch your projects on a free, high-performance Windows VPS or clou"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "hield 05. AI Dev Lab 06. Ops Center Features Free Plan Student Guide Why Us FAQ Home Linux Basics Docker Mastery Web Server Pro Security Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students & Developers No Credit Card Instant Activation Student Verified Launch your projects on a free, high-performance Windows VPS or cloud ser"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "AI Dev Lab 06. Ops Center Features Free Plan Student Guide Why Us FAQ Home Linux Basics Docker Mastery Web Server Pro Security Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students & Developers No Credit Card Instant Activation Student Verified Launch your projects on a free, high-performance Windows VPS or cloud server, spec"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Credit",
+        "snippet": "Guide Why Us FAQ Home Linux Basics Docker Mastery Web Server Pro Security Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students & Developers No Credit Card Instant Activation Student Verified Launch your projects on a free, high-performance Windows VPS or cloud server, specifically designed for the academic community. Perfect fo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students & Developers No Credit Card Instant Activation Student Verified Launch your projects on a free, high-performance Windows VPS or cloud server, specifically designed for the academic community. Perfect for learning Linux , Docker , coding, or testing applications in a secure"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "ce Windows VPS or cloud server, specifically designed for the academic community. Perfect for learning Linux , Docker , coding, or testing applications in a secure environment. No credit card required – simply verify your student status to get started. Start Your Free VPS Lab Your Learning Roadmap Go from terminal beginner to professional systems administrator wit"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "rfect for learning Linux , Docker , coding, or testing applications in a secure environment. No credit card required – simply verify your student status to get started. Start Your Free VPS Lab Your Learning Roadmap Go from terminal beginner to professional systems administrator with our 6 specialized Mastery Hubs. STEP 01 Linux Fundamentals Master the terminal,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "out network security safely. Full Control Panel Reinstall OS, access VNC console , and monitor usage statistics from a modern, mobile-friendly dashboard. The \"Student & Dev\" Grant Plan A high-spec server funded by educational partners. 100% discount applied at checkout. Academic Tier $0 / year Free renewal with active student status. .edu / .ac email or Student"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "statistics from a modern, mobile-friendly dashboard. The \"Student & Dev\" Grant Plan A high-spec server funded by educational partners. 100% discount applied at checkout. Academic Tier $0 / year Free renewal with active student status. .edu / .ac email or Student ID Required 4 AMD Ryzen Cores 4 GB RAM 4 TB Bandwidth Dedicated IPv4 & IPv6 Root Access / SSH Locati"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "istics from a modern, mobile-friendly dashboard. The \"Student & Dev\" Grant Plan A high-spec server funded by educational partners. 100% discount applied at checkout. Academic Tier $0 / year Free renewal with active student status. .edu / .ac email or Student ID Required 4 AMD Ryzen Cores 4 GB RAM 4 TB Bandwidth Dedicated IPv4 & IPv6 Root Access / SSH Locations"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "m a modern, mobile-friendly dashboard. The \"Student & Dev\" Grant Plan A high-spec server funded by educational partners. 100% discount applied at checkout. Academic Tier $0 / year Free renewal with active student status. .edu / .ac email or Student ID Required 4 AMD Ryzen Cores 4 GB RAM 4 TB Bandwidth Dedicated IPv4 & IPv6 Root Access / SSH Locations Apply for S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ine by using your VPS as a GitHub Action runner or a private GitLab instance. Master automation in a sandbox that won't charge you a cent. Transparent Benchmarking We compared our free Academic Tier against standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (H"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "our VPS as a GitHub Action runner or a private GitLab instance. Master automation in a sandbox that won't charge you a cent. Transparent Benchmarking We compared our free Academic Tier against standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performanc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ion runner or a private GitLab instance. Master automation in a sandbox that won't charge you a cent. Transparent Benchmarking We compared our free Academic Tier against standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "unner or a private GitLab instance. Master automation in a sandbox that won't charge you a cent. Transparent Benchmarking We compared our free Academic Tier against standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "x that won't charge you a cent. Transparent Benchmarking We compared our free Academic Tier against standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "t won't charge you a cent. Transparent Benchmarking We compared our free Academic Tier against standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experience)"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Credit",
+        "snippet": "CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experience) Payment Method Credit Card Required No Card / Privacy First Ready in 3 Simple Steps 01 Academic Verification Sign in using your institutional email. We support thousands of universities globally via th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Science Student Needs a VPS Lab As a developer, moving from localhost to a live server is a critical learning milestone. While platforms like Heroku or Vercel offer abstraction, a Free VPS (Virtual Private Server) gives you the raw Linux experience that employers value. At FreeVPS.edu.pl , we provide the infrastructure—you provide the curiosity. How is this serv"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "(Virtual Private Server) gives you the raw Linux experience that employers value. At FreeVPS.edu.pl , we provide the infrastructure—you provide the curiosity. How is this service free? (Transparency Report) We believe in transparency. High-performance servers with 4GB RAM are expensive. Our service is sustainable through a combination of: Educational Grants: We"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "Ads: Unintrusive ads (like the one on this page) cover maintenance costs. Community Support: Successful alumni often donate back to the platform. This model allows us to offer no credit card requirements and zero hidden fees, ensuring accessibility for students in developing regions. Real-World Use Cases for Your Free VPS Unlike shared hosting, our VPS gives you"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "platform. This model allows us to offer no credit card requirements and zero hidden fees, ensuring accessibility for students in developing regions. Real-World Use Cases for Your Free VPS Unlike shared hosting, our VPS gives you full Root Access . Here is what our users are building right now: Host a Portfolio: Deploy Nginx or Apache to serve your resume to the"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "relying on your personal laptop. VPN Server: Set up OpenVPN or WireGuard to secure your connection while using public university Wi-Fi. Performance: AMD Ryzen vs. Intel Xeon Most free tiers use old Intel hardware. We strictly use AMD Ryzen processors because single-core performance matters for compilation and game servers (like Minecraft or Rust). In our benchm"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "old Intel hardware. We strictly use AMD Ryzen processors because single-core performance matters for compilation and game servers (like Minecraft or Rust). In our benchmarks, our free tier compiles the Linux kernel 40% faster than standard entry-level paid VPS options. Getting Started Verification is simple. Use your institutional email (.edu, .ac, etc.) to con"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "Intel hardware. We strictly use AMD Ryzen processors because single-core performance matters for compilation and game servers (like Minecraft or Rust). In our benchmarks, our free tier compiles the Linux kernel 40% faster than standard entry-level paid VPS options. Getting Started Verification is simple. Use your institutional email (.edu, .ac, etc.) to confirm"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ce deploys in under 60 seconds. You can choose from Ubuntu 22.04, Debian 12, or AlmaLinux . The FreeVPS Promise We are an educational initiative, not a corporate sales funnel. No \"Free Trial\" Tricks Your server doesn't expire after 30 days. As long as you are learning (and verify annually), your server remains free. Privacy First We don't sell your data. We don'"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Trial",
+        "snippet": "ploys in under 60 seconds. You can choose from Ubuntu 22.04, Debian 12, or AlmaLinux . The FreeVPS Promise We are an educational initiative, not a corporate sales funnel. No \"Free Trial\" Tricks Your server doesn't expire after 30 days. As long as you are learning (and verify annually), your server remains free. Privacy First We don't sell your data. We don't ask"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "l initiative, not a corporate sales funnel. No \"Free Trial\" Tricks Your server doesn't expire after 30 days. As long as you are learning (and verify annually), your server remains free. Privacy First We don't sell your data. We don't ask for a credit card. Your identity is used solely for abuse prevention. Community Powered Join our forum to discuss Linux config"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "ks Your server doesn't expire after 30 days. As long as you are learning (and verify annually), your server remains free. Privacy First We don't sell your data. We don't ask for a credit card. Your identity is used solely for abuse prevention. Community Powered Join our forum to discuss Linux configurations, security best practices, and showcase your projects. Com"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "and showcase your projects. Community Feedback Trusted by Students Worldwide Real experiences from developers and students who verified their academic status. Verified .edu \"Most 'free' VPS offers are scams or incredibly slow. This is the only one that actually let me run a full MEAN stack application for my semester project. The verification was quick.\" JS Jess"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ogy Verified .edu \"I use this to learn Cyber Security . Setting up a Kali Linux environment and practicing firewall rules on a live server is invaluable. 4GB RAM is generous for a free lab.\" MA Marco A. CyberSec Club Lead Verified .edu \"Deployed a Minecraft server for my dorm. Latency is amazing on the Singapore node . It's rare to find this quality without a cr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "ee lab.\" MA Marco A. CyberSec Club Lead Verified .edu \"Deployed a Minecraft server for my dorm. Latency is amazing on the Singapore node . It's rare to find this quality without a credit card requirement.\" CL Chen L. Engineering Student Verified Nonprofit Initiative Who Runs FreeVPS? FreeVPS.edu.pl is maintained by a global collective of senior system administrato"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "e mastery. 100% Volunteer Run Privacy Focused Open Source Global Latency Optimized We don't just host servers; we provide a high-speed gateway to the internet backbone through our Tier-3 data centers. Bare Metal Power Unlike \"oversold\" cloud providers, we use dedicated AMD Ryzen™ hardware for every student node. Tier-1 Peering Direct connections to Cogent, Telia"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "gateway to the internet backbone through our Tier-3 data centers. Bare Metal Power Unlike \"oversold\" cloud providers, we use dedicated AMD Ryzen™ hardware for every student node. Tier-1 Peering Direct connections to Cogent, Telia, and GTT ensure your Free VPS maintains a stable, low-ping connection. Corero DDoS Protection Every instance is shielded by hardware-"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Metal Power Unlike \"oversold\" cloud providers, we use dedicated AMD Ryzen™ hardware for every student node. Tier-1 Peering Direct connections to Cogent, Telia, and GTT ensure your Free VPS maintains a stable, low-ping connection. Corero DDoS Protection Every instance is shielded by hardware-level mitigation to keep your research online during attacks. What Will"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "s shielded by hardware-level mitigation to keep your research online during attacks. What Will You Build Today? Our 4GB RAM allowance opens doors to complex projects that standard free tiers simply can't handle. Python Data Crawlers Use your VPS to run 24/7 data collection scripts for your thesis without taxing your local machine's battery or bandwidth. Self-Hos"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "real-world server environment. \"The transition from 'it works on my machine' to 'it works on the cloud' is the most important step for any developer. We're here to make that step free.\" — The FreeVPS Admin Team Choosing Your Environment We provide native support for both ecosystems. Here is the breakdown based on common student workflows. The Linux Lab Best for"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Capacity Scaling Our network bandwidth is audited monthly to ensure the 1Gbps uplink remains uncrowded for all 15,000+ active labs. Academic Integrity First To keep this resource free for students worldwide, we enforce a strict but fair usage policy. What We Encourage Hosting university capstone projects. Personal portfolio and resume websites. Testing open-sou"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "euristics to monitor resource abuse. This ensures that a single user cannot degrade the performance of the entire student community. Common Questions Transparent answers about our free hosting service. Start Your Cloud Journey Join 15,000+ students learning Linux on high-performance hardware. Get Verified & Deploy FreeVPS.edu.pl Empowering the next generation of"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Start Your Cloud Journey Join 15,000+ students learning Linux on high-performance hardware. Get Verified & Deploy FreeVPS.edu.pl Empowering the next generation of developers with free, open-source cloud infrastructure and educational resources since 2023. Cloud & Tools Ubuntu VPS Windows VPS Debian VPS Minecraft VPS Discord Bot VPS Free VPS FiveM Free RDP Stude"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ation of developers with free, open-source cloud infrastructure and educational resources since 2023. Cloud & Tools Ubuntu VPS Windows VPS Debian VPS Minecraft VPS Discord Bot VPS Free VPS FiveM Free RDP Student Cheap VPS Buy USA VPS Knowledge Hub Linux Basics 101 Docker Tutorials AI Dev Lab Security Shield Educational Blog Forex VPS Company & Help Contact Us Do"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "pers with free, open-source cloud infrastructure and educational resources since 2023. Cloud & Tools Ubuntu VPS Windows VPS Debian VPS Minecraft VPS Discord Bot VPS Free VPS FiveM Free RDP Student Cheap VPS Buy USA VPS Knowledge Hub Linux Basics 101 Docker Tutorials AI Dev Lab Security Shield Educational Blog Forex VPS Company & Help Contact Us Documentation Tra"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "elp Contact Us Documentation Transparency Report Terms of Service Privacy Policy About Us Powered by European Union Cloud Infrastructure © 2026 FreeVPS.edu.pl • Sitemap Powered by Tier-4 Cloud Infrastructure . Secured with AES-256 Encryption . Dedicated to providing barrier-free cloud access for Students & Developers."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ed by European Union Cloud Infrastructure © 2026 FreeVPS.edu.pl • Sitemap Powered by Tier-4 Cloud Infrastructure . Secured with AES-256 Encryption . Dedicated to providing barrier-free cloud access for Students & Developers."
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "{ \"@type\": \"WebSite\", \"@id\": \"https://freevps.edu.pl/#website\", \"url\": \"https://freevps.edu.pl/\", \"name\": \"FreeVPS.edu.pl\", \"description\": \"Premium Free VPS Hosting for Students and Developers\", \"publisher\": { \"@id\": \"https://freevps.edu.pl/#organization\" } }, { \"@type\": \"Organization\", \"@id"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Plan",
+        "snippet": "tomer support\", \"availableLanguage\": \"en\" } }, { \"@type\": \"Product\", \"@id\": \"https://freevps.edu.pl/#product\", \"name\": \"Student VPS Hosting Plan\", \"image\": \"https://freevps.edu.pl/images/FreeVPS.png\", \"description\": \"High-performance free VPS lab for students. Features 4 AMD Ryzen Cores, 4GB RAM, and 60GB NVMe"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "d\": \"https://freevps.edu.pl/#product\", \"name\": \"Student VPS Hosting Plan\", \"image\": \"https://freevps.edu.pl/images/FreeVPS.png\", \"description\": \"High-performance free VPS lab for students. Features 4 AMD Ryzen Cores, 4GB RAM, and 60GB NVMe storage with full root access.\", \"brand\": { \"@id\": \"https://freevps.edu.pl/#organization\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "temCondition\": \"https://schema.org/NewCondition\" } }, { \"@type\": \"HowTo\", \"@id\": \"https://freevps.edu.pl/#setup-guide\", \"name\": \"How to Deploy Your Free Student VPS\", \"description\": \"Follow these steps to verify your academic status and launch your cloud server.\", \"step\": [ { \"@type\": \"HowToStep\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "\"mainEntityOfPage\": { \"@id\": \"https://freevps.edu.pl/\" }, \"mainEntity\": [ { \"@type\": \"Question\", \"name\": \"How is FreeVPS.edu.pl free?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"We are a nonprofit initiative funded by educational grants and technology partners. We provide"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "ovide professional-grade AMD Ryzen hardware to students at zero cost.\" } }, { \"@type\": \"Question\", \"name\": \"What are the specs of the free student VPS?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage,"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Tier",
+        "snippet": "@type\": \"Question\", \"name\": \"What are the specs of the free student VPS?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink.\" } }, { \"@type\": \"Question\", \"name\": \"Is a credi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit",
+        "snippet": "Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink.\" } }, { \"@type\": \"Question\", \"name\": \"Is a credit card required for verification?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"No. We prioritize student privacy. Verification is done strictl"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "// FAQ Accordion (Updated Content) const faqContainer = document.querySelector('.faq-container'); const faqs = [ { q: \"How is FreeVPS.edu.pl free?\", a: \"We are a nonprofit initiative funded by educational grants and technology partners. We provide professional-grade AMD Ryzen hardware to students at zero cost to re"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "ogy partners. We provide professional-grade AMD Ryzen hardware to students at zero cost to remove barriers to cloud learning.\" }, { q: \"What are the specs of the free student VPS?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, {"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Tier",
+        "snippet": "D Ryzen hardware to students at zero cost to remove barriers to cloud learning.\" }, { q: \"What are the specs of the free student VPS?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, { q: \"Is a credit card required for verificat"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit",
+        "snippet": "?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, { q: \"Is a credit card required for verification?\", a: \"No. We prioritize student privacy and accessibility. Verification is done strictly through institutional .edu emails or valid academ"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "{ q: \"Is the VPS really forever?\", a: \"Yes. As long as you maintain your student status and renew your verification annually, your server remains online and free.\" }, { q: \"Can I host a game server?\", a: \"Yes! With 4GB RAM and Ryzen cores, you can comfortably host game servers like Minecraft, FiveM, or Discord bo"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "$1",
+        "snippet": "eet.cssText=a:c.appendChild(b.createTextNode(a));return c}function ue(a, b,c){if(a){c=c||\"%\";var h=[],m={};r(b,function(u,p){u=c+u+c;h.push(u.replace(/([-[\\]{}()*+?.\\\\^$|#,])/g,\"\\\\$1\"));m[u]=p});h.length&&(h=h.join(\"|\"),a=a.replace(new RegExp(h,\"g\"),function(u){return m[u]}))}return a}function Ua(){return t.__lxG__}function eb(a,b){var c=a;NodeList.prototype.i"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "$1",
+        "snippet": "return 8!==i(function(){},\"length\",{value:8}).length}),l=String(String).split(\"String\"),p=e.exports=function(e,r,p){\"Symbol(\"===o(n(r),0,7)&&(r=\"[\"+a(n(r),/^Symbol\\(([^)]*)\\).*$/,\"$1\")+\"]\"),p&&p.getter&&(r=\"get \"+r),p&&p.setter&&(r=\"set \"+r),(!Oe(e,\"name\")||t&&e.name!==r)&&(N?i(e,\"name\",{value:r,configurable:!0}):e.name=r),u&&p&&Oe(p,\"arity\")&&e.length!==p.ari"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "Free VPS Server Hosting | Windows Cloud RDP NVMe FreeVPS.edu Home Mastery Hubs ▾ 01. Linux Basics 02. Docker Mastery 03. Web Server Pro 04. Security Shield 05. AI Dev Lab 06. Ops Center Features Free Plan Student Guide Why Us FA"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "powerful hardware to build real-world skills. AMD Ryzen Power Compile code faster with 4 dedicated Ryzen cores . Perfect for Python, Node.js, and heavy compilation tasks. 4GB DDR5 RAM Run Docker containers , SQL databases, and web servers simultaneously without hitting OOM errors. Premium Traffic 4TB Bandwidth allows you to host media-rich projects or game serv"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ucational partners. 100% discount applied at checkout. Academic Tier $0 / year Free renewal with active student status. .edu / .ac email or Student ID Required 4 AMD Ryzen Cores 4 GB RAM 4 TB Bandwidth Dedicated IPv4 & IPv6 Root Access / SSH Locations Apply for Server A Dedicated Lab for Every Major Whether you are training a neural network or building a simpl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "tional partners. 100% discount applied at checkout. Academic Tier $0 / year Free renewal with active student status. .edu / .ac email or Student ID Required 4 AMD Ryzen Cores 4 GB RAM 4 TB Bandwidth Dedicated IPv4 & IPv6 Root Access / SSH Locations Apply for Server A Dedicated Lab for Every Major Whether you are training a neural network or building a simple bl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Dedicated Lab for Every Major Whether you are training a neural network or building a simple blog, our hardware is pre-optimized for your academic field. AI & Data Science The 4GB RAM threshold allows students to run lightweight Ollama models or large Python-based datasets without hitting hardware bottlenecks. Full-Stack Development Perfect for testing Next.js,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "cent. Transparent Benchmarking We compared our free Academic Tier against standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experience) Payment Method Cred"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ainst standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experience) Payment Method Credit Card Required No Card / Privacy First Ready in 3 Simple Steps 01"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "VPS.edu.pl , we provide the infrastructure—you provide the curiosity. How is this service free? (Transparency Report) We believe in transparency. High-performance servers with 4GB RAM are expensive. Our service is sustainable through a combination of: Educational Grants: We partner with tech non-profits supporting open-source education. Sponsor Ads: Unintrusive"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Here is what our users are building right now: Host a Portfolio: Deploy Nginx or Apache to serve your resume to the world with a custom SSL certificate. Learn Docker: With 4GB of RAM, you can run multiple containers—try hosting a WordPress site alongside a MySQL database and a Redis cache. Run a Discord Bot: Keep your Python or Node.js bots online 24/7 without"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "University of Technology Verified .edu \"I use this to learn Cyber Security . Setting up a Kali Linux environment and practicing firewall rules on a live server is invaluable. 4GB RAM is generous for a free lab.\" MA Marco A. CyberSec Club Lead Verified .edu \"Deployed a Minecraft server for my dorm. Latency is amazing on the Singapore node . It's rare to find th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "low-ping connection. Corero DDoS Protection Every instance is shielded by hardware-level mitigation to keep your research online during attacks. What Will You Build Today? Our 4GB RAM allowance opens doors to complex projects that standard free tiers simply can't handle. Python Data Crawlers Use your VPS to run 24/7 data collection scripts for your thesis witho"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "x Lab Best for: Backend Dev, DevOps, and Lightweight Hosting. Industry standard for Docker & Kubernetes. Learn the Bash terminal and SSH. Extremely efficient (uses less than 500MB RAM idle). The Windows Lab Best for: .NET Dev, ASP.NET, and GUI-based Tasks. Native support for C# and Visual Studio. Remote Desktop (RDP) for a familiar GUI experience. Ideal for tes"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "NVMe",
+        "snippet": "ur host nodes every Tuesday at 03:00 UTC to ensure security without interrupting your sessions. Hardware Audits Quarterly physical inspections of our AMD Ryzen™ clusters to verify NVMe health and thermal efficiency. Capacity Scaling Our network bandwidth is audited monthly to ensure the 1Gbps uplink remains uncrowded for all 15,000+ active labs. Academic Integri"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "nt VPS Hosting Plan\", \"image\": \"https://freevps.edu.pl/images/FreeVPS.png\", \"description\": \"High-performance free VPS lab for students. Features 4 AMD Ryzen Cores, 4GB RAM, and 60GB NVMe storage with full root access.\", \"brand\": { \"@id\": \"https://freevps.edu.pl/#organization\" }, \"additionalProperty\": [ { \""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "NVMe",
+        "snippet": "Plan\", \"image\": \"https://freevps.edu.pl/images/FreeVPS.png\", \"description\": \"High-performance free VPS lab for students. Features 4 AMD Ryzen Cores, 4GB RAM, and 60GB NVMe storage with full root access.\", \"brand\": { \"@id\": \"https://freevps.edu.pl/#organization\" }, \"additionalProperty\": [ { \"@type\": \"Proper"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "\", \"image\": \"https://freevps.edu.pl/images/FreeVPS.png\", \"description\": \"High-performance free VPS lab for students. Features 4 AMD Ryzen Cores, 4GB RAM, and 60GB NVMe storage with full root access.\", \"brand\": { \"@id\": \"https://freevps.edu.pl/#organization\" }, \"additionalProperty\": [ { \"@type\": \"PropertyValue\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "CPU",
+        "snippet": "ps.edu.pl/#organization\" }, \"additionalProperty\": [ { \"@type\": \"PropertyValue\", \"name\": \"Processor\", \"value\": \"AMD Ryzen™ 9 7950X CPU Nodes\" } ], \"aggregateRating\": { \"@type\": \"AggregateRating\", \"ratingValue\": \"4.9\", \"reviewCount\": \"258\", \"bestRating\": \"5\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "t are the specs of the free student VPS?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink.\" } }, { \"@type\": \"Question\", \"name\": \"Is a credit card required for verification?\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "NVMe",
+        "snippet": "specs of the free student VPS?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink.\" } }, { \"@type\": \"Question\", \"name\": \"Is a credit card required for verification?\", \"accep"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "SSD",
+        "snippet": "of the free student VPS?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink.\" } }, { \"@type\": \"Question\", \"name\": \"Is a credit card required for verification?\", \"acceptedA"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "the free student VPS?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink.\" } }, { \"@type\": \"Question\", \"name\": \"Is a credit card required for verification?\", \"acceptedAnswer\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "to remove barriers to cloud learning.\" }, { q: \"What are the specs of the free student VPS?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, { q: \"Is a credit card required for verification?\", a: \"No. We prioritize stu"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "NVMe",
+        "snippet": "barriers to cloud learning.\" }, { q: \"What are the specs of the free student VPS?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, { q: \"Is a credit card required for verification?\", a: \"No. We prioritize student privac"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "SSD",
+        "snippet": "ers to cloud learning.\" }, { q: \"What are the specs of the free student VPS?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, { q: \"Is a credit card required for verification?\", a: \"No. We prioritize student privacy an"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "to cloud learning.\" }, { q: \"What are the specs of the free student VPS?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, { q: \"Is a credit card required for verification?\", a: \"No. We prioritize student privacy and access"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "n your student status and renew your verification annually, your server remains online and free.\" }, { q: \"Can I host a game server?\", a: \"Yes! With 4GB RAM and Ryzen cores, you can comfortably host game servers like Minecraft, FiveM, or Discord bots for development purposes.\" }, { q: \"What Linux distros are availabl"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "b||!1)&&!0!==za.sa&&!Jc(),m=ic>K().version()&&(!0!==za.sa||Jc()),u=Fa.aa()&&\"showPopup\"===Fa.Od(),p=Fa.aa()&&\"denyAll\"===Fa.Od(),v=Ic(e.cb.Xe,e.cb.We);!(a||b||m||c||h||u)||p||v?p?(Gb(!1),qd()):v?(Gb(!1),qd()):(Gb(!1),rd(),Kc||Ea.$d(),K().ed()&&K().ed()< ub()&&!0!==za.sa?z.ready(function(){if(z.wa()===e.A.ba.pb)return!1;z.ra();z.Ra(function(){if(z.R()){var E=K("
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "sa&&!Jc(),m=ic>K().version()&&(!0!==za.sa||Jc()),u=Fa.aa()&&\"showPopup\"===Fa.Od(),p=Fa.aa()&&\"denyAll\"===Fa.Od(),v=Ic(e.cb.Xe,e.cb.We);!(a||b||m||c||h||u)||p||v?p?(Gb(!1),qd()):v?(Gb(!1),qd()):(Gb(!1),rd(),Kc||Ea.$d(),K().ed()&&K().ed()< ub()&&!0!==za.sa?z.ready(function(){if(z.wa()===e.A.ba.pb)return!1;z.ra();z.Ra(function(){if(z.R()){var E=K().pc()<z.R().ven"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": ">K().version()&&(!0!==za.sa||Jc()),u=Fa.aa()&&\"showPopup\"===Fa.Od(),p=Fa.aa()&&\"denyAll\"===Fa.Od(),v=Ic(e.cb.Xe,e.cb.We);!(a||b||m||c||h||u)||p||v?p?(Gb(!1),qd()):v?(Gb(!1),qd()):(Gb(!1),rd(),Kc||Ea.$d(),K().ed()&&K().ed()< ub()&&!0!==za.sa?z.ready(function(){if(z.wa()===e.A.ba.pb)return!1;z.ra();z.Ra(function(){if(z.R()){var E=K().pc()<z.R().vendorListVersion"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "c()&&ia(E,K().H())&&(z.ra(),z.Ra(function(){z.sb().length&&Sb(!1)}));z.wa()===e.A.ba.Yb&&(K().T()||(K().Vc(z.rb()),K().rc()),K().fa()||(K().ge(z.Pb()),K().rc()))})):(jc=!0,Ea.$d(),Gb(!0),Sb(!1),z.Ra(function(){Ea.cd()}));if(Pa)Ea.P[e.S.kc]();else le.C({Kc:wa(\"rsrfcl_txt\"),lang:Tb})}function sb(){z.ready(function(){z.ra();z.Ya(function(a){ud=a.vendor.consents;v"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "e.legitimateInterests;yd=a.specialFeatureOptins;if(vb=a.addtlConsent)vb=vb.split(\"~\"),vb=1<vb.length?vb[1].split(\".\"):\"\";Lc=z.ca().i;Mc=z.ca().l;Nc=ka.ub();zd=ka.qb()})})}function Gb(a){var b=K().L(),c=K().Hc();Xa(function(){z.C(a,b,c);ka!==z&&ka.C(a,b,c);K().state()!==e.state.X&&(z.za&&K().W()&&z.za(K().W().i,K().W().l),ka!==z&&ka.za&&K().W()&&ka.za(K().W().i"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "omponent(h)+\"=\"+encodeURIComponent(a[h]));oe(\"https://clickiocmp.com/consent/log/?r=\"+ Ub()+c,b)}function sd(){function a(){Ma(function(){mc.C({wb:Na(e.nb.Qc.wb),Lb:Na(e.nb.Qc.Lb),Gb:Na(e.nb.Qc.Gb)});mc.show()},{Wa:!0})}if(!Na(\"priclt\")||Fa.aa())return!1;if(\"complete\"!==da.readyState){var b=function(){\"complete\"===da.readyState&&(xb(da,\"readystatechange\",b),a("
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "\"+encodeURIComponent(a[h]));oe(\"https://clickiocmp.com/consent/log/?r=\"+ Ub()+c,b)}function sd(){function a(){Ma(function(){mc.C({wb:Na(e.nb.Qc.wb),Lb:Na(e.nb.Qc.Lb),Gb:Na(e.nb.Qc.Gb)});mc.show()},{Wa:!0})}if(!Na(\"priclt\")||Fa.aa())return!1;if(\"complete\"!==da.readyState){var b=function(){\"complete\"===da.readyState&&(xb(da,\"readystatechange\",b),a())};ua(da,\"rea"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "MutationObserver(function(c){r(c,function(){if(\"none\"===Da.style.display)return b.disconnect(),yb(a),!1})});b.observe(Da,{attributes:!0})}va(ob, !1);Da.style.display=\"none\";$a.Kg(gb);ib(Ia,Dd);Hb(function(){sd()});zb&&(clearInterval(zb),zb=null);Ed&&(Qc?Va.style.setProperty(\"overflow\",Qc,Fd?\"important\":\"\"):Va.style.overflow=\"\",Rc?Ia.style.setProperty(\"overflo"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": ",function(F,Q){Q.checked=g});$a.mc(jb.te,n,!0)})}var w=la(\"allon\",n),I=la(\"alloff\",n),A=null;ua(w,\"click\",function(B){q(B,!0)});ua(I,\"click\",function(B){q(B,!1)})}var c=la(\"b_tab\",gb,!0),h=la(\"tab\",gb,!0),m=ke(h);var u=m.next().value;var p=m.next().value;var v=m.next().value;var E=m.next().value;r(c,function(n,q){if(z.la()&&h[n]===p)return q.parentNode.removeC"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "hecked=g});$a.mc(jb.te,n,!0)})}var w=la(\"allon\",n),I=la(\"alloff\",n),A=null;ua(w,\"click\",function(B){q(B,!0)});ua(I,\"click\",function(B){q(B,!1)})}var c=la(\"b_tab\",gb,!0),h=la(\"tab\",gb,!0),m=ke(h);var u=m.next().value;var p=m.next().value;var v=m.next().value;var E=m.next().value;r(c,function(n,q){if(z.la()&&h[n]===p)return q.parentNode.removeChild(q),!0;ua(q,\"c"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "endChild(R);q.appendChild(g)})}else E.parentNode.removeChild(E),c[3].parentNode.removeChild(c[3])}Tc=!0;Jb(function(){Uc(a)})}function Uc(a){Tc?(z.la()&&1<a&&--a,te(),va(ob,!1),va(gb,!0),va(pb,!1),a&&la(\"b_tab\",gb,!0)[a]?(Sc(a),la(\"b_tab\",gb,!0)[a].dispatchEvent(new Event(\"click\"))):Sc(1)):Hd(a)} function Id(a){V(a)?\"vnd_iab\"===a?Ca.qc=!0:\"vnd_google\"===a?Ca.f"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "else E.parentNode.removeChild(E),c[3].parentNode.removeChild(c[3])}Tc=!0;Jb(function(){Uc(a)})}function Uc(a){Tc?(z.la()&&1<a&&--a,te(),va(ob,!1),va(gb,!0),va(pb,!1),a&&la(\"b_tab\",gb,!0)[a]?(Sc(a),la(\"b_tab\",gb,!0)[a].dispatchEvent(new Event(\"click\"))):Sc(1)):Hd(a)} function Id(a){V(a)?\"vnd_iab\"===a?Ca.qc=!0:\"vnd_google\"===a?Ca.fd=!0:\"vnd_other\"===a?Ca.gd=!0:\""
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "d(E),c[3].parentNode.removeChild(c[3])}Tc=!0;Jb(function(){Uc(a)})}function Uc(a){Tc?(z.la()&&1<a&&--a,te(),va(ob,!1),va(gb,!0),va(pb,!1),a&&la(\"b_tab\",gb,!0)[a]?(Sc(a),la(\"b_tab\",gb,!0)[a].dispatchEvent(new Event(\"click\"))):Sc(1)):Hd(a)} function Id(a){V(a)?\"vnd_iab\"===a?Ca.qc=!0:\"vnd_google\"===a?Ca.fd=!0:\"vnd_other\"===a?Ca.gd=!0:\"purp_tcf\"===a?Ca.bb=!0:\"purp"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "dexOf(\"iphone\")&&Ka(Da,\"__lxG__iphone_mode\");~Mb.indexOf(\"safari\")&&Ka(Da,\"__lxG__safari_mode\"); Ka(Da,\"cl-consent-\"+e.Ga.Ic+Tb);Ka(Da,e.Ga.prefix+e.Ga.Ic+Tb);pb=la(\"first_layer\");gb=la(\"second_layer\");db=la(\"baloon\");ob=la(\"loader\");ua(pb?pb.querySelectorAll(\".cl-consent-details--initial\"):[],\"toggle\",function(){if(this.open){var T=this.closest(\".cl-consent__"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "d\",null,!0),\"click\",function(T){Qa(T);Lb();wb=!0;Qa(T); rc(e.state.Va,void 0)});ua(la(\"vlink\",pb,!0),\"click\",function(T){Qa(T);Uc(2)});ua(la(\"b_back\"),\"click\",function(T){Qa(T);va(gb,!1);va(db,!1);va(pb,!0)});ua(la(\"b_save\"),\"click\",Ee);if(z.wa()!==e.A.ba.pb){Ab(Da);if(Yc)Ia.appendChild(Da);else{Yc=Fe(Ge);b=da.createDocumentFragment();b.appendChild(Yc);b.appen"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": ":u.className+=\" \"+p)})})}function qc(a,b,c,h){c||(c=Da);a=\"*[data-\"+a;\"*\"!==b&&(a+=\"=\"+b);a+=\"]\";return h?eb(c.querySelectorAll(a)):c.querySelector(a)}function Nb(a,b,c){return eb(gb.querySelectorAll(\"*[data-role=toggle][data-type=\"+a+\"][data-ctype=\"+ b+\"]\"+(c?\"\":\":checked\")))}function $b(a,b){a=Nb(a,b);return eb(a,function(c){return ya(c.value)})}function vc("
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "});return b?a:a[0]}function Ne(a,b){function c(p){function v(P){K().rc(); td(h,!0,P)}if(tb){var E=!0===za.sa,X=Jc();if(!E&&!X&&!za.Ca&&Fb)return Pd?(window.open(\"\"+Fb,\"_blank\"),va(gb,!1),va(db,!1),va(pb,!0),va(ob,!1)):Xc?window.open(\"\"+Fb,\"_blank\"):(v(),t.location.href=\"\"+Fb,de=!0,$c(\"External consent to all method enabled\")),!0}(function(P){v(function(){Pa&&("
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "GB",
+        "snippet": ".Da(),K().version(),K().pc(),K().ed()));u.start();return!1});m.Db(u,function(){c(b)});z.oe(b)}var Bb={vb:{Dj:\"customKV\",pe:\"geo\",mn:\"geo_sub_1\",nn:\"geo_sub_2\",ln:\"RU\",kn:\"BY\", Ng:\"GB\",on:\"US\",rm:\"showStubs\",qm:\"showStubIds\",Gj:\"__ClickioDataInsights__\",Zd:\"pageUrl\",im:\"sendPageUrl\",Vi:\"ampMode\",Hl:{G:\"pps\",Ck:\"ic\",Bk:\"ia\"},Wi:\"ampSplashMode\",Ti:\"ampFrameMode\","
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "te\",Te:\"checkConsents\"},nk:\"consentApi\",Vb:{xc:\"cl-consent\",Sf:\"cl-paywall\"},le:{Mf:\"cls_ttl\",Nf:\"cls_val\"},ad:{sg:\"|\",Af:14,Of:19},nb:{sd:\"dcontainer\",Qc:{wb:\"priclt\",Lb:\"pricds\",Gb:\"pricaa\"}},o:{tagName:\"script\",tg:\"type\",ug:\"text/clickiocmp\",Ed:\"clickio-cmp-\",ef:\"json\",Fd:\"purpose-consent\",Hd:\"special-feature-consent\", Gd:\"purpose-li\",Id:\"vendor-consent\",Jd"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "(!O){f.wb&&(Ia.insertAdjacentHTML(\"beforeend\",f.wb),O=da.querySelector(\".\"+A));var d=O.querySelector(\"button\");d&& ua(d,\"click\",function(){L&&J();Ea.P[e.S.kc]()});f.Lb&&(S=f.Lb);f.Gb&&(Z=!!f.Gb);ba=H(f.threshold,500);L&&zc(J()+\"Prepare called\");T()}}function J(){return\"PrivacyIcon: \"}var L=Ga(null),O=null,G=null,U=null,x=null,n=!1,q=!1,w=null,I=null,A=e.Vb.xc+"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "(Ia.insertAdjacentHTML(\"beforeend\",f.wb),O=da.querySelector(\".\"+A));var d=O.querySelector(\"button\");d&& ua(d,\"click\",function(){L&&J();Ea.P[e.S.kc]()});f.Lb&&(S=f.Lb);f.Gb&&(Z=!!f.Gb);ba=H(f.threshold,500);L&&zc(J()+\"Prepare called\");T()}}function J(){return\"PrivacyIcon: \"}var L=Ga(null),O=null,G=null,U=null,x=null,n=!1,q=!1,w=null,I=null,A=e.Vb.xc+\"-settings\""
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": ",Yc=!1,Ib=!1,wb=!1,wd=null,Nc=null,zd=null,yd=null,xd=null,ud=null,vd=null,vb=null,Lc=null,Mc=null,tc=null,Me={0:\"options-purposes\",1:\"options-li\",2:\"options-vendors\"},za={Sa:bb(),gb:bb(),enqueue:function(a){za.Sa.Db(za.gb,a)},lc:null,sa:null,Ca:!1,rj:null},Xc=tb&&Fb&&234777===Ga(nb),Pd=tb&&Pa&&ia([226151,235947,236005,236006],Ga(nb)),Ca={bb:!1, ec:!1,dc:!1,Yd"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "ll,yd=null,xd=null,ud=null,vd=null,vb=null,Lc=null,Mc=null,tc=null,Me={0:\"options-purposes\",1:\"options-li\",2:\"options-vendors\"},za={Sa:bb(),gb:bb(),enqueue:function(a){za.Sa.Db(za.gb,a)},lc:null,sa:null,Ca:!1,rj:null},Xc=tb&&Fb&&234777===Ga(nb),Pd=tb&&Pa&&ia([226151,235947,236005,236006],Ga(nb)),Ca={bb:!1, ec:!1,dc:!1,Yd:!1,qc:!1,fd:!1,gd:!1};if(Qb){var Za=Pe("
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "c(\"sync_get_data\",{},m)});Za.Eb(\"sync_data\",function(h,m){function u(){K().Ie(function(){Za.Tf(\"sync_set_data\",he(),m,function(){vc()},function(){vc()})})}h?(ie(h),hf?(u(), Sa()):(Gb(!1),z.ready(function(){vc()}))):(u(),wc(),Sa())});ua(Rb,\"load\",function(){if(b)return!1;b=!0;setTimeout(function(){if(c)return!1;c=!0;Qb=!1;wc();Sa()},3E3)});ua(Rb,\"error\",a);setT"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Gb",
+        "snippet": "(function(){if(c)return!1;c=!0;Qb=!1;wc();Sa()},3E3)});ua(Rb,\"error\",a);setTimeout(a,3E3);Ia.appendChild(Rb)})}else Pa&&!Fc&&wc();Ea.P[e.S.kc]=function(a){cb||jc||(Yb=!0,a&&(tc=a),Gb(!0),Sb(!0))};var de=!1;tb&&!za.Ca&&(Ea.P[e.S.Ze]=function(){de?($c(\"External consent to all method called\"),Oe()):$c(\"External consent to all method not enabled yet\")});var Ge=Aa."
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Storage",
+        "snippet": "g_dur_h\\\":\\\"hour(s)\\\",\\\"cks_strg_dur_d\\\":\\\"day(s)\\\",\\\"cks_strg_dur_m\\\":\\\"month(s)\\\",\\\"cks_strg_dur_y\\\":\\\"year(s)\\\",\\\"vr_dts_purl\\\":\\\"Privacy Policy URL\\\",\\\"vr_dts_dsurl\\\":\\\"Device Storage Disclosure Url\\\",\\\"vr_dts_dsurl_h\\\":\\\"Additional storage and operational information\\\",\\\"vr_dts_clmurl\\\":\\\"Legitimate Interests Claim URL\\\",\\\"vr_dts_datac\\\":\\\"Data Categories\\\",\\\""
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "storage",
+        "snippet": "_strg_dur_m\\\":\\\"month(s)\\\",\\\"cks_strg_dur_y\\\":\\\"year(s)\\\",\\\"vr_dts_purl\\\":\\\"Privacy Policy URL\\\",\\\"vr_dts_dsurl\\\":\\\"Device Storage Disclosure Url\\\",\\\"vr_dts_dsurl_h\\\":\\\"Additional storage and operational information\\\",\\\"vr_dts_clmurl\\\":\\\"Legitimate Interests Claim URL\\\",\\\"vr_dts_datac\\\":\\\"Data Categories\\\",\\\"vr_dts_datac_h\\\":\\\"Categories of data collected in conjun"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "storage",
+        "snippet": "her period is declared for specific purposes\\\",\\\"vr_dts_ret\\\":\\\"Retention (days)\\\",\\\"vr_dts_usecks\\\":\\\"Use Cookies\\\",\\\"vr_dts_usecks_h\\\":\\\"Indicates whether the vendor uses cookie storage (session or otherwise). YES indicates cookie storage is used. NO - cookie storage is not used.\\\",\\\"vr_dts_usecksy\\\":\\\"Yes\\\",\\\"vr_dts_usecksn\\\":\\\"No\\\",\\\"vr_dts_cksage\\\":\\\"Cookie Ma"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "storage",
+        "snippet": "ts_ret\\\":\\\"Retention (days)\\\",\\\"vr_dts_usecks\\\":\\\"Use Cookies\\\",\\\"vr_dts_usecks_h\\\":\\\"Indicates whether the vendor uses cookie storage (session or otherwise). YES indicates cookie storage is used. NO - cookie storage is not used.\\\",\\\"vr_dts_usecksy\\\":\\\"Yes\\\",\\\"vr_dts_usecksn\\\":\\\"No\\\",\\\"vr_dts_cksage\\\":\\\"Cookie Max Age\\\",\\\"vr_dts_cksage_h\\\":\\\"The number of seconds r"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "storage",
+        "snippet": ",\\\"vr_dts_usecks\\\":\\\"Use Cookies\\\",\\\"vr_dts_usecks_h\\\":\\\"Indicates whether the vendor uses cookie storage (session or otherwise). YES indicates cookie storage is used. NO - cookie storage is not used.\\\",\\\"vr_dts_usecksy\\\":\\\"Yes\\\",\\\"vr_dts_usecksn\\\":\\\"No\\\",\\\"vr_dts_cksage\\\":\\\"Cookie Max Age\\\",\\\"vr_dts_cksage_h\\\":\\\"The number of seconds representing the longest poten"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "storage",
+        "snippet": "usecksy\\\":\\\"Yes\\\",\\\"vr_dts_usecksn\\\":\\\"No\\\",\\\"vr_dts_cksage\\\":\\\"Cookie Max Age\\\",\\\"vr_dts_cksage_h\\\":\\\"The number of seconds representing the longest potential duration for cookie storage on a device. If a Vendor uses multiple cookies with differing durations, represents the cookie with the longest duration. A negative number or a 0 indicates session storage simila"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "storage",
+        "snippet": "cookie storage on a device. If a Vendor uses multiple cookies with differing durations, represents the cookie with the longest duration. A negative number or a 0 indicates session storage similar to the Set-Cookie spec.\\\",\\\"vr_dts_cksref\\\":\\\"Cookie Refresh\\\",\\\"vr_dts_cksref_h\\\":\\\"Indicates whether any cookies are refreshed after being initially set. YES - indicates"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "storage",
+        "snippet": "- indicates the vendor does not refresh any time the browser reloads.\\\",\\\"vr_dts_noncks\\\":\\\"Use Non Cookie Access\\\",\\\"vr_dts_noncks_h\\\":\\\"Indicates the vendor’s use of non-cookie storage and access to information already stored on a user’s device. YES - indicates non-cookie access is used. NO - indicates non-cookie storage and access to information already stored"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "storage",
+        "snippet": "\"Indicates the vendor’s use of non-cookie storage and access to information already stored on a user’s device. YES - indicates non-cookie access is used. NO - indicates non-cookie storage and access to information already stored on a user`s device is not used.\\\",\\\"vr_dts_hgetl\\\":\\\"HTTP GET Request Length Limit (Kbyte)\\\",\\\"vr_dts_hgetl_h\\\":\\\"GET request maximum size"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "return Rd=function(){null===a&&(a=Md([Nd,Od].join(\"\")).querySelector(\"div[data-role=\"+e.nb.sd+\"]\"));return a}}();Vc=Ea.ce(Na(\"pol_url\"),Tb,Vc);Wc=Ea.ce(Na(\"pol_url\"),Tb,Wc);var pb,gb,db,ob,Dd=e.Ga.prefix+e.Ga.Jg,kb=\"li\",Ja=\"c\",Tc=!1;Pa&&!Fc&&(Ta&&H(Ta.consentString)?(K().Ab(e.state.Y),K().$c(ic),K().Zc({L:Ta.consentString}),K().Wc({H:e.google.Ba,uc:Ta.consentM"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "nalConsent)? Ta.consentMetadata.additionalConsent:null}),K().Xc(e.qa.na),K().Yc(e.ha.na)):K().Ab(e.state.X));Ea.Jf();if(!Pa&&tb){var jf=function(){function a(){za.sa=e.Sd?!0:!1;za.gb.start()}function b(){za.sa=e.Sd?!1:!0;za.gb.start()}var c=H(Ea.P[e.Rd]);if(\"function\"===typeof c.then)c.then(b,a);else if(\"function\"===typeof c){var h=c({});\"function\"===typeof h."
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "nsent:null}),K().Xc(e.qa.na),K().Yc(e.ha.na)):K().Ab(e.state.X));Ea.Jf();if(!Pa&&tb){var jf=function(){function a(){za.sa=e.Sd?!0:!1;za.gb.start()}function b(){za.sa=e.Sd?!1:!0;za.gb.start()}var c=H(Ea.P[e.Rd]);if(\"function\"===typeof c.then)c.then(b,a);else if(\"function\"===typeof c){var h=c({});\"function\"===typeof h.then?h.then(b,a):h=!!h}else h=!!c;!0===h?b()"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "typeof c.then)c.then(b,a);else if(\"function\"===typeof c){var h=c({});\"function\"===typeof h.then?h.then(b,a):h=!!h}else h=!!c;!0===h?b():!1===h&&a()};V(Ea.P[e.Rd])?za.Sa.add(jf):za.gb.start();var kf=function(){function a(){za.lc=!1;za.Sa.start()} function b(){za.lc=!0;za.Sa.start()}var c=H(Ea.P[e.Td]);if(\"function\"===typeof c.then)c.then(b,a);else if(\"function\""
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "gb",
+        "snippet": "c?Sa():!1===za.lc?K().state()===e.state.X&&H(Ea.P[e.yf])?Sa():K().state()!==e.state.yb&&K().state()!==e.state.X&&Sa():Sa()});V(Ea.P[e.Td])?kf():za.Sa.start()}else za.Sa.start(),za.gb.start(),Qb||Sa()})(); })(); ;(function(){const urlParams=new URLSearchParams(window.location.search);const forceDiag=urlParams.has('clickio_cmp_diag');if(window['clickioDiagnosti"
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "gb",
+        "snippet": "y=b};var db=void 0;function eb(a){a=Error(a);cb(a,\"warning\");return a};var P=typeof BigInt===\"function\"?BigInt.asIntN:void 0,Q=Number.isSafeInteger,fb=Number.isFinite,R=Math.trunc,gb=/^-?([1-9][0-9]*|0)(\\.[0-9]+)?$/;function hb(a){switch(typeof a){case \"bigint\":return!0;case \"number\":return fb(a);case \"string\":return gb.test(a);default:return!1}} function ib(a"
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "gb",
+        "snippet": "eInteger,fb=Number.isFinite,R=Math.trunc,gb=/^-?([1-9][0-9]*|0)(\\.[0-9]+)?$/;function hb(a){switch(typeof a){case \"bigint\":return!0;case \"number\":return fb(a);case \"string\":return gb.test(a);default:return!1}} function ib(a){var b;b!=null||(b=1024);if(!hb(a))throw eb(\"int64\");var c=typeof a;switch(b){case 512:switch(c){case \"string\":return jb(a);case \"bigint\":"
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "Gb",
+        "snippet": "arr\");bb(b,32);b=new a(b)}return b}};function Cb(a){this.i=S(a,void 0,void 0,2048)}r(Cb,T);var Db=V(Cb);function Eb(a){this.i=S(a,void 0,void 0,2048)}r(Eb,T);var Fb=V(Eb);function Gb(a){this.i=S(a,void 0,void 0,2048)}r(Gb,T);function Hb(a){var b=new Gb;if(a!=null){if(!fb(a))throw eb(\"enum\");a|=0}return zb(b,1,a)};function W(a){this.i=S(a,void 0,void 0,2048)}r("
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "Gb",
+        "snippet": "nction Cb(a){this.i=S(a,void 0,void 0,2048)}r(Cb,T);var Db=V(Cb);function Eb(a){this.i=S(a,void 0,void 0,2048)}r(Eb,T);var Fb=V(Eb);function Gb(a){this.i=S(a,void 0,void 0,2048)}r(Gb,T);function Hb(a){var b=new Gb;if(a!=null){if(!fb(a))throw eb(\"enum\");a|=0}return zb(b,1,a)};function W(a){this.i=S(a,void 0,void 0,2048)}r(W,T);function Ib(a,b){return Bb(a,2,b)}"
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "Gb",
+        "snippet": "void 0,2048)}r(Cb,T);var Db=V(Cb);function Eb(a){this.i=S(a,void 0,void 0,2048)}r(Eb,T);var Fb=V(Eb);function Gb(a){this.i=S(a,void 0,void 0,2048)}r(Gb,T);function Hb(a){var b=new Gb;if(a!=null){if(!fb(a))throw eb(\"enum\");a|=0}return zb(b,1,a)};function W(a){this.i=S(a,void 0,void 0,2048)}r(W,T);function Ib(a,b){return Bb(a,2,b)}W.prototype.setCmpModeObject=fu"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Bandwidth",
+        "snippet": "or Python, Node.js, and heavy compilation tasks. 4GB DDR5 RAM Run Docker containers , SQL databases, and web servers simultaneously without hitting OOM errors. Premium Traffic 4TB Bandwidth allows you to host media-rich projects or game servers for your university friends. Global Low Latency Data centers in US, EU, and Asia ensure your API responses are fast, no matt"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Bandwidth",
+        "snippet": "rtners. 100% discount applied at checkout. Academic Tier $0 / year Free renewal with active student status. .edu / .ac email or Student ID Required 4 AMD Ryzen Cores 4 GB RAM 4 TB Bandwidth Dedicated IPv4 & IPv6 Root Access / SSH Locations Apply for Server A Dedicated Lab for Every Major Whether you are training a neural network or building a simple blog, our hardwar"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "bandwidth",
+        "snippet": "that standard free tiers simply can't handle. Python Data Crawlers Use your VPS to run 24/7 data collection scripts for your thesis without taxing your local machine's battery or bandwidth. Self-Hosted CI/CD Set up a Jenkins or GitHub Runner . Learn to automate your deployments just like a professional DevOps engineer. SQL Database Labs Host a PostgreSQL or MongoDB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "b Best for: Backend Dev, DevOps, and Lightweight Hosting. Industry standard for Docker & Kubernetes. Learn the Bash terminal and SSH. Extremely efficient (uses less than 500MB RAM idle). The Windows Lab Best for: .NET Dev, ASP.NET, and GUI-based Tasks. Native support for C# and Visual Studio. Remote Desktop (RDP) for a familiar GUI experience. Ideal for testing"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "bandwidth",
+        "snippet": "ut interrupting your sessions. Hardware Audits Quarterly physical inspections of our AMD Ryzen™ clusters to verify NVMe health and thermal efficiency. Capacity Scaling Our network bandwidth is audited monthly to ensure the 1Gbps uplink remains uncrowded for all 15,000+ active labs. Academic Integrity First To keep this resource free for students worldwide, we enforce"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "bandwidth",
+        "snippet": "\"What are the specs of the free student VPS?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, { q: \"Is a credit card required for verification?\", a: \"No. We prioritize student privacy and accessibility. Verification is done strictly through"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "timeout",
+        "snippet": "(){}function Re(){} function zc(){}function ec(){}function Wd(a,b,c,h,m){var u=new XMLHttpRequest;u.overrideMimeType(\"application/json\");u.withCredentials=!!m;u.open(\"GET\",a,!0);u.timeout=h||3E3;u.ontimeout=function(){c()};u.onreadystatechange=function(){4==u.readyState&&(\"200\"==u.status?b(u.responseText):c())};u.send(null)}function Fe(a,b){b=b||da;var c=Ba(\"style\""
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "timeout",
+        "snippet": "ventListener(\"error\",()=>{i(new Error(\"error\"))}),o.addEventListener(\"abort\",()=>{i(new Error(\"aborted\"))}),null===t?o.open(\"GET\",e,!0):o.open(\"POST\",e,!0),o.responseType=\"json\",o.timeout=r,o.ontimeout=()=>{i(new Error(\"Timeout \"+r+\"ms \"+e))},o.send(t)})}static post(e,t,s=!1,r=0){return this.absCall(e,JSON.stringify(t),s,r)}static fetch(e,t=!1,s=0){return this.absC"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Timeout",
+        "snippet": "rror\"))}),o.addEventListener(\"abort\",()=>{i(new Error(\"aborted\"))}),null===t?o.open(\"GET\",e,!0):o.open(\"POST\",e,!0),o.responseType=\"json\",o.timeout=r,o.ontimeout=()=>{i(new Error(\"Timeout \"+r+\"ms \"+e))},o.send(t)})}static post(e,t,s=!1,r=0){return this.absCall(e,JSON.stringify(t),s,r)}static fetch(e,t=!1,s=0){return this.absCall(e,null,t,s)}}class Ms extends A{stat"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Limit",
+        "snippet": "non-cookie access is used. NO - indicates non-cookie storage and access to information already stored on a user`s device is not used.\\\",\\\"vr_dts_hgetl\\\":\\\"HTTP GET Request Length Limit (Kbyte)\\\",\\\"vr_dts_hgetl_h\\\":\\\"GET request maximum size in kilobytes to help diagnose problems with TC String passing as well as limit oversized strings\\\",\\\"vr_dts_addtnl\\\":\\\"Addi"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "limit",
+        "snippet": "\",\\\"vr_dts_hgetl\\\":\\\"HTTP GET Request Length Limit (Kbyte)\\\",\\\"vr_dts_hgetl_h\\\":\\\"GET request maximum size in kilobytes to help diagnose problems with TC String passing as well as limit oversized strings\\\",\\\"vr_dts_addtnl\\\":\\\"Additional data\\\",\\\"vr_dts_legaddr\\\":\\\"Full Legal Entity Address\\\",\\\"vr_dts_b2bcont\\\":\\\"B2B Contact details\\\",\\\"vr_dts_terscp\\\":\\\"Territori"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "transfer",
+        "snippet": "dicates the type of services offered by the vendor\\\",\\\"vr_dts_trnsfout\\\":\\\"International Transfers outside of the EU\\\\\\/EEA\\\",\\\"vr_dts_trnsfout_h\\\":\\\"Indicates whether the vendors transfer personal data outside of the EU\\\\\\/EEA\\\",\\\"vr_dts_trnsfmch\\\":\\\"International Transfer Mechanisms\\\",\\\"cks_lst_tbl_lgnd\\\":\\\"The vendor can use the following cookies:\\\",\\\"cks_lst_tbl"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Transfer",
+        "snippet": "al Transfers outside of the EU\\\\\\/EEA\\\",\\\"vr_dts_trnsfout_h\\\":\\\"Indicates whether the vendors transfer personal data outside of the EU\\\\\\/EEA\\\",\\\"vr_dts_trnsfmch\\\":\\\"International Transfer Mechanisms\\\",\\\"cks_lst_tbl_lgnd\\\":\\\"The vendor can use the following cookies:\\\",\\\"cks_lst_tbl_ttl_key\\\":\\\"Key\\\",\\\"cks_lst_tbl_ttl_desc\\\":\\\"Description\\\",\\\"cks_lst_tbl_ttl_domain\\\""
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "or]=f.prototype.entries;var k=0;return f});q(\"Number.isFinite\",function(a){return a?a:function(b){return typeof b!==\"number\"?!1:!isNaN(b)&&b!==Infinity&&b!==-Infinity}});q(\"Number.MAX_SAFE_INTEGER\",function(){return 9007199254740991});q(\"Number.MIN_SAFE_INTEGER\",function(){return-9007199254740991}); q(\"Number.isInteger\",function(a){return a?a:function(b){return Number.isFin"
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "eturn a?a:function(b){return Number.isFinite(b)?b===Math.floor(b):!1}});q(\"Number.isSafeInteger\",function(a){return a?a:function(b){return Number.isInteger(b)&&Math.abs(b)<=Number.MAX_SAFE_INTEGER}});function ra(a,b){a instanceof String&&(a+=\"\");var c=0,d=!1;return qa(function(){if(!d&&c<a.length){var f=c++;return{value:b(f,a[f]),done:!1}}d=!0;return{done:!0,value:void 0}})"
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "\"0\":String(a)}var Oa=C(function(a){return D?a>=Ja&&a<=Ka:a[0]===\"-\"?La(a,Ma):La(a,Na)}),Ma=Number.MIN_SAFE_INTEGER.toString(),Ja=D?BigInt(Number.MIN_SAFE_INTEGER):void 0,Na=Number.MAX_SAFE_INTEGER.toString(),Ka=D?BigInt(Number.MAX_SAFE_INTEGER):void 0; function La(a,b){if(a.length>b.length)return!1;if(a.length<b.length||a===b)return!0;for(var c=0;c<a.length;c++){var d=a[c],"
+      },
+      {
+        "source_file": "chunks/i_pub-8152840531772958",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "Ja&&a<=Ka:a[0]===\"-\"?La(a,Ma):La(a,Na)}),Ma=Number.MIN_SAFE_INTEGER.toString(),Ja=D?BigInt(Number.MIN_SAFE_INTEGER):void 0,Na=Number.MAX_SAFE_INTEGER.toString(),Ka=D?BigInt(Number.MAX_SAFE_INTEGER):void 0; function La(a,b){if(a.length>b.length)return!1;if(a.length<b.length||a===b)return!0;for(var c=0;c<a.length;c++){var d=a[c],f=b[c];if(d>f)return!1;if(d<f)return!0}};functi"
+      },
+      {
+        "source_file": "chunks/analytics.js",
+        "match": "idle",
+        "snippet": "t.viewport/t.height*100)))}},e.at)}}}function Mt(){F(At()),m=null}function xt(){if(m=null,l.getAttribute(\"data-track-scroll\")!=null){var t=Number(l.getAttribute(\"data-track-scroll-idle\"));t>=10&&t<=120&&Math.floor(t)===t||(t=30);for(var e=[],n=0;n<p;n++)e.push(0);var r=x(),i=null;try{i=document.title}catch(v){}var s=q();m={at:{loc:{href:r.href,hostname:r.hostnam"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Credit Card",
+        "snippet": "Guide Why Us FAQ Home Linux Basics Docker Mastery Web Server Pro Security Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students & Developers No Credit Card Instant Activation Student Verified Launch your projects on a free, high-performance Windows VPS or cloud server, specifically designed for the academic community. Perfect for lea"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "ce Windows VPS or cloud server, specifically designed for the academic community. Perfect for learning Linux , Docker , coding, or testing applications in a secure environment. No credit card required – simply verify your student status to get started. Start Your Free VPS Lab Your Learning Roadmap Go from terminal beginner to professional systems administrator with our"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "verify",
+        "snippet": ", specifically designed for the academic community. Perfect for learning Linux , Docker , coding, or testing applications in a secure environment. No credit card required – simply verify your student status to get started. Start Your Free VPS Lab Your Learning Roadmap Go from terminal beginner to professional systems administrator with our 6 specialized Mastery Hu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "r Vue applications. Deploy your frontend and backend on a single VPS to learn cross-origin resource sharing (CORS). DevOps & GitOps Learn the CI/CD pipeline by using your VPS as a GitHub Action runner or a private GitLab instance. Master automation in a sandbox that won't charge you a cent. Transparent Benchmarking We compared our free Academic Tier against standa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Payment Method",
+        "snippet": "FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experience) Payment Method Credit Card Required No Card / Privacy First Ready in 3 Simple Steps 01 Academic Verification Sign in using your institutional email. We support thousands of universities globally"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Credit Card",
+        "snippet": "CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experience) Payment Method Credit Card Required No Card / Privacy First Ready in 3 Simple Steps 01 Academic Verification Sign in using your institutional email. We support thousands of universities globally via the .ed"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "No Card",
+        "snippet": "acy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experience) Payment Method Credit Card Required No Card / Privacy First Ready in 3 Simple Steps 01 Academic Verification Sign in using your institutional email. We support thousands of universities globally via the .edu network. 02 Ins"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "Ads: Unintrusive ads (like the one on this page) cover maintenance costs. Community Support: Successful alumni often donate back to the platform. This model allows us to offer no credit card requirements and zero hidden fees, ensuring accessibility for students in developing regions. Real-World Use Cases for Your Free VPS Unlike shared hosting, our VPS gives you full"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Discord",
+        "snippet": "orld with a custom SSL certificate. Learn Docker: With 4GB of RAM, you can run multiple containers—try hosting a WordPress site alongside a MySQL database and a Redis cache. Run a Discord Bot: Keep your Python or Node.js bots online 24/7 without relying on your personal laptop. VPN Server: Set up OpenVPN or WireGuard to secure your connection while using public uni"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "verify",
+        "snippet": "e FreeVPS Promise We are an educational initiative, not a corporate sales funnel. No \"Free Trial\" Tricks Your server doesn't expire after 30 days. As long as you are learning (and verify annually), your server remains free. Privacy First We don't sell your data. We don't ask for a credit card. Your identity is used solely for abuse prevention. Community Powered Jo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "ks Your server doesn't expire after 30 days. As long as you are learning (and verify annually), your server remains free. Privacy First We don't sell your data. We don't ask for a credit card. Your identity is used solely for abuse prevention. Community Powered Join our forum to discuss Linux configurations, security best practices, and showcase your projects. Communit"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "ee lab.\" MA Marco A. CyberSec Club Lead Verified .edu \"Deployed a Minecraft server for my dorm. Latency is amazing on the Singapore node . It's rare to find this quality without a credit card requirement.\" CL Chen L. Engineering Student Verified Nonprofit Initiative Who Runs FreeVPS? FreeVPS.edu.pl is maintained by a global collective of senior system administrators, D"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "thon Data Crawlers Use your VPS to run 24/7 data collection scripts for your thesis without taxing your local machine's battery or bandwidth. Self-Hosted CI/CD Set up a Jenkins or GitHub Runner . Learn to automate your deployments just like a professional DevOps engineer. SQL Database Labs Host a PostgreSQL or MongoDB instance. Practice query optimization and data"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "verify",
+        "snippet": "ng on our host nodes every Tuesday at 03:00 UTC to ensure security without interrupting your sessions. Hardware Audits Quarterly physical inspections of our AMD Ryzen™ clusters to verify NVMe health and thermal efficiency. Capacity Scaling Our network bandwidth is audited monthly to ensure the 1Gbps uplink remains uncrowded for all 15,000+ active labs. Academic In"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Discord",
+        "snippet": "g the next generation of developers with free, open-source cloud infrastructure and educational resources since 2023. Cloud & Tools Ubuntu VPS Windows VPS Debian VPS Minecraft VPS Discord Bot VPS Free VPS FiveM Free RDP Student Cheap VPS Buy USA VPS Knowledge Hub Linux Basics 101 Docker Tutorials AI Dev Lab Security Shield Educational Blog Forex VPS Company & Help"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "verify",
+        "snippet": "{ \"@type\": \"HowTo\", \"@id\": \"https://freevps.edu.pl/#setup-guide\", \"name\": \"How to Deploy Your Free Student VPS\", \"description\": \"Follow these steps to verify your academic status and launch your cloud server.\", \"step\": [ { \"@type\": \"HowToStep\", \"name\": \"Academic Verification\", \"text\": \"Sign i"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit card",
+        "snippet": "Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink.\" } }, { \"@type\": \"Question\", \"name\": \"Is a credit card required for verification?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"No. We prioritize student privacy. Verification is done strictly thr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit card",
+        "snippet": "?\", a: \"The Academic Tier includes 4 AMD Ryzen cores, 4GB DDR5 RAM, 60GB NVMe SSD storage, and a 1Gbps uplink with 4TB monthly bandwidth.\" }, { q: \"Is a credit card required for verification?\", a: \"No. We prioritize student privacy and accessibility. Verification is done strictly through institutional .edu emails or valid academic cr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Discord",
+        "snippet": "e and free.\" }, { q: \"Can I host a game server?\", a: \"Yes! With 4GB RAM and Ryzen cores, you can comfortably host game servers like Minecraft, FiveM, or Discord bots for development purposes.\" }, { q: \"What Linux distros are available?\", a: \"We support the latest versions of Ubuntu, Debian, CentOS Stream, AlmaLi"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "tyle.setProperty(\"overflow\",\"hidden\",\"important\"),Rc=Ia.style.overflow,Gd=Ia.style.getPropertyPriority(\"overflow\"),Ia.style.setProperty(\"overflow\",\"hidden\",\"important\"));xe(\"width=device-width, initial-scale=1.0\");Da=Md([Nd,(Vc+Wc).split(\"$ClickioLogo$\").join(ye),ze,Od].join(\"\"));Ae(Da);Be&&Ka(Da,\"__lxG__ie11_mode\");~Mb.indexOf(\"iphone\")&&Ka(Da,\"__lxG__iphone_mode"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": ",ha,d)})}}}function re(){var a=Ud();a&&(yc?a.setAttribute(\"content\", yc+\"\"):a.parentNode.removeChild(a))}function xe(a){var b=Ud();b?yc=b.getAttribute(\"content\"):yc=!1;a=a||\"width=device-width\";b?b.setAttribute(\"content\",a):(da.getElementsByTagName(\"head\").length||da.insertBefore(Ba(\"head\"),da.getElementsByTagName(\"body\")[0]),b=Ba(\"meta\"),b.name=\"viewport\",b.conte"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "github",
+        "snippet": "sions=[])).push({version:\"3.51.0\",mode:\"global\",copyright:\"© 2013–2025 Denis Pushkarev (zloirock.ru), 2025–2026 CoreJS Company (core-js.io). All rights reserved.\",license:\"https://github.com/zloirock/core-js/blob/v3.51.0/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),we=Object.create||Object,Le=function(e,t){return Se[e]||(Se[e]=t||we(null))},Ae=Object,"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "github",
+        "snippet": "2025 Denis Pushkarev (zloirock.ru), 2025–2026 CoreJS Company (core-js.io). All rights reserved.\",license:\"https://github.com/zloirock/core-js/blob/v3.51.0/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),we=Object.create||Object,Le=function(e,t){return Se[e]||(Se[e]=t||we(null))},Ae=Object,_e=Q({}.hasOwnProperty),Oe=Object.hasOwn||function(e,t){return _e("
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "Device",
+        "snippet": "cks_strg_dur_h\\\":\\\"hour(s)\\\",\\\"cks_strg_dur_d\\\":\\\"day(s)\\\",\\\"cks_strg_dur_m\\\":\\\"month(s)\\\",\\\"cks_strg_dur_y\\\":\\\"year(s)\\\",\\\"vr_dts_purl\\\":\\\"Privacy Policy URL\\\",\\\"vr_dts_dsurl\\\":\\\"Device Storage Disclosure Url\\\",\\\"vr_dts_dsurl_h\\\":\\\"Additional storage and operational information\\\",\\\"vr_dts_clmurl\\\":\\\"Legitimate Interests Claim URL\\\",\\\"vr_dts_datac\\\":\\\"Data Categor"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "es\\\",\\\"vr_dts_usecksn\\\":\\\"No\\\",\\\"vr_dts_cksage\\\":\\\"Cookie Max Age\\\",\\\"vr_dts_cksage_h\\\":\\\"The number of seconds representing the longest potential duration for cookie storage on a device. If a Vendor uses multiple cookies with differing durations, represents the cookie with the longest duration. A negative number or a 0 indicates session storage similar to the Set"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "reloads.\\\",\\\"vr_dts_noncks\\\":\\\"Use Non Cookie Access\\\",\\\"vr_dts_noncks_h\\\":\\\"Indicates the vendor’s use of non-cookie storage and access to information already stored on a user’s device. YES - indicates non-cookie access is used. NO - indicates non-cookie storage and access to information already stored on a user`s device is not used.\\\",\\\"vr_dts_hgetl\\\":\\\"HTTP GE"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "to information already stored on a user’s device. YES - indicates non-cookie access is used. NO - indicates non-cookie storage and access to information already stored on a user`s device is not used.\\\",\\\"vr_dts_hgetl\\\":\\\"HTTP GET Request Length Limit (Kbyte)\\\",\\\"vr_dts_hgetl_h\\\":\\\"GET request maximum size in kilobytes to help diagnose problems with TC String passi"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "privacy<\\/h3> <div class=\\\"cl-consent__descr\\\"> <p>We and <a href=\\\"#\\\" class=\\\"cl-consent-local-link\\\" data-role=\\\"vlink\\\">our partners<\\/a> store and\\/or access information on a device. Cookies, device or similar online identifiers (e.g. login-based identifiers, randomly assigned identifiers, network based identifiers) together with other information (e.g. brows"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "v class=\\\"cl-consent__descr\\\"> <p>We and <a href=\\\"#\\\" class=\\\"cl-consent-local-link\\\" data-role=\\\"vlink\\\">our partners<\\/a> store and\\/or access information on a device. Cookies, device or similar online identifiers (e.g. login-based identifiers, randomly assigned identifiers, network based identifiers) together with other information (e.g. browser type and infor"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "s, network based identifiers) together with other information (e.g. browser type and information, language, screen size, supported technologies etc.) can be stored or read on your device to recognise it each time it connects to an app or to a website, for one or several of the purposes presented here.<\\/p> <p>With your consent, your data can be used for the follow"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "lowing: Personalised advertising and content, advertising and content measurement, audience research and services development; Precise geolocation data, and identification through device scanning.<\\/p> <p>Your personal data will be processed and information from your device (cookies, unique identifiers, and other device data) may be stored by, accessed by and shar"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "nce research and services development; Precise geolocation data, and identification through device scanning.<\\/p> <p>Your personal data will be processed and information from your device (cookies, unique identifiers, and other device data) may be stored by, accessed by and shared with <a href=\\\"#\\\" class=\\\"cl-consent-local-link\\\" data-role=\\\"vlink\\\">196 partner(s)"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "device",
+        "snippet": "geolocation data, and identification through device scanning.<\\/p> <p>Your personal data will be processed and information from your device (cookies, unique identifiers, and other device data) may be stored by, accessed by and shared with <a href=\\\"#\\\" class=\\\"cl-consent-local-link\\\" data-role=\\\"vlink\\\">196 partner(s)<\\/a>, or used specifically by this site or app"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "/v3/google-vendor-list",
+        "snippet": ".__tcfapi(y,2,function(W,Y){M(W,Y)}),!0):!1}function P(){Q=!1;Z.start();return!0}function D(y){qa||(qa=!0,S.stop(),y||ea(),S.add(function(){qa=!1}),Wd(\"https://clickiocmp.com/t/cmp/v3/google-vendor-list.json\",function(M){var W=[];try{W=JSON.parse(M)}catch(Y){}W.length? (F=W,n&&(F=[],Ze(W,function(Y,f){ia(n,Ga(f.id))&&F.push(f)}))):F=[];S.start()},function(){F=[];S.start()},5E3))}"
+      },
+      {
+        "source_file": "chunks/t_consent_250826.js",
+        "match": "/v3/prev/",
+        "snippet": "seUrl:\"https://clickiocmp.com/t/cmp/v3/\",addtlConsent:\"\",backupBaseUrls:[\"https://cdn.clickiocdn.com/t/cmp/v3/\",\"https://s.clickiocdn.com/t/cmp/v3/\",\"https://s.clickiocdn.com/t/cmp/v3/prev/\"],getNextBaseUrl:function(){return Xs.backupBaseUrls.shift()},noMoreBaseUrls:function(){return!Xs.backupBaseUrls.length}};Ms.baseUrl=Xs.baseUrl;let Zs=null,er=null,tr=null,sr=\"en\""
+      },
+      {
+        "source_file": "chunks/analytics.js",
+        "match": "/api/event",
+        "snippet": "ole.warn(\"\".concat(A,\" script is already initialized, exiting... Did you install it twice? Please fix.\"));return}var C=\"1.1.0\",M=l.getAttribute(\"data-api\")||new URL(l.src).origin+\"/api/event\",rt=l.getAttribute(\"data-error\")||(/\\/api\\/event$/.test(M)?M.replace(/\\/api\\/event$/,\"/api/error\"):new URL(l.src).origin+\"/api/error\"),mt=l.getAttribute(\"data-track-visibility\")!="
+      },
+      {
+        "source_file": "chunks/analytics.js",
+        "match": "/api/error",
+        "snippet": "fix.\"));return}var C=\"1.1.0\",M=l.getAttribute(\"data-api\")||new URL(l.src).origin+\"/api/event\",rt=l.getAttribute(\"data-error\")||(/\\/api\\/event$/.test(M)?M.replace(/\\/api\\/event$/,\"/api/error\"):new URL(l.src).origin+\"/api/error\"),mt=l.getAttribute(\"data-track-visibility\")!=null,yt=l.getAttribute(\"data-no-pageview-on-load\")!=null,bt=l.getAttribute(\"data-no-pageview-auto"
+      },
+      {
+        "source_file": "chunks/analytics.js",
+        "match": "/api/error",
+        "snippet": "tAttribute(\"data-api\")||new URL(l.src).origin+\"/api/event\",rt=l.getAttribute(\"data-error\")||(/\\/api\\/event$/.test(M)?M.replace(/\\/api\\/event$/,\"/api/error\"):new URL(l.src).origin+\"/api/error\"),mt=l.getAttribute(\"data-track-visibility\")!=null,yt=l.getAttribute(\"data-no-pageview-on-load\")!=null,bt=l.getAttribute(\"data-no-pageview-auto\")!=null,N=window.location;function"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://freevps.edu.pl/",
+      "text": "Free VPS Server Hosting | Windows Cloud RDP NVMe FreeVPS.edu Home Mastery Hubs ▾ 01. Linux Basics 02. Docker Mastery 03. Web Server Pro 04. Security Shield 05. AI Dev Lab 06. Ops Center Features Free Plan Student Guide Why Us FAQ Home Linux Basics Docker Mastery Web Server Pro Security Shield AI Dev Lab Ops Center Features Free Plan FAQ Free Windows VPS Hosting For Students & Developers No Credit Card Instant Activation Student Verified Launch your projects on a free, high-performance Windows VPS or cloud server, specifically designed for the academic community. Perfect for learning Linux , Docker , coding, or testing applications in a secure environment. No credit card required – simply verify your student status to get started. Start Your Free VPS Lab Your Learning Roadmap Go from terminal beginner to professional systems administrator with our 6 specialized Mastery Hubs. STEP 01 Linux Fundamentals Master the terminal, permissions, and filesystem basics. STEP 02 Docker Mastery Learn to package and deploy apps with 80+ tutorials. STEP 03 Web Server Pro Configure Nginx, SSL, and databases for hosting. STEP 04 Security Shield Hardening protocols and brute-force protection. STEP 05 AI Dev Lab Self-host AI models and Python automation scripts. STEP 06 Ops Center Real-time monitoring and uptime observability. Enterprise Specs, Zero Cost We don't offer \"lite\" versions. You get full root access to powerful hardware to build real-world skills. AMD Ryzen Power Compile code faster with 4 dedicated Ryzen cores . Perfect for Python, Node.js, and heavy compilation tasks. 4GB DDR5 RAM Run Docker containers , SQL databases, and web servers simultaneously without hitting OOM errors. Premium Traffic 4TB Bandwidth allows you to host media-rich projects or game servers for your university friends. Global Low Latency Data centers in US, EU, and Asia ensure your API responses are fast, no matter where you study. Learning Security Includes DDoS protection and firewall tools so you can learn about network security safely. Full Control Panel Reinstall OS, access VNC console , and monitor usage statistics from a modern, mobile-friendly dashboard. The \"Student & Dev\" Grant Plan A high-spec server funded by educational partners. 100% discount applied at checkout. Academic Tier $0 / year Free renewal with active student status. .edu / .ac email or Student ID Required 4 AMD Ryzen Cores 4 GB RAM 4 TB Bandwidth Dedicated IPv4 & IPv6 Root Access / SSH Locations Apply for Server A Dedicated Lab for Every Major Whether you are training a neural network or building a simple blog, our hardware is pre-optimized for your academic field. AI & Data Science The 4GB RAM threshold allows students to run lightweight Ollama models or large Python-based datasets without hitting hardware bottlenecks. Full-Stack Development Perfect for testing Next.js, React, or Vue applications. Deploy your frontend and backend on a single VPS to learn cross-origin resource sharing (CORS). DevOps & GitOps Learn the CI/CD pipeline by using your VPS as a GitHub Action runner or a private GitLab instance. Master automation in a sandbox that won't charge you a cent. Transparent Benchmarking We compared our free Academic Tier against standard \"Free Tier\" offerings from corporate giants. Hardware Metric Big Tech \"Free Tier\" FreeVPS.edu.pl CPU Architecture Legacy Intel (Shared) AMD Ryzen (High Performance) RAM Allowance 512MB - 1GB 4GB Dedicated Monthly Traffic 15GB - 100GB 4TB (Unmetered Experience) Payment Method Credit Card Required No Card / Privacy First Ready in 3 Simple Steps 01 Academic Verification Sign in using your institutional email. We support thousands of universities globally via the .edu network. 02 Instance Deployment Select your preferred OS (Ubuntu, Debian, or Windows) and choose a data center location closest to you. 03 Full Root Access Receive your SSH credentials instantly and start building your cloud projects in a secure environment. Why Every Computer Science Student Ne"
+    }
+  ]
+}

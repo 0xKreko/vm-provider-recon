@@ -1,0 +1,192 @@
+{
+  "provider": "Evolution Host",
+  "slug": "evolution-host",
+  "pages_fetched": [
+    {
+      "url": "https://evolution-host.com/free-vps.php",
+      "file": "page_1.html",
+      "bytes": 5728
+    }
+  ],
+  "docs_saved": [],
+  "chunks_downloaded": [
+    {
+      "url": "https://evolution-host.com/controlPanel/javascript.js",
+      "file": "controlPanel_javascript.js",
+      "bytes": 104851
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api.js",
+      "file": "recaptcha_api.js",
+      "bytes": 976
+    },
+    {
+      "url": "https://evolution-host.com/useful/visitor-tracker.js,qv=5.pagespeed.ce.ao3Oa3nZ-q.js",
+      "file": "useful_visitor-tracker.js_qv_5.pagespeed.ce.ao3Oa3nZ-q.js",
+      "bytes": 3384
+    }
+  ],
+  "match_counts": {
+    "pricing": 14,
+    "specs": 8,
+    "limits": 6,
+    "card_kyc_auth": 0,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Free VPS - Get a free Evolution Host VPS Evolution Host Free VPS Hosting Want a VPS free-of-charge with 16GB of DDR5 RAM, 8 Powerful CPU cores & DDoS Protection? We do not accept appli"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ll be the biggest deciding factor for each applicant. Don't worry if you feel your website won't be eligible for the spec mentioned above, we may be able to offer you an alternate free VPS package. A brief mention of Evolution Host will be requested for inclusion on the website of successful applicants. We look forward to working with you! I agree to the terms o"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": "M(c[o]);d=c.join(\",\"),f=se.test(e)&&fe(t.parentNode)||t}if(d)try{return A.apply(n,f.querySelectorAll(d)),n}catch(e){}finally{s===k&&t.removeAttribute(\"id\")}}}return R(e.replace(D,\"$1\"),t,n,r)}function ue(){var n=[];function r(e,t){return n.push(e+\" \")>w.cacheLength&&delete r[n.shift()],r[e+\" \"]=t}return r}function H(e){return e[k]=!0,e}function b(e){var t=E.cr"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": "r?de(a[r],s[r]):a[r]===y?-1:s[r]===y?1:0}),E},L.matches=function(e,t){return L(e,null,null,t)},L.matchesSelector=function(e,t){if((e.ownerDocument||e)!==E&&C(e),t=t.replace(te,\"='$1']\"),h.matchesSelector&&N&&!j[t+\" \"]&&(!r||!r.test(t))&&(!g||!g.test(t)))try{var n=i.call(e,t);if(n||h.disconnectedMatch||e.document&&11!==e.document.nodeType)return n}catch(e){}re"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": "ase())?H(function(e,t){for(var n,r=a(e,o),i=r.length;i--;)e[n=x(e,r[i])]=!(t[n]=r[i])}):function(e){return a(e,0,t)}):a}},pseudos:{not:H(function(e){var r=[],i=[],s=P(e.replace(D,\"$1\"));return s[k]?H(function(e,t,n,r){for(var i,o=s(e,null,r,[]),a=e.length;a--;)(i=o[a])&&(e[a]=!(t[a]=i))}):function(e,t,n){return r[0]=e,s(r,null,n,i),r[0]=null,!i.pop()}}),has:H("
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": "o])&&(e[i]=!(t[i]=a))}}else f=F(f===t?f.splice(u,f.length):f),v?v(null,t,f,r):A.apply(t,f)})}(1<l&&me(d),1<l&&M(t.slice(0,l-1).concat({value:\" \"===t[l-2].type?\"*\":\"\"})).replace(D,\"$1\"),n,l<i&&e(t.slice(l,i)),i<o&&e(t=t.slice(i)),i<o&&M(t))}d.push(n)}return me(d)}(t[n]))[k]?r:i).push(o);(o=j(e,(y=0<(v=r).length,b=0<(g=i).length,y?H(a):a))).selector=e}function a"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": "&&(!t||!0!==t&&e.getAttribute(\"classid\")===t)}var i,ae=/^(?:\\{[\\w\\W]*\\}|\\[[\\w\\W]*\\])$/,se=/([A-Z])/g;function le(e,t,n){if(void 0===n&&1===e.nodeType){var r=\"data-\"+t.replace(se,\"-$1\").toLowerCase();if(\"string\"==typeof(n=e.getAttribute(r))){try{n=\"true\"===n||\"false\"!==n&&(\"null\"===n?null:+n+\"\"===n?+n:ae.test(n)?T.parseJSON(n):n)}catch(e){}T.data(e,t,n)}else n="
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": ".cleanData(b(r)),r.parentNode&&(n&&T.contains(r.ownerDocument,r)&&we(b(r,\"script\")),r.parentNode.removeChild(r));return e}T.extend({htmlPrefilter:function(e){return e.replace(Pe,\"<$1></$2>\")},clone:function(e,t,n){var r,i,o,a,s,l=T.contains(e.ownerDocument,e);if(g.html5Clone||T.isXMLDoc(e)||!Be.test(\"<\"+e.nodeName+\">\")?o=e.cloneNode(!0):($e.innerHTML=e.outerHT"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$2",
+        "snippet": "nData(b(r)),r.parentNode&&(n&&T.contains(r.ownerDocument,r)&&we(b(r,\"script\")),r.parentNode.removeChild(r));return e}T.extend({htmlPrefilter:function(e){return e.replace(Pe,\"<$1></$2>\")},clone:function(e,t,n){var r,i,o,a,s,l=T.contains(e.ownerDocument,e);if(g.html5Clone||T.isXMLDoc(e)||!Be.test(\"<\"+e.nodeName+\">\")?o=e.cloneNode(!0):($e.innerHTML=e.outerHTML,$e"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": "==T.css(e,\"boxSizing\",!1,r),r):0)}}}),g.opacity||(T.cssHooks.opacity={get:function(e,t){return pt.test((t&&e.currentStyle?e.currentStyle:e.style).filter||\"\")?.01*parseFloat(RegExp.$1)+\"\":t?\"1\":\"\"},set:function(e,t){var n=e.style,e=e.currentStyle,r=T.isNumeric(t)?\"alpha(opacity=\"+100*t+\")\":\"\",i=e&&e.filter||n.filter||\"\";((n.zoom=1)<=t||\"\"===t)&&\"\"===T.trim(i.re"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": ".type.toUpperCase(),p.hasContent=!$t.test(p.type),l=p.url,p.hasContent||(p.data&&(l=p.url+=(Pt.test(l)?\"&\":\"?\")+p.data,delete p.data),!1===p.cache&&(p.url=zt.test(l)?l.replace(zt,\"$1_=\"+Bt++):l+(Pt.test(l)?\"&\":\"?\")+\"_=\"+Bt++)),p.ifModified&&(T.lastModified[l]&&x.setRequestHeader(\"If-Modified-Since\",T.lastModified[l]),T.etag[l])&&x.setRequestHeader(\"If-None-Mat"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": "rlencoded\")&&dn.test(e.data)&&\"data\");return a||\"jsonp\"===e.dataTypes[0]?(r=e.jsonpCallback=T.isFunction(e.jsonpCallback)?e.jsonpCallback():e.jsonpCallback,a?e[a]=e[a].replace(dn,\"$1\"+r):!1!==e.jsonp&&(e.url+=(Pt.test(e.url)?\"&\":\"?\")+e.jsonp+\"=\"+r),e.converters[\"script json\"]=function(){return o||T.error(r+\" was not called\"),o[0]},e.dataTypes[0]=\"json\",i=w[r],"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$1",
+        "snippet": "2.6.2\",o._prefixes=s,o._domPrefixes=v,o._cssomPrefixes=g,o.testProp=function(e){return p([e])},o.testAllProps=t,o.testStyles=n,h.className=h.className.replace(/(^|\\s)no-js(\\s|$)/,\"$1$2\")+(\" js \"+u.join(\" \")),o}(this,this.document),((e,p)=>{function d(e){return\"[object Function]\"==i.call(e)}function h(e){return\"string\"==typeof e}function f(){}function m(e){retu"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "$2",
+        "snippet": "6.2\",o._prefixes=s,o._domPrefixes=v,o._cssomPrefixes=g,o.testProp=function(e){return p([e])},o.testAllProps=t,o.testStyles=n,h.className=h.className.replace(/(^|\\s)no-js(\\s|$)/,\"$1$2\")+(\" js \"+u.join(\" \")),o}(this,this.document),((e,p)=>{function d(e){return\"[object Function]\"==i.call(e)}function h(e){return\"string\"==typeof e}function f(){}function m(e){return"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Free VPS - Get a free Evolution Host VPS Evolution Host Free VPS Hosting Want a VPS free-of-charge with 16GB of DDR5 RAM, 8 Powerful CPU cores & DDoS Protection? We do not accept applications for websites of a pornographic nature. Site popularity and relevancy will be the biggest deciding factor for"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "memory",
+        "snippet": "r(ie in T.Callbacks=function(r){var e,n;function i(){for(s=r.once,a=o=!0;u.length;c=-1)for(t=u.shift();++c<l.length;)!1===l[c].apply(t[0],t[1])&&r.stopOnFalse&&(c=l.length,t=!1);r.memory||(t=!1),o=!1,s&&(l=t?[]:\"\")}r=\"string\"==typeof r?(e=r,n={},T.each(e.match(C)||[],function(e,t){n[t]=!0}),n):T.extend({},r);var o,t,a,s,l=[],u=[],c=-1,d={add:function(){return l&&("
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "memory",
+        "snippet": "|i(),this},fire:function(){return d.fireWith(this,arguments),this},fired:function(){return!!a}};return d},T.extend({Deferred:function(e){var o=[[\"resolve\",\"done\",T.Callbacks(\"once memory\"),\"resolved\"],[\"reject\",\"fail\",T.Callbacks(\"once memory\"),\"rejected\"],[\"notify\",\"progress\",T.Callbacks(\"memory\")]],i=\"pending\",a={state:function(){return i},always:function(){retu"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "memory",
+        "snippet": "nts),this},fired:function(){return!!a}};return d},T.extend({Deferred:function(e){var o=[[\"resolve\",\"done\",T.Callbacks(\"once memory\"),\"resolved\"],[\"reject\",\"fail\",T.Callbacks(\"once memory\"),\"rejected\"],[\"notify\",\"progress\",T.Callbacks(\"memory\")]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arguments).fail(arguments),this},then:function"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "memory",
+        "snippet": "end({Deferred:function(e){var o=[[\"resolve\",\"done\",T.Callbacks(\"once memory\"),\"resolved\"],[\"reject\",\"fail\",T.Callbacks(\"once memory\"),\"rejected\"],[\"notify\",\"progress\",T.Callbacks(\"memory\")]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arguments).fail(arguments),this},then:function(){var i=arguments;return T.Deferred(function(r){T.each"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "memory",
+        "snippet": "lete o.stop,i.call(e,function(){T.dequeue(e,t)},o)),!r&&o&&o.empty.fire()},_queueHooks:function(e,t){var n=t+\"queueHooks\";return T._data(e,n)||T._data(e,n,{empty:T.Callbacks(\"once memory\").add(function(){T._removeData(e,t+\"queue\"),T._removeData(e,n)})})}}),T.fn.extend({queue:function(t,n){var e=2;return\"string\"!=typeof t&&(n=t,t=\"fx\",e--),arguments.length<e?T.queu"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "storage",
+        "snippet": "r in t)void 0!==t[r]&&((i[r]?e:n=n||{})[r]=t[r]);return n&&T.extend(!0,e,n),e}T.extend({active:0,lastModified:{},etag:{},ajaxSettings:{url:Gt,type:\"GET\",isLocal:/^(?:about|app|app-storage|.+-extension|file|res|widget):$/.test(q[1]),global:!0,processData:!0,async:!0,contentType:\"application/x-www-form-urlencoded; charset=UTF-8\",accepts:{\"*\":Yt,text:\"text/plain\",html"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "memory",
+        "snippet": "){\"object\"==typeof e&&(t=e,e=void 0);var n,l,u,c,d,f,r,p=T.ajaxSetup({},t=t||{}),h=p.context||p,m=p.context&&(h.nodeType||h.jquery)?T(h):T.event,g=T.Deferred(),v=T.Callbacks(\"once memory\"),y=p.statusCode||{},i={},o={},b=0,a=\"canceled\",x={readyState:0,getResponseHeader:function(e){var t;if(2===b){if(!r)for(r={};t=It.exec(u);)r[t[1].toLowerCase()]=t[2];t=r[e.toLower"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "timeout",
+        "snippet": "===b))return x.abort();for(n in a=\"abort\",{success:1,error:1,complete:1})x[n](p[n]);if(f=Kt(Jt,p,t,x)){if(x.readyState=1,d&&m.trigger(\"ajaxSend\",[x,p]),2===b)return x;p.async&&0<p.timeout&&(c=w.setTimeout(function(){x.abort(\"timeout\")},p.timeout));try{b=1,f.send(i,s)}catch(e){if(!(b<2))throw e;s(-1,e)}}else s(-1,\"No Transport\")}return x;function s(e,t,n,r){var i,o,"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "timeout",
+        "snippet": "ccess:1,error:1,complete:1})x[n](p[n]);if(f=Kt(Jt,p,t,x)){if(x.readyState=1,d&&m.trigger(\"ajaxSend\",[x,p]),2===b)return x;p.async&&0<p.timeout&&(c=w.setTimeout(function(){x.abort(\"timeout\")},p.timeout));try{b=1,f.send(i,s)}catch(e){if(!(b<2))throw e;s(-1,e)}}else s(-1,\"No Transport\")}return x;function s(e,t,n,r){var i,o,a,s=t;2!==b&&(b=2,c&&w.clearTimeout(c),f=void"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "timeout",
+        "snippet": ":1,complete:1})x[n](p[n]);if(f=Kt(Jt,p,t,x)){if(x.readyState=1,d&&m.trigger(\"ajaxSend\",[x,p]),2===b)return x;p.async&&0<p.timeout&&(c=w.setTimeout(function(){x.abort(\"timeout\")},p.timeout));try{b=1,f.send(i,s)}catch(e){if(!(b<2))throw e;s(-1,e)}}else s(-1,\"No Transport\")}return x;function s(e,t,n,r){var i,o,a,s=t;2!==b&&(b=2,c&&w.clearTimeout(c),f=void 0,u=r||\"\",x."
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "timeout",
+        "snippet": "&&\"[object Opera]\"==i.call(e.opera),r=!!p.attachEvent&&!r,C=o?\"object\":r?\"script\":\"img\",E=r?\"script\":C,a=Array.isArray||function(e){return\"[object Array]\"==i.call(e)},l=[],N={},u={timeout:function(e,t){return t.length&&(e.timeout=t[0]),e}},k=function(e){function c(e,t,n,r,i){var o=(e=>{for(var t,n,e=e.split(\"!\"),r=l.length,i=e.pop(),o=e.length,i={url:i,origUrl:i,pr"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "timeout",
+        "snippet": "attachEvent&&!r,C=o?\"object\":r?\"script\":\"img\",E=r?\"script\":C,a=Array.isArray||function(e){return\"[object Array]\"==i.call(e)},l=[],N={},u={timeout:function(e,t){return t.length&&(e.timeout=t[0]),e}},k=function(e){function c(e,t,n,r,i){var o=(e=>{for(var t,n,e=e.split(\"!\"),r=l.length,i=e.pop(),o=e.length,i={url:i,origUrl:i,prefixes:e},a=0;a<o;a++)n=e[a].split(\"=\"),(t"
+      },
+      {
+        "source_file": "chunks/controlPanel_javascript.js",
+        "match": "timeout",
+        "snippet": "o.instead?o.instead(e,t,n,r,i):(N[o.url]?o.noexec=!0:N[o.url]=1,n.load(o.url,o.forceCSS||!o.forceJS&&\"css\"==o.url.split(\".\").pop().split(\"?\").shift()?\"c\":void 0,o.noexec,o.attrs,o.timeout),(d(t)||d(a))&&n.load(function(){s(),t&&t(o.origUrl,i,r),a&&a(o.origUrl,i,r),N[o.url]=2})))}function t(e,t){function n(n,e){if(n){if(h(n))c(n,s=e?s:function(){var e=[].slice.call("
+      }
+    ],
+    "card_kyc_auth": [],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://evolution-host.com/free-vps.php",
+      "text": "Free VPS - Get a free Evolution Host VPS Evolution Host Free VPS Hosting Want a VPS free-of-charge with 16GB of DDR5 RAM, 8 Powerful CPU cores & DDoS Protection? We do not accept applications for websites of a pornographic nature. Site popularity and relevancy will be the biggest deciding factor for each applicant. Don't worry if you feel your website won't be eligible for the spec mentioned above, we may be able to offer you an alternate free VPS package. A brief mention of Evolution Host will be requested for inclusion on the website of successful applicants. We look forward to working with you! I agree to the terms of service Don't want to wait? Buy a VPS here Or if you're looking for more power, check out our VDS Hosting"
+    }
+  ]
+}
