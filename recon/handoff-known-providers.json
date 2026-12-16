@@ -1,0 +1,44 @@
+{
+  "handoff_at": "2026-12-16T16:57:00+07:00",
+  "old_vm_jsonl_imported": false,
+  "old_vm_summary": {
+    "20261215.jsonl": 141,
+    "20261216.jsonl": 306,
+    "total_rows_midday": 412,
+    "unique_providers_midday": 323,
+    "full_spec_no_card_unique": 34
+  },
+  "watched_existing": [
+    {"provider": "LightVela", "aliases": ["lightvela", "lightvela.ai"], "notes": "Watched existing"},
+    {"provider": "Dedalus", "aliases": ["dedalus", "dedaluslabs"], "notes": "Hobby $20 kredit, maks 5 mesin; 20 box 'missing' di registry Kreko 10 Des"},
+    {"provider": "IDYL", "aliases": ["idyl"], "notes": "Trial no-card (7d homepage vs 14d terms); Small 2/4/20 $0.05/jam; 10 box 'error' di registry Kreko 10 Des"},
+    {"provider": "Replicas", "aliases": ["replicas"], "notes": "$100 trial tapi kartu kini wajib"},
+    {"provider": "Prized", "aliases": ["prized"], "notes": "$30 kredit no-card, Micro 2/4/80, pause 30 mnt idle di kredit gratis"},
+    {"provider": "Celesto", "aliases": ["celesto"], "notes": "Watched existing"},
+    {"provider": "DAEX", "aliases": ["daex"], "notes": "Watched existing; jangan diulang tanpa perubahan material"},
+    {"provider": "Ghostdock", "aliases": ["ghostdock", "ghostdock.ai"], "notes": "Free 2/4/50, 200 awake-hours/bln, no card, idle sleep 15 mnt, resume <=24j, API api.ghostdock.ai"},
+    {"provider": "Orgo", "aliases": ["orgo", "orgo.ai"], "notes": "Watched existing"},
+    {"provider": "Qualia", "aliases": ["qualia"], "notes": "Identitas produk VM belum jelas, jangan gabung produk tak terkait"}
+  ],
+  "shortlist_pending_kreko": [
+    {"provider": "Vertex Nodes", "aliases": ["vertex nodes", "vertexnodes"], "notes": "2/4/50 free no-card"},
+    {"provider": "Cathedral", "aliases": ["cathedral"], "notes": "2/4/50, $20 kredit, ~2.000 jam turunan"},
+    {"provider": "HopX", "aliases": ["hopx", "hopx.dev"], "notes": "2/4/10, $200 kredit, ~1.200 jam turunan"},
+    {"provider": "ST-Hosting", "aliases": ["st-hosting", "sthosting"], "notes": "Giveaway 2/8/50 gratis 12 bln, entry tutup 21 Des 18:00 CET / 22 Des 00:00 WIB"}
+  ],
+  "already_logged_do_not_repeat": [
+    {"provider": "Civo", "aliases": ["civo", "civo.com"], "notes": "$250 tapi kartu wajib untuk klaim/pakai"},
+    {"provider": "DigitalOcean", "aliases": ["digitalocean", "digitalocean.com"], "notes": "Standar $5/90 hari, $200 hanya promo"},
+    {"provider": "Vultr", "aliases": ["vultr", "vultr.com"], "notes": "Sudah dicatat, jangan diulang"},
+    {"provider": "Daytona", "aliases": ["daytona", "daytona.io"], "notes": "$100+$100 dan egress allowlist di tier bawah"},
+    {"provider": "Upsun", "aliases": ["upsun", "upsun.com"], "notes": "Trial 15 hari no-card cap total 4.5 CPU/12 GB/20 GB, PaaS container bukan VM"}
+  ],
+  "open_conflicts": [
+    {"provider": "IDYL", "aliases": ["idyl"], "conflict": "Trial 7 hari (homepage) vs 14 hari (terms)"},
+    {"provider": "Ghostdock", "aliases": ["ghostdock", "ghostdock.ai"], "conflict": "Team specs/limits homepage vs docs"},
+    {"provider": "Modal", "aliases": ["modal", "modal.com"], "conflict": "$30 vs $1 no-card"},
+    {"provider": "Server Basket", "aliases": ["server basket", "serverbasket"], "conflict": "Trial 7 hari vs 30 hari"},
+    {"provider": "ByteAsk", "aliases": ["byteask"], "conflict": "$5 vs $50"},
+    {"provider": "AlaVPS", "aliases": ["alavps"], "conflict": "Klaim kartu bertentangan"}
+  ]
+}
