@@ -1,0 +1,387 @@
+{
+  "provider": "FOSSVPS",
+  "slug": "fossvps",
+  "pages_fetched": [
+    {
+      "url": "https://fossvps.org/",
+      "file": "page_1.html",
+      "bytes": 4447
+    },
+    {
+      "url": "https://fossvps.org/green_site.html",
+      "file": "page_2.html",
+      "bytes": 10315
+    }
+  ],
+  "docs_saved": [],
+  "chunks_downloaded": [
+    {
+      "url": "https://fossvps.org/assets/js/jquery.min.js",
+      "file": "assets_js_jquery.min.js",
+      "bytes": 89501
+    },
+    {
+      "url": "https://fossvps.org/assets/js/jquery.scrollex.min.js",
+      "file": "assets_js_jquery.scrollex.min.js",
+      "bytes": 2257
+    },
+    {
+      "url": "https://fossvps.org/assets/js/jquery.scrolly.min.js",
+      "file": "assets_js_jquery.scrolly.min.js",
+      "bytes": 831
+    },
+    {
+      "url": "https://fossvps.org/assets/js/browser.min.js",
+      "file": "assets_js_browser.min.js",
+      "bytes": 2051
+    },
+    {
+      "url": "https://fossvps.org/assets/js/breakpoints.min.js",
+      "file": "assets_js_breakpoints.min.js",
+      "bytes": 2439
+    },
+    {
+      "url": "https://fossvps.org/assets/js/util.js",
+      "file": "assets_js_util.js",
+      "bytes": 12433
+    },
+    {
+      "url": "https://fossvps.org/assets/js/main.js",
+      "file": "assets_js_main.js",
+      "bytes": 7568
+    }
+  ],
+  "match_counts": {
+    "pricing": 22,
+    "specs": 34,
+    "limits": 4,
+    "card_kyc_auth": 1,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "FOSSVPS The Free Open Source Software Virtual Private Server (FOSSVPS) was conceived in August 2025 by Not_Oles (Tom) a very well known figure on LET and LES. Its purpose to provide free virtual p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "SSVPS The Free Open Source Software Virtual Private Server (FOSSVPS) was conceived in August 2025 by Not_Oles (Tom) a very well known figure on LET and LES. Its purpose to provide free virtual private servers (\"VPSes\") to friendly and helpful members of Low End Talk and Low End Spirit. In October 2025 Tom asked msatt (Mike) if he would like to take the servers a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "2025 Tom asked msatt (Mike) if he would like to take the servers and install Proxmox on them to make configuration and building more streamlined. A little more detail To obtain a free server ideally you should Be developing Open Source Software. Have a good reputation on the forums. If you are unknown how can we trust you? The basic rules are Free and open sour"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "l To obtain a free server ideally you should Be developing Open Source Software. Have a good reputation on the forums. If you are unknown how can we trust you? The basic rules are Free and open source software developers only. White hat only. Not for commercial use. No service level agreement but we are pretty good . Don't be a dick rules No excessive high cpu,"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "$1",
+        "snippet": "--)l[o]=(s?\"#\"+s:\":scope\")+\" \"+xe(l[o]);c=l.join(\",\")}try{return H.apply(n,f.querySelectorAll(c)),n}catch(e){N(t,!0)}finally{s===S&&e.removeAttribute(\"id\")}}}return g(t.replace($,\"$1\"),e,n,r)}function ue(){var r=[];return function e(t,n){return r.push(t+\" \")>b.cacheLength&&delete e[r.shift()],e[t+\" \"]=n}}function le(e){return e[S]=!0,e}function ce(e){var t=C.c"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "$1",
+        "snippet": "())?le(function(e,t){var n,r=a(e,o),i=r.length;while(i--)e[n=P(e,r[i])]=!(t[n]=r[i])}):function(e){return a(e,0,t)}):a}},pseudos:{not:le(function(e){var r=[],i=[],s=f(e.replace($,\"$1\"));return s[S]?le(function(e,t,n,r){var i,o=s(e,null,r,[]),a=e.length;while(a--)(i=o[a])&&(e[a]=!(t[a]=i))}):function(e,t,n){return r[0]=e,s(r,null,n,i),r[0]=null,!i.pop()}}),has:"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "$1",
+        "snippet": "pe].apply(null,e[s].matches))[S]){for(n=++s;n<r;n++)if(b.relative[e[n].type])break;return Ce(1<s&&we(c),1<s&&xe(e.slice(0,s-1).concat({value:\" \"===e[s-2].type?\"*\":\"\"})).replace($,\"$1\"),t,s<n&&Ee(e.slice(s,n)),n<r&&Ee(e=e.slice(n)),n<r&&xe(e))}c.push(t)}return we(c)}return me.prototype=b.filters=b.pseudos,b.setFilters=new me,h=se.tokenize=function(e,t){var n,r,"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "$1",
+        "snippet": "ta=v.data.replace(Nt,\"+\")):(o=v.url.slice(f.length),v.data&&(v.processData||\"string\"==typeof v.data)&&(f+=(Tt.test(f)?\"&\":\"?\")+v.data,delete v.data),!1===v.cache&&(f=f.replace(Dt,\"$1\"),o=(Tt.test(f)?\"&\":\"?\")+\"_=\"+wt.guid+++o),v.url=f+o),v.ifModified&&(S.lastModified[f]&&T.setRequestHeader(\"If-Modified-Since\",S.lastModified[f]),S.etag[f]&&T.setRequestHeader(\"If"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "$1",
+        "snippet": "ww-form-urlencoded\")&&Ut.test(e.data)&&\"data\");if(a||\"jsonp\"===e.dataTypes[0])return r=e.jsonpCallback=m(e.jsonpCallback)?e.jsonpCallback():e.jsonpCallback,a?e[a]=e[a].replace(Ut,\"$1\"+r):!1!==e.jsonp&&(e.url+=(Tt.test(e.url)?\"&\":\"?\")+e.jsonp+\"=\"+r),e.converters[\"script json\"]=function(){return o||S.error(r+\" was not called\"),o[0]},e.dataTypes[0]=\"json\",i=C[r],"
+      },
+      {
+        "source_file": "chunks/assets_js_browser.min.js",
+        "match": "$1",
+        "snippet": "/([0-9\\.]+).+Safari/],[\"chrome\",/Chrome\\/([0-9\\.]+)/],[\"ie\",/MSIE ([0-9]+)/],[\"ie\",/Trident\\/.+rv:([0-9]+)/]],o=0;o<i.length;o++)if(e.match(i[o][1])){n=i[o][0],r=parseFloat(RegExp.$1);break}for(t.name=n,t.version=r,n=\"other\",i=[[\"ios\",/([0-9_]+) like Mac OS X/,function(e){return e.replace(\"_\",\".\").replace(\"_\",\"\")}],[\"ios\",/CPU like Mac OS X/,function(e){return"
+      },
+      {
+        "source_file": "chunks/assets_js_browser.min.js",
+        "match": "$1",
+        "snippet": ".+Version\\/([0-9\\.]+)/,null],[\"linux\",/Linux/,null],[\"bsd\",/BSD/,null],[\"unix\",/X11/,null]],o=r=0;o<i.length;o++)if(e.match(i[o][1])){n=i[o][0],r=parseFloat(i[o][2]?i[o][2](RegExp.$1):RegExp.$1);break}\"mac\"==n&&\"ontouchstart\"in window&&(1024==screen.width&&1366==screen.height||834==screen.width&&1112==screen.height||810==screen.width&&1080==screen.height||768="
+      },
+      {
+        "source_file": "chunks/assets_js_browser.min.js",
+        "match": "$1",
+        "snippet": "([0-9\\.]+)/,null],[\"linux\",/Linux/,null],[\"bsd\",/BSD/,null],[\"unix\",/X11/,null]],o=r=0;o<i.length;o++)if(e.match(i[o][1])){n=i[o][0],r=parseFloat(i[o][2]?i[o][2](RegExp.$1):RegExp.$1);break}\"mac\"==n&&\"ontouchstart\"in window&&(1024==screen.width&&1366==screen.height||834==screen.width&&1112==screen.height||810==screen.width&&1080==screen.height||768==screen.wid"
+      },
+      {
+        "source_file": "chunks/assets_js_main.js",
+        "match": "Free",
+        "snippet": "/* Story by HTML5 UP html5up.net | @ajlkn Free for personal and commercial use under the CCA 3.0 license (html5up.net/license) */ (function($) { var $window = $(window), $body = $('body'), $wrapper = $('#wrapper'"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "31. @msatt has taken over leadership of FOSSVPS. @igctt, @shayneeo, and @pixia1234 have joined the FOSSVPS Team. I'm still here, but unofficially, and only as a friend. The Team's plan, if I understand correctly, is to install Proxmox and to administer the VPSes with Proxmox going forward. The first install will be on Hosteroid Bucharest within the next few days"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "to administer Alexhost Chisinau. But, soon, Chisinau also is expected to be wiped, transitioned to Proxmox, and the FOSSVPS Team will take over administration. There is no present plan to change anything on @fmxm Los Angeles, because this server's final expiration is coming up on November 10. I am beyond delighted to see our community's enthusiasm for Proxmox, a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "Hosteroid and Alexhost posting here in the FOSSVPS thread. To me, it's lovely when everyone is here together! Hooray for FOSSVPS! ❤️ ⭐ About FOSSVPS Following in the footsteps of Free Code Camp, the Free Software Foundation, the GNU Project, FreeBSD, NetBSD, OpenBSD, and the Linux kernel, FOSSVPS exists to help people learn about computer operating systems and"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "ost posting here in the FOSSVPS thread. To me, it's lovely when everyone is here together! Hooray for FOSSVPS! ❤️ ⭐ About FOSSVPS Following in the footsteps of Free Code Camp, the Free Software Foundation, the GNU Project, FreeBSD, NetBSD, OpenBSD, and the Linux kernel, FOSSVPS exists to help people learn about computer operating systems and how websites and int"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": ", FreeBSD, NetBSD, OpenBSD, and the Linux kernel, FOSSVPS exists to help people learn about computer operating systems and how websites and internet servers work. FOSSVPS provides free virtual private servers (\"VPSes\") to friendly and helpful members of Low End Talk, Low End Spirit, and Nodeseek. FOSSVPS is only two months old! You can read FOSSVPS' First Month"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM, 80 GB SSD, 1 Gbps, Dedicated IPv4, No IPv6 Inventory: 9 assigned, 0 available Expires: 10 Nov 2025 Renew: No How To Apply For Your Free VPS Please post in one of FOSSVPS' current threads on Low End Talk, Low End Spirit, or Nodeseek. Please feel free to email @Not_Oles at [this-site] dot org. Getting Started With Y"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "0 available Expires: 10 Nov 2025 Renew: No How To Apply For Your Free VPS Please post in one of FOSSVPS' current threads on Low End Talk, Low End Spirit, or Nodeseek. Please feel free to email @Not_Oles at [this-site] dot org. Getting Started With Your Free VPS Your VPS login credentials will be forwarded by Personal Message (\"PM\") on the forum where you reques"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "Please post in one of FOSSVPS' current threads on Low End Talk, Low End Spirit, or Nodeseek. Please feel free to email @Not_Oles at [this-site] dot org. Getting Started With Your Free VPS Your VPS login credentials will be forwarded by Personal Message (\"PM\") on the forum where you requested your VPS. FOSSVPS recommends that you add an ssh key and disable passw"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "disable password authentication. For support, please post in the forum thread where you requested your VPS. If your issue requires privacy, please PM @Not_Oles. Rules and Warnings Free and open source software only. White hat only. Not for commercial use. No service level agreement. Ephemeral. Could disappear at any moment! Clueless™ Administrator! Volunteering"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "cpu",
+        "snippet": "Free and open source software developers only. White hat only. Not for commercial use. No service level agreement but we are pretty good . Don't be a dick rules No excessive high cpu, disk or bandwidth Services Tom's Original site Server status Services We offer VPS: 2VCPU, 4GiB Ram and 64GiB HDD Dual stack NAT + IPv6 /128 or /96 Location dependent IPv4 very l"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "and open source software developers only. White hat only. Not for commercial use. No service level agreement but we are pretty good . Don't be a dick rules No excessive high cpu, disk or bandwidth Services Tom's Original site Server status Services We offer VPS: 2VCPU, 4GiB Ram and 64GiB HDD Dual stack NAT + IPv6 /128 or /96 Location dependent IPv4 very limited"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Ram",
+        "snippet": "vel agreement but we are pretty good . Don't be a dick rules No excessive high cpu, disk or bandwidth Services Tom's Original site Server status Services We offer VPS: 2VCPU, 4GiB Ram and 64GiB HDD Dual stack NAT + IPv6 /128 or /96 Location dependent IPv4 very limited OS: Debian, Ubuntu and Alpine Locations DE Frankfurt (de11) courtesy of ST-Hosting till 1st Fe"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": "d({},r);var i,t,o,a,s=[],u=[],l=-1,c=function(){for(a=a||r.once,o=i=!0;u.length;l=-1){t=u.shift();while(++l<s.length)!1===s[l].apply(t[0],t[1])&&r.stopOnFalse&&(l=s.length,t=!1)}r.memory||(t=!1),i=!1,a&&(s=t?[]:\"\")},f={add:function(){return s&&(t&&!i&&(l=s.length-1,u.push(t)),function n(e){S.each(e,function(e,t){m(t)?r.unique&&f.has(t)||s.push(t):t&&t.length&&\"str"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": "||c()),this},fire:function(){return f.fireWith(this,arguments),this},fired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memo"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": "tion(){return f.fireWith(this,arguments),this},fired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i="
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": "ired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:f"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": ";return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arg"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": ",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arguments).fail(arguments),this},\"catch\":function(e){return a"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": "mory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arguments).fail(arguments),this},\"catch\":function(e){return a.then(null,e)},pipe:functio"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": "elete o.stop,i.call(e,function(){S.dequeue(e,t)},o)),!r&&o&&o.empty.fire()},_queueHooks:function(e,t){var n=t+\"queueHooks\";return Y.get(e,n)||Y.access(e,n,{empty:S.Callbacks(\"once memory\").add(function(){Y.remove(e,[t+\"queue\",n])})})}}),S.fn.extend({queue:function(t,n){var e=2;return\"string\"!=typeof t&&(n=t,t=\"fx\",e--),arguments.length<e?S.queue(this[0],t):void 0="
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "storage",
+        "snippet": "(i[n]?e:r||(r={}))[n]=t[n]);return r&&S.extend(!0,e,r),e}Mt.href=bt.href,S.extend({active:0,lastModified:{},etag:{},ajaxSettings:{url:bt.href,type:\"GET\",isLocal:/^(?:about|app|app-storage|.+-extension|file|res|widget):$/.test(bt.protocol),global:!0,processData:!0,async:!0,contentType:\"application/x-www-form-urlencoded; charset=UTF-8\",accepts:{\"*\":Rt,text:\"text/plai"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "memory",
+        "snippet": "t\"==typeof e&&(t=e,e=void 0),t=t||{};var c,f,p,n,d,r,h,g,i,o,v=S.ajaxSetup({},t),y=v.context||v,m=v.context&&(y.nodeType||y.jquery)?S(y):S.event,x=S.Deferred(),b=S.Callbacks(\"once memory\"),w=v.statusCode||{},a={},s={},u=\"canceled\",T={readyState:0,getResponseHeader:function(e){var t;if(h){if(!n){n={};while(t=qt.exec(p))n[t[1].toLowerCase()+\" \"]=(n[t[1].toLowerCase("
+      },
+      {
+        "source_file": "chunks/assets_js_browser.min.js",
+        "match": "CPU",
+        "snippet": "1])){n=i[o][0],r=parseFloat(RegExp.$1);break}for(t.name=n,t.version=r,n=\"other\",i=[[\"ios\",/([0-9_]+) like Mac OS X/,function(e){return e.replace(\"_\",\".\").replace(\"_\",\"\")}],[\"ios\",/CPU like Mac OS X/,function(e){return 0}],[\"wp\",/Windows Phone ([0-9\\.]+)/,null],[\"android\",/Android ([0-9\\.]+)/,null],[\"mac\",/Macintosh.+Mac OS X ([0-9_]+)/,function(e){return e.repl"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "entory date: September 28, 2025 VPSes available for assignment: 5 VPSes previously assigned to clients: 47 Chisinau — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4 E5-2680 v2 vCores, 4 GB ECC RAM, 100GB Disk RAID 10, 1Gbps, Dedicated IPv4/32 + IPv6/128 Inventory: 14 assigned, 4 available Expires: 30 Jan 2026 Renew: Maybe Chisinau (IPv6-only) — Alexhost Specs: KVM,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "date: September 28, 2025 VPSes available for assignment: 5 VPSes previously assigned to clients: 47 Chisinau — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4 E5-2680 v2 vCores, 4 GB ECC RAM, 100GB Disk RAID 10, 1Gbps, Dedicated IPv4/32 + IPv6/128 Inventory: 14 assigned, 4 available Expires: 30 Jan 2026 Renew: Maybe Chisinau (IPv6-only) — Alexhost Specs: KVM, Ubuntu 2"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Disk",
+        "snippet": "mber 28, 2025 VPSes available for assignment: 5 VPSes previously assigned to clients: 47 Chisinau — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4 E5-2680 v2 vCores, 4 GB ECC RAM, 100GB Disk RAID 10, 1Gbps, Dedicated IPv4/32 + IPv6/128 Inventory: 14 assigned, 4 available Expires: 30 Jan 2026 Renew: Maybe Chisinau (IPv6-only) — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "cated IPv4/32 + IPv6/128 Inventory: 14 assigned, 4 available Expires: 30 Jan 2026 Renew: Maybe Chisinau (IPv6-only) — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4 E5-2680 v2 vCores, 4 GB ECC RAM, 100GB Disk RAID 10, 1Gbps, IPv6-only/128 Inventory: 12 assigned, 1 available Expires: 30 Jan 2026 Renew: Maybe London — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "Pv4/32 + IPv6/128 Inventory: 14 assigned, 4 available Expires: 30 Jan 2026 Renew: Maybe Chisinau (IPv6-only) — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4 E5-2680 v2 vCores, 4 GB ECC RAM, 100GB Disk RAID 10, 1Gbps, IPv6-only/128 Inventory: 12 assigned, 1 available Expires: 30 Jan 2026 Renew: Maybe London — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCore"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Disk",
+        "snippet": "v6/128 Inventory: 14 assigned, 4 available Expires: 30 Jan 2026 Renew: Maybe Chisinau (IPv6-only) — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4 E5-2680 v2 vCores, 4 GB ECC RAM, 100GB Disk RAID 10, 1Gbps, IPv6-only/128 Inventory: 12 assigned, 1 available Expires: 30 Jan 2026 Renew: Maybe London — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "GB Disk RAID 10, 1Gbps, IPv6-only/128 Inventory: 12 assigned, 1 available Expires: 30 Jan 2026 Renew: Maybe London — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vC"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "Disk RAID 10, 1Gbps, IPv6-only/128 Inventory: 12 assigned, 1 available Expires: 30 Jan 2026 Renew: Maybe London — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "D 10, 1Gbps, IPv6-only/128 Inventory: 12 assigned, 1 available Expires: 30 Jan 2026 Renew: Maybe London — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "SSD",
+        "snippet": "0, 1Gbps, IPv6-only/128 Inventory: 12 assigned, 1 available Expires: 30 Jan 2026 Renew: Maybe London — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "GB SSD, 10 Gbps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB R"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "SSD, 10 Gbps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "Gbps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM, 80 GB S"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "SSD",
+        "snippet": "ps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM, 80 GB SSD,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "4 GB RAM, 50 GB SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM, 80 GB SSD, 1 Gbps, Dedicated IPv4, No IPv6 Inventory: 9 assigned, 0 available Expires: 10 Nov 2025 Renew: No How To Apply For Your Free VPS Please post in one of FOSSVPS' cur"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "B RAM, 50 GB SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM, 80 GB SSD, 1 Gbps, Dedicated IPv4, No IPv6 Inventory: 9 assigned, 0 available Expires: 10 Nov 2025 Renew: No How To Apply For Your Free VPS Please post in one of FOSSVPS' current"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "0 GB SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM, 80 GB SSD, 1 Gbps, Dedicated IPv4, No IPv6 Inventory: 9 assigned, 0 available Expires: 10 Nov 2025 Renew: No How To Apply For Your Free VPS Please post in one of FOSSVPS' current thread"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "SSD",
+        "snippet": "B SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM, 80 GB SSD, 1 Gbps, Dedicated IPv4, No IPv6 Inventory: 9 assigned, 0 available Expires: 10 Nov 2025 Renew: No How To Apply For Your Free VPS Please post in one of FOSSVPS' current threads on"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Ephemeral",
+        "snippet": "PS. If your issue requires privacy, please PM @Not_Oles. Rules and Warnings Free and open source software only. White hat only. Not for commercial use. No service level agreement. Ephemeral. Could disappear at any moment! Clueless™ Administrator! Volunteering FOSSVPS could use volunteers to help with this website, server administration, processing applications, and s"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "VPS creation tool. Thanks to @AuroraZero and YetiNode for steadfast friendship and reliable hosting for this website. About This Site Green and orange (amber) text is used here in memory of 1980s and 1990s monochrome monitors, such as the IBM 5151 and the DEC VT420. About @Not_Oles @Not_Oles is the founder of FOSSVPS.org, FreeVPS.org, and MetalVPS.com. In real lif"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "bandwidth",
+        "snippet": "n source software developers only. White hat only. Not for commercial use. No service level agreement but we are pretty good . Don't be a dick rules No excessive high cpu, disk or bandwidth Services Tom's Original site Server status Services We offer VPS: 2VCPU, 4GiB Ram and 64GiB HDD Dual stack NAT + IPv6 /128 or /96 Location dependent IPv4 very limited OS: Debian,"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "timeout",
+        "snippet": "T,v)||h))return T.abort();if(u=\"abort\",b.add(v.complete),T.done(v.success),T.fail(v.error),c=Wt(Pt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "timeout",
+        "snippet": "v.complete),T.done(v.success),T.fail(v.error),c=Wt(Pt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||(h=!0,d&&C.clearTimeout(d),c=void 0,p=r||\"\",T"
+      },
+      {
+        "source_file": "chunks/assets_js_jquery.min.js",
+        "match": "timeout",
+        "snippet": ".done(v.success),T.fail(v.error),c=Wt(Pt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||(h=!0,d&&C.clearTimeout(d),c=void 0,p=r||\"\",T.readyState=0"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "chunks/assets_js_jquery.scrollex.min.js",
+        "match": "github",
+        "snippet": "/* jquery.scrollex v0.2.1 | (c) @ajlkn | github.com/ajlkn/jquery.scrollex | MIT licensed */ !function(t){function e(t,e,n){return\"string\"==typeof t&&(\"%\"==t.slice(-1)?t=parseInt(t.substring(0,t.length-1))/100*e:\"vh\"==t.slice(-"
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://fossvps.org/",
+      "text": "FOSSVPS The Free Open Source Software Virtual Private Server (FOSSVPS) was conceived in August 2025 by Not_Oles (Tom) a very well known figure on LET and LES. Its purpose to provide free virtual private servers (\"VPSes\") to friendly and helpful members of Low End Talk and Low End Spirit. In October 2025 Tom asked msatt (Mike) if he would like to take the servers and install Proxmox on them to make configuration and building more streamlined. A little more detail To obtain a free server ideally you should Be developing Open Source Software. Have a good reputation on the forums. If you are unknown how can we trust you? The basic rules are Free and open source software developers only. White hat only. Not for commercial use. No service level agreement but we are pretty good . Don't be a dick rules No excessive high cpu, disk or bandwidth Services Tom's Original site Server status Services We offer VPS: 2VCPU, 4GiB Ram and 64GiB HDD Dual stack NAT + IPv6 /128 or /96 Location dependent IPv4 very limited OS: Debian, Ubuntu and Alpine Locations DE Frankfurt (de11) courtesy of ST-Hosting till 1st Feb 2028 Moldova Chisinau (mol1) courtesy of Alexhost till 30th January 2027 Romania Bucharest (buc2) courtesy of Hosteroid till 17th October 2026 US Buffalo (us1) Courtesy of MSATT till 22nd November 2026 US Buffalo (us1a) Courtesy of JetNode till 30th January 2027 US Los Angeles (us2) Courtesy of MSATT till 21st December 2026 Home Server status © FOSSVPS"
+    },
+    {
+      "url": "https://fossvps.org/green_site.html",
+      "text": "FOSSVPS Welcome to FOSSVPS! We Give Away Open Source Virtual Private Servers October 17, 2025 Update From https://lowendtalk.com/discussion/comment/4539828/#Comment_4539828 Thanks to Alexhost, Onlyservers, Hosteroid, and @fmxm for greatly appreciated server donations! The FOSSVPS.org domain has been pushed to @msatt. The Onlyservers and Hosteroid accounts have been transferred to @msatt. The Alexhost account will be transferred; please see further information below. The existing balance of financial contributions has been applied to extending the registration term of the FOSSVPS.org domain until July 23, 2031. @msatt has taken over leadership of FOSSVPS. @igctt, @shayneeo, and @pixia1234 have joined the FOSSVPS Team. I'm still here, but unofficially, and only as a friend. The Team's plan, if I understand correctly, is to install Proxmox and to administer the VPSes with Proxmox going forward. The first install will be on Hosteroid Bucharest within the next few days. On Thursday, October 23, Onlyservers London will be wiped and reinstalled with Proxmox, and the existing VPSes recreated. There is not yet a date set to change the Alexhost Chisinau server. For a short time I will continue to administer Alexhost Chisinau. But, soon, Chisinau also is expected to be wiped, transitioned to Proxmox, and the FOSSVPS Team will take over administration. There is no present plan to change anything on @fmxm Los Angeles, because this server's final expiration is coming up on November 10. I am beyond delighted to see our community's enthusiasm for Proxmox, and for the substantial effort being invested by @msatt and the Members of the FOSSVPS Team. I am especially happy to see Hosteroid and Alexhost posting here in the FOSSVPS thread. To me, it's lovely when everyone is here together! Hooray for FOSSVPS! ❤️ ⭐ About FOSSVPS Following in the footsteps of Free Code Camp, the Free Software Foundation, the GNU Project, FreeBSD, NetBSD, OpenBSD, and the Linux kernel, FOSSVPS exists to help people learn about computer operating systems and how websites and internet servers work. FOSSVPS provides free virtual private servers (\"VPSes\") to friendly and helpful members of Low End Talk, Low End Spirit, and Nodeseek. FOSSVPS is only two months old! You can read FOSSVPS' First Month Report covering our first month's achievements and plans for the near future. FOSSVPS' Second Month Report is available here. FOSSVPS Server Node Sponsors, Specs & Inventory Inventory date: September 28, 2025 VPSes available for assignment: 5 VPSes previously assigned to clients: 47 Chisinau — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4 E5-2680 v2 vCores, 4 GB ECC RAM, 100GB Disk RAID 10, 1Gbps, Dedicated IPv4/32 + IPv6/128 Inventory: 14 assigned, 4 available Expires: 30 Jan 2026 Renew: Maybe Chisinau (IPv6-only) — Alexhost Specs: KVM, Ubuntu 24.04 LTS, 4 E5-2680 v2 vCores, 4 GB ECC RAM, 100GB Disk RAID 10, 1Gbps, IPv6-only/128 Inventory: 12 assigned, 1 available Expires: 30 Jan 2026 Renew: Maybe London — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, Dedicated IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe London (NAT) — OnlyServers Specs: KVM, Debian 12, Xeon Gold 5115, 2 vCores, 4 GB RAM, 50 GB SSD, 10 Gbps, NAT IPv4 Inventory: 6 assigned, 0 available Expires: 25 Jan 2026 Renew: Maybe Los Angeles — @fmxm Specs: KVM, Debian 12, Xeon E3-1230 v6, 2 vCores, 2 GB RAM, 80 GB SSD, 1 Gbps, Dedicated IPv4, No IPv6 Inventory: 9 assigned, 0 available Expires: 10 Nov 2025 Renew: No How To Apply For Your Free VPS Please post in one of FOSSVPS' current threads on Low End Talk, Low End Spirit, or Nodeseek. Please feel free to email @Not_Oles at [this-site] dot org. Getting Started With Your Free VPS Your VPS login credentials will be forwarded by Personal Message (\"PM\") on the forum where you requested your VPS. FOSSVPS recommends that you add an ssh key and disable password authentication. For support, please post in the fo"
+    }
+  ]
+}

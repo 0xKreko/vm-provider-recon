@@ -1,0 +1,37 @@
+{
+  "provider": "Superserve",
+  "slug": "superserve",
+  "pages_fetched": [
+    {
+      "url": "https://www.superserve.ai/pricing/",
+      "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://www.superserve.ai/index.md",
+      "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+    },
+    {
+      "url": "https://docs.superserve.ai/llms.txt",
+      "file": "providers\\superserve\\docs\\llms.txt",
+      "bytes": 33241
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 0,
+    "specs": 0,
+    "limits": 0,
+    "card_kyc_auth": 0,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [],
+    "specs": [],
+    "limits": [],
+    "card_kyc_auth": [],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": []
+}

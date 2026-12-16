@@ -1,0 +1,37 @@
+{
+  "provider": "E2B",
+  "slug": "e2b",
+  "pages_fetched": [
+    {
+      "url": "https://e2b.dev/pricing",
+      "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://e2b.dev/pricing.md",
+      "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+    },
+    {
+      "url": "https://docs.e2b.dev/llms.txt",
+      "file": "providers\\e2b\\docs\\llms.txt",
+      "bytes": 50774
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 0,
+    "specs": 0,
+    "limits": 0,
+    "card_kyc_auth": 0,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [],
+    "specs": [],
+    "limits": [],
+    "card_kyc_auth": [],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": []
+}

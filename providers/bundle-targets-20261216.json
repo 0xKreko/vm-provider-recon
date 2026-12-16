@@ -1,0 +1,98 @@
+[
+  {
+    "provider": "Zode",
+    "slug": "zode",
+    "html_pages": [
+      "https://zode.dev/",
+      "https://console.zode.dev/",
+      "https://docs.zode.dev/pricing",
+      "https://docs.zode.dev/concepts/sandboxes"
+    ],
+    "docs_urls": [
+      "https://docs.zode.dev/llms-full.txt",
+      "https://zode.dev/compare.md",
+      "https://zode.dev/agents.md",
+      "https://zode.dev/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Runloop",
+    "slug": "runloop",
+    "html_pages": [
+      "https://runloop.ai/pricing"
+    ],
+    "docs_urls": [
+      "https://docs.runloop.ai/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "E2B",
+    "slug": "e2b",
+    "html_pages": [
+      "https://e2b.dev/pricing"
+    ],
+    "docs_urls": [
+      "https://e2b.dev/pricing.md",
+      "https://docs.e2b.dev/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Blaxel",
+    "slug": "blaxel",
+    "html_pages": [
+      "https://blaxel.ai/pricing"
+    ],
+    "docs_urls": [
+      "https://docs.blaxel.ai/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Superserve",
+    "slug": "superserve",
+    "html_pages": [
+      "https://www.superserve.ai/pricing/"
+    ],
+    "docs_urls": [
+      "https://www.superserve.ai/index.md",
+      "https://docs.superserve.ai/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Freestyle",
+    "slug": "freestyle",
+    "html_pages": [
+      "https://www.freestyle.sh/pricing"
+    ],
+    "docs_urls": [
+      "https://www.freestyle.sh/pricing.md",
+      "https://www.freestyle.sh/docs/vms/pricing-and-limits.md"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Fly.io Sprites",
+    "slug": "fly-io-sprites",
+    "html_pages": [
+      "https://fly.io/docs/sprites/"
+    ],
+    "docs_urls": [
+      "https://fly.io/pricing.md",
+      "https://fly.io/sprites.md"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "FOSSVPS",
+    "slug": "fossvps",
+    "html_pages": [
+      "https://fossvps.org/"
+    ],
+    "docs_urls": [],
+    "follow_same_origin_links": true
+  }
+]

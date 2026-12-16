@@ -1,0 +1,370 @@
+---
+agent:
+  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+  endpoint: https://docs.superserve.ai/.well-known/search?q={query}
+  method: GET
+  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.superserve.ai/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# Pause, resume, and delete
+
+> Manage sandbox state - pause to save compute costs, resume on demand, delete when you're done.
+
+A sandbox transitions between two long-lived states:
+
+* **`active`** - VM is running, processes executing, compute billed
+* **`paused`** - VM paused, state persisted to disk, no compute billed
+
+You may also see these short-lived states:
+
+* **`starting`** - a new sandbox is booting. `create()` returns once the sandbox is `active`, so you see `starting` only when another caller lists or reads the sandbox during boot. `connect()` waits until the sandbox is `active`.
+* **`pausing`** - the sandbox is being checkpointed.
+* **`resuming`** - a paused sandbox is being restored to `active`.
+* **`migrating`** - the platform is moving a paused sandbox. This state is temporary. Calls that need the running sandbox, such as `connect()`, can fail with `ConflictError` (`409`) until it ends, so retry shortly.
+
+`connect()` and `resume()` wait a pause out for you; a pause still finishing after that wait answers `409` with code `sandbox_pausing` and a `Retry-After` header, so retry shortly. **`failed`** indicates the sandbox can't run, for example because it couldn't start or resume, or its VM stopped unexpectedly; the entry remains until you delete it. Deletion destroys the sandbox; `GET /sandboxes/{sandbox_id}` then returns `404`. To find out whether a `404` means deleted or unknown, see [Check whether a sandbox was deleted](#check-whether-a-sandbox-was-deleted).
+
+```
+starting  →  active  →  pausing  →  paused  →  resuming  →  active
+paused  →  migrating  →  active
+starting or resuming  →  failed
+any state  →  deleted
+```
+
+## Pause
+
+`pause()` checkpoints the full VM state (memory, processes, filesystem) to disk and stops billing for compute. It returns once the pause is accepted and the sandbox finishes pausing on its own; pass `wait: true` / `wait=True` to return once the sandbox is `paused`. A waited pause is a single request the server holds until the pause lands, so in the usual case the SDK does not poll. The call still blocks until the sandbox is `paused`, up to `timeoutMs` / `timeout` (default 5 minutes). If that limit passes first, the call throws `TimeoutError` (TypeScript) or `SandboxTimeoutError` (Python), and the pause finishes in the background.
+
+`pause()` needs an `active` sandbox. On a sandbox that is already `pausing` or `paused`, it throws `ConflictError` (`409`), with or without `wait`. It does not wait for the earlier pause to finish.
+
+```typescript TypeScript {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+import { Sandbox } from "@superserve/sdk"
+
+const sandbox = await Sandbox.create({ name: "long-job" })
+
+await sandbox.pause()
+// or, to return only once the sandbox is paused:
+// await sandbox.pause({ wait: true })
+// and to stop waiting after 1 minute:
+// await sandbox.pause({ wait: true, timeoutMs: 60_000 })
+```
+
+```python Python {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+from superserve import Sandbox
+
+sandbox = Sandbox.create(name="long-job")
+
+sandbox.pause()
+# or, to return only once the sandbox is paused:
+# sandbox.pause(wait=True)
+# and to stop waiting after 1 minute:
+# sandbox.pause(wait=True, timeout=60)
+```
+
+## Resume
+
+`resume()` restores a `paused` sandbox you already hold a reference to. Processes pick up where they left off. On a sandbox that is already `active`, `resume()` throws `ConflictError` (`409`).
+
+```typescript TypeScript {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+import { Sandbox } from "@superserve/sdk"
+
+const sandbox = await Sandbox.create({ name: "long-job" })
+await sandbox.pause()
+await sandbox.resume()
+await sandbox.commands.run("ls /tmp")
+```
+
+```python Python {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+from superserve import Sandbox
+
+sandbox = Sandbox.create(name="long-job")
+sandbox.pause()
+sandbox.resume()
+sandbox.commands.run("ls /tmp")
+```
+
+> [!TIP]
+>
+> `Sandbox.connect()` and `commands.run()` auto-resume a sandbox whose state is `paused`. While the state is still `pausing`, `commands.run()` does not resume it and fails after about 30 seconds with `TimeoutError` (TypeScript) or `SandboxTimeoutError` (Python). This can happen right after `pause()` returns, or when a command starts as an auto-pause takes effect. To run commands soon after a pause, use `pause({ wait: true })` / `pause(wait=True)`, or call `Sandbox.connect()` first. `connect()` and `resume()` also work while the state is `pausing`.
+
+After a resume, keep using the same `sandbox` — your `commands` and `files` calls keep working with no changes on your side.
+
+## Kill
+
+`kill()` deletes the sandbox and all its resources. It's idempotent - deleting an already-deleted sandbox is a no-op that swallows the `404`.
+
+In Python, some methods on the `sandbox` object you killed, including `get_info()`, `pause()`, and `update()`, raise `SandboxError` without sending a request, instead of the `404` `NotFoundError`.
+
+```typescript TypeScript {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+import { Sandbox } from "@superserve/sdk"
+
+const sandbox = await Sandbox.create({ name: "one-shot" })
+
+await sandbox.kill()
+```
+
+```python Python {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+from superserve import Sandbox
+
+sandbox = Sandbox.create(name="one-shot")
+
+sandbox.kill()
+```
+
+## Kill without an instance
+
+In serverless contexts you often don't have the `sandbox` - just the ID. Use `killById` / `kill_by_id` to delete it anyway.
+
+```typescript TypeScript {3} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+import { Sandbox } from "@superserve/sdk"
+
+await Sandbox.killById("7a3f2b8c-1234-...")
+```
+
+```python Python {3} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+from superserve import Sandbox
+
+Sandbox.kill_by_id("7a3f2b8c-1234-...")
+```
+
+## Check whether a sandbox was deleted
+
+After a delete, `GET /sandboxes/{sandbox_id}` returns `404`, the same answer as for an ID that never existed. When you keep sandbox IDs in your own records, send them to [`POST /sandboxes/lookup`](https://docs.superserve.ai/api-reference/sandboxes/look-up-the-status-of-a-batch-of-sandboxes) to find out which ones still exist. The SDKs and the CLI do not have a method for this endpoint yet, so call the REST API.
+
+Send your API key in the `X-API-Key` header to the API URL for your key's region (see [API key](https://docs.superserve.ai/api-key.md)), with up to 1,000 IDs in `sandbox_ids`. The key needs the same access as listing the team's sandboxes; otherwise the request fails with `403`. The example uses `https://api.superserve.ai`, the API URL for `ss_live_use_` keys and keys without a region. For an `ss_live_usw_` key, use `https://api-usw.superserve.ai`.
+
+```bash theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+curl -X POST https://api.superserve.ai/sandboxes/lookup \
+  -H "X-API-Key: $SUPERSERVE_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"sandbox_ids": ["38130fc9-d591-495f-9d6a-47432c08dff0", "ca62de90-aede-40c0-a2c9-748cc3414928", "00000000-0000-4000-8000-000000000000"]}'
+```
+
+```json theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+{
+  "sandboxes": [
+    { "id": "38130fc9-d591-495f-9d6a-47432c08dff0", "status": "active" },
+    { "id": "ca62de90-aede-40c0-a2c9-748cc3414928", "status": "deleted" }
+  ],
+  "unknown": ["00000000-0000-4000-8000-000000000000"]
+}
+```
+
+Each UUID you send appears once, in one of two lists:
+
+* **Exists**: the ID is in `sandboxes` with its current status, for example `active`, `paused`, or `failed`.
+* **Deleted**: the ID is in `sandboxes` with status `deleted`.
+* **Unknown**: the ID is in `unknown`. Your team has no sandbox with that ID in the region you sent the request to. The sandbox was never created, belongs to another team, or was created in another region. The response does not show whether another team's sandbox exists. To check IDs from another region, send them to that region's API URL with a key for that region.
+
+Entries in `sandboxes` can be in any order, so match them by `id`. The API can return the `id` in a different form from the one you sent (bare UUID or region-tagged `sb-<region>-<uuid>`), so compare the UUID part without regard to case. IDs in `unknown` come back as you sent them, in request order. Each UUID appears once in the response, even if you send it more than once or in both forms; in `unknown`, only the first form you sent comes back, so match `unknown` by UUID too. Every entry you send counts toward the 1,000 limit.
+
+The request fails with `400` and code `bad_request` when the body is not valid JSON, or `sandbox_ids` is empty or missing, has more than 1,000 entries, or contains a value the API cannot read as a sandbox ID. To check more than 1,000 IDs, send them in batches.
+
+## Update without an instance
+
+Use `updateById` / `update_by_id` to change a sandbox when you have only its ID. Unlike `connect()`, it does not resume the sandbox: a paused sandbox stays paused. It takes the same options as `update()`, such as `metadata` (replaces the whole map), `timeoutSeconds`, `idleTimeoutSeconds`, `autoDeleteSeconds`, and `network`. Pass `null` / `None` to clear a timeout or the auto-delete window.
+
+```typescript TypeScript {3-7} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+import { Sandbox } from "@superserve/sdk"
+
+await Sandbox.updateById("7a3f2b8c-1234-...", {
+  metadata: { stage: "archived" },
+  autoDeleteSeconds: 86400, // delete after 1 day of continuous pause
+  idleTimeoutSeconds: null, // turn idle pausing off
+})
+```
+
+```python Python {3-8} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+from superserve import Sandbox
+
+Sandbox.update_by_id(
+    "7a3f2b8c-1234-...",
+    metadata={"stage": "archived"},
+    auto_delete_seconds=86400,  # delete after 1 day of continuous pause
+    idle_timeout_seconds=None,  # turn idle pausing off
+)
+```
+
+> [!NOTE]
+>
+> `network` changes need an `active` sandbox. On a paused sandbox, the call fails with `ConflictError`. Resume the sandbox first, or use `connect()` and `update()`.
+
+## Auto-pause
+
+Set `timeoutSeconds` to auto-pause a sandbox after it has been active for that long. Pausing checkpoints its state and stops compute billing, so a sandbox you forget about won't keep running and billing. It isn't deleted; once it is `paused`, the next `commands.run()`, file operation, or `connect()` resumes it where it left off. A command that starts while the sandbox is still `pausing` can fail (see the tip under [Resume](#resume)).
+
+```typescript TypeScript {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+import { Sandbox } from "@superserve/sdk"
+
+const sandbox = await Sandbox.create({
+  name: "worker",
+  timeoutSeconds: 3600, // auto-pause after 1h of active time
+})
+```
+
+```python Python {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+from superserve import Sandbox
+
+sandbox = Sandbox.create(
+    name="worker",
+    timeout_seconds=3600,  # auto-pause after 1h of active time
+)
+```
+
+The timeout is scoped to the current active session:
+
+* It's a cap on active time, not idle time. Running work doesn't reset it, so a task still going when the window elapses is paused mid-run. Size it for your longest active session.
+* Each resume starts a fresh window.
+* The sandbox is paused, not deleted. Resume restores full memory and filesystem.
+* Leave it unset (the default) to disable auto-pause; the sandbox stays active until you pause or kill it.
+
+Set or clear it on an existing sandbox:
+
+```typescript TypeScript theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+await sandbox.update({ timeoutSeconds: 900 }) // auto-pause after 15m active
+await sandbox.update({ timeoutSeconds: null }) // disable auto-pause
+```
+
+```python Python theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+sandbox.update(timeout_seconds=900)  # auto-pause after 15m active
+sandbox.update(timeout_seconds=None)  # disable auto-pause
+```
+
+## Idle timeout
+
+Set `idleTimeoutSeconds` to auto-pause a sandbox after this many seconds with no activity. Unlike `timeoutSeconds`, the idle timeout never pauses a sandbox while a request or connection to it is open. Use it for a sandbox that must stay active while someone works in it and stop billing when it goes quiet.
+
+```typescript TypeScript {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+import { Sandbox } from "@superserve/sdk"
+
+const sandbox = await Sandbox.create({
+  name: "dev-box",
+  idleTimeoutSeconds: 600, // auto-pause after 10m with no activity
+})
+```
+
+```python Python {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+from superserve import Sandbox
+
+sandbox = Sandbox.create(
+    name="dev-box",
+    idle_timeout_seconds=600,  # auto-pause after 10m with no activity
+)
+```
+
+```bash CLI theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+superserve sandbox create --name dev-box --idle-timeout 10m  # 1m to 7d
+```
+
+> [!NOTE]
+>
+> Requires SDK 0.11.6+ (`@superserve/sdk` and `superserve`), CLI 2.1.2+, and MCP 0.3.4+ (`@superserve/mcp`). Older TypeScript SDK versions ignore `idleTimeoutSeconds` and show no error.
+
+These count as activity and keep the sandbox active:
+
+* A running command, including a `commands.run()` call that streams output for a long time.
+* An open terminal or command stream, even when nothing is typed.
+* File reads, writes, and directory listings, and saved-snapshot captures.
+* Desktop actions, such as screenshots, clicks, and typing.
+* Traffic to the sandbox's preview URLs.
+
+These don't count as activity:
+
+* Outbound traffic from the sandbox, such as downloads or calls to other APIs.
+* A background process started with `nohup` or `&`. After the command that started it returns, the process does not keep the sandbox active.
+* CPU or disk activity on its own.
+* Changes to the sandbox's settings, such as metadata or egress rules.
+
+> [!WARNING]
+>
+> Background jobs and outbound-only workloads, such as an agent loop that only calls external APIs, do not keep the sandbox active. The idle timeout can pause the sandbox while this work runs. For this kind of work, use `timeoutSeconds` or leave the idle timeout unset.
+
+The sandbox pauses shortly after the idle timeout expires. As with any pause, Superserve checkpoints the memory and filesystem, and the next `commands.run()`, file operation, or `connect()` resumes the sandbox where it stopped. Each resume restarts the idle count. The value can be 60 to 604800 seconds (7 days). By default, the idle timeout is unset, and the sandbox never pauses for being idle.
+
+> [!NOTE]
+>
+> A raw HTTP request that uses `X-Access-Token` does not resume a paused sandbox. It fails with a `503` error (`sandbox_unavailable`). Call `POST /sandboxes/{sandbox_id}/activate` first, then send the request with the returned access token.
+
+`idleTimeoutSeconds` and `timeoutSeconds` are independent. Whichever expires first pauses the sandbox. Use both to pause an inactive sandbox and also cap a session that never goes quiet.
+
+Set, clear, or read the idle timeout on an existing sandbox. When the idle timeout is off, the current value is `undefined` (TypeScript) or `None` (Python):
+
+```typescript TypeScript theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+await sandbox.update({ idleTimeoutSeconds: 900 }) // auto-pause after 15m with no activity
+await sandbox.update({ idleTimeoutSeconds: null }) // turn idle pausing off
+const { idleTimeoutSeconds } = await sandbox.getInfo() // current value
+```
+
+```python Python theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+sandbox.update(idle_timeout_seconds=900)  # auto-pause after 15m with no activity
+sandbox.update(idle_timeout_seconds=None)  # turn idle pausing off
+idle_timeout = sandbox.get_info().idle_timeout_seconds  # current value
+```
+
+```bash CLI theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+superserve sandbox update dev-box --idle-timeout 15m   # auto-pause after 15m with no activity
+superserve sandbox update dev-box --idle-timeout none  # turn idle pausing off
+superserve sandbox get dev-box                         # shows "Idle timeout: 15m" or "none"
+```
+
+A new value takes effect immediately. If the new value is shorter than the time the sandbox has already been idle, the sandbox pauses shortly after the change.
+
+## Auto-delete
+
+By default a paused sandbox is kept forever. Set `autoDeleteSeconds` to delete it once it has been continuously paused for that long. This suits short-lived or unattended sandboxes: scheduled jobs, one-off experiments, or agent sessions that never get an explicit `kill()`.
+
+```typescript TypeScript {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+import { Sandbox } from "@superserve/sdk"
+
+const sandbox = await Sandbox.create({
+  name: "scratch-job",
+  autoDeleteSeconds: 3600, // delete after 1h of continuous pause
+})
+```
+
+```python Python {5} theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+from superserve import Sandbox
+
+sandbox = Sandbox.create(
+    name="scratch-job",
+    auto_delete_seconds=3600,  # delete after 1h of continuous pause
+)
+```
+
+The countdown is tied to the paused state:
+
+* Pause starts it and resume cancels it. Pausing again starts a fresh window, so a sandbox in use is never deleted.
+* `0` deletes the sandbox as soon as it pauses.
+* While paused, the sandbox's info includes `autoDeleteAt`, the exact deletion time.
+* Maximum window: 30 days.
+
+You can also set or clear the window on an existing sandbox:
+
+```typescript TypeScript theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+// Arm: delete after 1h of continuous pause. On an already-paused sandbox
+// the countdown starts now, so you always get the full window.
+await sandbox.update({ autoDeleteSeconds: 3600 })
+
+// Disarm: keep the sandbox until explicitly killed.
+await sandbox.update({ autoDeleteSeconds: null })
+```
+
+```python Python theme={"theme":{"light":"github-light","dark":"github-dark-default"}}
+# Arm: delete after 1h of continuous pause. On an already-paused sandbox
+# the countdown starts now, so you always get the full window.
+sandbox.update(auto_delete_seconds=3600)
+
+# Disarm: keep the sandbox until explicitly killed.
+sandbox.update(auto_delete_seconds=None)
+```
+
+> [!TIP]
+>
+> Pair `autoDeleteSeconds` with `timeoutSeconds` or `idleTimeoutSeconds`: the timeout pauses the sandbox, then the auto-delete window cleans it up. A sandbox that never pauses is never auto-deleted.
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

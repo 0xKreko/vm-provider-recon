@@ -1,0 +1,3 @@
+# Keep raw downloaded HTML and minified JS chunks local; track extracted.json and official .md docs
+providers/*/bundle/chunks/
+providers/*/bundle/*.html

@@ -1,0 +1,920 @@
+{
+  "provider": "Blaxel",
+  "slug": "blaxel",
+  "pages_fetched": [
+    {
+      "url": "https://blaxel.ai/pricing",
+      "file": "page_1.html",
+      "bytes": 162184
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://docs.blaxel.ai/llms.txt",
+      "file": "providers\\blaxel\\docs\\llms.txt",
+      "bytes": 96137
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://blaxel.ai/_astro/page.B9z3XYQ5.js",
+      "file": "_astro_page.B9z3XYQ5.js",
+      "bytes": 2478
+    },
+    {
+      "url": "https://blaxel.ai/_astro/Header.astro_astro_type_script_index_0_lang.DeGL16qD.js",
+      "file": "_astro_Header.astro_astro_type_script_index_0_lang.DeGL16qD.js",
+      "bytes": 4892
+    },
+    {
+      "url": "https://blaxel.ai/_astro/CookieBanner.astro_astro_type_script_index_0_lang.Dxx11woV.js",
+      "file": "_astro_CookieBanner.astro_astro_type_script_index_0_lang.Dxx11woV.js",
+      "bytes": 2136
+    },
+    {
+      "url": "https://blaxel.ai/_astro/PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+      "file": "_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+      "bytes": 290233
+    }
+  ],
+  "match_counts": {
+    "pricing": 46,
+    "specs": 53,
+    "limits": 54,
+    "card_kyc_auth": 11,
+    "api_endpoints": 7
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "es Migrate sandbox code from other providers to Blaxel. Status Real-time platform health and incident updates. Changelog Latest platform updates and release notes. Get started for free Spin up your first sandbox in under a second. Start building Company [COMPANY] About us Our mission, team, and the story behind Blaxel. Careers Join the team building infrastructu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "and developer tools that connect to Blaxel. Security and compliance How we protect your data and meet enterprise requirements. Contact Get in touch with our team. Get started for free Spin up your first sandbox in under a second. Start building Pricing Sign in Get started Sign in Get started Platform [COMPUTE] Sandboxes MicroVMs that boot in milliseconds and re"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "eloper tools that connect to Blaxel. Security and compliance How we protect your data and meet enterprise requirements. Contact Get in touch with our team. Pricing Get started for free Spin up your first sandbox in under a second. Start building Pricing that pays for active compute, not for standby Because Blaxel scales sandboxes to zero the second they're idle"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00",
+        "snippet": "ry state in just 25 milliseconds, teams run up to 70% more cost-effectively in practice. Show full rates Talk to sales Pay as-you-go Usage-based pricing with infinite scalability. $0.00 + USAGE Up to $200 in free credits Access to all Blaxel products Tier system for higher limits, up to 100,000+ sandboxes Full observability suite Community support on Discord Show"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$200",
+        "snippet": "milliseconds, teams run up to 70% more cost-effectively in practice. Show full rates Talk to sales Pay as-you-go Usage-based pricing with infinite scalability. $0.00 + USAGE Up to $200 in free credits Access to all Blaxel products Tier system for higher limits, up to 100,000+ sandboxes Full observability suite Community support on Discord Show full rates Start f"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "onds, teams run up to 70% more cost-effectively in practice. Show full rates Talk to sales Pay as-you-go Usage-based pricing with infinite scalability. $0.00 + USAGE Up to $200 in free credits Access to all Blaxel products Tier system for higher limits, up to 100,000+ sandboxes Full observability suite Community support on Discord Show full rates Start for free"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "vely in practice. Show full rates Talk to sales Pay as-you-go Usage-based pricing with infinite scalability. $0.00 + USAGE Up to $200 in free credits Access to all Blaxel products Tier system for higher limits, up to 100,000+ sandboxes Full observability suite Community support on Discord Show full rates Start for free Custom For dedicated and custom deployments"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "free credits Access to all Blaxel products Tier system for higher limits, up to 100,000+ sandboxes Full observability suite Community support on Discord Show full rates Start for free Custom For dedicated and custom deployments. Contact us for a quote. All features of Pay-as-you-go, plus: Up to 256 GB RAM per sandbox or job Private network connectivity Bring yo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "As Custom hardware options Talk to us Trusted by Polsia, Webflow, Shortwave, and hundreds of other autonomous agent systems. [TECHNICAL DEEP DIVE] How it works View the rate table $0 compute costs on standby The runtime auto-suspends when idle, and suspended time never counts toward active CPU. Same unit rates, lower bills Up to 70% more cost-effective through"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "when idle, and suspended time never counts toward active CPU. Same unit rates, lower bills Up to 70% more cost-effective through scale-down and consumption optimization. Start for free Up to $200 in free credits. Spin up your first sandbox in under a second. Scale with quotas Grow to 100,000+ concurrent sandboxes with tier-based quotas. [RATES] Rate table Comput"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$200",
+        "snippet": "and suspended time never counts toward active CPU. Same unit rates, lower bills Up to 70% more cost-effective through scale-down and consumption optimization. Start for free Up to $200 in free credits. Spin up your first sandbox in under a second. Scale with quotas Grow to 100,000+ concurrent sandboxes with tier-based quotas. [RATES] Rate table Compute Storage N"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ended time never counts toward active CPU. Same unit rates, lower bills Up to 70% more cost-effective through scale-down and consumption optimization. Start for free Up to $200 in free credits. Spin up your first sandbox in under a second. Scale with quotas Grow to 100,000+ concurrent sandboxes with tier-based quotas. [RATES] Rate table Compute Storage Network C"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "and consumption optimization. Start for free Up to $200 in free credits. Spin up your first sandbox in under a second. Scale with quotas Grow to 100,000+ concurrent sandboxes with tier-based quotas. [RATES] Rate table Compute Storage Network Compute Give a computer to your agent. Persistent environments that idle to zero, resume in about 25ms, and scale instantl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000115",
+        "snippet": "sandbox spends actively running, billed by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.20",
+        "snippet": "le: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Batch Jobs Spawn thousands of tasks across individual, isolated sandbo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.045",
+        "snippet": "orage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Batch Jobs Spawn thousands of tasks across individual, isolated sandboxes in seconds on an elastic backbone. Resource / Item Description Rate Compute runtime Active c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000006",
+        "snippet": "al, isolated sandboxes in seconds on an elastic backbone. Resource / Item Description Rate Compute runtime Active compute across every task in a job, billed by the memory it uses. $0.000006 / GB RAM · second Cron jobs Schedule recurring jobs to run on a cron expression. Included Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB ·"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.045",
+        "snippet": "es. $0.000006 / GB RAM · second Cron jobs Schedule recurring jobs to run on a cron expression. Included Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Agent Runtime A session-first, fully stateful runtime for long-running agents that run for hours and hand off cleanly. Resource / Item Description Rate Agent compute"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000007",
+        "snippet": "vate network as your agents. Tool calls never leave Blaxel. Resource / Item Description Rate Compute runtime Active compute while an MCP server runs, billed by the memory it uses. $0.000007 / GB RAM · second Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Storage Give your agents lasting memory. Files, state, and contex"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.045",
+        "snippet": "time Active compute while an MCP server runs, billed by the memory it uses. $0.000007 / GB RAM · second Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Storage Give your agents lasting memory. Files, state, and context that survive restarts, resumes, and redeploys, from one session to years of retention. Agent Drive"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "s sandboxes, with storage that scales automatically. Resource / Item Description Rate Data stored Data persisted on a drive, available concurrently across your fleet of sandboxes. Free during beta Data operations Read and write operations against a drive, optimized for high-concurrency small-file access. Free during beta Volumes Durable, block-storage-backed mou"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "vailable concurrently across your fleet of sandboxes. Free during beta Data operations Read and write operations against a drive, optimized for high-concurrency small-file access. Free during beta Volumes Durable, block-storage-backed mounts that retain agent data for years with a fully redundant solution. Resource / Item Description Rate Provisioned capacity Bi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.12",
+        "snippet": "ource / Item Description Rate Provisioned capacity Billed on the volume size you provision, for as long as the volume exists, regardless of how much data you actually write in it. $0.12 / GB · month Network Control everything agents can reach. Allow-list outbound traffic, pin a fixed identity, keep credentials out of the sandbox, and route every model call throug"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.25",
+        "snippet": "our sandboxes and applications on your own DNS. Resource / Item Description Rate Fully-qualified domains A validated domain that points to one specific app, such as myapp.acme.co. $0.25 / domain · month Wildcard domains A validated wildcard that covers every subdomain, such as *.acme.co. $20 / domain · month Egress gateways Give sandbox traffic a fixed, dedicated"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "lidated domain that points to one specific app, such as myapp.acme.co. $0.25 / domain · month Wildcard domains A validated wildcard that covers every subdomain, such as *.acme.co. $20 / domain · month Egress gateways Give sandbox traffic a fixed, dedicated identity that upstream systems can allow-list, with no egress layer to run. Resource / Item Description Ra"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "n allow-list, with no egress layer to run. Resource / Item Description Rate Dedicated IPs Dedicated egress IP addresses that route any protocol: HTTP, PostgreSQL, TCP, and beyond. Free during beta Active runtime Active runtime for a dedicated egress gateway. Free during beta Proxy A managed egress proxy that injects secrets in flight, so agents call authenticate"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "icated IPs Dedicated egress IP addresses that route any protocol: HTTP, PostgreSQL, TCP, and beyond. Free during beta Active runtime Active runtime for a dedicated egress gateway. Free during beta Proxy A managed egress proxy that injects secrets in flight, so agents call authenticated APIs without ever holding the credential. Resource / Item Description Rate Da"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "light, so agents call authenticated APIs without ever holding the credential. Resource / Item Description Rate Data processed Outbound data routed and inspected through the proxy. Free during beta LLM gateway One endpoint for every model provider, co-located with your agents to keep latency low. Resource / Item Description Rate Requests routed Model calls routed"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "net egress traffic Outbound traffic from your workloads to the internet. Included [QUOTAS] Scale with our tiers Scale up to 100,000+ concurrent sandboxes Every account starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 5"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "gress traffic Outbound traffic from your workloads to the internet. Included [QUOTAS] Scale with our tiers Scale up to 100,000+ concurrent sandboxes Every account starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tie"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "workloads to the internet. Included [QUOTAS] Scale with our tiers Scale up to 100,000+ concurrent sandboxes Every account starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - -"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "tiers Scale up to 100,000+ concurrent sandboxes Every account starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "oxes Every account starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enh"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ery account starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enhance yo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "unt starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enhance your Pay-a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "rts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enhance your Pay-as-you-"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "ier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enhance your Pay-as-you-go plan with pre"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "tas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enhance your Pay-as-you-go plan with premium f"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enhance your Pay-as-you-go plan with premium features and support. Email support [AD"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enhance your Pay-as-you-go plan with premium features and support. Email support [ADD-ON] $800 / MONTH + 3% OF USAGE Private email support with 24-hour response time during business hours. Dedicated support [ADD"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$800",
+        "snippet": "tact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-ons Enhance your Pay-as-you-go plan with premium features and support. Email support [ADD-ON] $800 / MONTH + 3% OF USAGE Private email support with 24-hour response time during business hours. Dedicated support [ADD-ON] $1,600 / MONTH + 10% OF USAGE A shared Slack channel, live"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1",
+        "snippet": "premium features and support. Email support [ADD-ON] $800 / MONTH + 3% OF USAGE Private email support with 24-hour response time during business hours. Dedicated support [ADD-ON] $1,600 / MONTH + 10% OF USAGE A shared Slack channel, live architecture workshops with our engineers, and access to enterprise features like SAML. HIPAA [ADD-ON] $250 / MONTH Get a s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$250",
+        "snippet": "support [ADD-ON] $1,600 / MONTH + 10% OF USAGE A shared Slack channel, live architecture workshops with our engineers, and access to enterprise features like SAML. HIPAA [ADD-ON] $250 / MONTH Get a signed Business Associate Agreement (BAA) to use Blaxel on our HIPAA-compliant infrastructure. [DEPLOYMENT OPTIONS] Run Blaxel how you want Run Blaxel the way your s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "ements demand. The same runtime, the same 25 millisecond resumes, wherever your workloads need to live. Managed cloud The fastest path to production. Fully managed by Blaxel, with tier-based quotas that scale as you grow. Reach 100,000+ concurrent sandboxes. Private networking Run on Blaxel's managed cloud offering but interconnect your virtual private cloud thr"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "per second",
+        "snippet": "lean).join(`, `);return!!this.instance.capture(`$$client_ingestion_warning`,{$$client_ingestion_warning_message:`posthog-js client rate limited: ${o}. Config is set to ${r} events per second and ${n} events burst limit.`},{skip_client_rate_limiting:!0})}isServerRateLimited(e){let t=this.serverLimits[e||`events`]||!1;return!1!==t&&new Date().getTime()<t}},Ds=z(`[Remote"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "$1",
+        "snippet": "],function(e,...t){return(n,r=0)=>{let i=[],a=n.split(` `),o=Math.min(a.length,r+1e3),s=[];for(let n=r;o>n;n++){let r=a[n];if(r.length>1024)continue;let o=rn.test(r)?r.replace(rn,`$1`):r;if(!o.match(/\\S*Error: /)){for(let n of t){let t=n(o,e);if(t){i.push(t);let e=on(i);if(e){for(let t=s.length-1;t>=0;t--){let n=s[t];if(e.start>=n.start+n.length)break;s.pop()}"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "STORAGE",
+        "snippet": "ds of tasks across sandboxes in seconds. Agent Runtime Soon Session-first, stateful runtime for long-running agents. MCP Servers Run MCP servers as first-class private workloads. [STORAGE] All storage options Give agents memory between runs. Agent Drive Distributed file system that lets agents collaborate in real time. Volumes Durable mounts that retain data for ye"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "cross sandboxes in seconds. Agent Runtime Soon Session-first, stateful runtime for long-running agents. MCP Servers Run MCP servers as first-class private workloads. [STORAGE] All storage options Give agents memory between runs. Agent Drive Distributed file system that lets agents collaborate in real time. Volumes Durable mounts that retain data for years. Sandbox"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "Agent Runtime Soon Session-first, stateful runtime for long-running agents. MCP Servers Run MCP servers as first-class private workloads. [STORAGE] All storage options Give agents memory between runs. Agent Drive Distributed file system that lets agents collaborate in real time. Volumes Durable mounts that retain data for years. Sandbox local filesystem In-memory"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "memory between runs. Agent Drive Distributed file system that lets agents collaborate in real time. Volumes Durable mounts that retain data for years. Sandbox local filesystem In-memory filesystem with snapshots kept until deleted. [NETWORKING] Outbound control Firewalling to allow or deny outbound traffic. Proxy Managed proxy for secret injection and request aud"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "andbox in under a second. Start building Pricing that pays for active compute, not for standby Because Blaxel scales sandboxes to zero the second they're idle and resumes the full memory state in just 25 milliseconds, teams run up to 70% more cost-effectively in practice. Show full rates Talk to sales Pay as-you-go Usage-based pricing with infinite scalability. $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ite Community support on Discord Show full rates Start for free Custom For dedicated and custom deployments. Contact us for a quote. All features of Pay-as-you-go, plus: Up to 256 GB RAM per sandbox or job Private network connectivity Bring your own compute Custom SLAs Custom hardware options Talk to us Trusted by Polsia, Webflow, Shortwave, and hundreds of ot"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Community support on Discord Show full rates Start for free Custom For dedicated and custom deployments. Contact us for a quote. All features of Pay-as-you-go, plus: Up to 256 GB RAM per sandbox or job Private network connectivity Bring your own compute Custom SLAs Custom hardware options Talk to us Trusted by Polsia, Webflow, Shortwave, and hundreds of other"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "gent systems. [TECHNICAL DEEP DIVE] How it works View the rate table $0 compute costs on standby The runtime auto-suspends when idle, and suspended time never counts toward active CPU. Same unit rates, lower bills Up to 70% more cost-effective through scale-down and consumption optimization. Start for free Up to $200 in free credits. Spin up your first sandbox"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "p to $200 in free credits. Spin up your first sandbox in under a second. Scale with quotas Grow to 100,000+ concurrent sandboxes with tier-based quotas. [RATES] Rate table Compute Storage Network Compute Give a computer to your agent. Persistent environments that idle to zero, resume in about 25ms, and scale instantly to 50,000+ concurrent machines. Sandboxes One m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "n under a second. Scale with quotas Grow to 100,000+ concurrent sandboxes with tier-based quotas. [RATES] Rate table Compute Storage Network Compute Give a computer to your agent. Persistent environments that idle to zero, resume in about 25ms, and scale instantly to 50,000+ concurrent machines. Sandboxes One microVM per agent, app, or job. Boot in milliseconds, resum"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "achines. Sandboxes One microVM per agent, app, or job. Boot in milliseconds, resume from standby in about 25ms, and keep full state intact. Resource / Item Description Rate Active CPU Time the sandbox spends actively running, billed by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards act"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "conds, resume from standby in about 25ms, and keep full state intact. Resource / Item Description Rate Active CPU Time the sandbox spends actively running, billed by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesy"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "esume from standby in about 25ms, and keep full state intact. Resource / Item Description Rate Active CPU Time the sandbox spends actively running, billed by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "e the sandbox spends actively running, billed by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment image"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ds actively running, billed by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for fast"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "actively running, billed by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for fast and"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "d by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for fast and repeatable creation. $0.04"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Batch Jobs Spawn thousands of tasks across individual, isolated sandboxes i"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ory and filesystem snapshots that keep suspended sandboxes ready to resume. $0.20 / GB · month Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Batch Jobs Spawn thousands of tasks across individual, isolated sandboxes in seconds on an elastic backbone. Resource / Item Description Rate Compute runtime Active comput"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "across individual, isolated sandboxes in seconds on an elastic backbone. Resource / Item Description Rate Compute runtime Active compute across every task in a job, billed by the memory it uses. $0.000006 / GB RAM · second Cron jobs Schedule recurring jobs to run on a cron expression. Included Images Templated deployment images stored for fast and repeatable crea"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "sandboxes in seconds on an elastic backbone. Resource / Item Description Rate Compute runtime Active compute across every task in a job, billed by the memory it uses. $0.000006 / GB RAM · second Cron jobs Schedule recurring jobs to run on a cron expression. Included Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · mont"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ndboxes in seconds on an elastic backbone. Resource / Item Description Rate Compute runtime Active compute across every task in a job, billed by the memory it uses. $0.000006 / GB RAM · second Cron jobs Schedule recurring jobs to run on a cron expression. Included Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Ag"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "0006 / GB RAM · second Cron jobs Schedule recurring jobs to run on a cron expression. Included Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Agent Runtime A session-first, fully stateful runtime for long-running agents that run for hours and hand off cleanly. Resource / Item Description Rate Agent compute runti"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "e for long-running agents that run for hours and hand off cleanly. Resource / Item Description Rate Agent compute runtime Active compute while an agent session runs, billed by the memory it uses. Coming soon Images Templated deployment images stored for fast and repeatable creation. Coming soon MCP Hosting Run MCP servers as first-class workloads on the same priva"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "on the same private network as your agents. Tool calls never leave Blaxel. Resource / Item Description Rate Compute runtime Active compute while an MCP server runs, billed by the memory it uses. $0.000007 / GB RAM · second Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Storage Give your agents lasting memory. Files"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "as your agents. Tool calls never leave Blaxel. Resource / Item Description Rate Compute runtime Active compute while an MCP server runs, billed by the memory it uses. $0.000007 / GB RAM · second Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Storage Give your agents lasting memory. Files, state, and context tha"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "your agents. Tool calls never leave Blaxel. Resource / Item Description Rate Compute runtime Active compute while an MCP server runs, billed by the memory it uses. $0.000007 / GB RAM · second Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Storage Give your agents lasting memory. Files, state, and context that su"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ve compute while an MCP server runs, billed by the memory it uses. $0.000007 / GB RAM · second Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Storage Give your agents lasting memory. Files, state, and context that survive restarts, resumes, and redeploys, from one session to years of retention. Agent Drive A dis"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "while an MCP server runs, billed by the memory it uses. $0.000007 / GB RAM · second Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Storage Give your agents lasting memory. Files, state, and context that survive restarts, resumes, and redeploys, from one session to years of retention. Agent Drive A distributed filesys"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "by the memory it uses. $0.000007 / GB RAM · second Images Templated deployment images stored for fast and repeatable creation. $0.045 / GB · month Storage Give your agents lasting memory. Files, state, and context that survive restarts, resumes, and redeploys, from one session to years of retention. Agent Drive A distributed filesystem for real-time, multi-agent c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "loys, from one session to years of retention. Agent Drive A distributed filesystem for real-time, multi-agent collaboration. Share files and session context across sandboxes, with storage that scales automatically. Resource / Item Description Rate Data stored Data persisted on a drive, available concurrently across your fleet of sandboxes. Free during beta Data ope"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "of sandboxes. Free during beta Data operations Read and write operations against a drive, optimized for high-concurrency small-file access. Free during beta Volumes Durable, block-storage-backed mounts that retain agent data for years with a fully redundant solution. Resource / Item Description Rate Provisioned capacity Billed on the volume size you provision, for"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Item Description Rate Provisioned capacity Billed on the volume size you provision, for as long as the volume exists, regardless of how much data you actually write in it. $0.12 / GB · month Network Control everything agents can reach. Allow-list outbound traffic, pin a fixed identity, keep credentials out of the sandbox, and route every model call through one"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "after being idle? Sandboxes scale to zero after about 5 seconds of inactivity and resume from standby in roughly 25ms, even after months of being suspended. Does my agent keep its memory between runs? Yes. In-memory filesystem snapshots keep a suspended sandbox ready to resume with all running processes persisted. For guaranteed long-term persistence, attach a Vol"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "cale to zero after about 5 seconds of inactivity and resume from standby in roughly 25ms, even after months of being suspended. Does my agent keep its memory between runs? Yes. In-memory filesystem snapshots keep a suspended sandbox ready to resume with all running processes persisted. For guaranteed long-term persistence, attach a Volume or use Agent Drive, which"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "ere from a few seconds to multiple days. What does it cost to keep an agent on standby? You stop paying for compute while a sandbox is suspended. You only pay the standby snapshot storage rate to keep it ready for instant resume. Infrastructure for autonomous agents. [PLATFORM] Sandboxes Agent Drive Networking Batch Jobs Agent Runtime Model Gateway [DEVELOPERS] Doc"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "le to zero after about 5 seconds of inactivity and resume from standby in roughly 25ms, even after months of being suspended.\"}},{\"@type\":\"Question\",\"name\":\"Does my agent keep its memory between runs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. In-memory filesystem snapshots keep a suspended sandbox ready to resume with all running processes persisted. For gu"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "roughly 25ms, even after months of being suspended.\"}},{\"@type\":\"Question\",\"name\":\"Does my agent keep its memory between runs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. In-memory filesystem snapshots keep a suspended sandbox ready to resume with all running processes persisted. For guaranteed long-term persistence, attach a Volume or use Agent Drive, which"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "t does it cost to keep an agent on standby?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You stop paying for compute while a sandbox is suspended. You only pay the standby snapshot storage rate to keep it ready for instant resume.\"}}]} var e=[...document.querySelectorAll(`[data-rate-link]`)],t=document.querySelector(`[data-rate-indicator]`);function n(){let n=e.find"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": "atch{return}}function rs(){try{return new Date().getTimezoneOffset()}catch{return}}var is={flags:Di,surveys:pi},as=[`cookie`,`localstorage`,`localstorage+cookie`,`sessionstorage`,`memory`],os=e=>`${e}_cookie_identity_change_pending`,ss=e=>{let t=``,n=0;for(let r of e){let e=encodeURIComponent(JSON.stringify(r).slice(1,-1)).length;if(n+e>1e3)break;t+=r,n+=e}return"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "storage",
+        "snippet": "o&&(!e.storageArea||e.storageArea===r?.localStorage)&&e.key){if(e.key!==this.ha){if(this.Yo){let t=No.find(t=>e.key===this.pa(t));t&&this.ga(e.key,t)}}else this.ga(e.key,X)}},W(r,`storage`,this.fa)}}markCrossTabFeatureFlagChanges(e){Object.entries(e).forEach(([e,t])=>{let n=this.ia.get(e);if(!ls(e)||!0===n)return;if(!0===t)return void this.ma(e,!0);let r=new Set(n|"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "storage",
+        "snippet": "w Set(n||[]);t.forEach(e=>r.add(e)),r.size&&this.ma(e,r)})}onCrossTabFeatureFlagChange(e){return this.aa.add(e),()=>this.aa.delete(e)}destroy(){this.fa&&r&&(r.removeEventListener(`storage`,this.fa),this.fa=void 0),this.aa.clear()}ga(e,t,n=!0){if(this.mi)return!1;let r,i;try{if(i=K.Ot(e),M(i)){let e=this.ya(t);return e.storageValue=null,t!==X&&(e.persisted=!1),!1}r="
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": "ict),n,i=!1,a=!1,o=e.persistence.toLowerCase();return o===`localstorage`&&K.Et()?(n=K,a=!0):o===`localstorage+cookie`&&t.Et()?(n=t,a=!0,i=!0):o===`sessionstorage`&&q.Et()?n=q:o===`memory`?n=Fa:o===`cookie`&&G.Et()?(n=G,i=!0):t.Et()?(n=t,a=!0,i=!0):G.Et()?(n=G,i=!0):n=Fa,this.Ko=a,this.Xo=i,n}pa(e){return`${this.ha}__${e}`}da(e){return this.Ko&&!!e.split_storage}pr"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "storage",
+        "snippet": "ookie`||us.forEach(e=>this.refreshKey(e)));let t=!e&&!this.na;t||(this.ra=!1);let n=!!t&&this.Ta();if(this.ra)return void(this.Rr.debug&&R.warn(`skipping persistence write because storage belongs to a different distinct ID`));if(this.Yo)return this.Ua(),void(n&&this.aa.forEach(e=>e()));let r=this.Wa(this.qo,this.ha,this.props,X);r===`written`&&this.Ra(this.props),r"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "storage",
+        "snippet": "a,this.Ga,this.Za,this.Rr.debug)?(i.dirty=!1,r!==X&&(i.persisted=!0),A(a)||(i.fingerprint=a),this.Ko&&(i.storageValue=K.Ot(t)),`written`):(this.Rr.debug&&R.warn(`failed to persist storage entry \"${t}\"; will retry on next save`),`failed`)}remove({keepGroupEntries:e=!1}={}){if(this.Ma(),A(this.Na)||(clearTimeout(this.Na),this.Na=void 0),this.qo.Lt(this.ha,!1),this.qo"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": "ssionTimeoutMs}onSessionId(e){return A(this.Ol)&&(this.Ol=[]),this.Ol.push(e),this.Xt&&e(this.Xt,this.He),()=>{this.Ol=this.Ol.filter(t=>t!==e)}}Wl(){return this.Rr.persistence!==`memory`&&!this.Ml.mi&&q.Et()}Gl(e){e!==this.He&&(this.He=e,this.Wl()&&q.At(this.zl,e))}Zl(){return this.He?this.He:this.Wl()?q.Dt(this.zl):null}Ql(e){let t=this.Al;return!M(t)&&!M(e)&&5e"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": "nfig.cookieless_mode===`on_reject`&&this.consent.isRejected()}_u(){if(this.wu||this.config.reuseAnonymousId||this.config.segment||this.bu())return;let e=this.config.persistence===`memory`||this.config.persistence===`sessionStorage`;if(!e&&!this.config.disable_persistence||this.ku)return;let t,n,r;e?(t=`persistence is set to '${this.config.persistence}'`,n=this.con"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": "istence===`sessionStorage`;if(!e&&!this.config.disable_persistence||this.ku)return;let t,n,r;e?(t=`persistence is set to '${this.config.persistence}'`,n=this.config.persistence===`memory`?`on every page load`:`for every new browser tab or window`,r=`Either set persistence to 'localStorage+cookie', keep this persistence and pass a stable ID through bootstrap.distin"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": "mpression?void 0:gs.GZipJS;let l=this.xu();if(this.persistence=new hs(this.config,l),this.sessionPersistence=this.config.persistence===`sessionStorage`||this.config.persistence===`memory`?this.persistence:new hs(L(L({},this.config),{},{persistence:`sessionStorage`}),l,!1),this.Eu=`ph_`+(this.config.persistence_name||this.config.token)+`_session_registered_properti"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": "},this.config),{},{persistence:`sessionStorage`}),l,!1),this.Eu=`ph_`+(this.config.persistence_name||this.config.token)+`_session_registered_properties`,this.config.persistence!==`memory`&&!l&&q.Et()){let e=q.Dt(this.Eu);E(e)&&e.forEach(e=>{j(e)&&this.Mu.add(e)})}else q.Lt(this.Eu);let u=L({},this.persistence.props),d=L({},this.sessionPersistence.props);this.regis"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": "gister({[e]:t})}Hu(){this.Mu.forEach(e=>{var t;(t=this.sessionPersistence)==null||t.unregister(e)}),this.Mu.clear(),this.mh()}mh(){if(!this.Eu)return;if(this.config.persistence===`memory`||this.sessionPersistence?.mi||!q.Et())return void q.Lt(this.Eu);let e=[];this.Mu.forEach(t=>e.push(t)),e.length>0?q.At(this.Eu,e):q.Lt(this.Eu)}getFeatureFlag(e,t){return this.fe"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "memory",
+        "snippet": ",Sl(e));let _=this.xu();(n=this.persistence)==null||n.update_config(this.config,t,_),this.sessionPersistence=this.config.persistence===`sessionStorage`||this.config.persistence===`memory`?this.persistence:new hs(L(L({},this.config),{},{persistence:`sessionStorage`}),_,!1);let v=this.Du(this.config.debug);var g;F(v)&&(this.config.debug=v),F(this.config.debug)&&(thi"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "free Spin up your first sandbox in under a second. Start building Pricing that pays for active compute, not for standby Because Blaxel scales sandboxes to zero the second they're idle and resumes the full memory state in just 25 milliseconds, teams run up to 70% more cost-effectively in practice. Show full rates Talk to sales Pay as-you-go Usage-based pricing w"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "bflow, Shortwave, and hundreds of other autonomous agent systems. [TECHNICAL DEEP DIVE] How it works View the rate table $0 compute costs on standby The runtime auto-suspends when idle, and suspended time never counts toward active CPU. Same unit rates, lower bills Up to 70% more cost-effective through scale-down and consumption optimization. Start for free Up t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "ective through scale-down and consumption optimization. Start for free Up to $200 in free credits. Spin up your first sandbox in under a second. Scale with quotas Grow to 100,000+ concurrent sandboxes with tier-based quotas. [RATES] Rate table Compute Storage Network Compute Give a computer to your agent. Persistent environments that idle to zero, resume in about 25ms"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "quotas Grow to 100,000+ concurrent sandboxes with tier-based quotas. [RATES] Rate table Compute Storage Network Compute Give a computer to your agent. Persistent environments that idle to zero, resume in about 25ms, and scale instantly to 50,000+ concurrent machines. Sandboxes One microVM per agent, app, or job. Boot in milliseconds, resume from standby in about"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": ". [RATES] Rate table Compute Storage Network Compute Give a computer to your agent. Persistent environments that idle to zero, resume in about 25ms, and scale instantly to 50,000+ concurrent machines. Sandboxes One microVM per agent, app, or job. Boot in milliseconds, resume from standby in about 25ms, and keep full state intact. Resource / Item Description Rate Activ"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "ct. Resource / Item Description Rate Active CPU Time the sandbox spends actively running, billed by its allocated memory (CPU scales automatically). The runtime auto-suspends when idle: suspended time does not count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage Memory and filesystem snapshots that keep suspended sandboxes ready to resume. $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Egress",
+        "snippet": "oints to one specific app, such as myapp.acme.co. $0.25 / domain · month Wildcard domains A validated wildcard that covers every subdomain, such as *.acme.co. $20 / domain · month Egress gateways Give sandbox traffic a fixed, dedicated identity that upstream systems can allow-list, with no egress layer to run. Resource / Item Description Rate Dedicated IPs Dedicat"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "that covers every subdomain, such as *.acme.co. $20 / domain · month Egress gateways Give sandbox traffic a fixed, dedicated identity that upstream systems can allow-list, with no egress layer to run. Resource / Item Description Rate Dedicated IPs Dedicated egress IP addresses that route any protocol: HTTP, PostgreSQL, TCP, and beyond. Free during beta Active runt"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "teways Give sandbox traffic a fixed, dedicated identity that upstream systems can allow-list, with no egress layer to run. Resource / Item Description Rate Dedicated IPs Dedicated egress IP addresses that route any protocol: HTTP, PostgreSQL, TCP, and beyond. Free during beta Active runtime Active runtime for a dedicated egress gateway. Free during beta Proxy A ma"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "ription Rate Dedicated IPs Dedicated egress IP addresses that route any protocol: HTTP, PostgreSQL, TCP, and beyond. Free during beta Active runtime Active runtime for a dedicated egress gateway. Free during beta Proxy A managed egress proxy that injects secrets in flight, so agents call authenticated APIs without ever holding the credential. Resource / Item Descr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "dresses that route any protocol: HTTP, PostgreSQL, TCP, and beyond. Free during beta Active runtime Active runtime for a dedicated egress gateway. Free during beta Proxy A managed egress proxy that injects secrets in flight, so agents call authenticated APIs without ever holding the credential. Resource / Item Description Rate Data processed Outbound data routed a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "bandwidth",
+        "snippet": "vider, co-located with your agents to keep latency low. Resource / Item Description Rate Requests routed Model calls routed through the gateway to any provider. Included Traffic & bandwidth Data moving between your workloads and out to the internet. Resource / Item Description Rate Internal traffic Traffic between workloads on the Blaxel backbone. Included Internet e"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "h Data moving between your workloads and out to the internet. Resource / Item Description Rate Internal traffic Traffic between workloads on the Blaxel backbone. Included Internet egress traffic Outbound traffic from your workloads to the internet. Included [QUOTAS] Scale with our tiers Scale up to 100,000+ concurrent sandboxes Every account starts with free-tier"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "orkloads on the Blaxel backbone. Included Internet egress traffic Outbound traffic from your workloads to the internet. Included [QUOTAS] Scale with our tiers Scale up to 100,000+ concurrent sandboxes Every account starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "sandboxes Every account starts with free-tier quotas. As you top up credits, your tier automatically increases. View all tiers in the console Tier Minimum top-up required Sandbox limit Tier 0 Free 10 Tier 1 $20 / month 50 Tier 2 $50 / month 200 … 7 more tiers … - - Tier 9 Contact us 100,000+ Tiers upgrade automatically with top-ups. [ADD-ONS] Enhance with add-on"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "resumes, wherever your workloads need to live. Managed cloud The fastest path to production. Fully managed by Blaxel, with tier-based quotas that scale as you grow. Reach 100,000+ concurrent sandboxes. Private networking Run on Blaxel's managed cloud offering but interconnect your virtual private cloud through private endpoints, so your data never transits the public"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "and private deployment options are available. Talk to us about our enterprise features. Talk to the team [FAQ] Frequently Asked Questions How fast does an agent resume after being idle? Sandboxes scale to zero after about 5 seconds of inactivity and resume from standby in roughly 25ms, even after months of being suspended. Does my agent keep its memory between r"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "idle",
+        "snippet": "ents.\",\"url\":\"https://blaxel.ai/pricing\"}]}} {\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How fast does an agent resume after being idle?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sandboxes scale to zero after about 5 seconds of inactivity and resume from standby in roughly 25ms, even after months of being suspen"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_bytes",
+        "snippet": "tail`in e&&e.detail!=null&&typeof e.detail==`object`&&`reason`in e.detail)return e.detail.reason}catch{}return e}},Cn=`$message`,wn=`$timestamp`,Tn=new Set([Cn,wn]),En={enabled:!0,max_bytes:32768};function Dn(e){return e?{enabled:e.enabled??En.enabled,max_bytes:kn(e.max_bytes,En.max_bytes)}:L({},En)}var On=class{constructor(e){this.ns=[],this.ss=0,this.Rr=Dn(e)}setCo"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_bytes",
+        "snippet": "l)return e.detail.reason}catch{}return e}},Cn=`$message`,wn=`$timestamp`,Tn=new Set([Cn,wn]),En={enabled:!0,max_bytes:32768};function Dn(e){return e?{enabled:e.enabled??En.enabled,max_bytes:kn(e.max_bytes,En.max_bytes)}:L({},En)}var On=class{constructor(e){this.ns=[],this.ss=0,this.Rr=Dn(e)}setConfig(e){this.Rr=Dn(e),this.rs()}add(e){let t=function(e){let t;try{t=ee("
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_bytes",
+        "snippet": "il.reason}catch{}return e}},Cn=`$message`,wn=`$timestamp`,Tn=new Set([Cn,wn]),En={enabled:!0,max_bytes:32768};function Dn(e){return e?{enabled:e.enabled??En.enabled,max_bytes:kn(e.max_bytes,En.max_bytes)}:L({},En)}var On=class{constructor(e){this.ns=[],this.ss=0,this.Rr=Dn(e)}setConfig(e){this.Rr=Dn(e),this.rs()}add(e){let t=function(e){let t;try{t=ee(e)}catch{return"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_bytes",
+        "snippet": "ch{}return e}},Cn=`$message`,wn=`$timestamp`,Tn=new Set([Cn,wn]),En={enabled:!0,max_bytes:32768};function Dn(e){return e?{enabled:e.enabled??En.enabled,max_bytes:kn(e.max_bytes,En.max_bytes)}:L({},En)}var On=class{constructor(e){this.ns=[],this.ss=0,this.Rr=Dn(e)}setConfig(e){this.Rr=Dn(e),this.rs()}add(e){let t=function(e){let t;try{t=ee(e)}catch{return}try{let e=JS"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_bytes",
+        "snippet": "`u`>typeof TextEncoder)return new TextEncoder().encode(e).length;let t=encodeURIComponent(e),n=0;for(let e=0;t.length>e;e++)t[e]===`%`?(n+=1,e+=2):n+=1;return n}(t.json);n>this.Rr.max_bytes||(this.ns.push({step:t.step,bytes:n}),this.ss+=n,this.rs())}getAttachable(){return this.ns.map(e=>e.step)}clear(){this.ns=[],this.ss=0}size(){return this.ns.length}rs(){for(;this."
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_bytes",
+        "snippet": "push({step:t.step,bytes:n}),this.ss+=n,this.rs())}getAttachable(){return this.ns.map(e=>e.step)}clear(){this.ns=[],this.ss=0}size(){return this.ns.length}rs(){for(;this.ss>this.Rr.max_bytes&&this.ns.length>0;){let e=this.ns.shift();e&&(this.ss-=e.bytes)}}};function kn(e,t){if(!P(e)||1/0===e||-1/0===e)return t;let n=Math.floor(e);return 0>n?t:n}var An=e=>{if(typeof e!"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "limit",
+        "snippet": "s.pending&&e.ps.arm(e.Hs()),r.kind){case`ok`:return;case`retry-later`:e.ho(t),e.ps.armNoEarlierThan(e.Hs());return;case`too-large`:e.$.warn(`Metrics batch exceeded the server size limit and was dropped`);return;case`fatal`:e.$.error(`Failed to send metrics batch:`,r.error);return}})()}Js(e){return t=this.vo(e),n=function(e,t,n){return Yn(e,t,n)}(this.Rr,this._ins"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_scroll",
+        "snippet": "i=e>1?ve(t/e,0,1,R):1,c=e>1?ve(n/e,0,1,R):1,l=a>1?ve(o/a,0,1,R):1,u=a>1?ve(s/a,0,1,R):1;r=U(r,{$prev_pageview_last_scroll:t,$prev_pageview_last_scroll_percentage:i,$prev_pageview_max_scroll:n,$prev_pageview_max_scroll_percentage:c,$prev_pageview_last_content:o,$prev_pageview_last_content_percentage:l,$prev_pageview_max_content:s,$prev_pageview_max_content_percentage:"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_scroll_percentage",
+        "snippet": "?ve(n/e,0,1,R):1,l=a>1?ve(o/a,0,1,R):1,u=a>1?ve(s/a,0,1,R):1;r=U(r,{$prev_pageview_last_scroll:t,$prev_pageview_last_scroll_percentage:i,$prev_pageview_max_scroll:n,$prev_pageview_max_scroll_percentage:c,$prev_pageview_last_content:o,$prev_pageview_last_content_percentage:l,$prev_pageview_max_content:s,$prev_pageview_max_content_percentage:u})}}return n.pathname&&(r.$prev_pagevi"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_content",
+        "snippet": "w_last_scroll_percentage:i,$prev_pageview_max_scroll:n,$prev_pageview_max_scroll_percentage:c,$prev_pageview_last_content:o,$prev_pageview_last_content_percentage:l,$prev_pageview_max_content:s,$prev_pageview_max_content_percentage:u})}}return n.pathname&&(r.$prev_pageview_pathname=n.pathname),n.timestamp&&(r.$prev_pageview_duration=(e.getTime()-n.timestamp.getTime())/"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_content_percentage",
+        "snippet": "rev_pageview_max_scroll:n,$prev_pageview_max_scroll_percentage:c,$prev_pageview_last_content:o,$prev_pageview_last_content_percentage:l,$prev_pageview_max_content:s,$prev_pageview_max_content_percentage:u})}}return n.pathname&&(r.$prev_pageview_pathname=n.pathname),n.timestamp&&(r.$prev_pageview_duration=(e.getTime()-n.timestamp.getTime())/1e3),r}},No=[`flags`,`surveys`],Po={[yr]"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "quota",
+        "snippet": "his.serverLimits={},this.lastEventRateLimited=!1,this.checkForLimiting=e=>{let t=e.text;if(t&&t.length)try{(JSON.parse(t).quota_limited||[]).forEach(e=>{Ts.info(`${e||`events`} is quota limited.`),this.serverLimits[e]=new Date().getTime()+6e4})}catch(e){Ts.warn(`could not rate limit - continuing. Error: \"${e?.message}\"`,{text:t});return}},this.instance=e,this.las"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "limit",
+        "snippet": "ngth)try{(JSON.parse(t).quota_limited||[]).forEach(e=>{Ts.info(`${e||`events`} is quota limited.`),this.serverLimits[e]=new Date().getTime()+6e4})}catch(e){Ts.warn(`could not rate limit - continuing. Error: \"${e?.message}\"`,{text:t});return}},this.instance=e,this.lastEventRateLimited=this.clientRateLimitContext(!0).isRateLimited}get captureEventsPerSecond(){retur"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "limit",
+        "snippet": "tance.capture(`$$client_ingestion_warning`,{$$client_ingestion_warning_message:`posthog-js client rate limited: ${o}. Config is set to ${r} events per second and ${n} events burst limit.`},{skip_client_rate_limiting:!0})}isServerRateLimited(e){let t=this.serverLimits[e||`events`]||!1;return!1!==t&&new Date().getTime()<t}},Ds=z(`[RemoteConfig]`),Os=class{construct"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "t{url:r,encodedBody:i}=t;n.open(e.method||`GET`,r,!0);let{contentType:a,body:o}=i??{};H(e.headers,function(e,t){n.setRequestHeader(t,e)}),a&&n.setRequestHeader(`Content-Type`,a),e.timeout&&(n.timeout=e.timeout),n.onreadystatechange=()=>{if(n.readyState===4){var t;let r={statusCode:n.status,text:n.responseText};if(n.status===200)try{r.json=JSON.parse(n.responseText)"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "dedBody:i}=t;n.open(e.method||`GET`,r,!0);let{contentType:a,body:o}=i??{};H(e.headers,function(e,t){n.setRequestHeader(t,e)}),a&&n.setRequestHeader(`Content-Type`,a),e.timeout&&(n.timeout=e.timeout),n.onreadystatechange=()=>{if(n.readyState===4){var t;let r={statusCode:n.status,text:n.responseText};if(n.status===200)try{r.json=JSON.parse(n.responseText)}catch{}(t=e"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "=t;n.open(e.method||`GET`,r,!0);let{contentType:a,body:o}=i??{};H(e.headers,function(e,t){n.setRequestHeader(t,e)}),a&&n.setRequestHeader(`Content-Type`,a),e.timeout&&(n.timeout=e.timeout),n.onreadystatechange=()=>{if(n.readyState===4){var t;let r={statusCode:n.status,text:n.responseText};if(n.status===200)try{r.json=JSON.parse(n.responseText)}catch{}(t=e.callback)"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "tentType:i,body:a,estimatedSize:o}=r??{},s=new Headers;H(e.headers,function(e,t){s.append(t,e)}),i&&s.append(`Content-Type`,i);let l=null,d=!1;if(u){let t=new u;l={signal:t.signal,timeout:setTimeout(()=>{d=!0;try{t.abort(jt(`AbortError`,`PostHog request timed out`+((n=e.timeout)?` after ${n}ms`:``)))}catch(e){p(e)}var n},e.timeout)}}let f=!1,p=t=>{var n;f||(f=!0,d&"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": ",e)}),i&&s.append(`Content-Type`,i);let l=null,d=!1;if(u){let t=new u;l={signal:t.signal,timeout:setTimeout(()=>{d=!0;try{t.abort(jt(`AbortError`,`PostHog request timed out`+((n=e.timeout)?` after ${n}ms`:``)))}catch(e){p(e)}var n},e.timeout)}}let f=!1,p=t=>{var n;f||(f=!0,d&&t?.name===`AbortError`||vc(t)?R.warn(t):R.error(t),(n=e.callback)==null||n.call(e,{statusC"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "(u){let t=new u;l={signal:t.signal,timeout:setTimeout(()=>{d=!0;try{t.abort(jt(`AbortError`,`PostHog request timed out`+((n=e.timeout)?` after ${n}ms`:``)))}catch(e){p(e)}var n},e.timeout)}}let f=!1,p=t=>{var n;f||(f=!0,d&&t?.name===`AbortError`||vc(t)?R.warn(t):R.error(t),(n=e.callback)==null||n.call(e,{statusCode:0,error:t}))},m=0,h=()=>{lc-=m,m=0,l&&clearTimeout"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "let f=!1,p=t=>{var n;f||(f=!0,d&&t?.name===`AbortError`||vc(t)?R.warn(t):R.error(t),(n=e.callback)==null||n.call(e,{statusCode:0,error:t}))},m=0,h=()=>{lc-=m,m=0,l&&clearTimeout(l.timeout)};try{let t=L({method:e?.method||`GET`,headers:s,referrerPolicy:`strict-origin`,body:a,signal:l?.signal},e.fetchOptions),r=o??(A(a)?0:void 0);t.keepalive=t.method===`POST`&&!e.rl&"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": ".disable_beacon)&&(t.disableTransport=[`sendBeacon`]),t.fetchOptions=t.fetchOptions||e.config.fetch_options,((e,t)=>{let n=L(L({},e),{},{callback:t??(t=>e.callback?.call(e,t))});n.timeout=n.timeout||6e4;let r=n.transport??`fetch`;r===`sendBeacon`&&A(n.compression)&&n.data&&(n.compression=gs.Base64),n.method===`POST`&&n.data&&(n.timestampMode===`capture-body`?n.data"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "eacon)&&(t.disableTransport=[`sendBeacon`]),t.fetchOptions=t.fetchOptions||e.config.fetch_options,((e,t)=>{let n=L(L({},e),{},{callback:t??(t=>e.callback?.call(e,t))});n.timeout=n.timeout||6e4;let r=n.transport??`fetch`;r===`sendBeacon`&&A(n.compression)&&n.data&&(n.compression=gs.Base64),n.method===`POST`&&n.data&&(n.timestampMode===`capture-body`?n.data=(e=>{var"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "e){var t=this;return I(function*(e,n={}){let r=t.instance.requestRouter.endpointFor(n.target??`api`,e),i={method:n.method,url:n.query?fc(r,n.query):r,data:n.body,headers:n.headers,timeout:n.timeoutMs,fireCallbackOnDrop:!0,transport:n.transport,compression:n.compression,compressionFallback:n.target===`flags`&&n.compression===`best-available`?y.Base64:void 0,timestam"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_length",
+        "snippet": "null,opt_out_capturing_cookie_prefix:null,opt_in_site_apps:!1,property_denylist:[],respect_dnt:!1,sanitize_properties:null,request_headers:{},request_batching:!0,properties_string_max_length:65535,mask_all_element_attributes:!1,mask_all_text:!1,mask_personal_data_properties:!1,custom_personal_data_properties:[],advanced_disable_flags:!1,advanced_disable_decide:!1,adva"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_retries",
+        "snippet": "eature_flags:!1,advanced_feature_flags_dedup_per_session:!1,advanced_enable_surveys:!1,advanced_disable_toolbar_metrics:!1,feature_flag_request_timeout_ms:3e3,feature_flag_request_max_retries:1,surveys_request_timeout_ms:1e4,on_request_error(e){R.error(`Bad HTTP status: `+e.statusCode+` `+e.text)},get_device_id:e=>e,capture_performance:void 0,name:`posthog`,bootstrap:{"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "limit",
+        "snippet": "ootstrap.distinctID was provided. PostHog will mint a new distinct ID ${n}, so calling identify() merges a new ID onto the person each time. A person can then pass the distinct-ID limit and its events stop appearing on person pages and the session tab. ${r}`)}Su(){if(this.bu()||this.get_distinct_id()!==`$posthog_cookieless`)return;let e=this.persistence;if(!e)ret"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_length",
+        "snippet": "n.value},l.$set));let v=n?.$unset;v&&(l.$unset=v);let y=u?void 0:this.ph(n?.$set_once,e!==ra,e===na);if(y&&(l.$set_once=y),n!=null&&n._noTruncate||(b=this.config.properties_string_max_length,l=function(e,t){let n=new Set;return function e(r,i){if(r!==Object(r))return t?t(r):r;if(n.has(r))return;let a;if(n.add(r),E(r))a=[],ia(r,t=>{a.push(e(t))});else{let t={};H(le(r)?"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_retries",
+        "snippet": "h_interval_ms??3e5,idleRefreshBackoff:A(e.remote_config_refresh_interval_ms),requestTimeoutMs:e.feature_flag_request_timeout_ms,requestMaxRetries:Math.max(0,e.feature_flag_request_max_retries??1),compression:e.disable_compression?void 0:`best-available`,evaluationContexts:e.evaluation_contexts??e.evaluation_environments??[],flagKeys:E(e.flag_keys)?e.flag_keys:void 0}))"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": ".statusCode),r||this.ad||(this.$anon_distinct_id=void 0),n.disable_flags&&!this.ad)return;this.ld=!r;let i=[];e.error?i.push(e.error instanceof Error&&e.error.name===`AbortError`?`timeout`:e.error instanceof Error?yu:`unknown_error`):e.statusCode!==200&&i.push(`api_error_${e.statusCode}`),t.errorsWhileComputingFlags&&i.push(`errors_while_computing_flags`);let o=!!t"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "quota",
+        "snippet": ".push(`errors_while_computing_flags`);let o=!!t.quotaLimited?.includes(`feature_flags`);o&&i.push(`quota_limited`),this.At({[Ei]:i}),o?this.$.warn(`You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.`):n.disable_flags||this.Hd("
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "limit",
+        "snippet": "`errors_while_computing_flags`);let o=!!t.quotaLimited?.includes(`feature_flags`);o&&i.push(`quota_limited`),this.At({[Ei]:i}),o?this.$.warn(`You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.`):n.disable_flags||this.Hd(t,r,{p"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "quota",
+        "snippet": "udes(`feature_flags`);o&&i.push(`quota_limited`),this.At({[Ei]:i}),o?this.$.warn(`You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.`):n.disable_flags||this.Hd(t,r,{partialResponse:a}),c()},u=e=>{this.sd=!1,s===this.rd&&(this."
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_value",
+        "snippet": "is.attributionMetrics.length>0}get useSoftNavs(){let e=O(this.Uv)?this.Uv.__preview_web_vitals_soft_navs:void 0;return e!=null&&e}get Bv(){let e=O(this.Uv)&&P(this.Uv.__web_vitals_max_value)?this.Uv.__web_vitals_max_value:zl;return e>0&&6e4>=e?zl:e}get isEnabled(){let e=s?.protocol;if(e!==`http:`&&e!==`https:`)return Rl.info(`Web Vitals are disabled on non-http/https"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "max_value",
+        "snippet": "et useSoftNavs(){let e=O(this.Uv)?this.Uv.__preview_web_vitals_soft_navs:void 0;return e!=null&&e}get Bv(){let e=O(this.Uv)&&P(this.Uv.__web_vitals_max_value)?this.Uv.__web_vitals_max_value:zl;return e>0&&6e4>=e?zl:e}get isEnabled(){let e=s?.protocol;if(e!==`http:`&&e!==`https:`)return Rl.info(`Web Vitals are disabled on non-http/https protocols`),!1;let t=O(this.Uv)"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "timeout",
+        "snippet": "?fc(e,t.query):e;return new Promise(e=>{this._instance._send_request({method:t.method,url:this._instance.requestRouter.endpointFor(t.target??`api`,n),data:t.body,headers:t.headers,timeout:t.timeoutMs,fireCallbackOnDrop:!0,transport:t.transport,compression:t.compression,timestampMode:t.sentAt,callback:e})})}}},Ju),nd={toolbar:class{constructor(e){this.instance=e}Pf("
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Discord",
+        "snippet": "ility. $0.00 + USAGE Up to $200 in free credits Access to all Blaxel products Tier system for higher limits, up to 100,000+ sandboxes Full observability suite Community support on Discord Show full rates Start for free Custom For dedicated and custom deployments. Contact us for a quote. All features of Pay-as-you-go, plus: Up to 256 GB RAM per sandbox or job Privat"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "region",
+        "snippet": "iHost(){let e=this.instance.config.ui_host?.replace(/\\/$/,``);return e||=this.apiHost.replace(`.${qc}`,`.posthog.com`),e===`https://app.posthog.com`?`https://us.posthog.com`:e}get region(){return this.su[this.apiHost]||(this.su[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`us`:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i."
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "us-assets",
+        "snippet": "Host.replace(`.${qc}`,`.posthog.com`),e===`https://app.posthog.com`?`https://us.posthog.com`:e}get region(){return this.su[this.apiHost]||(this.su[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`us`:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`eu`:Kc),this.su[this.apiHost]}ru(e){if(!Jc.test(e))return;let t="
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "eu-assets",
+        "snippet": "ps://us.posthog.com`:e}get region(){return this.su[this.apiHost]||(this.su[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`us`:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`eu`:Kc),this.su[this.apiHost]}ru(e){if(!Jc.test(e))return;let t=this.instance.config.asset_host;return typeof t==`string`&&t.trim().repl"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "region",
+        "snippet": "t}`,e===`ui`)return this.au(e,t,this.uiHost+t);if(e===`flags`)return this.au(e,t,this.flagsApiHost+t);if(e===`assets`){let n=this.ru(t);if(n)return this.au(e,t,`${n}${t}`)}if(this.region===Kc)return this.au(e,t,this.apiHost+t);let n=qc+t;switch(e){case`assets`:return this.au(e,t,`https://${this.region}-assets.${n}`);case`api`:return this.au(e,t,`https://${this.reg"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "region",
+        "snippet": "`){let n=this.ru(t);if(n)return this.au(e,t,`${n}${t}`)}if(this.region===Kc)return this.au(e,t,this.apiHost+t);let n=qc+t;switch(e){case`assets`:return this.au(e,t,`https://${this.region}-assets.${n}`);case`api`:return this.au(e,t,`https://${this.region}.${n}`)}}},$=z(`[Surveys]`),Zc=e=>{try{let t=(e=>((e,t)=>`seenSurvey_${function(e){return e.current_iteration&&e"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "region",
+        "snippet": "ion===Kc)return this.au(e,t,this.apiHost+t);let n=qc+t;switch(e){case`assets`:return this.au(e,t,`https://${this.region}-assets.${n}`);case`api`:return this.au(e,t,`https://${this.region}.${n}`)}}},$=z(`[Surveys]`),Zc=e=>{try{let t=(e=>((e,t)=>`seenSurvey_${function(e){return e.current_iteration&&e.current_iteration>0?`${e.id}_${e.current_iteration}`:e.id}(t)}`)(0"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "device",
+        "snippet": "|(v.screenWidth=x),A(S)||(v.screenHeight=S),A(C)||(v.devicePixelRatio=C);let w=U(sa({$os:u,$os_version:d,$browser:mt(f,navigator.vendor,h,g),$webview_app:p,$webview_app_version:m,$device:yt(f),$device_type:bt(f,v),$timezone:ns(),$timezone_offset:rs()}),{$current_url:zo(i?Mt(s?.href):s?.href,l,Go),$host:s?.host,$pathname:s?.pathname,$raw_user_agent:f.length>1e3?f.s"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "region",
+        "snippet": "&U(l,this.sessionRecording.sdkDebugProperties),l.$sdk_debug_retry_queue_size=this.Bu?.length}catch(e){l.$sdk_debug_error_capturing_properties=String(e)}let d;if(this.requestRouter.region===Kc&&(l.$lib_custom_api_host=this.config.api_host),d=e!==`$pageview`||a?e!==`$pageleave`||a?this.pageViewManager.doEvent():this.pageViewManager.doPageLeave(n):this.pageViewManage"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "billing",
+        "snippet": "t({[Ei]:i}),o?this.$.warn(`You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.`):n.disable_flags||this.Hd(t,r,{partialResponse:a}),c()},u=e=>{this.sd=!1,s===this.rd&&(this.At({[Ei]:[yu]}),this.$.error(`Feature flag request failed"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "region",
+        "snippet": "t)?t(e,this.instance):du.warn(`No toolbar load function found`)}loadToolbar(e){let t=!!o?.getElementById(`__POSTHOG_TOOLBAR__`);if(!r||t)return!1;let n=this.instance.requestRouter.region===`custom`&&this.instance.config.advanced_disable_toolbar_metrics,i=L(L({token:this.instance.config.token},e),{},{apiURL:this.instance.requestRouter.endpointFor(`ui`)},n?{instrume"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/_astro_CookieBanner.astro_astro_type_script_index_0_lang.Dxx11woV.js",
+        "match": "/api/cookie-banner/v1",
+        "snippet": "=>{e();let t=document.createElement(`probo-cookie-banner`);t.setAttribute(`banner-id`,`e5IaD7ibAAEASwAAAZ38jM3GHzfg02Z_`),t.setAttribute(`base-url`,`https://us.console.getprobo.com/api/cookie-banner/v1`),t.setAttribute(`position`,`bottom-left`),o.appendChild(t)}).catch(()=>{});"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "/api/surveys/",
+        "snippet": "is.Nh()&&this.getSurveys(()=>{},!0));if(this.Eh)return void this.Eh.then(({surveys:t,context:n})=>{this.Io||e(t,n)}).catch(e=>$.error(`Error in survey callback`,e));let i=this.qh(`/api/surveys/`,{method:`GET`,query:{token:n.projectToken},sentAt:`query`,timeoutMs:this.Rr.requestTimeoutMs}).then(e=>{try{return this.jh(n,e)}catch(e){return $.error(`Error processing surveys"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "/api/early_access_features/",
+        "snippet": "s.Fd(ni);!r||t?this.Jd(e,n):e(r)}Jd(e,t){var n=this;return I(function*(){let r=n.wo;if(!r)return;let i=t?`&${t.map(e=>`stage=${e}`).join(`&`)}`:``,a;try{let e=yield r.sendRequest(`/api/early_access_features/?token=${r.projectToken}${i}`,{target:`api`,method:`GET`,sentAt:`query`});if(!e.json)return;a=e.json.earlyAccessFeatures,n.At({[ni]:a})}catch(e){n.$.error(`Early access feature req"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "/api/product_tours/",
+        "snippet": "d:!0});let n=this.Ml;if(n){let r=n.props[_i];if(E(r)&&!t)return this.vf=r,void e(r,{isLoaded:!0})}this._instance._send_request({url:this._instance.requestRouter.endpointFor(`api`,`/api/product_tours/?token=${this._instance.config.token}`),method:`GET`,timestampMode:`query`,callback:t=>{if(!Yl(this._instance))return void e([],{isLoaded:!0});let r=t.statusCode;if(r!==200||!t.jso"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "/api/web_experiments/",
+        "snippet": "ments&&!n)return e([]);let r=this._instance.get_property(`$web_experiments`);if(r&&!t)return e(r);this._instance._send_request({url:this._instance.requestRouter.endpointFor(`api`,`/api/web_experiments/?token=${this.Rr.token}`),method:`GET`,timestampMode:`query`,callback:t=>e(t.statusCode===200&&t.json&&t.json.experiments||[])})}qf(t,n,r){let i=r.filter(e=>e.id===t);i&&i.length>0"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "/v1/logs",
+        "snippet": "instance._send_request({method:`POST`,url:this.Ip(),data:o,compression:`best-available`,batchKey:`logs`,transport:e})}Ip(){return this._instance.requestRouter.endpointFor(`api`,`/i/v1/logs`)+`?token=`+encodeURIComponent(this._instance.config.token)}up(){var e;let t={};if(t.distinctId=this._instance.get_distinct_id(),this._instance.sessionManager){let{sessionId:e,win"
+      },
+      {
+        "source_file": "chunks/_astro_PostHog.astro_astro_type_script_index_0_lang.BvCxqt_V.js",
+        "match": "/v1/metrics",
+        "snippet": "ailed with status ${t}`)}:{kind:`retry-later`,error:e.error??Error(`metrics request failed with status ${t}`)})}}))})}Rp(){return this._instance.requestRouter.endpointFor(`api`,`/i/v1/metrics`)+`?token=`+encodeURIComponent(this._instance.config.token)}}};wl.__defaultExtensionClasses=L({},L(L(L(L(L(L(L(L(L(L(L(L(L({},Ju),Yu),Xu),Zu),Qu),$u),td),ed),nd),rd),id),ad),od));"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://blaxel.ai/pricing",
+      "text": "Pricing | Blaxel Platform [COMPUTE] Sandboxes MicroVMs that boot in milliseconds and resume in ~25ms. Batch Jobs Spawn thousands of tasks across sandboxes in seconds. Agent Runtime Soon Session-first, stateful runtime for long-running agents. MCP Servers Run MCP servers as first-class private workloads. [STORAGE] All storage options Give agents memory between runs. Agent Drive Distributed file system that lets agents collaborate in real time. Volumes Durable mounts that retain data for years. Sandbox local filesystem In-memory filesystem with snapshots kept until deleted. [NETWORKING] Outbound control Firewalling to allow or deny outbound traffic. Proxy Managed proxy for secret injection and request auditing. Static IPs Dedicated outbound IPv4 addresses for sandboxes. Model Gateway One endpoint to route to every model provider. Explore integrations Start building Docs [DOCUMENTATION] Documentation Full developer documentation and quickstart. SDKs Python, TypeScript, and Go SDKs for Blaxel. API Reference HTTP API for every Blaxel resource. Migration guides Migrate sandbox code from other providers to Blaxel. Status Real-time platform health and incident updates. Changelog Latest platform updates and release notes. Get started for free Spin up your first sandbox in under a second. Start building Company [COMPANY] About us Our mission, team, and the story behind Blaxel. Careers Join the team building infrastructure for autonomous agents. Blaxel Blog Engineering deep-dives, product updates, and industry perspectives. Integrations Explore coding agents, frameworks and developer tools that connect to Blaxel. Security and compliance How we protect your data and meet enterprise requirements. Contact Get in touch with our team. Get started for free Spin up your first sandbox in under a second. Start building Pricing Sign in Get started Sign in Get started Platform [COMPUTE] Sandboxes MicroVMs that boot in milliseconds and resume in ~25ms. Batch Jobs Spawn thousands of tasks across sandboxes in seconds. Agent Runtime Soon Session-first, stateful runtime for long-running agents. MCP Servers Run MCP servers as first-class private workloads. [STORAGE] All storage options Give agents memory between runs. Agent Drive Distributed file system that lets agents collaborate in real time. Volumes Durable mounts that retain data for years. Sandbox local filesystem In-memory filesystem with snapshots kept until deleted. [NETWORKING] Outbound control Firewalling to allow or deny outbound traffic. Proxy Managed proxy for secret injection and request auditing. Static IPs Dedicated outbound IPv4 addresses for sandboxes. Model Gateway One endpoint to route to every model provider. Explore integrations Docs Documentation Full developer documentation and quickstart. SDKs Python, TypeScript, and Go SDKs for Blaxel. API Reference HTTP API for every Blaxel resource. Migration guides Migrate sandbox code from other providers to Blaxel. Status Real-time platform health and incident updates. Changelog Latest platform updates and release notes. Company About us Our mission, team, and the story behind Blaxel. Careers Join the team building infrastructure for autonomous agents. Blaxel Blog Engineering deep-dives, product updates, and industry perspectives. Integrations Explore coding agents, frameworks and developer tools that connect to Blaxel. Security and compliance How we protect your data and meet enterprise requirements. Contact Get in touch with our team. Pricing Get started for free Spin up your first sandbox in under a second. Start building Pricing that pays for active compute, not for standby Because Blaxel scales sandboxes to zero the second they're idle and resumes the full memory state in just 25 milliseconds, teams run up to 70% more cost-effectively in practice. Show full rates Talk to sales Pay as-you-go Usage-based pricing with infinite scalability. $0.00 + USAGE Up to $200 in free credits Access to all Blaxel products Tier system for higher limit"
+    }
+  ]
+}

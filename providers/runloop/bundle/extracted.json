@@ -1,0 +1,1384 @@
+{
+  "provider": "Runloop",
+  "slug": "runloop",
+  "pages_fetched": [
+    {
+      "url": "https://runloop.ai/pricing",
+      "file": "page_1.html",
+      "bytes": 124348
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://docs.runloop.ai/llms.txt",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+      "file": "ajax_libs_webfont_1.6.26_webfont.js",
+      "bytes": 13188
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api.js",
+      "file": "recaptcha_api.js",
+      "bytes": 976
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=68f6566c0817e720021136f4",
+      "file": "js_jquery-3.5.1.min.dc5e7f18c8.js",
+      "bytes": 89476
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/68f6566c0817e720021136f4/js/webflow.schunk.f2efb3c5440a81cf.js",
+      "file": "68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+      "bytes": 346962
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/68f6566c0817e720021136f4/js/webflow.93b0acca.7e13a487f63bde34.js",
+      "file": "68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+      "bytes": 797263
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js",
+      "file": "ajax_libs_prism_1.29.0_components_prism-core.min.js",
+      "bytes": 7422
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js",
+      "file": "ajax_libs_prism_1.29.0_components_prism-python.min.js",
+      "bytes": 2113
+    },
+    {
+      "url": "https://cookie-consent-cdn-prod.pages.dev/cookie-consent/3.0.22/cookie-consent.js",
+      "file": "cookie-consent_3.0.22_cookie-consent.js",
+      "bytes": 36076
+    }
+  ],
+  "match_counts": {
+    "pricing": 140,
+    "specs": 58,
+    "limits": 32,
+    "card_kyc_auth": 18,
+    "api_endpoints": 12
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "erage and mentions across the web Pricing Docs Contact Us Login Contact Us Login Contact Us Get Started Work at ease Pay as you use Discover the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ntact Us Login Contact Us Login Contact Us Get Started Work at ease Pay as you use Discover the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgra"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Trial",
+        "snippet": "Login Contact Us Login Contact Us Get Started Work at ease Pay as you use Discover the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Run"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "tact Us Login Contact Us Get Started Work at ease Pay as you use Discover the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devbo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "ted Work at ease Pay as you use Discover the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapsho"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "at ease Pay as you use Discover the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 ob"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Credit",
+        "snippet": "over the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All pl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "pport included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Credit",
+        "snippet": "uded in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes an"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based co"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Trial",
+        "snippet": "nlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Trial",
+        "snippet": "your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes an"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running age"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storag"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "FREE",
+        "snippet": "hots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Bas"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$250",
+        "snippet": "ompute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Basic plan, plus: Suspend and Resume Repo Connections Access to Beta Fea"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Basic plan, plus: Suspend and Resume Repo Connections Access to Beta Features Slack Support Enterprise Radar Features Contact Us For reg"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Basic plan, plus: Suspend and Resume Repo Connections Access to Beta Features Slack Support Enterprise Radar Features Contact Us For regulated industries a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Trial",
+        "snippet": "h FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Basic plan, plus: Suspend and Resume Repo Connections Access to Beta Features Slack Support Enterprise Radar Features Contact Us For regulated industries and high-vo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "vboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Basic plan, plus: Suspend and Resume Repo Connections Access to Beta Features Slack Support Enterprise Radar Features Contact Us For regulated industries and high-volume workloads Talk to Sa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "sume Repo Connections Access to Beta Features Slack Support Enterprise Radar Features Contact Us For regulated industries and high-volume workloads Talk to Sales Everything in Pro plan, plus: Reinforcement Fine-Tuning Priority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Features Contact Us For regulated industries and high-volume workloads Talk to Sales Everything in Pro plan, plus: Reinforcement Fine-Tuning Priority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blue"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "nd high-volume workloads Talk to Sales Everything in Pro plan, plus: Reinforcement Fine-Tuning Priority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storag"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Per Second",
+        "snippet": "plan, plus: Reinforcement Fine-Tuning Priority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snaps"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.108",
+        "snippet": "-Tuning Priority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0252",
+        "snippet": "y to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.252",
+        "snippet": "ge Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00034236",
+        "snippet": "based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Stora"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000072",
+        "snippet": "ms. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox C"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000072",
+        "snippet": "box CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000072",
+        "snippet": "mory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Bui"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.006",
+        "snippet": "r Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.00"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.20",
+        "snippet": "GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB-month",
+        "snippet": "ueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00003",
+        "snippet": "GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000007",
+        "snippet": "/ GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00007",
+        "snippet": "GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordina"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000000951",
+        "snippet": "0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec I"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00000002",
+        "snippet": "20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month F"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00000002",
+        "snippet": "003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00000002",
+        "snippet": "7 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex ch"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000016667",
+        "snippet": "vbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex challenges of productionizing AI for software engineerin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.20",
+        "snippet": "torage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex challenges of productionizing AI for software engineering at scale. Pricing and Billing Platfor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB-month",
+        "snippet": "0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex challenges of productionizing AI for software engineering at scale. Pricing and Billing Platform and Infra"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "e dedicated to solving the complex challenges of productionizing AI for software engineering at scale. Pricing and Billing Platform and Infrastructure Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "icated to solving the complex challenges of productionizing AI for software engineering at scale. Pricing and Billing Platform and Infrastructure Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prom"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "mplex challenges of productionizing AI for software engineering at scale. Pricing and Billing Platform and Infrastructure Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "izing AI for software engineering at scale. Pricing and Billing Platform and Infrastructure Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to continue: switch to the Basic"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "nd Billing Platform and Infrastructure Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to continue: switch to the Basic plan (free subscription with usage billed based on what"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "ture Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to continue: switch to the Basic plan (free subscription with usage billed based on what you use), or upgrade to a paid Pr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to continue: switch to the Basic plan (free subscription with usage billed based on what you use), or upgrade to a paid Pro or Enterprise plan. There is no automatic charge when the trial ends—you decide how to procee"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "age credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to continue: switch to the Basic plan (free subscription with usage billed based on what you use), or upgrade to a paid Pro or Enterprise plan. There is no automatic charge when the trial ends—you decide how to proceed. Wha"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "reached, you’ll be prompted to choose how to continue: switch to the Basic plan (free subscription with usage billed based on what you use), or upgrade to a paid Pro or Enterprise plan. There is no automatic charge when the trial ends—you decide how to proceed. What does a typical agentic workload cost on the Pro plan? A standard 2-CPU / 4 GB devbox running 8 ac"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "continue: switch to the Basic plan (free subscription with usage billed based on what you use), or upgrade to a paid Pro or Enterprise plan. There is no automatic charge when the trial ends—you decide how to proceed. What does a typical agentic workload cost on the Pro plan? A standard 2-CPU / 4 GB devbox running 8 active hours per day costs approximately $2.73/"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "use), or upgrade to a paid Pro or Enterprise plan. There is no automatic charge when the trial ends—you decide how to proceed. What does a typical agentic workload cost on the Pro plan? A standard 2-CPU / 4 GB devbox running 8 active hours per day costs approximately $2.73/day in compute (2 x $0.108 + 4 x $0.0252, multiplied by 8 hours). At 22 working days per m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$2.73",
+        "snippet": "trial ends—you decide how to proceed. What does a typical agentic workload cost on the Pro plan? A standard 2-CPU / 4 GB devbox running 8 active hours per day costs approximately $2.73/day in compute (2 x $0.108 + 4 x $0.0252, multiplied by 8 hours). At 22 working days per month that is roughly $60 in compute plus the $250 Pro base. Teams running high-concurrenc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.108",
+        "snippet": "to proceed. What does a typical agentic workload cost on the Pro plan? A standard 2-CPU / 4 GB devbox running 8 active hours per day costs approximately $2.73/day in compute (2 x $0.108 + 4 x $0.0252, multiplied by 8 hours). At 22 working days per month that is roughly $60 in compute plus the $250 Pro base. Teams running high-concurrency workloads should contact"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0252",
+        "snippet": "What does a typical agentic workload cost on the Pro plan? A standard 2-CPU / 4 GB devbox running 8 active hours per day costs approximately $2.73/day in compute (2 x $0.108 + 4 x $0.0252, multiplied by 8 hours). At 22 working days per month that is roughly $60 in compute plus the $250 Pro base. Teams running high-concurrency workloads should contact us for volume"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://runloop.ai/pricing#webpage\", \"name\": \"Runloop Pricing\", \"description\": \"Three Runloop plans: Basic (free with usage-based compute), Pro ($250/month + usage with suspend/resume, repo connections, custom benchmarks, and Slack support), and Enterprise (custom pricing with reinforcement"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$250",
+        "snippet": "\"@type\": \"WebPage\", \"@id\": \"https://runloop.ai/pricing#webpage\", \"name\": \"Runloop Pricing\", \"description\": \"Three Runloop plans: Basic (free with usage-based compute), Pro ($250/month + usage with suspend/resume, repo connections, custom benchmarks, and Slack support), and Enterprise (custom pricing with reinforcement fine-tuning, VPC deployment, and prio"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "with suspend/resume, repo connections, custom benchmarks, and Slack support), and Enterprise (custom pricing with reinforcement fine-tuning, VPC deployment, and priority support). Free trial with $50 in credits, no credit card required.\", \"url\": \"https://runloop.ai/pricing\", \"inLanguage\": \"en-US\", \"isPartOf\": { \"@id\": \"https://runloop.ai/#website\" },"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "trial",
+        "snippet": "suspend/resume, repo connections, custom benchmarks, and Slack support), and Enterprise (custom pricing with reinforcement fine-tuning, VPC deployment, and priority support). Free trial with $50 in credits, no credit card required.\", \"url\": \"https://runloop.ai/pricing\", \"inLanguage\": \"en-US\", \"isPartOf\": { \"@id\": \"https://runloop.ai/#website\" }, \"pr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$50",
+        "snippet": "ume, repo connections, custom benchmarks, and Slack support), and Enterprise (custom pricing with reinforcement fine-tuning, VPC deployment, and priority support). Free trial with $50 in credits, no credit card required.\", \"url\": \"https://runloop.ai/pricing\", \"inLanguage\": \"en-US\", \"isPartOf\": { \"@id\": \"https://runloop.ai/#website\" }, \"primaryImag"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit",
+        "snippet": "ns, custom benchmarks, and Slack support), and Enterprise (custom pricing with reinforcement fine-tuning, VPC deployment, and priority support). Free trial with $50 in credits, no credit card required.\", \"url\": \"https://runloop.ai/pricing\", \"inLanguage\": \"en-US\", \"isPartOf\": { \"@id\": \"https://runloop.ai/#website\" }, \"primaryImageOfPage\": { \"@type"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "\"Runloop Plans\", \"itemListElement\": [ { \"@type\": \"Offer\", \"name\": \"Basic\", \"price\": \"0\", \"priceCurrency\": \"USD\", \"description\": \"Free plus usage-based compute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "{ \"@type\": \"Offer\", \"name\": \"Basic\", \"price\": \"0\", \"priceCurrency\": \"USD\", \"description\": \"Free plus usage-based compute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "r\", \"name\": \"Basic\", \"price\": \"0\", \"priceCurrency\": \"USD\", \"description\": \"Free plus usage-based compute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\", \"availability\": \"https"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "\"description\": \"Free plus usage-based compute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\", \"availability\": \"https://schema.org/InStock\", \"url\": \"https://runloop.ai/pricing\", \"category\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "trial",
+        "snippet": "description\": \"Free plus usage-based compute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\", \"availability\": \"https://schema.org/InStock\", \"url\": \"https://runloop.ai/pricing\", \"category\": \"Bas"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$50",
+        "snippet": "Free plus usage-based compute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\", \"availability\": \"https://schema.org/InStock\", \"url\": \"https://runloop.ai/pricing\", \"category\": \"Basic\" },"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit",
+        "snippet": "ompute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\", \"availability\": \"https://schema.org/InStock\", \"url\": \"https://runloop.ai/pricing\", \"category\": \"Basic\" }, { \"@type\": \""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$250",
+        "snippet": "Specification\": { \"@type\": \"UnitPriceSpecification\", \"priceCurrency\": \"USD\", \"price\": \"250\", \"unitText\": \"MONTH\", \"description\": \"$250/month plus usage-based compute, storage, and network egress.\" }, \"description\": \"Recommended for production teams. Includes everything in Basic plus 1 TB free stor"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "n\": \"$250/month plus usage-based compute, storage, and network egress.\" }, \"description\": \"Recommended for production teams. Includes everything in Basic plus 1 TB free storage, suspend/resume, repo connections, custom benchmarks, beta feature access, and Slack support.\", \"availability\": \"https://schema.org/InStock\", \"url\": \"https"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "$1",
+        "snippet": "--)l[o]=(s?\"#\"+s:\":scope\")+\" \"+xe(l[o]);c=l.join(\",\")}try{return H.apply(n,f.querySelectorAll(c)),n}catch(e){N(t,!0)}finally{s===S&&e.removeAttribute(\"id\")}}}return g(t.replace($,\"$1\"),e,n,r)}function ue(){var r=[];return function e(t,n){return r.push(t+\" \")>b.cacheLength&&delete e[r.shift()],e[t+\" \"]=n}}function le(e){return e[S]=!0,e}function ce(e){var t=C.c"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "$1",
+        "snippet": "())?le(function(e,t){var n,r=a(e,o),i=r.length;while(i--)e[n=P(e,r[i])]=!(t[n]=r[i])}):function(e){return a(e,0,t)}):a}},pseudos:{not:le(function(e){var r=[],i=[],s=f(e.replace($,\"$1\"));return s[S]?le(function(e,t,n,r){var i,o=s(e,null,r,[]),a=e.length;while(a--)(i=o[a])&&(e[a]=!(t[a]=i))}):function(e,t,n){return r[0]=e,s(r,null,n,i),r[0]=null,!i.pop()}}),has:"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "$1",
+        "snippet": "pe].apply(null,e[s].matches))[S]){for(n=++s;n<r;n++)if(b.relative[e[n].type])break;return Ce(1<s&&we(c),1<s&&xe(e.slice(0,s-1).concat({value:\" \"===e[s-2].type?\"*\":\"\"})).replace($,\"$1\"),t,s<n&&Ee(e.slice(s,n)),n<r&&Ee(e=e.slice(n)),n<r&&xe(e))}c.push(t)}return we(c)}return me.prototype=b.filters=b.pseudos,b.setFilters=new me,h=se.tokenize=function(e,t){var n,r,"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "$1",
+        "snippet": "ta=v.data.replace(jt,\"+\")):(o=v.url.slice(f.length),v.data&&(v.processData||\"string\"==typeof v.data)&&(f+=(Et.test(f)?\"&\":\"?\")+v.data,delete v.data),!1===v.cache&&(f=f.replace(Lt,\"$1\"),o=(Et.test(f)?\"&\":\"?\")+\"_=\"+Ct.guid+++o),v.url=f+o),v.ifModified&&(S.lastModified[f]&&T.setRequestHeader(\"If-Modified-Since\",S.lastModified[f]),S.etag[f]&&T.setRequestHeader(\"If"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "$1",
+        "snippet": "ww-form-urlencoded\")&&Vt.test(e.data)&&\"data\");if(a||\"jsonp\"===e.dataTypes[0])return r=e.jsonpCallback=m(e.jsonpCallback)?e.jsonpCallback():e.jsonpCallback,a?e[a]=e[a].replace(Vt,\"$1\"+r):!1!==e.jsonp&&(e.url+=(Et.test(e.url)?\"&\":\"?\")+e.jsonp+\"=\"+r),e.converters[\"script json\"]=function(){return o||S.error(r+\" was not called\"),o[0]},e.dataTypes[0]=\"json\",i=C[r],"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "\\]$/,l=Object.prototype,p=Function.prototype.toString,f=l.hasOwnProperty,c=RegExp(\"^\"+p.call(f).replace(o,\"\\\\$&\").replace(/hasOwnProperty|(function).*?(?=\\\\\\()| for .+?(?=\\\\\\])/g,\"$1.*?\")+\"$\");t.exports=function(t){return!(!n(t)||r(t))&&(s(t)?c:h).test(a(t))}},2195:function(t,e,i){var s=i(3757),r=i(7924),n=i(7013),a=\"[object Arguments]\",o=\"[object Array]\",h=\"["
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": ".)*?)\\2)\\]|(?=(?:\\.|\\[\\])(?:\\.|\\[\\]|$))/g,n=/\\\\(\\\\)?/g;t.exports=s(function(t){var e=[];return 46===t.charCodeAt(0)&&e.push(\"\"),t.replace(r,function(t,i,s,r){e.push(s?r.replace(n,\"$1\"):i||t)}),e})},8481:function(t,e,i){var s=i(1359),r=1/0;t.exports=function(t){if(\"string\"==typeof t||s(t))return t;var e=t+\"\";return\"0\"==e&&1/t==-r?\"-0\":e}},1473:function(t){var e"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$6",
+        "snippet": "w Float32Array(i):\"int16\"===e?new Int16Array(i):\"uint8c\"===e?new Uint8ClampedArray(i):t(e,i)}:t}();function createSizedArray(t){return Array.apply(null,{length:t})}function _typeof$6(t){return(_typeof$6=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbo"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$6",
+        "snippet": "nt16\"===e?new Int16Array(i):\"uint8c\"===e?new Uint8ClampedArray(i):t(e,i)}:t}();function createSizedArray(t){return Array.apply(null,{length:t})}function _typeof$6(t){return(_typeof$6=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.protot"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?\"symbol\":typeof t})(t)}var subframeEnabled=!0,expressionsPlugin=null,expressionsInterfaces=null,idPrefix$1=\"\",isSafari=/^((?!chrome|android).)*safari/i.test(navigator.userAgent),_shouldRoundValues=!1,bmPow=Math.pow,bmSqrt=Math.sqrt,bmFloor=Math.floor,bmMax=Math.max,bmMin=Math.min,BMMat"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "oid).)*safari/i.test(navigator.userAgent),_shouldRoundValues=!1,bmPow=Math.pow,bmSqrt=Math.sqrt,bmFloor=Math.floor,bmMax=Math.max,bmMin=Math.min,BMMath={};function ProjectInterface$1(){return{}}!function(){var t,e=[\"abs\",\"acos\",\"acosh\",\"asin\",\"asinh\",\"atan\",\"atanh\",\"atan2\",\"ceil\",\"cbrt\",\"expm1\",\"clz32\",\"cos\",\"cosh\",\"exp\",\"floor\",\"fround\",\"hypot\",\"imul\",\"log\",\""
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$6",
+        "snippet": ",\"LN10\",\"LN2\",\"LOG10E\",\"LOG2E\",\"PI\",\"SQRT1_2\",\"SQRT2\"],i=e.length;for(t=0;t<i;t+=1)BMMath[e[t]]=Math[e[t]]}(),BMMath.random=Math.random,BMMath.abs=function(t){if(\"object\"===_typeof$6(t)&&t.length){var e,i=createSizedArray(t.length),s=t.length;for(e=0;e<s;e+=1)i[e]=Math.abs(t[e]);return i}return Math.abs(t)};var defaultCurveSegments=150,degToRads=Math.PI/180,ro"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "{this.type=\"configError\",this.nativeError=t}function BMAnimationConfigErrorEvent(t,e){this.type=t,this.nativeError=e}var _count,createElementID=(_count=0,function(){return idPrefix$1+\"__lottie_element_\"+(_count+=1)});function HSVtoRGB(t,e,i){var s,r,n,a,o,h,l,p;switch(h=i*(1-e),l=i*(1-(o=6*t-(a=Math.floor(6*t)))*e),p=i*(1-(1-o)*e),a%6){case 0:s=i,r=p,n=h;break"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "expressionsInterfaces},setDefaultCurveSegments=function(t){defaultCurveSegments=t},getDefaultCurveSegments=function(){return defaultCurveSegments},setIdPrefix=function(t){idPrefix$1=t},getIdPrefix=function(){return idPrefix$1};function createNS(t){return document.createElementNS(svgNS,t)}function _typeof$5(t){return(_typeof$5=\"function\"==typeof Symbol&&\"symbo"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "nts=function(t){defaultCurveSegments=t},getDefaultCurveSegments=function(){return defaultCurveSegments},setIdPrefix=function(t){idPrefix$1=t},getIdPrefix=function(){return idPrefix$1};function createNS(t){return document.createElementNS(svgNS,t)}function _typeof$5(t){return(_typeof$5=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){retur"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$5",
+        "snippet": "defaultCurveSegments},setIdPrefix=function(t){idPrefix$1=t},getIdPrefix=function(){return idPrefix$1};function createNS(t){return document.createElementNS(svgNS,t)}function _typeof$5(t){return(_typeof$5=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbo"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$5",
+        "snippet": "},setIdPrefix=function(t){idPrefix$1=t},getIdPrefix=function(){return idPrefix$1};function createNS(t){return document.createElementNS(svgNS,t)}function _typeof$5(t){return(_typeof$5=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.protot"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$5",
+        "snippet": "tLoader||(n.assetLoader=function(){function t(t){var e=t.getResponseHeader(\"content-type\");return e&&\"json\"===t.responseType&&-1!==e.indexOf(\"json\")||t.response&&\"object\"===_typeof$5(t.response)?t.response:t.response&&\"string\"==typeof t.response?JSON.parse(t.response):t.responseText?JSON.parse(t.responseText):null}return{load:function(e,i,s,r){var n,a=new XMLH"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$4",
+        "snippet": "ion getRenderer(t){return renderers[t]}function getRegisteredRenderer(){if(renderers.canvas)return\"canvas\";for(var t in renderers)if(renderers[t])return t;return\"\"}function _typeof$4(t){return(_typeof$4=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbo"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$4",
+        "snippet": "eturn renderers[t]}function getRegisteredRenderer(){if(renderers.canvas)return\"canvas\";for(var t in renderers)if(renderers[t])return t;return\"\"}function _typeof$4(t){return(_typeof$4=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.protot"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$4",
+        "snippet": "led\")},AnimationItem.prototype.setupAnimation=function(t){dataManager.completeAnimation(t,this.configAnimation)},AnimationItem.prototype.setData=function(t,e){e&&\"object\"!==_typeof$4(e)&&(e=JSON.parse(e));var i={wrapper:t,animationData:e},s=t.attributes;i.path=s.getNamedItem(\"data-animation-path\")?s.getNamedItem(\"data-animation-path\").value:s.getNamedItem(\"dat"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$4",
+        "snippet": "lFrames=e-t,this.timeCompleted=this.totalFrames,-1!==i&&this.goToAndStop(i,!0)},AnimationItem.prototype.playSegments=function(t,e){if(e&&(this.segments.length=0),\"object\"===_typeof$4(t[0])){var i,s=t.length;for(i=0;i<s;i+=1)this.segments.push(t[i])}else this.segments.push(t);this.segments.length&&e&&this.adjustSegment(this.segments.shift(),0),this.isPaused&&th"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$3",
+        "snippet": "etInverseMatrix=P,this._t=this.transform,this.isIdentity=v,this._identity=!0,this._identityCalculated=!1,this.props=createTypedArray(\"float32\",16),this.reset()}}();function _typeof$3(t){return(_typeof$3=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbo"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$3",
+        "snippet": "is._t=this.transform,this.isIdentity=v,this._identity=!0,this._identityCalculated=!1,this.props=createTypedArray(\"float32\",16),this.reset()}}();function _typeof$3(t){return(_typeof$3=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.protot"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$3",
+        "snippet": "eryString=myScript.src?myScript.src.replace(/^[^\\?]+\\??/,\"\"):\"\",renderer=getQueryVariable(\"renderer\")}var readyStateCheckInterval=setInterval(checkReady,100);try{\"object\"===_typeof$3(exports)||\"function\"==typeof define&&define.amd||(window.bodymovin=lottie)}catch(t){}var ShapeModifiers=function(){var t={},e={};return t.registerModifier=function(t,i){e[t]||(e[t"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "t)||/rv:11.0/i.test(navigator.userAgent)||/Edge\\/\\d./i.test(navigator.userAgent))&&(t.maskType=!1),/firefox/i.test(navigator.userAgent)&&(t.svgLumaHidden=!1),t}(),registeredEffects$1={},idPrefix=\"filter_result_\";function SVGEffects(t){var e,i,s=\"SourceGraphic\",r=t.data.ef?t.data.ef.length:0,n=createElementID(),a=filtersFactory.createFilter(n,!0),o=0;for(this.f"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "Graphic\",r=t.data.ef?t.data.ef.length:0,n=createElementID(),a=filtersFactory.createFilter(n,!0),o=0;for(this.filters=[],e=0;e<r;e+=1){i=null;var h=t.data.ef[e].ty;registeredEffects$1[h]&&(i=new(0,registeredEffects$1[h].effect)(a,t.effectsManager.effectElements[e],t,idPrefix+o,s),s=idPrefix+o,registeredEffects$1[h].countsAsEffect&&(o+=1)),i&&this.filters.push(i"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "ngth:0,n=createElementID(),a=filtersFactory.createFilter(n,!0),o=0;for(this.filters=[],e=0;e<r;e+=1){i=null;var h=t.data.ef[e].ty;registeredEffects$1[h]&&(i=new(0,registeredEffects$1[h].effect)(a,t.effectsManager.effectElements[e],t,idPrefix+o,s),s=idPrefix+o,registeredEffects$1[h].countsAsEffect&&(o+=1)),i&&this.filters.push(i)}o&&(t.globalData.defs.appendChi"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "=1){i=null;var h=t.data.ef[e].ty;registeredEffects$1[h]&&(i=new(0,registeredEffects$1[h].effect)(a,t.effectsManager.effectElements[e],t,idPrefix+o,s),s=idPrefix+o,registeredEffects$1[h].countsAsEffect&&(o+=1)),i&&this.filters.push(i)}o&&(t.globalData.defs.appendChild(a),t.layerElement.setAttribute(\"filter\",\"url(\"+getLocationHref()+\"#\"+n+\")\")),this.filters.leng"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "globalData.defs.appendChild(a),t.layerElement.setAttribute(\"filter\",\"url(\"+getLocationHref()+\"#\"+n+\")\")),this.filters.length&&t.addRenderableComponent(this)}function registerEffect$1(t,e,i){registeredEffects$1[t]={effect:e,countsAsEffect:i}}function SVGBaseElement(){}function HierarchyElement(){}function RenderableDOMElement(){}function IImageElement(t,e,i){th"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "(a),t.layerElement.setAttribute(\"filter\",\"url(\"+getLocationHref()+\"#\"+n+\")\")),this.filters.length&&t.addRenderableComponent(this)}function registerEffect$1(t,e,i){registeredEffects$1[t]={effect:e,countsAsEffect:i}}function SVGBaseElement(){}function HierarchyElement(){}function RenderableDOMElement(){}function IImageElement(t,e,i){this.assetData=e.getAssetData"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$2",
+        "snippet": "a.compSize.h,e.width=t.data.w||t.globalData.compSize.w,e.pixelAspect=1,e.frameDuration=1/t.globalData.frameRate,e.displayStartTime=0,e.numLayers=t.layers.length,e};function _typeof$2(t){return(_typeof$2=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbo"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$2",
+        "snippet": "=t.data.w||t.globalData.compSize.w,e.pixelAspect=1,e.frameDuration=1/t.globalData.frameRate,e.displayStartTime=0,e.numLayers=t.layers.length,e};function _typeof$2(t){return(_typeof$2=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.protot"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$2",
+        "snippet": ".j,o=r.S;t--;)e=o[n=h&n+1],i=i*s+o[h&(o[n]=o[a=h&a+e])+(o[a]=e)];return r.i=n,r.j=a,i}}function p(t,e){return e.i=t.i,e.j=t.j,e.S=t.S.slice(),e}function f(t,e){var i,s=[],r=_typeof$2(t);if(e&&\"object\"==r)for(i in t)try{s.push(f(t[i],e-1))}catch(t){}return s.length?s:\"string\"==r?t:t+\"\\0\"}function c(t,e){for(var i,s=t+\"\",r=0;r<s.length;)e[h&r]=h&(i^=19*e[h&r])+s"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$2",
+        "snippet": "ss||d||function(t,i,s,n){return n&&(n.S&&p(n,y),t.state=function(){return p(y,{})}),s?(e[r]=t,i):t})(b,v,\"global\"in m?m.global:this==e,m.state)},c(e.random(),t)}function initialize$2(t){seedRandom([],t)}var propTypes={SHAPE:\"shape\"};function _typeof$1(t){return(_typeof$1=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:f"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "turn p(y,{})}),s?(e[r]=t,i):t})(b,v,\"global\"in m?m.global:this==e,m.state)},c(e.random(),t)}function initialize$2(t){seedRandom([],t)}var propTypes={SHAPE:\"shape\"};function _typeof$1(t){return(_typeof$1=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbo"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "r]=t,i):t})(b,v,\"global\"in m?m.global:this==e,m.state)},c(e.random(),t)}function initialize$2(t){seedRandom([],t)}var propTypes={SHAPE:\"shape\"};function _typeof$1(t){return(_typeof$1=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.protot"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "t.constructor===Array||t.constructor===Float32Array}function isNumerable(t,e){return\"number\"===t||e instanceof Number||\"boolean\"===t||\"string\"===t}function $bm_neg(t){var e=_typeof$1(t);if(\"number\"===e||t instanceof Number||\"boolean\"===e)return-t;if($bm_isInstanceOfArray(t)){var i,s=t.length,r=[];for(i=0;i<s;i+=1)r[i]=-t[i];return r}return t.propType?t.v:-t}in"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$2",
+        "snippet": "number\"===e||t instanceof Number||\"boolean\"===e)return-t;if($bm_isInstanceOfArray(t)){var i,s=t.length,r=[];for(i=0;i<s;i+=1)r[i]=-t[i];return r}return t.propType?t.v:-t}initialize$2(BMMath);var easeInBez=BezierFactory.getBezierEasing(.333,0,.833,.833,\"easeIn\").get,easeOutBez=BezierFactory.getBezierEasing(.167,.167,.667,1,\"easeOut\").get,easeInOutBez=BezierFact"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "et,easeOutBez=BezierFactory.getBezierEasing(.167,.167,.667,1,\"easeOut\").get,easeInOutBez=BezierFactory.getBezierEasing(.33,0,.667,1,\"easeInOut\").get;function sum(t,e){var i=_typeof$1(t),s=_typeof$1(e);if(isNumerable(i,t)&&isNumerable(s,e)||\"string\"===i||\"string\"===s)return t+e;if($bm_isInstanceOfArray(t)&&isNumerable(s,e))return(t=t.slice(0))[0]+=e,t;if(isNume"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "ezierFactory.getBezierEasing(.167,.167,.667,1,\"easeOut\").get,easeInOutBez=BezierFactory.getBezierEasing(.33,0,.667,1,\"easeInOut\").get;function sum(t,e){var i=_typeof$1(t),s=_typeof$1(e);if(isNumerable(i,t)&&isNumerable(s,e)||\"string\"===i||\"string\"===s)return t+e;if($bm_isInstanceOfArray(t)&&isNumerable(s,e))return(t=t.slice(0))[0]+=e,t;if(isNumerable(i,t)&&$bm"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "tanceof Number)&&(\"number\"==typeof e[r]||e[r]instanceof Number)?o[r]=t[r]+e[r]:o[r]=void 0===e[r]?t[r]:t[r]||e[r],r+=1;return o}return 0}var add=sum;function sub(t,e){var i=_typeof$1(t),s=_typeof$1(e);if(isNumerable(i,t)&&isNumerable(s,e))return\"string\"===i&&(t=parseInt(t,10)),\"string\"===s&&(e=parseInt(e,10)),t-e;if($bm_isInstanceOfArray(t)&&isNumerable(s,e))r"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "&&(\"number\"==typeof e[r]||e[r]instanceof Number)?o[r]=t[r]+e[r]:o[r]=void 0===e[r]?t[r]:t[r]||e[r],r+=1;return o}return 0}var add=sum;function sub(t,e){var i=_typeof$1(t),s=_typeof$1(e);if(isNumerable(i,t)&&isNumerable(s,e))return\"string\"===i&&(t=parseInt(t,10)),\"string\"===s&&(e=parseInt(e,10)),t-e;if($bm_isInstanceOfArray(t)&&isNumerable(s,e))return(t=t.slice"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "[r]instanceof Number)&&(\"number\"==typeof e[r]||e[r]instanceof Number)?o[r]=t[r]-e[r]:o[r]=void 0===e[r]?t[r]:t[r]||e[r],r+=1;return o}return 0}function mul(t,e){var i,s,r,n=_typeof$1(t),a=_typeof$1(e);if(isNumerable(n,t)&&isNumerable(a,e))return t*e;if($bm_isInstanceOfArray(t)&&isNumerable(a,e)){for(i=createTypedArray(\"float32\",r=t.length),s=0;s<r;s+=1)i[s]=t["
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "umber)&&(\"number\"==typeof e[r]||e[r]instanceof Number)?o[r]=t[r]-e[r]:o[r]=void 0===e[r]?t[r]:t[r]||e[r],r+=1;return o}return 0}function mul(t,e){var i,s,r,n=_typeof$1(t),a=_typeof$1(e);if(isNumerable(n,t)&&isNumerable(a,e))return t*e;if($bm_isInstanceOfArray(t)&&isNumerable(a,e)){for(i=createTypedArray(\"float32\",r=t.length),s=0;s<r;s+=1)i[s]=t[s]*e;return i}i"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "eturn i}if(isNumerable(n,t)&&$bm_isInstanceOfArray(e)){for(i=createTypedArray(\"float32\",r=e.length),s=0;s<r;s+=1)i[s]=t*e[s];return i}return 0}function div(t,e){var i,s,r,n=_typeof$1(t),a=_typeof$1(e);if(isNumerable(n,t)&&isNumerable(a,e))return t/e;if($bm_isInstanceOfArray(t)&&isNumerable(a,e)){for(i=createTypedArray(\"float32\",r=t.length),s=0;s<r;s+=1)i[s]=t["
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "merable(n,t)&&$bm_isInstanceOfArray(e)){for(i=createTypedArray(\"float32\",r=e.length),s=0;s<r;s+=1)i[s]=t*e[s];return i}return 0}function div(t,e){var i,s,r,n=_typeof$1(t),a=_typeof$1(e);if(isNumerable(n,t)&&isNumerable(a,e))return t/e;if($bm_isInstanceOfArray(t)&&isNumerable(a,e)){for(i=createTypedArray(\"float32\",r=t.length),s=0;s<r;s+=1)i[s]=t[s]/e;return i}i"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "rtyIndex=e.ix,n.lock=!1,3===i?expressionHelpers.searchExpressions(t,e.pt,n):4===i&&expressionHelpers.searchExpressions(t,e.ks,n),n.k&&t.addDynamicProperty(n),n}}function initialize$1(){addPropertyDecorator()}function addDecorator(){TextProperty.prototype.getExpressionValue=function(t,e){var i=this.calculateExpression(e);if(t.t!==i){var s={};return this.copyDat"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "rs.registerModifier(\"zz\",ZigZagModifier),ShapeModifiers.registerModifier(\"op\",OffsetPathModifier),setExpressionsPlugin(Expressions),setExpressionInterfaces(getInterface),initialize$1(),initialize(),registerEffect$1(20,SVGTintFilter,!0),registerEffect$1(21,SVGFillFilter,!0),registerEffect$1(22,SVGStrokeEffect,!1),registerEffect$1(23,SVGTritoneFilter,!0),registe"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "odifier),ShapeModifiers.registerModifier(\"op\",OffsetPathModifier),setExpressionsPlugin(Expressions),setExpressionInterfaces(getInterface),initialize$1(),initialize(),registerEffect$1(20,SVGTintFilter,!0),registerEffect$1(21,SVGFillFilter,!0),registerEffect$1(22,SVGStrokeEffect,!1),registerEffect$1(23,SVGTritoneFilter,!0),registerEffect$1(24,SVGProLevelsFilter,"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "er(\"op\",OffsetPathModifier),setExpressionsPlugin(Expressions),setExpressionInterfaces(getInterface),initialize$1(),initialize(),registerEffect$1(20,SVGTintFilter,!0),registerEffect$1(21,SVGFillFilter,!0),registerEffect$1(22,SVGStrokeEffect,!1),registerEffect$1(23,SVGTritoneFilter,!0),registerEffect$1(24,SVGProLevelsFilter,!0),registerEffect$1(25,SVGDropShadowE"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "ionsPlugin(Expressions),setExpressionInterfaces(getInterface),initialize$1(),initialize(),registerEffect$1(20,SVGTintFilter,!0),registerEffect$1(21,SVGFillFilter,!0),registerEffect$1(22,SVGStrokeEffect,!1),registerEffect$1(23,SVGTritoneFilter,!0),registerEffect$1(24,SVGProLevelsFilter,!0),registerEffect$1(25,SVGDropShadowEffect,!0),registerEffect$1(28,SVGMatte"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "erfaces(getInterface),initialize$1(),initialize(),registerEffect$1(20,SVGTintFilter,!0),registerEffect$1(21,SVGFillFilter,!0),registerEffect$1(22,SVGStrokeEffect,!1),registerEffect$1(23,SVGTritoneFilter,!0),registerEffect$1(24,SVGProLevelsFilter,!0),registerEffect$1(25,SVGDropShadowEffect,!0),registerEffect$1(28,SVGMatte3Effect,!1),registerEffect$1(29,SVGGauss"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "ialize(),registerEffect$1(20,SVGTintFilter,!0),registerEffect$1(21,SVGFillFilter,!0),registerEffect$1(22,SVGStrokeEffect,!1),registerEffect$1(23,SVGTritoneFilter,!0),registerEffect$1(24,SVGProLevelsFilter,!0),registerEffect$1(25,SVGDropShadowEffect,!0),registerEffect$1(28,SVGMatte3Effect,!1),registerEffect$1(29,SVGGaussianBlurEffect,!0),registerEffect$1(35,SVG"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "!0),registerEffect$1(21,SVGFillFilter,!0),registerEffect$1(22,SVGStrokeEffect,!1),registerEffect$1(23,SVGTritoneFilter,!0),registerEffect$1(24,SVGProLevelsFilter,!0),registerEffect$1(25,SVGDropShadowEffect,!0),registerEffect$1(28,SVGMatte3Effect,!1),registerEffect$1(29,SVGGaussianBlurEffect,!0),registerEffect$1(35,SVGTransformEffect,!1),registerEffect(35,CVTra"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "gisterEffect$1(22,SVGStrokeEffect,!1),registerEffect$1(23,SVGTritoneFilter,!0),registerEffect$1(24,SVGProLevelsFilter,!0),registerEffect$1(25,SVGDropShadowEffect,!0),registerEffect$1(28,SVGMatte3Effect,!1),registerEffect$1(29,SVGGaussianBlurEffect,!0),registerEffect$1(35,SVGTransformEffect,!1),registerEffect(35,CVTransformEffect),lottie})},9516:function(t,e,i)"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "gisterEffect$1(23,SVGTritoneFilter,!0),registerEffect$1(24,SVGProLevelsFilter,!0),registerEffect$1(25,SVGDropShadowEffect,!0),registerEffect$1(28,SVGMatte3Effect,!1),registerEffect$1(29,SVGGaussianBlurEffect,!0),registerEffect$1(35,SVGTransformEffect,!1),registerEffect(35,CVTransformEffect),lottie})},9516:function(t,e,i){\"use strict\";i.r(e),i.d(e,{compose:()=>"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "$1",
+        "snippet": "rEffect$1(24,SVGProLevelsFilter,!0),registerEffect$1(25,SVGDropShadowEffect,!0),registerEffect$1(28,SVGMatte3Effect,!1),registerEffect$1(29,SVGGaussianBlurEffect,!0),registerEffect$1(35,SVGTransformEffect,!1),registerEffect(35,CVTransformEffect),lottie})},9516:function(t,e,i){\"use strict\";i.r(e),i.d(e,{compose:()=>I,createStore:()=>S,bindActionCreators:()=>F,c"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "$1",
+        "snippet": "this.original)return this.original;if(a.test(e))return\"#\"==e.charAt(0)&&7==e.length?e:((t=/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)/.exec(e))?n(t[1],t[2],t[3]):e).replace(/#(\\w)(\\w)(\\w)$/,\"#$1$1$2$2$3$3\")}i=\"hex or rgb string\";break;case g:if(d)return e+this.unit;if(c&&a.test(e))return e;i=\"number(px) or string(unit)\";break;case m:if(d)return e+this.unit;if(c&&a.test(e)"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "$1",
+        "snippet": "is.original)return this.original;if(a.test(e))return\"#\"==e.charAt(0)&&7==e.length?e:((t=/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)/.exec(e))?n(t[1],t[2],t[3]):e).replace(/#(\\w)(\\w)(\\w)$/,\"#$1$1$2$2$3$3\")}i=\"hex or rgb string\";break;case g:if(d)return e+this.unit;if(c&&a.test(e))return e;i=\"number(px) or string(unit)\";break;case m:if(d)return e+this.unit;if(c&&a.test(e))r"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "$2",
+        "snippet": ".original)return this.original;if(a.test(e))return\"#\"==e.charAt(0)&&7==e.length?e:((t=/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)/.exec(e))?n(t[1],t[2],t[3]):e).replace(/#(\\w)(\\w)(\\w)$/,\"#$1$1$2$2$3$3\")}i=\"hex or rgb string\";break;case g:if(d)return e+this.unit;if(c&&a.test(e))return e;i=\"number(px) or string(unit)\";break;case m:if(d)return e+this.unit;if(c&&a.test(e))ret"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "$2",
+        "snippet": "riginal)return this.original;if(a.test(e))return\"#\"==e.charAt(0)&&7==e.length?e:((t=/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)/.exec(e))?n(t[1],t[2],t[3]):e).replace(/#(\\w)(\\w)(\\w)$/,\"#$1$1$2$2$3$3\")}i=\"hex or rgb string\";break;case g:if(d)return e+this.unit;if(c&&a.test(e))return e;i=\"number(px) or string(unit)\";break;case m:if(d)return e+this.unit;if(c&&a.test(e))retur"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "$3",
+        "snippet": "ginal)return this.original;if(a.test(e))return\"#\"==e.charAt(0)&&7==e.length?e:((t=/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)/.exec(e))?n(t[1],t[2],t[3]):e).replace(/#(\\w)(\\w)(\\w)$/,\"#$1$1$2$2$3$3\")}i=\"hex or rgb string\";break;case g:if(d)return e+this.unit;if(c&&a.test(e))return e;i=\"number(px) or string(unit)\";break;case m:if(d)return e+this.unit;if(c&&a.test(e))return"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "$3",
+        "snippet": "nal)return this.original;if(a.test(e))return\"#\"==e.charAt(0)&&7==e.length?e:((t=/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)/.exec(e))?n(t[1],t[2],t[3]):e).replace(/#(\\w)(\\w)(\\w)$/,\"#$1$1$2$2$3$3\")}i=\"hex or rgb string\";break;case g:if(d)return e+this.unit;if(c&&a.test(e))return e;i=\"number(px) or string(unit)\";break;case m:if(d)return e+this.unit;if(c&&a.test(e))return e;"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "$1",
+        "snippet": "({type:\"GET\",url:n,dataType:\"script\",cache:!0}).then(i,p)}function p(e,a,t){throw console.error(\"Could not load editor script: \"+a),t}function I(e){return e.replace(/([^:])\\/\\//g,\"$1/\")}return/[?&](update)(?:[=&?]|$)/.test(c.search)||/\\?update$/.test(c.href)?function(){var e=document.documentElement,a=e.getAttribute(\"data-wf-site\"),t=e.getAttribute(\"data-wf-pa"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "pdates Platform Status Real-time system health and uptime Demos See Runloop in action Developer Productivity Run autonomous agents on production-ready infrastructure Data Analysis Persistent Devboxes so agents analyze data without losing context Agentic Commerce Deploy autonomous agents to handle complex transactional workflows Model Evaluation Evaluate models against"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "/ 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "eprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "B Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Basic plan, plus: Suspend and Resume Repo Connections Access to Beta Features Slack Support Enterprise Radar Features Contact Us For regulated i"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "ures Contact Us For regulated industries and high-volume workloads Talk to Sales Everything in Pro plan, plus: Reinforcement Fine-Tuning Priority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Bu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "Fine-Tuning Priority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.0000"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "riority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Ob"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "t Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ustom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "rately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "r plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactiv"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "l consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "o minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Comput"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "pute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Dev"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "08 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "evbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "/ GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "34236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Stor"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.0000"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "2 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot St"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "hot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.000000"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ct Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.000"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "rdination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Ax"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "e Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.000001666"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inacti"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "rage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "PU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "$0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "eprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex challen"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "eprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex challenges of productionizing AI for software engineering at scale. Pricing and Billing P"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex challenges of productionizing AI for software engineering at scale. Pricing and Billing Platform and"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "a paid Pro or Enterprise plan. There is no automatic charge when the trial ends—you decide how to proceed. What does a typical agentic workload cost on the Pro plan? A standard 2-CPU / 4 GB devbox running 8 active hours per day costs approximately $2.73/day in compute (2 x $0.108 + 4 x $0.0252, multiplied by 8 hours). At 22 working days per month that is rough"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Pro or Enterprise plan. There is no automatic charge when the trial ends—you decide how to proceed. What does a typical agentic workload cost on the Pro plan? A standard 2-CPU / 4 GB devbox running 8 active hours per day costs approximately $2.73/day in compute (2 x $0.108 + 4 x $0.0252, multiplied by 8 hours). At 22 working days per month that is roughly $60"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "rency workloads should contact us for volume estimates tailored to their workload profile. Do I get charged for suspended devboxes? No. Suspended devboxes do not accrue compute or memory charges. Billing for CPU and RAM stops the moment suspension begins. Storage charges continue while a devbox is suspended, but compute billing stops entirely. This makes Runloop s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "ct us for volume estimates tailored to their workload profile. Do I get charged for suspended devboxes? No. Suspended devboxes do not accrue compute or memory charges. Billing for CPU and RAM stops the moment suspension begins. Storage charges continue while a devbox is suspended, but compute billing stops entirely. This makes Runloop significantly more cost-ef"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "r volume estimates tailored to their workload profile. Do I get charged for suspended devboxes? No. Suspended devboxes do not accrue compute or memory charges. Billing for CPU and RAM stops the moment suspension begins. Storage charges continue while a devbox is suspended, but compute billing stops entirely. This makes Runloop significantly more cost-efficient"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "kload profile. Do I get charged for suspended devboxes? No. Suspended devboxes do not accrue compute or memory charges. Billing for CPU and RAM stops the moment suspension begins. Storage charges continue while a devbox is suspended, but compute billing stops entirely. This makes Runloop significantly more cost-efficient for agentic workloads with variable or inter"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "re than standard serverless? Traditional serverless platforms optimize for stateless, short-lived function execution. AI agents are long-running, stateful, and bursty -- they need persistent filesystems, fast snapshot and resume cycles, and the ability to suspend and restart without data loss. Runloop devboxes are full development environments with snapshot branching,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "persistent",
+        "snippet": "uilding developer tools, enterprise teams deploying autonomous agents to production, and research labs running large-scale agent evaluations. The common thread is agents that need persistent execution environments with fast snapshot cycles -- not just a function runner. Is Runloop suitable for both individual developers and enterprise teams? Yes. The Basic plan suppor"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "{ \"@type\": \"Offer\", \"name\": \"Basic\", \"price\": \"0\", \"priceCurrency\": \"USD\", \"description\": \"Free plus usage-based compute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "\"@type\": \"Offer\", \"name\": \"Basic\", \"price\": \"0\", \"priceCurrency\": \"USD\", \"description\": \"Free plus usage-based compute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\", \"ava"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "\"UnitPriceSpecification\", \"priceCurrency\": \"USD\", \"price\": \"250\", \"unitText\": \"MONTH\", \"description\": \"$250/month plus usage-based compute, storage, and network egress.\" }, \"description\": \"Recommended for production teams. Includes everything in Basic plus 1 TB free storage, suspend/resume, repo connections, c"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "$250/month plus usage-based compute, storage, and network egress.\" }, \"description\": \"Recommended for production teams. Includes everything in Basic plus 1 TB free storage, suspend/resume, repo connections, custom benchmarks, beta feature access, and Slack support.\", \"availability\": \"https://schema.org/InStock\", \"url\": \"https://runlo"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "\"name\": \"Enterprise\", \"description\": \"Custom pricing. Includes everything in Pro plus reinforcement fine-tuning, priority support, VPC deployment (AWS, GCP, Azure), custom storage, SOC 2 Type II, HIPAA, and GDPR commitments, SSO, custom SLAs, dedicated support, and MSA/DPA review.\", \"url\": \"https://runloop.ai/contact\", \"category\": \"Enterpris"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": "d({},r);var i,t,o,a,s=[],u=[],l=-1,c=function(){for(a=a||r.once,o=i=!0;u.length;l=-1){t=u.shift();while(++l<s.length)!1===s[l].apply(t[0],t[1])&&r.stopOnFalse&&(l=s.length,t=!1)}r.memory||(t=!1),i=!1,a&&(s=t?[]:\"\")},f={add:function(){return s&&(t&&!i&&(l=s.length-1,u.push(t)),function n(e){S.each(e,function(e,t){m(t)?r.unique&&f.has(t)||s.push(t):t&&t.length&&\"str"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": "||c()),this},fire:function(){return f.fireWith(this,arguments),this},fired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memo"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": "tion(){return f.fireWith(this,arguments),this},fired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i="
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": "ired:function(){return!!o}};return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:f"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": ";return f},S.extend({Deferred:function(e){var o=[[\"notify\",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arg"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": ",\"progress\",S.Callbacks(\"memory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arguments).fail(arguments),this},\"catch\":function(e){return a"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": "mory\"),S.Callbacks(\"memory\"),2],[\"resolve\",\"done\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),0,\"resolved\"],[\"reject\",\"fail\",S.Callbacks(\"once memory\"),S.Callbacks(\"once memory\"),1,\"rejected\"]],i=\"pending\",a={state:function(){return i},always:function(){return s.done(arguments).fail(arguments),this},\"catch\":function(e){return a.then(null,e)},pipe:functio"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": "elete o.stop,i.call(e,function(){S.dequeue(e,t)},o)),!r&&o&&o.empty.fire()},_queueHooks:function(e,t){var n=t+\"queueHooks\";return Y.get(e,n)||Y.access(e,n,{empty:S.Callbacks(\"once memory\").add(function(){Y.remove(e,[t+\"queue\",n])})})}}),S.fn.extend({queue:function(t,n){var e=2;return\"string\"!=typeof t&&(n=t,t=\"fx\",e--),arguments.length<e?S.queue(this[0],t):void 0="
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "storage",
+        "snippet": "(i[n]?e:r||(r={}))[n]=t[n]);return r&&S.extend(!0,e,r),e}Wt.href=Tt.href,S.extend({active:0,lastModified:{},etag:{},ajaxSettings:{url:Tt.href,type:\"GET\",isLocal:/^(?:about|app|app-storage|.+-extension|file|res|widget):$/.test(Tt.protocol),global:!0,processData:!0,async:!0,contentType:\"application/x-www-form-urlencoded; charset=UTF-8\",accepts:{\"*\":It,text:\"text/plai"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "memory",
+        "snippet": "t\"==typeof e&&(t=e,e=void 0),t=t||{};var c,f,p,n,d,r,h,g,i,o,v=S.ajaxSetup({},t),y=v.context||v,m=v.context&&(y.nodeType||y.jquery)?S(y):S.event,x=S.Deferred(),b=S.Callbacks(\"once memory\"),w=v.statusCode||{},a={},s={},u=\"canceled\",T={readyState:0,getResponseHeader:function(e){var t;if(h){if(!n){n={};while(t=Ht.exec(p))n[t[1].toLowerCase()+\" \"]=(n[t[1].toLowerCase("
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Suspend",
+        "snippet": "lueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Basic plan, plus: Suspend and Resume Repo Connections Access to Beta Features Slack Support Enterprise Radar Features Contact Us For regulated industries and high-volume workloads Talk to Sales Everything"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to continue: switch to the Basic plan (free subscription with usage billed based on what you use), or upgrade to a paid Pro or Enterpr"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "suspend",
+        "snippet": "tateless, short-lived function execution. AI agents are long-running, stateful, and bursty -- they need persistent filesystems, fast snapshot and resume cycles, and the ability to suspend and restart without data loss. Runloop devboxes are full development environments with snapshot branching, browser support, and suspend-resume designed specifically for agent exec"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "suspend",
+        "snippet": "pshot and resume cycles, and the ability to suspend and restart without data loss. Runloop devboxes are full development environments with snapshot branching, browser support, and suspend-resume designed specifically for agent execution patterns and the economics of workloads that spend significant time idle between active runs. What makes Runloop's infrastructure"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "ronments with snapshot branching, browser support, and suspend-resume designed specifically for agent execution patterns and the economics of workloads that spend significant time idle between active runs. What makes Runloop's infrastructure enterprise-grade? Runloop provides microVM-level hardware isolation between tenants, SOC2 Type II certification, Credentia"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "unloop provides microVM-level hardware isolation between tenants, SOC2 Type II certification, Credential Gateway for opaque token injection (agents never see raw secrets), network egress policies per devbox, and VPC deployment for teams that need infrastructure inside their own cloud account. Enterprise plans include priority support, custom SLA commitments, and d"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "suspend",
+        "snippet": "@id\": \"https://runloop.ai/pricing#webpage\", \"name\": \"Runloop Pricing\", \"description\": \"Three Runloop plans: Basic (free with usage-based compute), Pro ($250/month + usage with suspend/resume, repo connections, custom benchmarks, and Slack support), and Enterprise (custom pricing with reinforcement fine-tuning, VPC deployment, and priority support). Free trial w"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "egress",
+        "snippet": "on\", \"priceCurrency\": \"USD\", \"price\": \"250\", \"unitText\": \"MONTH\", \"description\": \"$250/month plus usage-based compute, storage, and network egress.\" }, \"description\": \"Recommended for production teams. Includes everything in Basic plus 1 TB free storage, suspend/resume, repo connections, custom benchmarks, be"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "suspend",
+        "snippet": "h plus usage-based compute, storage, and network egress.\" }, \"description\": \"Recommended for production teams. Includes everything in Basic plus 1 TB free storage, suspend/resume, repo connections, custom benchmarks, beta feature access, and Slack support.\", \"availability\": \"https://schema.org/InStock\", \"url\": \"https://runloop.ai/pri"
+      },
+      {
+        "source_file": "chunks/ajax_libs_webfont_1.6.26_webfont.js",
+        "match": "timeout",
+        "snippet": "State||(g=!0,c&&c(null),f.onload=f.onreadystatechange=null,\"HEAD\"==f.parentNode.tagName&&e.removeChild(f))};e.appendChild(f);setTimeout(function(){g||(g=!0,c&&c(Error(\"Script load timeout\")))},d||5E3);return f}return null};function C(){this.a=0;this.c=null}function D(a){a.a++;return function(){a.a--;E(a)}}function F(a,b){a.c=b;E(a)}function E(a){0==a.a&&a.c&&(a.c()"
+      },
+      {
+        "source_file": "chunks/ajax_libs_webfont_1.6.26_webfont.js",
+        "match": "timeout",
+        "snippet": "1],10):!0:!1);X?r=new Q(p(b.g,b),p(b.h,b),b.c,l,b.s,n):r=new R(p(b.g,b),p(b.h,b),b.c,l,b.s,a, n);m.push(r)}for(h=0;h<m.length;h++)m[h].start()}},0)}function qa(a,b,c){var d=[],e=c.timeout;ia(b);var d=ka(a.a,c,a.c),f=new W(a.c,b,e);a.h=d.length;b=0;for(c=d.length;b<c;b++)d[b].load(function(b,d,c){ra(a,f,b,d,c)})};function sa(a,b){this.c=a;this.a=b}function ta(a,b,c)"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "timeout",
+        "snippet": "T,v)||h))return T.abort();if(u=\"abort\",b.add(v.complete),T.done(v.success),T.fail(v.error),c=Bt(Mt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "timeout",
+        "snippet": "v.complete),T.done(v.success),T.fail(v.error),c=Bt(Mt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||(h=!0,d&&C.clearTimeout(d),c=void 0,p=r||\"\",T"
+      },
+      {
+        "source_file": "chunks/js_jquery-3.5.1.min.dc5e7f18c8.js",
+        "match": "timeout",
+        "snippet": ".done(v.success),T.fail(v.error),c=Bt(Mt,v,t,T)){if(T.readyState=1,g&&m.trigger(\"ajaxSend\",[T,v]),h)return T;v.async&&0<v.timeout&&(d=C.setTimeout(function(){T.abort(\"timeout\")},v.timeout));try{h=!1,c.send(a,l)}catch(e){if(h)throw e;l(-1,e)}}else l(-1,\"No Transport\");function l(e,t,n,r){var i,o,a,s,u,l=t;h||(h=!0,d&&C.clearTimeout(d),c=void 0,p=r||\"\",T.readyState=0"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "ar audioControllerFactory=function(){function t(t){this.audios=[],this.audioFactory=t,this._volume=1,this._isMuted=!1}return t.prototype={addAudio:function(t){this.audios.push(t)},pause:function(){var t,e=this.audios.length;for(t=0;t<e;t+=1)this.audios[t].pause()},resume:function(){var t,e=this.audios.length;for(t=0;t<e;t+=1)this.audios[t].resume()},setRate:funct"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "Factory=t,this._volume=1,this._isMuted=!1}return t.prototype={addAudio:function(t){this.audios.push(t)},pause:function(){var t,e=this.audios.length;for(t=0;t<e;t+=1)this.audios[t].pause()},resume:function(){var t,e=this.audios.length;for(t=0;t<e;t+=1)this.audios[t].resume()},setRate:function(t){var e,i=this.audios.length;for(e=0;e<i;e+=1)this.audios[e].setRate(t)"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "rParser(t.markers||[]),this.trigger(\"config_ready\"),this.preloadImages(),this.loadSegments(),this.updaFrameModifier(),this.waitForFontsLoaded(),this.isPaused&&this.audioController.pause()}catch(t){this.triggerConfigError(t)}},AnimationItem.prototype.waitForFontsLoaded=function(){this.renderer&&(this.renderer.globalData.fontManager.isLoaded?this.checkLoaded():setT"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "s.name!==t||!0===this.isPaused&&(this.isPaused=!1,this.trigger(\"_play\"),this.audioController.resume(),this._idle&&(this._idle=!1,this.trigger(\"_active\")))},AnimationItem.prototype.pause=function(t){t&&this.name!==t||!1===this.isPaused&&(this.isPaused=!0,this.trigger(\"_pause\"),this._idle=!0,this.trigger(\"_idle\"),this.audioController.pause())},AnimationItem.prototy"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "},AnimationItem.prototype.pause=function(t){t&&this.name!==t||!1===this.isPaused&&(this.isPaused=!0,this.trigger(\"_pause\"),this._idle=!0,this.trigger(\"_idle\"),this.audioController.pause())},AnimationItem.prototype.togglePause=function(t){t&&this.name!==t||(!0===this.isPaused?this.play():this.pause())},AnimationItem.prototype.stop=function(t){t&&this.name!==t||(th"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "\"_pause\"),this._idle=!0,this.trigger(\"_idle\"),this.audioController.pause())},AnimationItem.prototype.togglePause=function(t){t&&this.name!==t||(!0===this.isPaused?this.play():this.pause())},AnimationItem.prototype.stop=function(t){t&&this.name!==t||(this.pause(),this.playCount=0,this._completedLoop=!1,this.setCurrentRawFrameValue(0))},AnimationItem.prototype.getM"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "},AnimationItem.prototype.togglePause=function(t){t&&this.name!==t||(!0===this.isPaused?this.play():this.pause())},AnimationItem.prototype.stop=function(t){t&&this.name!==t||(this.pause(),this.playCount=0,this._completedLoop=!1,this.setCurrentRawFrameValue(0))},AnimationItem.prototype.getMarkerData=function(t){for(var e,i=0;i<this.markers.length;i+=1)if((e=this.m"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "==i){if(isNaN(Number(t))){var s=this.getMarkerData(t);s&&this.goToAndStop(s.time,!0)}else e?this.setCurrentRawFrameValue(t):this.setCurrentRawFrameValue(t*this.frameModifier);this.pause()}},AnimationItem.prototype.goToAndPlay=function(t,e,i){if(!i||this.name===i){var s=Number(t);if(isNaN(s)){var r=this.getMarkerData(t);r&&(r.duration?this.playSegments([r.time,r.t"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": ".totalFrames+e%this.totalFrames),this._completedLoop?this.trigger(\"loopComplete\"):this._completedLoop=!0)):this.setCurrentRawFrameValue(e),i&&(this.setCurrentRawFrameValue(e),this.pause(),this.trigger(\"complete\"))}},AnimationItem.prototype.adjustSegment=function(t,e){this.playCount=0,t[1]<t[0]?(this.frameModifier>0&&(this.playSpeed<0?this.setSpeed(-this.playSpeed"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": ".animation.setSpeed(t,i)},t.setDirection=function(t,i){var r;for(r=0;r<s;r+=1)e[r].animation.setDirection(t,i)},t.play=function(t){var i;for(i=0;i<s;i+=1)e[i].animation.play(t)},t.pause=function(t){var i;for(i=0;i<s;i+=1)e[i].animation.pause(t)},t.stop=function(t){var i;for(i=0;i<s;i+=1)e[i].animation.stop(t)},t.togglePause=function(t){var i;for(i=0;i<s;i+=1)e[i]"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "ar r;for(r=0;r<s;r+=1)e[r].animation.setDirection(t,i)},t.play=function(t){var i;for(i=0;i<s;i+=1)e[i].animation.play(t)},t.pause=function(t){var i;for(i=0;i<s;i+=1)e[i].animation.pause(t)},t.stop=function(t){var i;for(i=0;i<s;i+=1)e[i].animation.stop(t)},t.togglePause=function(t){var i;for(i=0;i<s;i+=1)e[i].animation.togglePause(t)},t.searchAnimations=function(t"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "eryString.split(\"&\"),i=0;i<e.length;i+=1){var s=e[i].split(\"=\");if(decodeURIComponent(s[0])==t)return decodeURIComponent(s[1])}return null}lottie.play=animationManager.play,lottie.pause=animationManager.pause,lottie.setLocationHref=setLocation,lottie.togglePause=animationManager.togglePause,lottie.setSpeed=animationManager.setSpeed,lottie.setDirection=animationMa"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "0;i<e.length;i+=1){var s=e[i].split(\"=\");if(decodeURIComponent(s[0])==t)return decodeURIComponent(s[1])}return null}lottie.play=animationManager.play,lottie.pause=animationManager.pause,lottie.setLocationHref=setLocation,lottie.togglePause=animationManager.togglePause,lottie.setSpeed=animationManager.setSpeed,lottie.setDirection=animationManager.setDirection,lott"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "lay(),this.audio.seek(this._currentTime/this.globalData.frameRate),this._isPlaying=!0))},AudioElement.prototype.show=function(){},AudioElement.prototype.hide=function(){this.audio.pause(),this._isPlaying=!1},AudioElement.prototype.pause=function(){this.audio.pause(),this._isPlaying=!1,this._canPlay=!1},AudioElement.prototype.resume=function(){this._canPlay=!0},Au"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "Data.frameRate),this._isPlaying=!0))},AudioElement.prototype.show=function(){},AudioElement.prototype.hide=function(){this.audio.pause(),this._isPlaying=!1},AudioElement.prototype.pause=function(){this.audio.pause(),this._isPlaying=!1,this._canPlay=!1},AudioElement.prototype.resume=function(){this._canPlay=!0},AudioElement.prototype.setRate=function(t){this.audio"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.schunk.f2efb3c5440a81cf.js",
+        "match": "pause",
+        "snippet": "ing=!0))},AudioElement.prototype.show=function(){},AudioElement.prototype.hide=function(){this.audio.pause(),this._isPlaying=!1},AudioElement.prototype.pause=function(){this.audio.pause(),this._isPlaying=!1,this._canPlay=!1},AudioElement.prototype.resume=function(){this._canPlay=!0},AudioElement.prototype.setRate=function(t){this.audio.rate(t)},AudioElement.proto"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "pause",
+        "snippet": "Stop(a,!0)}this.currentState=o.Stopped}}pauseByVisibility(){this._isOffscreen=!0,this.animationItem&&(this._wasPlayingBeforePause=this.isPlaying,this.isPlaying&&this.animationItem.pause())}resumeByVisibility(){if(this._isOffscreen=!1,this.animationItem){if(null!=this._skippedFrame&&(this.animationItem.goToAndStop(this._skippedFrame,!0),this._skippedFrame=null),th"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "limit",
+        "snippet": "eArrows&&(e.left.show(),e.right.show()),L(e.el.attr(\"data-autoplay\"))){a.autoplay=!0,a.delay=parseInt(e.el.attr(\"data-delay\"),10)||2e3,a.timerMax=parseInt(e.el.attr(\"data-autoplay-limit\"),10);var n=\"mousedown\"+p+\" touchstart\"+p;c||e.el.off(n).one(n,function(){A(e)})}var i=e.right.width();a.edge=i?i+40:100,e.config=a}function L(e){return\"1\"===e||\"true\"===e}functio"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "tact Us Login Contact Us Get Started Work at ease Pay as you use Discover the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Credit Card",
+        "snippet": "over the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans i"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month +"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Billing",
+        "snippet": "n Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex challenges of productionizing AI for software engineering at scale. Pricing and Billing Platform and Infrastructure Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit car"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "nd Billing Platform and Infrastructure Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to continue: switch to the Basic plan (free subscription with usage billed based on what you u"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Billing",
+        "snippet": "should contact us for volume estimates tailored to their workload profile. Do I get charged for suspended devboxes? No. Suspended devboxes do not accrue compute or memory charges. Billing for CPU and RAM stops the moment suspension begins. Storage charges continue while a devbox is suspended, but compute billing stops entirely. This makes Runloop significantly more"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "ded devboxes do not accrue compute or memory charges. Billing for CPU and RAM stops the moment suspension begins. Storage charges continue while a devbox is suspended, but compute billing stops entirely. This makes Runloop significantly more cost-efficient for agentic workloads with variable or intermittent load -- you pay only for active execution. Why do AI codin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ntation at docs.runloop.ai. Get Started With Runloop Start for free and receive $50 in credits to accelerate your AI software engineering. Get Started with Google Get Started with GitHub Get Started with Google Get Started with GitHub Features Deploy to VPC Company About Careers Blog Media Contact Us Pricing External Links Docs Python SDK Typescript SDK Platform S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "loop Start for free and receive $50 in credits to accelerate your AI software engineering. Get Started with Google Get Started with GitHub Get Started with Google Get Started with GitHub Features Deploy to VPC Company About Careers Blog Media Contact Us Pricing External Links Docs Python SDK Typescript SDK Platform Status Social Media LinkedIn Twitter GitHub Featu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "with GitHub Features Deploy to VPC Company About Careers Blog Media Contact Us Pricing External Links Docs Python SDK Typescript SDK Platform Status Social Media LinkedIn Twitter GitHub Features Sandboxes Security & Compliance Reflex Agent Management Coordination Operate Reflex Product Releases Demos Platform Status Compnay About Runloop Careers Blog Runloop in t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Github",
+        "snippet": "Coordination Operate Reflex Product Releases Demos Platform Status Compnay About Runloop Careers Blog Runloop in the Media Security and Compliance Social Media Linkedin X Youtube Github Implementation Reflex Deploy to VPC Use Cases Internal Engineering Reinforcement Learning Agentic Commerce Data Analysis Model Selection AI Native Startup Get Started Docs Python"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Github",
+        "snippet": "Get Started for Free Operate Product Releases Demos Platform Status Company About Runloop Careers Blog Runloop in the Media Security and Compliance Social Media Linkedin X Youtube Github Get Started Docs Python SDK Typescript SDK CLI Tool © 2026 Runloop AI, Inc. Privacy Policy Terms Of Service Trust Center AUP"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "\"US\" }, \"areaServed\": { \"@type\": \"Place\", \"name\": \"Worldwide\" }, \"sameAs\": [ \"https://www.linkedin.com/company/runloopai/\", \"https://x.com/runloopdev\", \"https://github.com/runloopai\", \"https://www.crunchbase.com/organization/runloop\" ], \"contactPoint\": [ { \"@type\": \"ContactPoint\", \"contactType\": \"customer support\", \"email\": \"support@"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit card",
+        "snippet": "ns, custom benchmarks, and Slack support), and Enterprise (custom pricing with reinforcement fine-tuning, VPC deployment, and priority support). Free trial with $50 in credits, no credit card required.\", \"url\": \"https://runloop.ai/pricing\", \"inLanguage\": \"en-US\", \"isPartOf\": { \"@id\": \"https://runloop.ai/#website\" }, \"primaryImageOfPage\": { \"@type\": \"I"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit card",
+        "snippet": "ompute. Includes 100 GB free storage, first month free, access to public benchmarks, devboxes, blueprints, snapshots, and email support. Free trial includes $50 in credits with no credit card required.\", \"availability\": \"https://schema.org/InStock\", \"url\": \"https://runloop.ai/pricing\", \"category\": \"Basic\" }, { \"@type\": \"Offer"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "region",
+        "snippet": "se e()}));var T=s.form.attr(\"aria-label\")||s.form.attr(\"data-name\")||\"Form\";s.done.attr(\"aria-label\")||s.form.attr(\"aria-label\",T),s.done.attr(\"tabindex\",\"-1\"),s.done.attr(\"role\",\"region\"),s.done.attr(\"aria-label\")||s.done.attr(\"aria-label\",T+\" success\"),s.fail.attr(\"tabindex\",\"-1\"),s.fail.attr(\"role\",\"region\"),s.fail.attr(\"aria-label\")||s.fail.attr(\"aria-label\",T"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "region",
+        "snippet": "el\",T),s.done.attr(\"tabindex\",\"-1\"),s.done.attr(\"role\",\"region\"),s.done.attr(\"aria-label\")||s.done.attr(\"aria-label\",T+\" success\"),s.fail.attr(\"tabindex\",\"-1\"),s.fail.attr(\"role\",\"region\"),s.fail.attr(\"aria-label\")||s.fail.attr(\"aria-label\",T+\" failure\");var y=s.action=c.attr(\"action\");if(s.handler=null,s.redirect=c.attr(\"data-redirect\"),L.test(y)){s.handler=h;ret"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "region",
+        "snippet": "n(\".w-slider-arrow-right\"),i.nav=n.children(\".w-slider-nav\"),i.slides=i.mask.children(\".w-slide\"),i.slides.each(T.reset),E&&(i.maskWidth=0),void 0===n.attr(\"role\")&&n.attr(\"role\",\"region\"),void 0===n.attr(\"aria-label\")&&n.attr(\"aria-label\",\"carousel\");var d=i.mask.attr(\"id\");if(d||(d=\"w-slider-mask-\"+a,i.mask.attr(\"id\",d)),c||i.ariaLiveLabel||(i.ariaLiveLabel=e('<"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "/api/editor/view",
+        "snippet": "(window),l=e(document.documentElement),c=document.location,o=\"hashchange\",s=t.load||function(){i=!0,window.WebflowEditor=!0,d.off(o,f),e.ajax({url:I(\"https://editor-api.webflow.com/api/editor/view\"),data:{siteId:l.attr(\"data-wf-site\")},xhrFields:{withCredentials:!0},dataType:\"json\",crossDomain:!0,success:u})},r=!1;try{r=localStorage&&localStorage.getItem&&localStorage.getIt"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "/v0/api",
+        "snippet": "l&&(l=e.trim(l)),t[d]=l}),t}u.ready=u.design=u.preview=function(){(function(){if(O){let e=()=>{(d=document.createElement(\"script\")).src=\"https://challenges.cloudflare.com/turnstile/v0/api.js\",document.head.appendChild(d),d.onload=()=>{p.trigger(l)}};\"function\"==typeof requestIdleCallback?window.requestIdleCallback(e):setTimeout(e,200)}})(),r=\"https://webflow.com/ap"
+      },
+      {
+        "source_file": "chunks/68f6566c0817e720021136f4_js_webflow.93b0acca.7e13a487f63bde34.js",
+        "match": "/api/v1/form/",
+        "snippet": "api.js\",document.head.appendChild(d),d.onload=()=>{p.trigger(l)}};\"function\"==typeof requestIdleCallback?window.requestIdleCallback(e):setTimeout(e,200)}})(),r=\"https://webflow.com/api/v1/form/\"+(o=e(\"html\").attr(\"data-wf-site\")),T&&r.indexOf(\"https://webflow.com\")>=0&&(r=r.replace(\"https://webflow.com\",\"https://formdata.webflow.com\")),f=`${r}/signFile`,(c=e(E+\" form\"))."
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "/api/v3/cookie-consent/sites/getAllSiteServiceSettings/",
+        "snippet": "!this.siteId)return void console.error(\"SiteId not found!\");const o=Intl.DateTimeFormat().resolvedOptions().timeZone,n=yield fetch(`https://cookie-consent-production.up.railway.app/api/v3/cookie-consent/sites/getAllSiteServiceSettings/${t}?timezone=${o}`);if(!n.ok)return void console.error(\"Failed to fetch data:\",n.status,n.statusText);const i=yield n.json();this.settings=i,this.hideShowRejectButtons(),this.regi"
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "/api/v3/cookie-consent/sites/getAllSiteServiceSettings/",
+        "snippet": "(function*(){if(!e)return console.error(\"Webflow site ID not provided.\"),null;if(!(yield n(e)))return null;try{const t=yield fetch(`https://cookie-consent-production.up.railway.app/api/v3/cookie-consent/sites/getAllSiteServiceSettings/${e}`);if(!t.ok)return console.error(\"Failed to fetch data:\",t.status,t.statusText),null;return yield t.json()}catch(t){return console.error(\"An error occurred while fetching setti"
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "/api/v3/cookie-consent/sites/",
+        "snippet": "Analytics(e){return o(this,null,(function*(){try{this.initializeGTWithGoogleAnalyticsCookieWithDefaultConfig();const t=yield fetch(`https://cookie-consent-production.up.railway.app/api/v3/cookie-consent/sites/${e}`);if(t.ok){const e=yield t.json();this.loadGoogleAnalyticsScript(e.googleAnalyticsId)}}catch(t){console.log(\"Error: \",t)}}))}getCookiePreferences(e){const t=document.cookie.sp"
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "/api/v3/cookie-consent/sites/",
+        "snippet": ",i,s,a;try{const r=null==(e=document.querySelector(\"html\"))?void 0:e.getAttribute(\"data-wf-site\");if(!r)return;const l=yield fetch(`https://cookie-consent-production.up.railway.app/api/v3/cookie-consent/sites/${r}`);if(!l.ok)return;const c=yield l.json(),d=c.facebookPixelRequiredConsents||{},u=null!=(t=d.analytics)&&t,p=null!=(o=d.personalization)&&o,h=null!=(n=d.marketing)&&n,g=null!=("
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "/api/v3/cookie-consent/sites/",
+        "snippet": "))?void 0:e.getAttribute(\"data-wf-site\");if(this.initAccordion(),this.hideShowRejectButtons(),s&&(yield n(s))){const e=yield fetch(`https://cookie-consent-production.up.railway.app/api/v3/cookie-consent/sites/${s}`);if(e.ok){const t=yield e.json();this.cookiePopupHidePeriod=t.cookiePopupHidePeriod||\"FOREVER\",this.consentStoringEndpoint=t.consentStoringEndpoint}yield this.fetchSettings()"
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "/api/v3/cookie-consent/sites/",
+        "snippet": "nableFreeFunctionality(e){return o(this,null,(function*(){if(!this.popup||!this.shouldShowCookiePopup())return;const t=yield fetch(`https://cookie-consent-production.up.railway.app/api/v3/cookie-consent/sites/${e}`),o=yield t.json();if(this.popup){this.popup.classList.remove(\"flowappz-hide-popup\"),Object.assign(this.popup.style,{top:\"auto\",right:\"auto\",bottom:\"auto\",left:\"auto\",transfor"
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "https://api.ipify.org?format=json",
+        "snippet": "ent(e),(null==(t=this.consentStoringEndpoint)?void 0:t.length)>0)try{const t={userAgent:navigator.userAgent,platform:navigator.platform,language:navigator.language},o=yield fetch(\"https://api.ipify.org?format=json\").then((e=>e.json())).then((e=>e.ip)).catch((e=>(console.error(\"Failed to fetch IP address:\",e),\"Unknown IP\"))),i=yield fetch(this.consentStoringEndpoint,{method:\"POST\",headers:{\""
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "https://api.ipify.org?format=json",
+        "snippet": "ences),(null==(o=this.consentStoringEndpoint)?void 0:o.length)>0)try{const e={userAgent:navigator.userAgent,platform:navigator.platform,language:navigator.language},t=yield fetch(\"https://api.ipify.org?format=json\").then((e=>e.json())).then((e=>e.ip)).catch((e=>(console.error(\"Failed to fetch IP address:\",e),\"Unknown IP\"))),o=yield fetch(this.consentStoringEndpoint,{method:\"POST\",headers:{\""
+      },
+      {
+        "source_file": "chunks/cookie-consent_3.0.22_cookie-consent.js",
+        "match": "/api/license",
+        "snippet": "aded\",(()=>o(this,null,(function*(){new CookieConsentManager}))))}function n(e){return o(this,null,(function*(){const t=yield fetch(`https://cache-service-production.up.railway.app/api/license?siteId=${e}&appName=cookie-consent`);if(t.ok){return(yield t.json()).active}return!1}))}}();"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://runloop.ai/pricing",
+      "text": "Runloop - Pricing Core Product Sandboxes Secure micro-VM environments to build and run AI agents at speed Security & Compliance SOC 2, HIPAA, and GDPR-ready infrastructure with isolated compute Agent Management Lorem ipsum Coordination Orchestrate multi-agent workflows with shared state and secrets Measurement Evaluate, compare, and track agent performance over time Implementation Reflex Run and debug agents in real time with interactive observability Deploy to VPC Deploy Runloop infrastructure directly into your own cloud account Developer Get Started Docs Guides and API reference Python SDK Build with Python TypeScript SDK Build with Node.js CLI Tool Run from your terminal Operate Product Releases Latest features and platform updates Platform Status Real-time system health and uptime Demos See Runloop in action Developer Productivity Run autonomous agents on production-ready infrastructure Data Analysis Persistent Devboxes so agents analyze data without losing context Agentic Commerce Deploy autonomous agents to handle complex transactional workflows Model Evaluation Evaluate models against your real workload, not mock benchmarks RL Fine Tuning Run AI agents that explore, clean, and extract insights from data Company Company About Runloop Learn who we are, what we’re building, and why it matters Careers Work with us on the future of AI infrastructure Content Blog Thoughts, updates, and technical insights Runloop in the Media Press coverage and mentions across the web Pricing Docs Contact Us Login Contact Us Login Contact Us Get Started Work at ease Pay as you use Discover the tools and support included in each plan—and unlock your team’s potential Start Your Free Pro Trial No credit card required Try Our Pro Plan for Free! All Pro Features* No Credit Card Required $50 Usage Credit Start Your Free Trial Trial sandbox limits (lifted on upgrade): 3 Running Devboxes / 5 blueprints / 10 snapshots / 3 objects Choose your plan All plans include devbox sandboxes and usage-based compute billing. Basic Radar Features Free + usage based-compute 100 GB Free Storage 1st month FREE Get Started Free Devboxes and Blueprints Snapshots Email Support Pro Recommended $250 /month + usage For teams running agents in production 1 TB Free Storage Start Free Pro Trial Everything in Basic plan, plus: Suspend and Resume Repo Connections Access to Beta Features Slack Support Enterprise Radar Features Contact Us For regulated industries and high-volume workloads Talk to Sales Everything in Pro plan, plus: Reinforcement Fine-Tuning Priority Support Deploy to VPC Custom Free Storage Usage Billed separately from your plan, based on actual consumption. No minimums. Per Hour Per Second Compute Devbox CPU $0.108 / CPU-hr Devbox Memory $0.0252 / GB-hr Blueprint Build $0.252 / hour Storage Devbox Storage $0.00034236 / GB-hr Blueprint Storage $0.000072 / GB-hr Snapshot Storage $0.000072 / GB-hr Object Storage $0.000072 / GB-hr Agent Coordination Active Axon $0.006 / axon-hr Inactive Axon Storage $0.20 / GB-month Compute Devbox CPU $0.00003 / CPU-sec Devbox Memory $0.000007 / GB-sec Blueprint Build $0.00007 / sec Storage Devbox Storage $0.0000000951 / GB-sec Blueprint Storage $0.00000002 / GB-sec Snapshot Storage $0.00000002 / GB-sec Object Storage $0.00000002 / GB-sec Agent Coordination Active Axon $0.0000016667 / axon-sec Inactive Axon Storage $0.20 / GB-month Faq's Everything You Need to Know We’re dedicated to solving the complex challenges of productionizing AI for software engineering at scale. Pricing and Billing Platform and Infrastructure Getting Started How does the free trial convert to a paid plan? New accounts start with $50 in usage credits and full Pro feature access. No credit card is required. Once the trial usage limit is reached, you’ll be prompted to choose how to continue: switch to the Basic plan (free subscription with usage billed based on what you use), or upgrade to a paid Pro or Enterprise plan. There is no automatic charge when the tri"
+    }
+  ]
+}

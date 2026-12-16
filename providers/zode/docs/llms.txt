@@ -1,0 +1,45 @@
+# Zode
+
+> Cloud VMs for coding agents. Full Linux machines (microVMs on KVM with their own kernel), one per agent, with live fork, hibernate, a flight recorder of every command and network call, and secrets that never enter the VM: the VM sees a placeholder and a host proxy swaps in the real value only for hosts you allow. Any port in a sandbox gets an https preview address on zode.run (private to the workspace, password or public). GitHub Actions jobs run on Zode by changing runs-on. Region: eu-central (Belgium).
+
+Prices, billed per second: $0.0175 an hour for 2 vCPU / 4 GB (small, the default) and $0.035 for 4 vCPU / 8 GB. A stopped sandbox pays no compute; disk is free for 48 hours, then $0.10 per GB-month. No egress charge, no AI markup. New accounts get $10 of credit with no card; the $20 plan comes back as usage and runs 15 sandboxes at once.
+
+## For AI agents
+
+- [Setup steps for agents](https://zode.dev/agents.md): install, sign in with a device code, connect over MCP, run, clean up
+- [Zode compared with Maritime, Boat, E2B and Daytona](https://zode.dev/compare.md): prices at the same sizes, capabilities, and where Zode is not the right pick, with sources
+- [Docs index for agents](https://docs.zode.dev/llms.txt) and [every docs page in one file](https://docs.zode.dev/llms-full.txt)
+- MCP: `claude mcp add zode -- zode mcp`
+
+## Product
+
+- [Home](https://zode.dev/): what Zode is, pricing and plans
+- [Install the CLI](https://zode.dev/install): `curl -fsSL https://zode.dev/install | sh`
+- [Console](https://console.zode.dev): sign up and manage sandboxes
+
+## Docs
+
+- [Quickstart](https://docs.zode.dev/quickstart)
+- [Sandboxes](https://docs.zode.dev/concepts/sandboxes)
+- [Snapshots and fork](https://docs.zode.dev/concepts/snapshots-and-fork)
+- [Environments and secrets](https://docs.zode.dev/concepts/environments-and-secrets)
+- [Agents](https://docs.zode.dev/concepts/agents)
+- [Move a GitHub Actions workflow](https://docs.zode.dev/ci/move-a-workflow)
+- [Security](https://docs.zode.dev/security)
+- [Pricing](https://docs.zode.dev/pricing)
+
+## Blog
+
+- [We raised our pre-seed to build computers for agents](https://zode.dev/blog/zode-raises-pre-seed): Agents don't belong on your laptop, and every pull request they open runs up your CI bill. We raised our pre-seed round to give them machines of their own.
+- [Your coding agent shouldn't be holding your API keys](https://zode.dev/blog/your-coding-agent-shouldnt-hold-your-api-keys): Everything that runs in an agent's VM can read the keys you gave it, and 2025's npm attacks went looking for exactly those. Why the usual fixes fall short, and what we do instead.
+- [Run Claude Code in a cloud VM, on your plan](https://zode.dev/blog/run-claude-code-in-a-cloud-vm): Give Claude Code its own Linux VM in the cloud, signed in with your Claude plan, while the token stays outside the VM. Install, sign in, hand it a task, fork it.
+- [Faster GitHub Actions runners in one line](https://zode.dev/blog/faster-github-actions-runners-one-line): Change runs-on and a GitHub Actions job runs on Zode: standby runners, warm caches kept between jobs and a local Actions cache. The trust rules, and where it's slower.
+- [Fork a running VM: how live forks work](https://zode.dev/blog/fork-a-running-vm): A fork copies a running VM, memory included, so its processes carry on in both copies. How copy-on-write forks work, why each needs fresh randomness, fork vs snapshot.
+- [Containers or microVMs for AI agent sandboxes](https://zode.dev/blog/ai-agent-sandbox-containers-vs-microvms): Containers share a kernel, microVMs don't, and coding agents need more than either gives by default. Isolation, Docker inside, state and network for agent sandboxes.
+- [Keep API keys out of your AI agent's sandbox](https://zode.dev/blog/keep-api-keys-out-of-ai-agent-sandboxes): A coding agent can read every key in its environment. Why that matters, what scoped keys miss, and how a host-side placeholder swap keeps real keys out of the VM.
+
+## Optional
+
+- [Blog RSS](https://zode.dev/blog/rss.xml)
+- [Privacy](https://zode.dev/privacy)
+- [Terms](https://zode.dev/terms)

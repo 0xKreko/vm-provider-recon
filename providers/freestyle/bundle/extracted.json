@@ -1,0 +1,784 @@
+{
+  "provider": "Freestyle",
+  "slug": "freestyle",
+  "pages_fetched": [
+    {
+      "url": "https://www.freestyle.sh/pricing",
+      "file": "page_1.html",
+      "bytes": 60536
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://www.freestyle.sh/pricing.md",
+      "file": "providers\\freestyle\\docs\\pricing.md",
+      "bytes": 7689
+    },
+    {
+      "url": "https://www.freestyle.sh/docs/vms/pricing-and-limits.md",
+      "file": "providers\\freestyle\\docs\\docs_vms_pricing-and-limits.md",
+      "bytes": 7718
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://www.freestyle.sh/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CAqDO0tx.js",
+      "file": "_astro_ClientRouter.astro_astro_type_script_index_0_lang.CAqDO0tx.js",
+      "bytes": 15896
+    },
+    {
+      "url": "https://www.freestyle.sh/_astro/ContentAnalytics.astro_astro_type_script_index_0_lang.B6w2lmWn.js",
+      "file": "_astro_ContentAnalytics.astro_astro_type_script_index_0_lang.B6w2lmWn.js",
+      "bytes": 1889
+    },
+    {
+      "url": "https://www.freestyle.sh/_astro/SearchDialog.astro_astro_type_script_index_0_lang.BQjmDpuq.js",
+      "file": "_astro_SearchDialog.astro_astro_type_script_index_0_lang.BQjmDpuq.js",
+      "bytes": 6922
+    }
+  ],
+  "match_counts": {
+    "pricing": 42,
+    "specs": 83,
+    "limits": 15,
+    "card_kyc_auth": 4,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "Pricing - Freestyle Freestyle Freestyle Metal Pricing Blog Search ⌘ K Docs D Sign In S Freestyle Metal $20k/year can get you up to 100k concurrent sandboxes. Explore Metal Simple, transparent pricing Start free, scale as you grow. No hidden fees, no surprises. Free $0 forever Perfect f"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "yle Freestyle Metal Pricing Blog Search ⌘ K Docs D Sign In S Freestyle Metal $20k/year can get you up to 100k concurrent sandboxes. Explore Metal Simple, transparent pricing Start free, scale as you grow. No hidden fees, no surprises. Free $0 forever Perfect for hobby projects and getting started. Start Building Up to 10 Concurrent VMs Up to 10 Saved VMs Popular"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "In S Freestyle Metal $20k/year can get you up to 100k concurrent sandboxes. Explore Metal Simple, transparent pricing Start free, scale as you grow. No hidden fees, no surprises. Free $0 forever Perfect for hobby projects and getting started. Start Building Up to 10 Concurrent VMs Up to 10 Saved VMs Popular Hobby $50 /month + usage over $50 /month For growing p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "Freestyle Metal $20k/year can get you up to 100k concurrent sandboxes. Explore Metal Simple, transparent pricing Start free, scale as you grow. No hidden fees, no surprises. Free $0 forever Perfect for hobby projects and getting started. Start Building Up to 10 Concurrent VMs Up to 10 Saved VMs Popular Hobby $50 /month + usage over $50 /month For growing proj"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "as you grow. No hidden fees, no surprises. Free $0 forever Perfect for hobby projects and getting started. Start Building Up to 10 Concurrent VMs Up to 10 Saved VMs Popular Hobby $50 /month + usage over $50 /month For growing projects that need more power. Get Started Up to 40 Concurrent VMs Up to 200 Saved VMs Pro $500 /month + usage over $500 /month For team"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "fees, no surprises. Free $0 forever Perfect for hobby projects and getting started. Start Building Up to 10 Concurrent VMs Up to 10 Saved VMs Popular Hobby $50 /month + usage over $50 /month For growing projects that need more power. Get Started Up to 40 Concurrent VMs Up to 200 Saved VMs Pro $500 /month + usage over $500 /month For teams and production applica"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$500",
+        "snippet": "rent VMs Up to 10 Saved VMs Popular Hobby $50 /month + usage over $50 /month For growing projects that need more power. Get Started Up to 40 Concurrent VMs Up to 200 Saved VMs Pro $500 /month + usage over $500 /month For teams and production applications. Get Started Up to 400 Concurrent VMs Up to 4,000 Saved VMs Enterprise Custom Contact sales Critical security"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$500",
+        "snippet": "Ms Popular Hobby $50 /month + usage over $50 /month For growing projects that need more power. Get Started Up to 40 Concurrent VMs Up to 200 Saved VMs Pro $500 /month + usage over $500 /month For teams and production applications. Get Started Up to 400 Concurrent VMs Up to 4,000 Saved VMs Enterprise Custom Contact sales Critical security, performance, and platfo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.04032",
+        "snippet": "% SLA Dedicated support Usage-based pricing Pay for what you use. Transparent, predictable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0129",
+        "snippet": "g Pay for what you use. Transparent, predictable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000086",
+        "snippet": "ctable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data tran"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.02",
+        "snippet": "l machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "s. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB and paid"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "er month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB and paid plans include 500 GB. Usage beyond an allowance is billed at the rates above, and on paid plan"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "h Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB and paid plans include 500 GB. Usage beyond an allowance is billed at the rates above, and on paid plans your"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB and paid plans include 500 GB. Usage beyond an allowance is billed at the rates above, and on paid plans your monthly fee covers that usage dollar for dollar before"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "include 500 GB. Usage beyond an allowance is billed at the rates above, and on paid plans your monthly fee covers that usage dollar for dollar before anything extra is charged. On Free, allowances are hard stops rather than paid overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Tota"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "above, and on paid plans your monthly fee covers that usage dollar for dollar before anything extra is charged. On Free, allowances are hard stops rather than paid overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB/mo",
+        "snippet": "40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk pe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB/mo",
+        "snippet": "ed VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 Gi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB/mo",
+        "snippet": "200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "r VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limits? Can I switch plans at any time? Do you offer custom enterprise pricing? Ready to get started? Start building for free, or talk to our team about your needs. Start Building"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "are the default VM specs? What happens if I exceed my plan limits? Can I switch plans at any time? Do you offer custom enterprise pricing? Ready to get started? Start building for free, or talk to our team about your needs. Start Building Free Get a Demo Products Freestyle VMs Documentation Freestyle API Documentation Freestyle API Reference Open Source Adorable"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "limits? Can I switch plans at any time? Do you offer custom enterprise pricing? Ready to get started? Start building for free, or talk to our team about your needs. Start Building Free Get a Demo Products Freestyle VMs Documentation Freestyle API Documentation Freestyle API Reference Open Source Adorable (AI App Builder) Freestyle CLI Cloudstate (JavaScript Data"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "efine(\"astro-island\",f)}})(); {\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Freestyle\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Freestyle\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Free\",\"price\":0,\"priceCurrency\":\"USD\",\"description\":\"Perfect for hobby projects and getting started.\",\"url\":\"https://dash.freestyle.sh/wallet\",\"additionalProperty\":[{\"@type\":\"PropertyV"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "Offer\",\"name\":\"Hobby\",\"price\":50,\"priceCurrency\":\"USD\",\"billingIncrement\":\"P1M\",\"description\":\"For growing projects that need more power.\",\"url\":\"https://dash.freestyle.sh/upgrade?plan=hobby\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"Concurrent VMs\",\"value\":\"40\"},{\"@type\":\"PropertyValue\",\"name\":\"Saved VMs\",\"value\":\"200\"},{\"@type\":\"PropertyValue\",\"na"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.04032",
+        "snippet": "yValue\",\"name\":\"Max Memory per VM\",\"value\":\"16 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.0129",
+        "snippet": "\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.000086",
+        "snippet": ":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.02",
+        "snippet": "mory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"Pro"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "pe\":\"Offer\",\"name\":\"Pro\",\"price\":500,\"priceCurrency\":\"USD\",\"billingIncrement\":\"P1M\",\"description\":\"For teams and production applications.\",\"url\":\"https://dash.freestyle.sh/upgrade?plan=pro\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"Concurrent VMs\",\"value\":\"400\"},{\"@type\":\"PropertyValue\",\"name\":\"Saved VMs\",\"value\":\"4,000\"},{\"@type\":\"PropertyValue\",\"n"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.04032",
+        "snippet": "Value\",\"name\":\"Max Memory per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.0129",
+        "snippet": ",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "@type\":\"Question\",\"name\":\"What are the default VM specs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Questi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "ustomize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance at no charge — 200 vCPU-hours, 400 GiB-hours of memory, and 60,000 GiB-h"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "ro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance at no charge — 200 vCPU-hours, 400 GiB-hours of memory, and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit",
+        "snippet": "hly compute allowance at no charge — 200 vCPU-hours, 400 GiB-hours of memory, and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby covers your first $50 of usage. On the Free plan the allowance is a hard limit — VMs stop until"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": ", 400 GiB-hours of memory, and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby covers your first $50 of usage. On the Free plan the allowance is a hard limit — VMs stop until it resets at the start of the next month.\"}},{\"@"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$50",
+        "snippet": "and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby covers your first $50 of usage. On the Free plan the allowance is a hard limit — VMs stop until it resets at the start of the next month.\"}},{\"@type\":\"Question\",\"name\":\"C"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$50",
+        "snippet": ". On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby covers your first $50 of usage. On the Free plan the allowance is a hard limit — VMs stop until it resets at the start of the next month.\"}},{\"@type\":\"Question\",\"name\":\"Can I switch plans at any time?\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Free",
+        "snippet": "monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby covers your first $50 of usage. On the Free plan the allowance is a hard limit — VMs stop until it resets at the start of the next month.\"}},{\"@type\":\"Question\",\"name\":\"Can I switch plans at any time?\",\"acceptedAnswer\":{\"@t"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "ly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby covers your first $50 of usage. On the Free plan the allowance is a hard limit — VMs stop until it resets at the start of the next month.\"}},{\"@type\":\"Question\",\"name\":\"Can I switch plans at any time?\",\"acceptedAnswer\":{\"@type\":"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "99.99% SLA Dedicated support Usage-based pricing Pay for what you use. Transparent, predictable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts rese"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ased pricing Pay for what you use. Transparent, predictable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "pricing Pay for what you use. Transparent, predictable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "arent, predictable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "t, predictable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "e pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exceptio"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": ".02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB and paid plans include 500 GB. Usage beyond an allowance is billed at the rates above, and on paid plans your monthly fee covers that usage dollar for dollar before anything extra"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ded amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB and paid plans include 500 GB. Usage beyond an allowance is billed at the rates above, and on paid plans your monthly fee covers that usage dollar for dollar before anything extra is charged. On Free, allowanc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "allowances are hard stops rather than paid overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "are hard stops rather than paid overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "stops rather than paid overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "r than paid overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 v"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Disk",
+        "snippet": "d overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": ". Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max M"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ree Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ed VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 Gi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "00 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "B 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "00 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limit"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limits? Can"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ansfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limits? Can I switc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Disk",
+        "snippet": "0 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limits? Can I switch plans a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limits? Can I switch plans at any time? Do"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limits? Can I switch plans at any time? Do you of"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "rsistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limits? Can I switch plans at any time? Do you offer cust"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Persistent",
+        "snippet": "\"Concurrent VMs\",\"value\":\"10\"},{\"@type\":\"PropertyValue\",\"name\":\"Saved VMs\",\"value\":\"10\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"10\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent Snapshots\",\"value\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent VMs\",\"value\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"No\"},{\"@type\":\"PropertyValue\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Persistent",
+        "snippet": "VMs\",\"value\":\"10\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"10\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent Snapshots\",\"value\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent VMs\",\"value\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"4\"},{\"@type\":\"PropertyValue\",\"name\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Memory",
+        "snippet": "\"value\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"4\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"8 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"32 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "opertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"4\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"8 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"32 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Disk",
+        "snippet": "ue\":\"No\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"4\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"8 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"32 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 p"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "rtyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"4\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"8 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"32 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"Pro"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": ",{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"8 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"32 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"32 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Tran"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Memory",
+        "snippet": "pertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"32 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Transfer\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Transfer\",\"value\":\"50 GB per month\"}]},{\"@type\":\"Offer\",\"name\":\"Hobby\",\"price\":50,\"priceC"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Storage",
+        "snippet": "\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Transfer\",\"value\":\"50 GB per month\"}]},{\"@type\":\"Offer\",\"name\":\"Hobby\",\"price\":50,\"priceCurrency\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "lue\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Transfer\",\"value\":\"50 GB per month\"}]},{\"@type\":\"Offer\",\"name\":\"Hobby\",\"price\":50,\"priceCurrency\":\"USD\",\"billingIncrement\":\"P1M\",\"description\":\"For growing projects that need more power.\",\"url\":\"https://d"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Persistent",
+        "snippet": "current VMs\",\"value\":\"40\"},{\"@type\":\"PropertyValue\",\"name\":\"Saved VMs\",\"value\":\"200\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"1,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent Snapshots\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent VMs\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Persistent",
+        "snippet": ",\"value\":\"200\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"1,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent Snapshots\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent VMs\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"8\"},{\"@type\":\"PropertyValue\",\"nam"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Memory",
+        "snippet": "alue\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"8\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"16 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"Prope"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "ertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"8\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"16 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Me"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Disk",
+        "snippet": "\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"8\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"16 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "tyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"8\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"16 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": "ue\":\"8\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"16 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "16 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Memory",
+        "snippet": "iB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.0"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"2"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Storage",
+        "snippet": "@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per m"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "e\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"v"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": "ertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "rtyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Tran"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Memory",
+        "snippet": "alue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Transfer\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "ue\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Transfer\",\"value\":\"500 GB per month\"}]},{\"@type\":\"Offer\",\"name\":\"Pro\",\"price\":500,\"priceCurrency\":\"USD\",\"billingIncrement\":\"P1M\",\"description\":\"For teams and production applications.\",\"url\":\"https://dash.f"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Persistent",
+        "snippet": "ent VMs\",\"value\":\"400\"},{\"@type\":\"PropertyValue\",\"name\":\"Saved VMs\",\"value\":\"4,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"12,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent Snapshots\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent VMs\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Persistent",
+        "snippet": "alue\":\"4,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"12,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent Snapshots\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent VMs\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"32\"},{\"@type\":\"PropertyValue\",\"na"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Memory",
+        "snippet": "lue\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"32\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"Prop"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "rtyValue\",\"name\":\"Custom VM Sizing\",\"value\":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"32\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB M"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Disk",
+        "snippet": ":\"Yes\"},{\"@type\":\"PropertyValue\",\"name\":\"Max vCPUs per VM\",\"value\":\"32\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "Value\",\"name\":\"Max vCPUs per VM\",\"value\":\"32\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": "\":\"32\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Memory per VM\",\"value\":\"64 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "4 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Memory",
+        "snippet": "B\"},{\"@type\":\"PropertyValue\",\"name\":\"Max Disk per VM\",\"value\":\"256 GiB\"},{\"@type\":\"PropertyValue\",\"name\":\"vCPU Hour Price\",\"value\":\"$0.04032\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.0"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "ma.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the default VM specs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memor"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": ",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the default VM specs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "inEntity\":[{\"@type\":\"Question\",\"name\":\"What are the default VM specs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "disk",
+        "snippet": "y\":[{\"@type\":\"Question\",\"name\":\"What are the default VM specs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "er\":{\"@type\":\"Answer\",\"text\":\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "type\":\"Answer\",\"text\":\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "\"text\":\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"te"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "disk",
+        "snippet": "\"The default VM size is 4 vCPUs and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Eve"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "Us and 8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same mo"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "8 GiB of memory, with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly comp"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "with up to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "disk",
+        "snippet": "p to 32 GiB of disk. Free VMs are fixed at that size. Hobby can customize up to 8 vCPUs, 16 GiB of memory, and 64 GiB of disk; Pro up to 32 vCPUs, 64 GiB of memory, and 256 GiB of disk.\"}},{\"@type\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance at no c"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": "\":\"Question\",\"name\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance at no charge — 200 vCPU-hours, 400 GiB-hours of memory, and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "me\":\"What happens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance at no charge — 200 vCPU-hours, 400 GiB-hours of memory, and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "pens if I exceed my plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance at no charge — 200 vCPU-hours, 400 GiB-hours of memory, and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, s"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GiB",
+        "snippet": "plan limits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance at no charge — 200 vCPU-hours, 400 GiB-hours of memory, and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby c"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every plan includes the same monthly compute allowance at no charge — 200 vCPU-hours, 400 GiB-hours of memory, and 60,000 GiB-hours of storage. On paid plans your monthly fee is a commitment that doubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby covers your first"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "Pricing - Freestyle Freestyle Freestyle Metal Pricing Blog Search ⌘ K Docs D Sign In S Freestyle Metal $20k/year can get you up to 100k concurrent sandboxes. Explore Metal Simple, transparent pricing Start free, scale as you grow. No hidden fees, no surprises. Free $0 forever Perfect for hobby projects and getting started. S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Concurrent",
+        "snippet": "al Simple, transparent pricing Start free, scale as you grow. No hidden fees, no surprises. Free $0 forever Perfect for hobby projects and getting started. Start Building Up to 10 Concurrent VMs Up to 10 Saved VMs Popular Hobby $50 /month + usage over $50 /month For growing projects that need more power. Get Started Up to 40 Concurrent VMs Up to 200 Saved VMs Pro $500"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Concurrent",
+        "snippet": "started. Start Building Up to 10 Concurrent VMs Up to 10 Saved VMs Popular Hobby $50 /month + usage over $50 /month For growing projects that need more power. Get Started Up to 40 Concurrent VMs Up to 200 Saved VMs Pro $500 /month + usage over $500 /month For teams and production applications. Get Started Up to 400 Concurrent VMs Up to 4,000 Saved VMs Enterprise Custo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Concurrent",
+        "snippet": "that need more power. Get Started Up to 40 Concurrent VMs Up to 200 Saved VMs Pro $500 /month + usage over $500 /month For teams and production applications. Get Started Up to 400 Concurrent VMs Up to 4,000 Saved VMs Enterprise Custom Contact sales Critical security, performance, and platform SLAs. Contact Sales All Pro features, plus: Custom usage limits SAML SSO & S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Transfer",
+        "snippet": "or virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "transfer",
+        "snippet": "0086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB and paid plans include 500 GB. Usage beyond an allowance is billed at the rates above, and on paid plans your monthly fee covers that usage d"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Concurrent",
+        "snippet": "aid plans your monthly fee covers that usage dollar for dollar before anything extra is charged. On Free, allowances are hard stops rather than paid overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Tran"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Transfer",
+        "snippet": "rent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Ma"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Concurrent",
+        "snippet": "riceCurrency\":\"USD\",\"description\":\"Perfect for hobby projects and getting started.\",\"url\":\"https://dash.freestyle.sh/wallet\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"Concurrent VMs\",\"value\":\"10\"},{\"@type\":\"PropertyValue\",\"name\":\"Saved VMs\",\"value\":\"10\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"10\"},{\"@type\":\"PropertyValue\",\"name\":\"Persistent"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Transfer",
+        "snippet": "GiB Memory Hours\",\"value\":\"400 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Storage Hours\",\"value\":\"60,000 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included Data Transfer\",\"value\":\"50 GB per month\"}]},{\"@type\":\"Offer\",\"name\":\"Hobby\",\"price\":50,\"priceCurrency\":\"USD\",\"billingIncrement\":\"P1M\",\"description\":\"For growing projects that need more power.\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Concurrent",
+        "snippet": "ement\":\"P1M\",\"description\":\"For growing projects that need more power.\",\"url\":\"https://dash.freestyle.sh/upgrade?plan=hobby\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"Concurrent VMs\",\"value\":\"40\"},{\"@type\":\"PropertyValue\",\"name\":\"Saved VMs\",\"value\":\"200\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"1,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Persist"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Transfer",
+        "snippet": "ertyValue\",\"name\":\"GiB Memory Hour Price\",\"value\":\"$0.0129\"},{\"@type\":\"PropertyValue\",\"name\":\"GiB Storage Hour Price\",\"value\":\"$0.000086\"},{\"@type\":\"PropertyValue\",\"name\":\"GB Data Transfer Price\",\"value\":\"$0.02\"},{\"@type\":\"PropertyValue\",\"name\":\"Included vCPU Hours\",\"value\":\"200 per month\"},{\"@type\":\"PropertyValue\",\"name\":\"Included GiB Memory Hours\",\"value\":\"400 per"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "Concurrent",
+        "snippet": "ngIncrement\":\"P1M\",\"description\":\"For teams and production applications.\",\"url\":\"https://dash.freestyle.sh/upgrade?plan=pro\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"Concurrent VMs\",\"value\":\"400\"},{\"@type\":\"PropertyValue\",\"name\":\"Saved VMs\",\"value\":\"4,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Snapshots\",\"value\":\"12,000\"},{\"@type\":\"PropertyValue\",\"name\":\"Per"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "limit",
+        "snippet": "oubles as usage credit on top of that: you pay the greater of your plan fee or your usage, so $50 on Hobby covers your first $50 of usage. On the Free plan the allowance is a hard limit — VMs stop until it resets at the start of the next month.\"}},{\"@type\":\"Question\",\"name\":\"Can I switch plans at any time?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can"
+      },
+      {
+        "source_file": "chunks/_astro_SearchDialog.astro_astro_type_script_index_0_lang.BQjmDpuq.js",
+        "match": "limit",
+        "snippet": "function Z(e,t,n){const c=e.dataset.searchUrl;if(!c){n===d&&w(\"Search is unavailable\");return}const i=new URL(c,window.location.href);i.searchParams.set(\"q\",t),i.searchParams.set(\"limit\",\"10\");const o=new AbortController;g=o;try{const r=await fetch(i,{headers:{Accept:\"application/json\"},signal:o.signal});if(!r.ok)throw new Error(`Search failed with ${r.status}`);"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Discord",
+        "snippet": "Documentation Freestyle API Documentation Freestyle API Reference Open Source Adorable (AI App Builder) Freestyle CLI Cloudstate (JavaScript Database) Company Careers Status Blog Discord Privacy Policy © 2026 Freestyle ❯ search the docs esc Start typing to search the Freestyle docs. ↑ ↓ navigate ↵ open esc close"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "'t write.\",\"foundingLocation\":{\"@type\":\"Place\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"San Francisco\",\"addressRegion\":\"CA\",\"addressCountry\":\"US\"}},\"sameAs\":[\"https://github.com/freestyle-sh\",\"https://discord.gg/v5WT4fbXhc\"]} {\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Freestyle\",\"url\":\"https://www.freestyle.sh\"} {\"@context\":\"https://sc"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "discord",
+        "snippet": "ype\":\"Place\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"San Francisco\",\"addressRegion\":\"CA\",\"addressCountry\":\"US\"}},\"sameAs\":[\"https://github.com/freestyle-sh\",\"https://discord.gg/v5WT4fbXhc\"]} {\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Freestyle\",\"url\":\"https://www.freestyle.sh\"} {\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "Answer\",\"text\":\"Yes, you can upgrade or downgrade at any time. When upgrading, you'll get immediate access to higher limits. When downgrading, the change takes effect at your next billing cycle.\"}},{\"@type\":\"Question\",\"name\":\"Do you offer custom enterprise pricing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We offer custom pricing, dedicated support, SLAs, an"
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://www.freestyle.sh/pricing",
+      "text": "Pricing - Freestyle Freestyle Freestyle Metal Pricing Blog Search ⌘ K Docs D Sign In S Freestyle Metal $20k/year can get you up to 100k concurrent sandboxes. Explore Metal Simple, transparent pricing Start free, scale as you grow. No hidden fees, no surprises. Free $0 forever Perfect for hobby projects and getting started. Start Building Up to 10 Concurrent VMs Up to 10 Saved VMs Popular Hobby $50 /month + usage over $50 /month For growing projects that need more power. Get Started Up to 40 Concurrent VMs Up to 200 Saved VMs Pro $500 /month + usage over $500 /month For teams and production applications. Get Started Up to 400 Concurrent VMs Up to 4,000 Saved VMs Enterprise Custom Contact sales Critical security, performance, and platform SLAs. Contact Sales All Pro features, plus: Custom usage limits SAML SSO & SCIM Audit logs 99.99% SLA Dedicated support Usage-based pricing Pay for what you use. Transparent, predictable VM pricing. VMs Usage pricing for virtual machines. Resource Price Included Hour of vCPU $0.04032 200 per month Hour of GiB Memory $0.0129 400 per month Hour of GiB Storage $0.000086 60,000 per month GB of Data Transfer $0.02 50 free, 500 on paid Included amounts reset monthly. The compute allowances are the same on every plan — Free, Hobby, and Pro. Data transfer is the exception: Free includes 50 GB and paid plans include 500 GB. Usage beyond an allowance is billed at the rates above, and on paid plans your monthly fee covers that usage dollar for dollar before anything extra is charged. On Free, allowances are hard stops rather than paid overage. Limits Free Hobby Pro Concurrent VMs 10 40 400 Saved VMs 10 200 4,000 Snapshots 10 1,000 12,000 Total vCPUs 40 800 16,000 Total Memory 80 GiB 1,600 GiB 32,000 GiB Total Disk 320 GiB 3,125 GiB 62,500 GiB Data Transfer 50 GB/mo 500 GB/mo 500 GB/mo Persistent Snapshots ✗ ✓ ✓ Persistent VMs ✗ ✓ ✓ Custom Sizing ✗ ✓ ✓ Max vCPUs per VM 4 vCPUs 8 vCPUs 32 vCPUs Max Memory per VM 8 GiB 16 GiB 64 GiB Max Disk per VM 32 GiB 64 GiB 256 GiB Need higher limits? Contact us Frequently Asked Questions What are the default VM specs? What happens if I exceed my plan limits? Can I switch plans at any time? Do you offer custom enterprise pricing? Ready to get started? Start building for free, or talk to our team about your needs. Start Building Free Get a Demo Products Freestyle VMs Documentation Freestyle API Documentation Freestyle API Reference Open Source Adorable (AI App Builder) Freestyle CLI Cloudstate (JavaScript Database) Company Careers Status Blog Discord Privacy Policy © 2026 Freestyle ❯ search the docs esc Start typing to search the Freestyle docs. ↑ ↓ navigate ↵ open esc close"
+    }
+  ]
+}
