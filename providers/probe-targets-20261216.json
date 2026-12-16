@@ -1,0 +1,10 @@
+[
+  {"provider": "Zode", "url": "https://zode.dev"},
+  {"provider": "Runloop", "url": "https://runloop.ai/pricing"},
+  {"provider": "E2B", "url": "https://e2b.dev/pricing"},
+  {"provider": "Blaxel", "url": "https://blaxel.ai/pricing"},
+  {"provider": "Superserve", "url": "https://superserve.ai/pricing"},
+  {"provider": "FOSSVPS", "url": "https://fossvps.org"},
+  {"provider": "Fly.io Sprites", "url": "https://fly.io/docs/sprites/"},
+  {"provider": "Freestyle", "url": "https://www.freestyle.sh/pricing"}
+]

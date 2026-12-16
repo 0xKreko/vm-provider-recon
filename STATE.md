@@ -1,18 +1,24 @@
 # STATE.md — VM/Cloud Provider Recon (Kreko)
 
-- **Last Updated**: 2026-12-16 17:00 WIB
+- **Last Updated**: 2026-12-16 17:12 WIB
 - **Workspace**: `c:\Users\jonas\Downloads\KREKO\Mining BNT (LV)\vm-provider-recon`
 - **Old VM JSONL Status**: File `~/workspace/vm-providers/recon/20261215.jsonl` (141 baris) & `20261216.jsonl` (306 baris per 15:59 WIB) belum ada di mesin Windows ini (`old_vm_jsonl_imported: false`). Dedupe terhadap handoff dijalankan lewat `recon/handoff-known-providers.json`.
-- **Execution Counts**: `signup-ok: 0`, `exec-ok: 0` (belum ada akses instance dari Kreko).
-- **Shortlist Coba-Dulu (Pending Kreko)**:
-  - Vertex Nodes: 2/4/50 free no-card
-  - Cathedral: 2/4/50 ($20 kredit, ~2.000 jam turunan)
-  - HopX: 2/4/10 ($200 kredit, ~1.200 jam turunan)
-  - ST-Hosting: giveaway 2/8/50 gratis 12 bln, entry tutup 21 Des 18:00 CET (22 Des 00:00 WIB)
-- **Prioritas Pengukuran (Menunggu Kredensial Kreko)**:
-  1. Ghostdock 2/4/50 (`belum terukur`)
-  2. Prized Micro 2/4/80 (`belum terukur`)
-  3. Dedalus + IDYL (`belum terukur`)
-  4. Civo/DO/Vultr/Replicas/Daytona/DAEX (1 baris status gabungan)
-- **Konflik Terbuka**: IDYL (7 vs 14 hari), Ghostdock (Team homepage vs docs), Modal ($30 vs $1 no-card), Server Basket (7 vs 30 hari), ByteAsk ($5 vs $50), AlaVPS (klaim kartu bertentangan).
-- **Jadwal**: Cron lama `vm-provider-recon-hourly` mungkin masih aktif di VM asal; jangan buat `/schedule` duplikat sebelum Kreko konfirmasi. Mode digest belum dijawab Kreko.
+- **Cycle #1 Summary (`recon/20261216.jsonl`)**: `scan 36` (`27` kandidat baru + `9` `[conflict-check]`), `candidate 34`, `blocked 2`, `signup-ok 0`, `exec-ok 0`, `dead 0` (spec terukur semua `"belum terukur"`).
+- **Top New Candidates (Cycle #1)**:
+  - **FOSSVPS** (`fossvps.org`): 2/4/64 KVM Proxmox, free no-card/no-KYC, perlu approval aplikasi developer FOSS/LET.
+  - **Runloop** (`runloop.ai/pricing`): 8/32/16 (hingga custom 16/64), $50 kredit no-card (~156.5 jam turunan di MEDIUM 2/4/8 $0.3195/jam).
+  - **GitHub Codespaces** (`docs.github.com`): 4/8/15 (2-core 8 GB RAM), 120 core-jam/bln + 15 GB storage/bln gratis no-card.
+  - **Zode** (`zode.dev`): 2/4/disk belum terkonfirmasi cap, $10 kredit no-card ($0.0225/jam = 444.4 jam turunan; disk gratis 48 jam lalu $0.10/GB/bln).
+  - **E2B** (`e2b.dev/pricing`): 2-8 vCPU / 2-8 GB / 10-25 GB, $100 kredit (~819.7 jam turunan di 2/2 $0.122/jam), maks 1 jam sesi kontinu, sebagian akun kena verifikasi kartu $5.
+  - **Freestyle** (`freestyle.sh/pricing`): 4/8/32, 200 vCPU-jam + 400 GiB-RAM-jam/bln gratis, ephemeral di Free.
+- **Watched Existing (10 provider + ST-Hosting)**: 0 perubahan material terverifikasi. ST-Hosting giveaway 2/8/50 tutup 21 Des 18:00 CET / 22 Des 00:00 WIB. Qualia teridentifikasi sebagai platform riset AI (`quadrillion.ai`, bukan VM umum).
+- **Konflik Terbuka**:
+  - IDYL: situs saat ini tulis 14 hari no-card (vs 7 hari di catatan lama) — keduanya dipertahankan.
+  - Ghostdock: Free €0 no-card; Team per-VM CPU/RAM belum dipublikasikan di docs.
+  - Modal: Starter $30/bln butuh kartu (vs $1 no-card belum terverifikasi).
+  - Server Basket: 7 hari (Cloud VPS) vs 30 hari (Managed Bare Metal/Dedicated) — valid per tier.
+  - ByteAsk: $5/bln (`byteask.ai`) vs $50 (Product Hunt); khusus agent C/C++.
+  - AlaVPS: klaim kartu masih belum terkonfirmasi resmi.
+- **Shortlist Coba-Dulu (Pending Kreko)**: Vertex Nodes (2/4/50 free no-card, terverifikasi), Cathedral (2/4/50, $20 kredit ~2.000 jam turunan, baru terverifikasi di listing ekosistem), HopX (2/4/10, $200 kredit ~1.200 jam turunan, terverifikasi).
+- **Prioritas Pengukuran (Menunggu Kredensial Kreko)**: (1) Ghostdock 2/4/50 -> (2) Prized Micro 2/4/80 -> (3) Dedalus + IDYL -> (4) Civo/DO/Vultr/Replicas/Daytona/DAEX 1 baris gabungan.
+- **Jadwal**: Cron lama `vm-provider-recon-hourly` mungkin masih aktif di VM asal; jangan buat `/schedule` duplikat. Mode digest belum dijawab Kreko.

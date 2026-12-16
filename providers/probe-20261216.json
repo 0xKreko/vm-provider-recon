@@ -1,0 +1,295 @@
+[
+  {
+    "provider": "Zode",
+    "url": "https://zode.dev",
+    "host": "zode.dev",
+    "http_status": 200,
+    "ttfb_ms": 310.9,
+    "error": null,
+    "dns_ips": [
+      "104.21.16.1",
+      "104.21.32.1"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Nov 20 13:55:15 2026 GMT",
+      "not_after": "Feb 18 14:55:11 2027 GMT"
+    },
+    "rdap_registered": "2025-10-18T15:58:54.664Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\zode\\llms-20261216.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Runloop",
+    "url": "https://runloop.ai/pricing",
+    "host": "runloop.ai",
+    "http_status": 200,
+    "ttfb_ms": 177.5,
+    "error": null,
+    "dns_ips": [
+      "104.21.26.90",
+      "172.67.135.208"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec 15 21:47:34 2026 GMT",
+      "not_after": "Mar 15 21:47:33 2027 GMT"
+    },
+    "rdap_registered": "unknown (The read operation timed out)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\runloop\\llms-20261216.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml; charset=utf-8"
+      }
+    }
+  },
+  {
+    "provider": "E2B",
+    "url": "https://e2b.dev/pricing",
+    "host": "e2b.dev",
+    "http_status": 200,
+    "ttfb_ms": 465.9,
+    "error": null,
+    "dns_ips": [
+      "216.150.1.1"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Nov 30 05:17:56 2026 GMT",
+      "not_after": "Feb 28 05:17:55 2027 GMT"
+    },
+    "rdap_registered": "2023-04-03T09:57:20.047Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "application/json"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\e2b\\llms-20261216.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Blaxel",
+    "url": "https://blaxel.ai/pricing",
+    "host": "blaxel.ai",
+    "http_status": 200,
+    "ttfb_ms": 181.5,
+    "error": null,
+    "dns_ips": [
+      "104.18.14.180",
+      "104.18.15.180"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Oct 22 19:19:26 2026 GMT",
+      "not_after": "Jan 20 20:19:24 2027 GMT"
+    },
+    "rdap_registered": "2025-02-17T20:02:56.354Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\blaxel\\llms-20261216.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Superserve",
+    "url": "https://superserve.ai/pricing",
+    "host": "superserve.ai",
+    "http_status": 200,
+    "ttfb_ms": 815.0,
+    "error": null,
+    "dns_ips": [
+      "216.150.16.1",
+      "216.150.16.65"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec  4 11:12:17 2026 GMT",
+      "not_after": "Mar  4 11:12:16 2027 GMT"
+    },
+    "rdap_registered": "2026-01-22T18:39:21.789Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\superserve\\llms-20261216.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "FOSSVPS",
+    "url": "https://fossvps.org",
+    "host": "fossvps.org",
+    "http_status": 200,
+    "ttfb_ms": 958.2,
+    "error": null,
+    "dns_ips": [
+      "185.144.71.243"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Nov 15 14:24:46 2026 GMT",
+      "not_after": "Feb 13 14:24:45 2027 GMT"
+    },
+    "rdap_registered": "2025-07-23T17:33:30.547Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 403,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/sitemap.xml": {
+        "status": 404,
+        "content_type": ""
+      }
+    }
+  },
+  {
+    "provider": "Fly.io Sprites",
+    "url": "https://fly.io/docs/sprites/",
+    "host": "fly.io",
+    "http_status": 200,
+    "ttfb_ms": 473.8,
+    "error": null,
+    "dns_ips": [
+      "37.16.18.81"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Nov  1 23:24:22 2026 GMT",
+      "not_after": "Jan 30 23:24:21 2027 GMT"
+    },
+    "rdap_registered": "unknown (HTTP 404)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "application/json"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\fly-io-sprites\\llms-20261216.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml; charset=utf-8"
+      }
+    }
+  },
+  {
+    "provider": "Freestyle",
+    "url": "https://www.freestyle.sh/pricing",
+    "host": "www.freestyle.sh",
+    "http_status": 200,
+    "ttfb_ms": 182.5,
+    "error": null,
+    "dns_ips": [
+      "104.26.10.5",
+      "104.26.11.5",
+      "172.67.68.29"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Oct 22 04:51:57 2026 GMT",
+      "not_after": "Jan 20 05:51:56 2027 GMT"
+    },
+    "rdap_registered": "unknown (HTTP 404)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "application/json"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain",
+        "saved": "providers\\freestyle\\llms-20261216.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  }
+]
