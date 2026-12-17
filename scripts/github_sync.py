@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import subprocess
@@ -13,6 +14,14 @@ from typing import Any
 
 REPO_CANDIDATES = ("vm-provider-recon", "vm-provider-recon-20261216")
 DESC = "Kreko VM/cloud provider screening & bundle-verified recon registry (CPU-only)"
+RAW_VERIFY_PATHS = (
+    "README.md",
+    "STATE.md",
+    "recon/20261217.jsonl",
+    "recon/20261216.jsonl",
+    "reports/mass-recon-20261217.md",
+    "reports/bundle-unpack-20261216.md",
+)
 
 
 def get_token(env: dict[str, str]) -> str:
@@ -68,7 +77,27 @@ def run_git(args: list[str], env: dict[str, str]) -> str:
     return proc.stdout.strip()
 
 
+def verify_public_raw(owner: str, repo: str, branch: str = "main") -> list[dict[str, Any]]:
+    results: list[dict[str, Any]] = []
+    for rel in RAW_VERIFY_PATHS:
+        url = f"https://raw.githubusercontent.com/{owner}/{repo}/{branch}/{rel}"
+        req = urllib.request.Request(url, headers={"User-Agent": "KrekoReconVerify/1.0"}, method="GET")
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = resp.read()
+                results.append({"url": url, "status": resp.status, "bytes": len(data)})
+        except urllib.error.HTTPError as exc:
+            results.append({"url": url, "status": exc.code, "bytes": 0})
+        except Exception as exc:
+            results.append({"url": url, "status": None, "error": str(exc)})
+    return results
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Sync recon repo with GitHub")
+    parser.add_argument("--make-public", action="store_true", help="Switch 0xKreko/vm-provider-recon to public and verify raw URLs")
+    args = parser.parse_args()
+
     env = {**os.environ, "GCM_INTERACTIVE": "never", "GIT_TERMINAL_PROMPT": "0"}
     token = get_token(env)
 
@@ -78,6 +107,24 @@ def main() -> int:
         return 1
     login = user_info["login"]
     scopes = user_hdrs.get("x-oauth-scopes", "fine-grained/unknown")
+
+    if args.make_public:
+        repo_name = "vm-provider-recon"
+        pst, pdata, _ = gh_api("PATCH", f"/repos/{login}/{repo_name}", token, {"private": False})
+        if pst != 200:
+            print(json.dumps({"ok": False, "error": f"PATCH visibility failed HTTP {pst}", "detail": pdata.get("message")}))
+            return 1
+        raw_checks = verify_public_raw(login, repo_name, "main")
+        all_ok = pdata.get("private") is False and all(r.get("status") == 200 for r in raw_checks)
+        print(json.dumps({
+            "ok": all_ok,
+            "repo": pdata.get("full_name"),
+            "private": pdata.get("private"),
+            "visibility": pdata.get("visibility"),
+            "html_url": pdata.get("html_url"),
+            "raw_checks": raw_checks,
+        }, indent=2))
+        return 0 if all_ok else 1
 
     chosen_repo = None
     repo_meta: dict[str, Any] = {}
