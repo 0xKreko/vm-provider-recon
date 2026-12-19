@@ -1,0 +1,793 @@
+{
+  "provider": "PrivateByte",
+  "slug": "privatebyte",
+  "pages_fetched": [
+    {
+      "url": "https://privatebyte.com/",
+      "file": "page_1.html",
+      "bytes": 234991
+    },
+    {
+      "url": "https://privatebyte.com/open-source",
+      "error": "HTTP 404"
+    }
+  ],
+  "docs_saved": [],
+  "chunks_downloaded": [
+    {
+      "url": "https://stats-oqud5pmkeeu57cdf.privatebyte.com/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js",
+      "file": "js_script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js",
+      "bytes": 5115
+    },
+    {
+      "url": "https://privatebyte.com/pb-currency.js?v=20260917-rates2",
+      "file": "pb-currency.js",
+      "bytes": 9735
+    },
+    {
+      "url": "https://privatebyte.com/pb-session.js",
+      "file": "pb-session.js",
+      "bytes": 1837
+    },
+    {
+      "url": "https://privatebyte.com/pb-attribution.js?v=20261019",
+      "file": "pb-attribution.js",
+      "bytes": 2099
+    },
+    {
+      "url": "https://privatebyte.com/pb-nav.js?v=3358f90fd7",
+      "file": "pb-nav.js",
+      "bytes": 82812
+    },
+    {
+      "url": "https://privatebyte.com/pbv.js",
+      "file": "pbv.js",
+      "bytes": 5908
+    }
+  ],
+  "match_counts": {
+    "pricing": 59,
+    "specs": 56,
+    "limits": 8,
+    "card_kyc_auth": 15,
+    "api_endpoints": 6
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.99",
+        "snippet": "Unmetered VPS from $1.99/mo, up to 1 Gbps | PRIVATEBYTE Skip to content PRIVATEBYTE Servers Proxies Gateway Agents Monero (XMR) Post-Quantum VPS Status Network About Free Proxies Sign in Deploy Virtual se"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.99",
+        "snippet": "PRIVATEBYTE Servers Proxies Gateway Agents Monero (XMR) Post-Quantum VPS Status Network About Free Proxies Sign in Deploy Virtual servers. Unmetered traffic. Deploy a KVM VPS from $1.99 /month in Dallas, London or Amsterdam. No setup fee. Cancel anytime. Choose a server → What’s included Daily backups Dedicated IPv4 DDoS protection Full root access Choose a serve"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Plan",
+        "snippet": "rver → What’s included Daily backups Dedicated IPv4 DDoS protection Full root access Choose a server Pay monthly. Traffic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.99",
+        "snippet": ". Traffic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy →"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "fic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.49",
+        "snippet": "SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "ort speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Depl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5.99",
+        "snippet": "0 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy →"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "00 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pul"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$7.99",
+        "snippet": "Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy pro"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$15.99",
+        "snippet": "5 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "0 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula M"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$27.99",
+        "snippet": "2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Depl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy →"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$49.99",
+        "snippet": "B 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → D"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "B 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → DDoS"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$89.99",
+        "snippet": "B 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → DDoS protection Network protection is included at no extra cost. Free backups Restore dai"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "s $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → DDoS protection Network protection is included at no extra cost. Free backups Restore daily b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → DDoS protection Network protection is included at no extra cost. Free backups Restore daily backups from the last seven days. Snapshots Create a restore point before making changes. Dedicated IPv4 Every server comes with its own IPv4 address. Root &"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.50",
+        "snippet": "orkspace Inference pricing → Explore Byte Harness Residential and mobile proxies Pay by the GB with a balance that never expires. Eligible new accounts can try HTTP or SOCKS5 with $0.50 in free credit. Get free credit Compare proxy tiers → View credit packs A fixed IP for your devices Route a public IPv4 address to a router, laptop or home server over WireGuard."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Inference pricing → Explore Byte Harness Residential and mobile proxies Pay by the GB with a balance that never expires. Eligible new accounts can try HTTP or SOCKS5 with $0.50 in free credit. Get free credit Compare proxy tiers → View credit packs A fixed IP for your devices Route a public IPv4 address to a router, laptop or home server over WireGuard. Choose 2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "ence pricing → Explore Byte Harness Residential and mobile proxies Pay by the GB with a balance that never expires. Eligible new accounts can try HTTP or SOCKS5 with $0.50 in free credit. Get free credit Compare proxy tiers → View credit packs A fixed IP for your devices Route a public IPv4 address to a router, laptop or home server over WireGuard. Choose 25 to 25"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "→ Explore Byte Harness Residential and mobile proxies Pay by the GB with a balance that never expires. Eligible new accounts can try HTTP or SOCKS5 with $0.50 in free credit. Get free credit Compare proxy tiers → View credit packs A fixed IP for your devices Route a public IPv4 address to a router, laptop or home server over WireGuard. Choose 25 to 250 Mbps in"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "plore Byte Harness Residential and mobile proxies Pay by the GB with a balance that never expires. Eligible new accounts can try HTTP or SOCKS5 with $0.50 in free credit. Get free credit Compare proxy tiers → View credit packs A fixed IP for your devices Route a public IPv4 address to a router, laptop or home server over WireGuard. Choose 25 to 250 Mbps in Dallas,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "mobile proxies Pay by the GB with a balance that never expires. Eligible new accounts can try HTTP or SOCKS5 with $0.50 in free credit. Get free credit Compare proxy tiers → View credit packs A fixed IP for your devices Route a public IPv4 address to a router, laptop or home server over WireGuard. Choose 25 to 250 Mbps in Dallas, from $3 a month. Order a gateway"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3",
+        "snippet": "re proxy tiers → View credit packs A fixed IP for your devices Route a public IPv4 address to a router, laptop or home server over WireGuard. Choose 25 to 250 Mbps in Dallas, from $3 a month. Order a gateway Explore Gateway → View speeds and prices Software built for your business Work with the PrivateByte team to automate a process, move an existing applicati"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "tion or build and manage a new one. Book a discovery call Business services → See our work Common questions Contact us → What is included in the monthly price? Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan. What does unmetered tra"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "ice? Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan. What does unmetered traffic mean? There is no per-GB traffic charge on these server plans. Your port speed depends on the plan, from 100 Mbps to 1 Gbps. The service remains subje"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": ". CPU, memory, storage and connection speed vary by plan. What does unmetered traffic mean? There is no per-GB traffic charge on these server plans. Your port speed depends on the plan, from 100 Mbps to 1 Gbps. The service remains subject to the Acceptable Use Policy. Can I resize my server? The current service supports resizing, with payment for the difference"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "e? PrivateByte offers a 7-day money-back guarantee on your first VPS purchase, subject to the published refund policy. You can review the terms before ordering. What can I try for free? Use the calculators, network tests and public benchmarks without an account. Eligible new accounts get $0.50 in proxy credit after email verification. No card is required. That c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.50",
+        "snippet": "d policy. You can review the terms before ordering. What can I try for free? Use the calculators, network tests and public benchmarks without an account. Eligible new accounts get $0.50 in proxy credit after email verification. No card is required. That covers roughly 285–333 MB of Essential residential traffic or 666 MB of datacenter traffic. In December 2026, o"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "an review the terms before ordering. What can I try for free? Use the calculators, network tests and public benchmarks without an account. Eligible new accounts get $0.50 in proxy credit after email verification. No card is required. That covers roughly 285–333 MB of Essential residential traffic or 666 MB of datacenter traffic. In December 2026, our Dallas tests"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "raffic. In December 2026, our Dallas tests recorded these round trips with 0% packet loss. 0.30 ms Hyperliquid · 1.01 ms Discord · 1.04 ms OpenAI (Dallas) Network benchmarks Proxy trial Product facts Technical FAQ How much do servers and network services cost? KVM servers range from $1.99 to $89.99 a month. Static ISP plans start at $4.50 per IP per month for 10"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1.99",
+        "snippet": "liquid · 1.01 ms Discord · 1.04 ms OpenAI (Dallas) Network benchmarks Proxy trial Product facts Technical FAQ How much do servers and network services cost? KVM servers range from $1.99 to $89.99 a month. Static ISP plans start at $4.50 per IP per month for 10 TB or $9.00 per IP per month for Unmetered Pro. A static IPv4 gateway starts at $3.00 a month. Monero (X"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$89.99",
+        "snippet": "1.01 ms Discord · 1.04 ms OpenAI (Dallas) Network benchmarks Proxy trial Product facts Technical FAQ How much do servers and network services cost? KVM servers range from $1.99 to $89.99 a month. Static ISP plans start at $4.50 per IP per month for 10 TB or $9.00 per IP per month for Unmetered Pro. A static IPv4 gateway starts at $3.00 a month. Monero (XMR), BTC,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$4.50",
+        "snippet": "Network benchmarks Proxy trial Product facts Technical FAQ How much do servers and network services cost? KVM servers range from $1.99 to $89.99 a month. Static ISP plans start at $4.50 per IP per month for 10 TB or $9.00 per IP per month for Unmetered Pro. A static IPv4 gateway starts at $3.00 a month. Monero (XMR), BTC, USDT/USDC, Cards · No ID/KYC on crypto Re"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9.00",
+        "snippet": "ct facts Technical FAQ How much do servers and network services cost? KVM servers range from $1.99 to $89.99 a month. Static ISP plans start at $4.50 per IP per month for 10 TB or $9.00 per IP per month for Unmetered Pro. A static IPv4 gateway starts at $3.00 a month. Monero (XMR), BTC, USDT/USDC, Cards · No ID/KYC on crypto Read the refund policy Ready to deploy"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$3.00",
+        "snippet": "servers range from $1.99 to $89.99 a month. Static ISP plans start at $4.50 per IP per month for 10 TB or $9.00 per IP per month for Unmetered Pro. A static IPv4 gateway starts at $3.00 a month. Monero (XMR), BTC, USDT/USDC, Cards · No ID/KYC on crypto Read the refund policy Ready to deploy? Deploy a server → Migrate a server PRIVATEBYTE Infrastructure for indepe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "t minds. Service status Products Virtual servers Inference Proxies Gateway Agents Build Nodes Migration Business Resources Docs Blog Benchmarks Compare Looking glass Security News Free tools What is my IP Proxy checker Port checker DNS lookup VPS price calculator Post-Quantum checker All free tools Company About Partners Startups & OSS Affiliates Contact X / Twi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ess Resources Docs Blog Benchmarks Compare Looking glass Security News Free tools What is my IP Proxy checker Port checker DNS lookup VPS price calculator Post-Quantum checker All free tools Company About Partners Startups & OSS Affiliates Contact X / Twitter Telegram PrivateByte Ltd Registered in England and Wales, company number 15834803 . Registered office: 1"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1.99",
+        "snippet": "iring Proxies, and WireGuard Static IPv4 Gateways\", \"description\": \"Developer-first privacy cloud infrastructure across London, Amsterdam, and Dallas: unmetered Linux KVM VPS from $1.99/mo with free 7-day backups, non-expiring CleanProxy pools from $0.75/GB, and $3/mo WireGuard Static IPv4 Gateways for CGNAT bypass. Accepts card and native Monero (XMR).\", \"url\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/mo",
+        "snippet": "Proxies, and WireGuard Static IPv4 Gateways\", \"description\": \"Developer-first privacy cloud infrastructure across London, Amsterdam, and Dallas: unmetered Linux KVM VPS from $1.99/mo with free 7-day backups, non-expiring CleanProxy pools from $0.75/GB, and $3/mo WireGuard Static IPv4 Gateways for CGNAT bypass. Accepts card and native Monero (XMR).\", \"url\": \"ht"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "and WireGuard Static IPv4 Gateways\", \"description\": \"Developer-first privacy cloud infrastructure across London, Amsterdam, and Dallas: unmetered Linux KVM VPS from $1.99/mo with free 7-day backups, non-expiring CleanProxy pools from $0.75/GB, and $3/mo WireGuard Static IPv4 Gateways for CGNAT bypass. Accepts card and native Monero (XMR).\", \"url\": \"https://priv"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.75",
+        "snippet": "eveloper-first privacy cloud infrastructure across London, Amsterdam, and Dallas: unmetered Linux KVM VPS from $1.99/mo with free 7-day backups, non-expiring CleanProxy pools from $0.75/GB, and $3/mo WireGuard Static IPv4 Gateways for CGNAT bypass. Accepts card and native Monero (XMR).\", \"url\": \"https://privatebyte.com/\", \"areaServed\": \"Worldwide\", \"provider\": {\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$3",
+        "snippet": "privacy cloud infrastructure across London, Amsterdam, and Dallas: unmetered Linux KVM VPS from $1.99/mo with free 7-day backups, non-expiring CleanProxy pools from $0.75/GB, and $3/mo WireGuard Static IPv4 Gateways for CGNAT bypass. Accepts card and native Monero (XMR).\", \"url\": \"https://privatebyte.com/\", \"areaServed\": \"Worldwide\", \"provider\": {\"@id\": \"http"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/mo",
+        "snippet": "rivacy cloud infrastructure across London, Amsterdam, and Dallas: unmetered Linux KVM VPS from $1.99/mo with free 7-day backups, non-expiring CleanProxy pools from $0.75/GB, and $3/mo WireGuard Static IPv4 Gateways for CGNAT bypass. Accepts card and native Monero (XMR).\", \"url\": \"https://privatebyte.com/\", \"areaServed\": \"Worldwide\", \"provider\": {\"@id\": \"https:/"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "://privatebyte.com/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What is included in the monthly price?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan.\"}}, {\"@type\": \"Question"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "t\": \"Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan.\"}}, {\"@type\": \"Question\", \"name\": \"What does unmetered traffic mean?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"There is no per-GB traffic charge on these server plans. You"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "\"name\": \"What does unmetered traffic mean?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"There is no per-GB traffic charge on these server plans. Your port speed depends on the plan, from 100 Mbps to 1 Gbps. The service remains subject to the Acceptable Use Policy.\"}}, {\"@type\": \"Question\", \"name\": \"Can I resize my server?\", \"acceptedAnswer\": {\"@type\": \"Answe"
+      },
+      {
+        "source_file": "chunks/pb-currency.js",
+        "match": "credit",
+        "snippet": "= parseFloat(el.getAttribute('data-pb-conv')); if (isFinite(usd)) setLeadingText(el, fmt(convert(usd, currency), currency)); }); document.querySelectorAll('[data-pb-credit]').forEach(function (el) { var pack = PB_CREDIT_PACKS[el.getAttribute('data-pb-credit')]; if (pack && pack[currency] != null) setLeadingText(el, fmt(pack[currency], cu"
+      },
+      {
+        "source_file": "chunks/pb-currency.js",
+        "match": "credit",
+        "snippet": "mt(convert(usd, currency), currency)); }); document.querySelectorAll('[data-pb-credit]').forEach(function (el) { var pack = PB_CREDIT_PACKS[el.getAttribute('data-pb-credit')]; if (pack && pack[currency] != null) setLeadingText(el, fmt(pack[currency], currency)); }); document.querySelectorAll('[data-pb-range]').forEach(function (el) {"
+      },
+      {
+        "source_file": "chunks/pb-currency.js",
+        "match": "plan",
+        "snippet": "code: currency, symbol: SYMBOLS[currency], fmt: function (n) { return fmt(n, currency); }, convert: function (usd) { return convert(usd, currency); }, plan: function (slug, field) { var row = PB_PRICING[String(slug).toLowerCase()]; return row && row[currency] ? row[currency][field || 'monthly'] : null; } };"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "Plan",
+        "snippet": "ducts', feat: ['Deploy in under 60 seconds', 'Unmetered bandwidth across owned subnets. Zero per-GB surprise bills.', '/servers'], foot: ['Moving from another host?', 'Plan a migration', '/migrate'], pops: [ ['Amsterdam', '/amsterdam-vps', 'NL', 'nl'], ['Dallas', '/dallas-vps', 'US', 'us'], ['London', '/london-vps', 'UK'"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "$1.99",
+        "snippet": "dallas-vps', 'US', 'us'], ['London', '/london-vps', 'UK', 'gb'] ], cols: { Compute: [ ['Virtual Servers', '/servers', 'Unmetered KVM VPS from $1.99/mo', 'server'], ['Build Nodes', '/build-nodes', 'Dedicated CI & compilation runners', 'build'], ['Domains & Sites', 'https://my.privatebyte.com/store/domains',"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "/mo",
+        "snippet": "s-vps', 'US', 'us'], ['London', '/london-vps', 'UK', 'gb'] ], cols: { Compute: [ ['Virtual Servers', '/servers', 'Unmetered KVM VPS from $1.99/mo', 'server'], ['Build Nodes', '/build-nodes', 'Dedicated CI & compilation runners', 'build'], ['Domains & Sites', 'https://my.privatebyte.com/store/domains', 'Z"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "$0.35",
+        "snippet": "'inference', '52 models'], ['AI Agents & MCP', '/agents', 'Hosted remote MCP & agent VPS stacks', 'agents'], ['Data APIs', '/data', '28 structured endpoints at $0.35/1k', 'data'] ], Network: [ ['Proxies', '/proxies', 'Non-expiring residential, ISP & mobile', 'proxies'], ['Gateway', '/gateway', 'Dedicated sta"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "$500",
+        "snippet": "y hosts', 'migrate'], ['Managed Infrastructure', '/business/managed', 'We architect, host & keep it running', 'server'], ['Startups & OSS', '/startups', 'Up to $500 in owned-infra credits', 'startups'] ], Company: [ ['About PrivateByte', '/about', 'UK-registered independent infrastructure', 'company'], ['Pa"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "free",
+        "snippet": "3-astra\": 1, \"/news/privatebyte-v25-platform-redesign\": 1, \"/news/scheduled-maintenance-monday-4-may-2026\": 1, \"/news/structured-data-apis-28-endpoints\": 1, \"/news/try-our-proxies-free\": 1, \"/news/try-the-scrapers-beta\": 1, \"/news/what-is-my-ip-chrome-extension\": 1, \"/news/windows-templates-restored-new-os-releases-added\": 1, \"/de/static-ip\": 1, \"/es/static-ip\":"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "→ What’s included Daily backups Dedicated IPv4 DDoS protection Full root access Choose a server Pay monthly. Traffic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 10"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "at’s included Daily backups Dedicated IPv4 DDoS protection Full root access Choose a server Pay monthly. Traffic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "SSD",
+        "snippet": "cluded Daily backups Dedicated IPv4 DDoS protection Full root access Choose a server Pay monthly. Traffic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.4"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "Choose a server Pay monthly. Traffic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "Pay monthly. Traffic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.9"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "S costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "→ Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "n CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "ght tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 50"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ls 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbp"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "CPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "es 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "PU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "B 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "ersonal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "s & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 80"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "tweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "g applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with ever"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ations 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every serv"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "kloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → DDoS protection Network protection is included at no extra cos"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → DDoS protection Network protection is included at no extra cost. Fre"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "6 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → DDoS protection Network protection is included at no extra cost. Free backu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ropic API format. Set a spending limit for each key and keep prompts out of logs. Open workspace Inference pricing → Explore Byte Harness Residential and mobile proxies Pay by the GB with a balance that never expires. Eligible new accounts can try HTTP or SOCKS5 with $0.50 in free credit. Get free credit Compare proxy tiers → View credit packs A fixed IP for y"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "ns Contact us → What is included in the monthly price? Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan. What does unmetered traffic mean? There is no per-GB traffic charge on these server plans. Your port speed depends on the plan,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "ntact us → What is included in the monthly price? Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan. What does unmetered traffic mean? There is no per-GB traffic charge on these server plans. Your port speed depends on the plan, from 10"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "→ What is included in the monthly price? Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan. What does unmetered traffic mean? There is no per-GB traffic charge on these server plans. Your port speed depends on the plan, from 100 Mbps to"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan. What does unmetered traffic mean? There is no per-GB traffic charge on these server plans. Your port speed depends on the plan, from 100 Mbps to 1 Gbps. The service remains subject to the Acceptable Use Policy. Can I resize my serve"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "h-icon.png\", \"taxID\": \"15834803\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"128 City Road\", \"addressLocality\": \"London\", \"postalCode\": \"EC1V 2NX\", \"addressCountry\": \"GB\"}, \"sameAs\": [\"https://find-and-update.company-information.service.gov.uk/company/15834803\", \"https://uk.trustpilot.com/review/privatebyte.com\", \"https://x.com/privatebyte\", \"http"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "er-first privacy cloud infrastructure across London, Amsterdam, and Dallas: unmetered Linux KVM VPS from $1.99/mo with free 7-day backups, non-expiring CleanProxy pools from $0.75/GB, and $3/mo WireGuard Static IPv4 Gateways for CGNAT bypass. Accepts card and native Monero (XMR).\", \"url\": \"https://privatebyte.com/\", \"areaServed\": \"Worldwide\", \"provider\": {\"@id"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "CPU",
+        "snippet": "rice?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan.\"}}, {\"@type\": \"Question\", \"name\": \"What does unmetered traffic mean?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"There is"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan.\"}}, {\"@type\": \"Question\", \"name\": \"What does unmetered traffic mean?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"There is no per-G"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "storage",
+        "snippet": "ptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan.\"}}, {\"@type\": \"Question\", \"name\": \"What does unmetered traffic mean?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"There is no per-GB traffic"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "y, storage and connection speed vary by plan.\"}}, {\"@type\": \"Question\", \"name\": \"What does unmetered traffic mean?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"There is no per-GB traffic charge on these server plans. Your port speed depends on the plan, from 100 Mbps to 1 Gbps. The service remains subject to the Acceptable Use Policy.\"}}, {\"@type\": \"Questi"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "GB",
+        "snippet": "cription, icon, optionalBadge] var MENU = { Products: { img: 'products', feat: ['Deploy in under 60 seconds', 'Unmetered bandwidth across owned subnets. Zero per-GB surprise bills.', '/servers'], foot: ['Moving from another host?', 'Plan a migration', '/migrate'], pops: [ ['Amsterdam', '/amsterdam-vps', 'NL', 'nl'],"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "gb",
+        "snippet": "migration', '/migrate'], pops: [ ['Amsterdam', '/amsterdam-vps', 'NL', 'nl'], ['Dallas', '/dallas-vps', 'US', 'us'], ['London', '/london-vps', 'UK', 'gb'] ], cols: { Compute: [ ['Virtual Servers', '/servers', 'Unmetered KVM VPS from $1.99/mo', 'server'], ['Build Nodes', '/build-nodes', 'Dedi"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "GB",
+        "snippet": "culator', '/tools/llm-api-price-calculator', 'Compare 52 AI model token rates', 'inference'], ['Proxy Cost Calculator', '/proxy-cost-calculator', 'Estimate effective per-GB spend', 'proxies'], ['S3 Cost Calculator', '/tools/s3-storage-calculator', 'Compare 9 S3 object stores', 'data'], ['Email API Calculator', '/tools/email-api-pr"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": "oken rates', 'inference'], ['Proxy Cost Calculator', '/proxy-cost-calculator', 'Estimate effective per-GB spend', 'proxies'], ['S3 Cost Calculator', '/tools/s3-storage-calculator', 'Compare 9 S3 object stores', 'data'], ['Email API Calculator', '/tools/email-api-pricing-calculator', 'Compare 8 email API pricing tiers', 'calc']"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "gb",
+        "snippet": "eight=\"16\" fill=\"#B22234\"/><path d=\"M0 2.3h22M0 5h22M0 7.7h22M0 10.4h22M0 13.1h22\" stroke=\"#FFFFFF\" stroke-width=\"1.25\"/><rect width=\"10\" height=\"8.5\" fill=\"#3C3B6E\"/></svg>', gb: '<svg class=\"pbn-flag\" width=\"18\" height=\"13\" viewBox=\"0 0 22 16\" aria-hidden=\"true\"><rect width=\"22\" height=\"16\" fill=\"#012169\"/><path d=\"M0 0l22 16M22 0L0 16\" stroke=\"#FFFFFF\""
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": ", \"/tools/port-checker\": 1, \"/tools/proxy-checker\": 1, \"/tools/vps-price-calculator\": 1, \"/tools/llm-api-price-calculator\": 1, \"/tools/email-api-pricing-calculator\": 1, \"/tools/s3-storage-calculator\": 1, \"/blog\": 1, \"/news\": 1, \"/legal/terms-of-service\": 1, \"/legal/privacy-policy\": 1, \"/legal/acceptable-use-policy\": 1, \"/legal/refund-policy\": 1, \"/legal/abuse-and-l"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": "ompare/hetzner-vs-digitalocean\": 1, \"/tools/llm-api-price-calculator/compare/byte-ai-vs-openai\": 1, \"/tools/email-api-pricing-calculator/compare/resend-vs-sendgrid\": 1, \"/tools/s3-storage-calculator/compare/aws-s3-vs-cloudflare-r2\": 1, \"/tools/proxy-cost-calculator/compare/privatebyte-vs-bright-data\": 1, \"/tools/subnet-calculator\": 1, \"/tools/latency/openai-api\": 1"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "memory",
+        "snippet": "are/privatebyte-vs-bright-data\": 1, \"/tools/subnet-calculator\": 1, \"/tools/latency/openai-api\": 1, \"/tools/port-checker/22\": 1, \"/docs/connecting-to-your-vps\": 1, \"/blog/a-week-of-memory-on-a-2gb-vps\": 1, \"/news/domains-and-managed-sites-launch\": 1, \"/static-ip/asia-gateway\": 1, \"/static-ip/japan\": 1, \"/static-ip/singapore\": 1, \"/static-ip/south-korea\": 1, \"/stati"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": "ompare/resend-vs-mailgun\": 1, \"/tools/email-api-pricing-calculator/compare/resend-vs-postmark\": 1, \"/tools/email-api-pricing-calculator/compare/sendgrid-vs-mailgun\": 1, \"/tools/s3-storage-calculator/compare/aws-s3-vs-backblaze-b2\": 1, \"/tools/s3-storage-calculator/compare/aws-s3-vs-wasabi\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-backblaze-b2\": 1,"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": "/compare/resend-vs-postmark\": 1, \"/tools/email-api-pricing-calculator/compare/sendgrid-vs-mailgun\": 1, \"/tools/s3-storage-calculator/compare/aws-s3-vs-backblaze-b2\": 1, \"/tools/s3-storage-calculator/compare/aws-s3-vs-wasabi\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-backblaze-b2\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-wasabi\": 1"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": "alculator/compare/sendgrid-vs-mailgun\": 1, \"/tools/s3-storage-calculator/compare/aws-s3-vs-backblaze-b2\": 1, \"/tools/s3-storage-calculator/compare/aws-s3-vs-wasabi\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-backblaze-b2\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-wasabi\": 1, \"/tools/s3-storage-calculator/compare/wasabi-vs-backblaze-"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": "compare/aws-s3-vs-backblaze-b2\": 1, \"/tools/s3-storage-calculator/compare/aws-s3-vs-wasabi\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-backblaze-b2\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-wasabi\": 1, \"/tools/s3-storage-calculator/compare/wasabi-vs-backblaze-b2\": 1, \"/tools/proxy-cost-calculator/compare/privatebyte-vs-decodo\": 1,"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": "ompare/aws-s3-vs-wasabi\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-backblaze-b2\": 1, \"/tools/s3-storage-calculator/compare/cloudflare-r2-vs-wasabi\": 1, \"/tools/s3-storage-calculator/compare/wasabi-vs-backblaze-b2\": 1, \"/tools/proxy-cost-calculator/compare/privatebyte-vs-decodo\": 1, \"/tools/proxy-cost-calculator/compare/privatebyte-vs-iproyal\": 1, \""
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "memory",
+        "snippet": "tered-bandwidth-explained\": 1, \"/blog/19-model-zdr-hardware-tee-coding-benchmark-2026\": 1, \"/blog/2027-cloud-price-hikes-scaleway-digitalocean-akamai-analysis\": 1, \"/blog/ai-agent-memory-sqlite-fts5-vs-mem0-vector-db-vps\": 1, \"/blog/alpine-linux-3-25-postgresql-16-to-19-migration-vps\": 1, \"/blog/anthropic-openai-cryptography-openssh-mldsa87\": 1, \"/blog/aws-lightsa"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "cpu",
+        "snippet": "bound-dns-vps\": 1, \"/blog/cloudflare-artifacts-vs-self-hosted-forgejo-ai-agents\": 1, \"/blog/cloudflare-security-audit-skill-claude-code-codex-vps\": 1, \"/blog/contabo-vps-setup-fee-cpu-steal-alternatives\": 1, \"/blog/curl-socks5h-vs-socks5-prevent-dns-leak\": 1, \"/blog/cve-2026-122155-ubuntu-cloud-init-usn-9759-1\": 1, \"/blog/cve-2026-137827-apache-http2-rce-patch-"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "memory",
+        "snippet": "blog/fbi-psa261205-artex-linux-vps-defense\": 1, \"/blog/fix-407-proxy-authentication-required\": 1, \"/blog/fix-cloudflare-error-1015-1020-scraping\": 1, \"/blog/fix-ollama-cuda-out-of-memory-killed-vps\": 1, \"/blog/fix-wireguard-handshake-did-not-complete\": 1, \"/blog/gitlab-hidden-ai-instructions-alternatives-forgejo-migration\": 1, \"/blog/hashicorp-hcsec-2026-64-terraf"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "ram",
+        "snippet": "own-migrate-to-kvm-vps\": 1, \"/blog/hostinger-vps-renewal-price-true-cost\": 1, \"/blog/how-geo-blocking-works\": 1, \"/blog/how-much-data-does-a-proxy-request-use\": 1, \"/blog/how-much-ram-does-ai-agent-tooling-need\": 1, \"/blog/how-to-build-ai-telegram-bot-claude\": 1, \"/blog/how-to-build-n8n-ai-agent-claude\": 1, \"/blog/how-to-buy-vps-with-monero\": 1, \"/blog/how-to-d"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "cpu",
+        "snippet": "ntic-ai-2-80-mcp-credential-leak-security-guide\": 1, \"/blog/python-web-scraper-rotating-proxies-vps\": 1, \"/blog/rotating-vs-sticky-proxies\": 1, \"/blog/run-cohere-transcribe-2-nano-cpu-vps\": 1, \"/blog/salesforce-mandatory-ip-allowlisting-static-ip-wireguard-gateway\": 1, \"/blog/self-hosted-alternatives-to-google-photos\": 1, \"/blog/self-hosted-alternatives-to-noti"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "storage",
+        "snippet": "-vs-resend|privatebyte-outpost-vs-sendgrid|privatebyte-outpost-vs-smtp2go|resend-vs-brevo|resend-vs-mailtrap|sendgrid-vs-brevo|sendgrid-vs-mailtrap|sendgrid-vs-smtp2go\",\"/tools/s3-storage-calculator/compare\":\"aws-s3-vs-digitalocean-spaces|aws-s3-vs-gcs-standard|aws-s3-vs-hetzner-object|backblaze-b2-vs-digitalocean-spaces|backblaze-b2-vs-hetzner-object|cloudflare-r2"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "United Kingdom Test our network → More from PrivateByte Inference Proxies Gateway Business One API for 52 AI models Connect with the OpenAI or Anthropic API format. Set a spending limit for each key and keep prompts out of logs. Open workspace Inference pricing → Explore Byte Harness Residential and mobile proxies Pay by the GB with a balance that never expires."
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "bandwidth",
+        "snippet": "st.add('pbn-js'); // [label, path, description, icon, optionalBadge] var MENU = { Products: { img: 'products', feat: ['Deploy in under 60 seconds', 'Unmetered bandwidth across owned subnets. Zero per-GB surprise bills.', '/servers'], foot: ['Moving from another host?', 'Plan a migration', '/migrate'], pops: [ ['Amsterdam', '/a"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "Limit",
+        "snippet": "rray=\"3 4\"/><g fill=\"#fff\" stroke=\"none\"><circle cx=\"122\" cy=\"60\" r=\"3.5\"/><circle cx=\"170\" cy=\"68\" r=\"3.5\"/><circle cx=\"188\" cy=\"96\" r=\"3.5\"/></g></symbol>' + '</svg>'; // Limit the marketing header to the public site and offline design previews. if (/^(?:(?:www\\.)?privatebyte\\.com|localhost|127\\.0\\.0\\.1)$/.test(location.hostname) || location.protocol ="
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "bandwidth",
+        "snippet": "\"/static-ip/asia-gateway\": 1, \"/static-ip/japan\": 1, \"/static-ip/singapore\": 1, \"/static-ip/south-korea\": 1, \"/static-ip/taiwan\": 1, \"/static-ip/thailand\": 1, \"/legal\": 1, \"/legal/bandwidth-metering\": 1, \"/research\": 1, \"/research/isp-cgnat-index\": 1, \"/research/proxy-asn-reputation-index\": 1, \"/tools/vps-price-calculator/compare/digitalocean-vs-linode\": 1, \"/tools/v"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "bandwidth",
+        "snippet": ": 1, \"/docs/proxy-socks5\": 1, \"/docs/proxy-sticky-sessions\": 1, \"/docs/proxy-troubleshooting\": 1, \"/docs/sending-email-port-25\": 1, \"/docs/server-unreachable\": 1, \"/docs/unmetered-bandwidth-explained\": 1, \"/blog/19-model-zdr-hardware-tee-coding-benchmark-2026\": 1, \"/blog/2027-cloud-price-hikes-scaleway-digitalocean-akamai-analysis\": 1, \"/blog/ai-agent-memory-sqlite-f"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "egress",
+        "snippet": "\": 1, \"/blog/bypass-app-region-locks\": 1, \"/blog/bypass-regional-work-blocks\": 1, \"/blog/bypass-streaming-geo-blocks\": 1, \"/blog/bypass-website-region-blocks\": 1, \"/blog/cloud-vps-egress-overage-trap-10tb-tco\": 1, \"/blog/cloudflare-1111-belgium-shutdown-self-hosted-unbound-dns-vps\": 1, \"/blog/cloudflare-artifacts-vs-self-hosted-forgejo-ai-agents\": 1, \"/blog/cloudf"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "limit",
+        "snippet": "/deepseek-v4-1-flash-1214-benchmarks-pricing\": 1, \"/blog/deepseek-v4-1-flash-1214-coding-agents\": 1, \"/blog/digitalocean-vs-privatebyte\": 1, \"/blog/docker-hub-toomanyrequests-rate-limit-cgnat-shared-ip\": 1, \"/blog/docker-ufw-firewall-bypass-fix-ubuntu\": 1, \"/blog/dolphin-anty-proxy-setup-guide\": 1, \"/blog/fbi-psa261205-artex-linux-vps-defense\": 1, \"/blog/fix-407-"
+      },
+      {
+        "source_file": "chunks/pbv.js",
+        "match": "TTL",
+        "snippet": "/* privatebyte.com visit beacon + first-party ad attribution cookie (pb_attr, 90d TTL). Same wire format as the portal reporter (src/components/analytics/journey-reporter.tsx). Posts same-origin to /api/public/v (proxied by nginx to pb_portal_active) so stric"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "region",
+        "snippet": "& console access Connect over SSH or open the browser console. Your operating system Choose a Linux or Windows template at setup. Server locations Test latency before you choose a region. Dallas United States Amsterdam Netherlands London United Kingdom Test our network → More from PrivateByte Inference Proxies Gateway Business One API for 52 AI models Connect with"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "No card",
+        "snippet": "ng. What can I try for free? Use the calculators, network tests and public benchmarks without an account. Eligible new accounts get $0.50 in proxy credit after email verification. No card is required. That covers roughly 285–333 MB of Essential residential traffic or 666 MB of datacenter traffic. In December 2026, our Dallas tests recorded these round trips with 0%"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Discord",
+        "snippet": "of Essential residential traffic or 666 MB of datacenter traffic. In December 2026, our Dallas tests recorded these round trips with 0% packet loss. 0.30 ms Hyperliquid · 1.01 ms Discord · 1.04 ms OpenAI (Dallas) Network benchmarks Proxy trial Product facts Technical FAQ How much do servers and network services cost? KVM servers range from $1.99 to $89.99 a month."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "KYC",
+        "snippet": "s start at $4.50 per IP per month for 10 TB or $9.00 per IP per month for Unmetered Pro. A static IPv4 gateway starts at $3.00 a month. Monero (XMR), BTC, USDT/USDC, Cards · No ID/KYC on crypto Read the refund policy Ready to deploy? Deploy a server → Migrate a server PRIVATEBYTE Infrastructure for independent minds. Service status Products Virtual servers Infe"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "-update.company-information.service.gov.uk/company/15834803\", \"https://uk.trustpilot.com/review/privatebyte.com\", \"https://x.com/privatebyte\", \"https://t.me/privatebyte\", \"https://github.com/privatebyte-com\"]}, {\"@type\": \"Product\", \"name\": \"PrivateByte Unmetered KVM VPS\", \"description\": \"Unmetered KVM virtual private servers in Dallas, Amsterdam and London with de"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "billing",
+        "snippet": ", ['Bespoke Software', '/custom-software-development', 'Internal tools, portals & dashboards', 'code'], ['API Integrations', '/api-integration-services', 'Sync billing, CRM & data pipelines', 'api'] ], 'Migrations & Growth': [ ['Cloud & Server Migration', '/business/migration', 'Zero-downtime exits off AWS & legacy host"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "Verify",
+        "snippet": "'Network Diagnostics': [ ['What is my IP', '/tools/what-is-my-ip', 'Public IP, ASN, ISP & blacklist check', 'ip'], ['Port Checker', '/tools/port-checker', 'Verify open TCP ports from our edge', 'port'], ['DNS Lookup', '/tools/dns-lookup', 'Query any DNS record type', 'radar'], ['Browser Leak Test', '/leak-test', 'IP, Web"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "discord",
+        "snippet": "y\": 1, \"/tools/latency/anthropic-api\": 1, \"/tools/latency/binance\": 1, \"/tools/latency/bybit\": 1, \"/tools/latency/cloudflare-1111\": 1, \"/tools/latency/deribit\": 1, \"/tools/latency/discord-gateway\": 1, \"/tools/latency/github-api\": 1, \"/tools/latency/groq\": 1, \"/tools/latency/hyperliquid\": 1, \"/tools/latency/polymarket\": 1, \"/tools/latency/telegram-api\": 1, \"/tools/p"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "github",
+        "snippet": ": 1, \"/tools/latency/binance\": 1, \"/tools/latency/bybit\": 1, \"/tools/latency/cloudflare-1111\": 1, \"/tools/latency/deribit\": 1, \"/tools/latency/discord-gateway\": 1, \"/tools/latency/github-api\": 1, \"/tools/latency/groq\": 1, \"/tools/latency/hyperliquid\": 1, \"/tools/latency/polymarket\": 1, \"/tools/latency/telegram-api\": 1, \"/tools/port-checker/20\": 1, \"/tools/port-che"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "billing",
+        "snippet": "-data-retention-tee\": 1, \"/docs/paid-invoice-still-unpaid\": 1, \"/docs/proxies-quickstart\": 1, \"/docs/proxy-ad-verification\": 1, \"/docs/proxy-adspower\": 1, \"/docs/proxy-balance-and-billing\": 1, \"/docs/proxy-connection-format\": 1, \"/docs/proxy-country-targeting\": 1, \"/docs/proxy-curl\": 1, \"/docs/proxy-dolphin-anty\": 1, \"/docs/proxy-format-for-bots\": 1, \"/docs/proxy-g"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "region",
+        "snippet": "onero-vps-providers\": 1, \"/blog/best-proxy-providers-2027\": 1, \"/blog/bright-data-pay-as-you-go-alternative\": 1, \"/blog/bulk-proxies-buy-ips-or-pay-for-data\": 1, \"/blog/bypass-app-region-locks\": 1, \"/blog/bypass-regional-work-blocks\": 1, \"/blog/bypass-streaming-geo-blocks\": 1, \"/blog/bypass-website-region-blocks\": 1, \"/blog/cloud-vps-egress-overage-trap-10tb-tco\":"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "region",
+        "snippet": "bulk-proxies-buy-ips-or-pay-for-data\": 1, \"/blog/bypass-app-region-locks\": 1, \"/blog/bypass-regional-work-blocks\": 1, \"/blog/bypass-streaming-geo-blocks\": 1, \"/blog/bypass-website-region-blocks\": 1, \"/blog/cloud-vps-egress-overage-trap-10tb-tco\": 1, \"/blog/cloudflare-1111-belgium-shutdown-self-hosted-unbound-dns-vps\": 1, \"/blog/cloudflare-artifacts-vs-self-hosted-"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "discord",
+        "snippet": "1, \"/blog/how-to-host-7-days-to-die-server-vps\": 1, \"/blog/how-to-host-ark-survival-ascended-server-vps\": 1, \"/blog/how-to-host-counter-strike-2-server-vps\": 1, \"/blog/how-to-host-discord-bot-24-7-vps\": 1, \"/blog/how-to-host-enshrouded-server-vps\": 1, \"/blog/how-to-host-factorio-server-vps\": 1, \"/blog/how-to-host-mcp-server-vps\": 1, \"/blog/how-to-host-minecraft-ser"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "kyc",
+        "snippet": "-2026-security-update-usn-9796-1\": 1, \"/blog/orca-v1-4-309-remote-vps-authenticated-proxies\": 1, \"/blog/orjson-cve-2026-120505-120506-meteorjson-migration\": 1, \"/blog/ovhcloud-vps-kyc-verification-alternatives\": 1, \"/blog/post-quantum-ssh-tls-vps-guide\": 1, \"/blog/post-quantum-vpn-protocols-compared\": 1, \"/blog/prevent-runaway-google-cloud-ai-bills-fixed-price-"
+      },
+      {
+        "source_file": "chunks/pb-nav.js",
+        "match": "discord",
+        "snippet": "stname!=='privatebyte.com')return const p=location.pathname.replace(/\\/$/,'') if(![\"/de/servers\", \"/de/gateway\", \"/de/proxies\", \"/es/gateway\", \"/es/proxies\", \"/es/servers\", \"/ko/discord-bot-hosting\", \"/ko/gateway\", \"/ko/proxies\", \"/ko/servers\"].includes(p))return const css=document.createElement('link');css.rel='stylesheet';css.href='/pb-public-35599825a3dc/'+(p"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/js_script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js",
+        "match": "/api/event",
+        "snippet": "!function(){var a,o=window.location,l=window.document,u=l.currentScript,s=u.getAttribute(\"data-api\")||new URL(u.src).origin+\"/api/event\",c=u.getAttribute(\"data-domain\");function p(e,t,n){t&&console.warn(\"Ignoring Event: \"+t),n&&n.callback&&n.callback(),\"pageview\"===e&&(a=!0)}var v=o.href,d={},f=-1,w=!1,h=null,m=0;"
+      },
+      {
+        "source_file": "chunks/pb-currency.js",
+        "match": "/api/currency/set",
+        "snippet": "ocument.cookie = 'pb_currency=' + currency + '; Domain=.privatebyte.com; Path=/; ' + 'Max-Age=' + (60 * 60 * 24 * 365) + '; SameSite=Lax; Secure'; fetch('/api/currency/set', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ currency: currency }), credentials: 'include' }).catch(func"
+      },
+      {
+        "source_file": "chunks/pb-currency.js",
+        "match": "/api/currency/detect",
+        "snippet": "}); } function initialise() { injectStyles(); buildControl(); wire(); var stored = cookieCurrency(); if (stored) { applyCurrency(stored); return; } fetch('/api/currency/detect', { credentials: 'include' }) .then(function (r) { return r.ok ? r.json() : null; }) .then(function (d) { if (d && d.currency) applyCurrency(d.currency); }) .cat"
+      },
+      {
+        "source_file": "chunks/pbv.js",
+        "match": "/api/public/v",
+        "snippet": "beacon + first-party ad attribution cookie (pb_attr, 90d TTL). Same wire format as the portal reporter (src/components/analytics/journey-reporter.tsx). Posts same-origin to /api/public/v (proxied by nginx to pb_portal_active) so strict CSP pages like /blog allow it via connect-src 'self' without cross-origin blocks. Tracks SPA pushState navigations cleanly s"
+      },
+      {
+        "source_file": "chunks/pbv.js",
+        "match": "/api/public/v",
+        "snippet": "/ DNT opt-outs. */ (function () { try { if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return; var URL_ = location.hostname === 'privatebyte.com' ? '/api/public/v' : 'https://my.privatebyte.com/api/public/v'; var m = document.cookie.match(/(?:^|; )pb_v=([a-z0-9]{16,32})/); var sid = m && m[1]; if (!sid) { sid = Array.proto"
+      },
+      {
+        "source_file": "chunks/pbv.js",
+        "match": "/api/public/v",
+        "snippet": "if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return; var URL_ = location.hostname === 'privatebyte.com' ? '/api/public/v' : 'https://my.privatebyte.com/api/public/v'; var m = document.cookie.match(/(?:^|; )pb_v=([a-z0-9]{16,32})/); var sid = m && m[1]; if (!sid) { sid = Array.prototype.map.call(crypto.getRandomValues(new Uin"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://privatebyte.com/",
+      "text": "Unmetered VPS from $1.99/mo, up to 1 Gbps | PRIVATEBYTE Skip to content PRIVATEBYTE Servers Proxies Gateway Agents Monero (XMR) Post-Quantum VPS Status Network About Free Proxies Sign in Deploy Virtual servers. Unmetered traffic. Deploy a KVM VPS from $1.99 /month in Dallas, London or Amsterdam. No setup fee. Cancel anytime. Choose a server → What’s included Daily backups Dedicated IPv4 DDoS protection Full root access Choose a server Pay monthly. Traffic is unmetered at the port speed shown. Compare VPS costs → Plan CPU Memory SSD Port speed Price Deploy Nano Tunnels, bots & lightweight tools 1 vCPU 512 MB 10 GB 100 Mbps $1.99 /mo Deploy → Spark Microservices & personal nodes 1 vCPU 1 GB 15 GB 100 Mbps $3.49 /mo Deploy → Flare Small projects & personal apps 1 vCPU 2 GB 25 GB 100 Mbps $5.99 /mo Deploy → Orbit Popular Websites & lightweight services 2 vCPU 4 GB 50 GB 250 Mbps $7.99 /mo Deploy → Comet Growing applications 4 vCPU 8 GB 100 GB 500 Mbps $15.99 /mo Deploy → Pulsar More demanding workloads 6 vCPU 16 GB 200 GB 1 Gbps $27.99 /mo Deploy → Quasar Heavy production & databases 8 vCPU 32 GB 400 GB 1 Gbps $49.99 /mo Deploy → Nebula Maximum dedicated-grade capacity 12 vCPU 64 GB 800 GB 1 Gbps $89.99 /mo Deploy → See full server specifications → Included with every server Open dashboard → DDoS protection Network protection is included at no extra cost. Free backups Restore daily backups from the last seven days. Snapshots Create a restore point before making changes. Dedicated IPv4 Every server comes with its own IPv4 address. Root & console access Connect over SSH or open the browser console. Your operating system Choose a Linux or Windows template at setup. Server locations Test latency before you choose a region. Dallas United States Amsterdam Netherlands London United Kingdom Test our network → More from PrivateByte Inference Proxies Gateway Business One API for 52 AI models Connect with the OpenAI or Anthropic API format. Set a spending limit for each key and keep prompts out of logs. Open workspace Inference pricing → Explore Byte Harness Residential and mobile proxies Pay by the GB with a balance that never expires. Eligible new accounts can try HTTP or SOCKS5 with $0.50 in free credit. Get free credit Compare proxy tiers → View credit packs A fixed IP for your devices Route a public IPv4 address to a router, laptop or home server over WireGuard. Choose 25 to 250 Mbps in Dallas, from $3 a month. Order a gateway Explore Gateway → View speeds and prices Software built for your business Work with the PrivateByte team to automate a process, move an existing application or build and manage a new one. Book a discovery call Business services → See our work Common questions Contact us → What is included in the monthly price? Every listed server plan includes DDoS protection, daily backups, snapshots, a dedicated IPv4 address and unmetered traffic. CPU, memory, storage and connection speed vary by plan. What does unmetered traffic mean? There is no per-GB traffic charge on these server plans. Your port speed depends on the plan, from 100 Mbps to 1 Gbps. The service remains subject to the Acceptable Use Policy. Can I resize my server? The current service supports resizing, with payment for the difference between plans. Review available upgrades in your dashboard before making a change. Can I move an existing server to PrivateByte? Yes. Start with the migration page to discuss moving your existing workload. Requirements depend on the source server and operating system. What if the service is not right for me? PrivateByte offers a 7-day money-back guarantee on your first VPS purchase, subject to the published refund policy. You can review the terms before ordering. What can I try for free? Use the calculators, network tests and public benchmarks without an account. Eligible new accounts get $0.50 in proxy credit after email verification. No card is required. That covers roughly 285–333 MB of Essential residential traffic or 666 MB o"
+    }
+  ]
+}

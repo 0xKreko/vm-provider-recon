@@ -1,0 +1,1588 @@
+{
+  "provider": "Blacksmith",
+  "slug": "blacksmith",
+  "pages_fetched": [
+    {
+      "url": "https://www.blacksmith.sh/pricing",
+      "file": "page_1.html",
+      "bytes": 148896
+    },
+    {
+      "url": "https://www.blacksmith.sh/",
+      "file": "page_2.html",
+      "bytes": 134063
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://docs.blacksmith.sh/llms.txt",
+      "file": "providers\\blacksmith\\docs\\llms.txt",
+      "bytes": 8994
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/1vk323q383vnb.js",
+      "file": "_next_static_immutable_chunks_1vk323q383vnb.js",
+      "bytes": 38587
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/2w_b-sxr6bxco.js",
+      "file": "_next_static_immutable_chunks_2w_b-sxr6bxco.js",
+      "bytes": 162286
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/280sgbb9ns2a0.js",
+      "file": "_next_static_immutable_chunks_280sgbb9ns2a0.js",
+      "bytes": 233592
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+      "file": "_next_static_immutable_chunks_turbopack-2wermtckgezei.js",
+      "bytes": 11776
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/2x_8vzsugziji.js",
+      "file": "_next_static_immutable_chunks_2x_8vzsugziji.js",
+      "bytes": 13763
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/0fyz2vgjgxcsr.js",
+      "file": "_next_static_immutable_chunks_0fyz2vgjgxcsr.js",
+      "bytes": 1356
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/40dh37uo9ci48.js",
+      "file": "_next_static_immutable_chunks_40dh37uo9ci48.js",
+      "bytes": 18461
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/39iy4lgz_gx_-.js",
+      "file": "_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+      "bytes": 108695
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/0swgqkeqzt-fz.js",
+      "file": "_next_static_immutable_chunks_0swgqkeqzt-fz.js",
+      "bytes": 9470
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "file": "_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+      "bytes": 112594
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/1r45ofnchkxs9.js",
+      "file": "_next_static_immutable_chunks_1r45ofnchkxs9.js",
+      "bytes": 1293
+    },
+    {
+      "url": "https://www.blacksmith.sh/_next/static/immutable/chunks/3axfe9p58k1mc.js",
+      "file": "_next_static_immutable_chunks_3axfe9p58k1mc.js",
+      "bytes": 13734
+    }
+  ],
+  "match_counts": {
+    "pricing": 158,
+    "specs": 28,
+    "limits": 26,
+    "card_kyc_auth": 83,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1",
+        "snippet": "Pricing Announcing our Series C led by Sequoia at a $1B valuation. Read more MENU Close Pricing Customers Resources / Resources Documentation How to use Blacksmith Blog Engineering, product, and news Security Can you trust us? Self-ho"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ing ] Switch to Blacksmith and start saving up to 67% on your GitHub Actions Save time and money with Blacksmith. Built for startups, enterprises, and everyone in between. Try for free No credit card required. CONTACT OUR TEAM / How THe math works ■ Cut runtime by 50% We are 2x faster than GitHub's runners. Cut per-minute cost by 33% We are 33% cheaper than GitH"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "itch to Blacksmith and start saving up to 67% on your GitHub Actions Save time and money with Blacksmith. Built for startups, enterprises, and everyone in between. Try for free No credit card required. CONTACT OUR TEAM / How THe math works ■ Cut runtime by 50% We are 2x faster than GitHub's runners. Cut per-minute cost by 33% We are 33% cheaper than GitHub per-min"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.004",
+        "snippet": "per than GitHub per-minute pricing ic For ubuntu x64 Together: 67% savings 2x faster + 33% per-minute cost savings / Plans ■ vCPU: 2 4 8 16 32 6 12 UBUNTU WINDOWS MACOS Ubuntu x64 $0.004 /min 67% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x fast"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "UBUNTU WINDOWS MACOS Ubuntu x64 $0.004 /min 67% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "WINDOWS MACOS Ubuntu x64 $0.004 /min 67% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.50",
+        "snippet": "rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB/mo",
+        "snippet": "nd an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.50",
+        "snippet": "er runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster ru"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB/mo",
+        "snippet": "time on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$100",
+        "snippet": ",000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "ee min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x fast"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0025",
+        "snippet": "4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x fast"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.008",
+        "snippet": "x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Windows x64 $0.008 /min 60% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x fast"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "IP/mo.) Try for free Windows x64 $0.008 /min 60% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Static IPs (+$100/IP/mo.) Try for free Customer ”Blacksmith was the clear choice for our"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "Try for free Windows x64 $0.008 /min 60% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Static IPs (+$100/IP/mo.) Try for free Customer ”Blacksmith was the clear choice for our CI. It"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$100",
+        "snippet": "er-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Static IPs (+$100/IP/mo.) Try for free Customer ”Blacksmith was the clear choice for our CI. It delivered faster builds, lower costs, a great dashboard, and greater reliability than any other provi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "te rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Static IPs (+$100/IP/mo.) Try for free Customer ”Blacksmith was the clear choice for our CI. It delivered faster builds, lower costs, a great dashboard, and greater reliability than any other provider we"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Static IPs (+$100/IP/mo.) Try for free Customer ”Blacksmith was the clear choice for our CI. It delivered faster builds, lower costs, a great dashboard, and greater reliability than any other provider we tested, with r"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.08",
+        "snippet": "faster builds, lower costs, a great dashboard, and greater reliability than any other provider we tested, with responsive support when we needed it.” Hammad Bashir, CTO █ macOS M4 $0.08 /min 35% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x fast"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "t.” Hammad Bashir, CTO █ macOS M4 $0.08 /min 35% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Try for free Customer ”We were worried about the resources needed to migrate to a different vendo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/mo",
+        "snippet": "ad Bashir, CTO █ macOS M4 $0.08 /min 35% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Try for free Customer ”We were worried about the resources needed to migrate to a different vendor, but"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Try for free Customer ”We were worried about the resources needed to migrate to a different vendor, but switching to Blacksmith was incredibly easy.” Dylan Staley, Software Engineer █ Enterpri"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "tware Engineer / Startup Program ■ Startup discount We want everyone to benefit from fast CI with Blacksmith. After signing up, reach out for a discount. Under 100 employees Under $50 million raised Under 5 years in business Thank you! You'll be hearing from us. Oops! Something went wrong while submitting the form. / OSS Program ■ OSS We see GitHub's free plan"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Under $50 million raised Under 5 years in business Thank you! You'll be hearing from us. Oops! Something went wrong while submitting the form. / OSS Program ■ OSS We see GitHub's free plan falling short for many OSS projects. We want to help. Currently supporting Celery , Ladybird , Zen and Limbo . Actively maintained public repo Permissive OSS license Clear co"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "r $50 million raised Under 5 years in business Thank you! You'll be hearing from us. Oops! Something went wrong while submitting the form. / OSS Program ■ OSS We see GitHub's free plan falling short for many OSS projects. We want to help. Currently supporting Celery , Ladybird , Zen and Limbo . Actively maintained public repo Permissive OSS license Clear communi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "ly maintained public repo Permissive OSS license Clear community usage Thank you! You'll be hearing from us. Oops! Something went wrong while submitting the form. Start with 3,000 free minutes per month or book a live demo with our engineers Try for free Contact Our Team / Sign up for news Thanks for subscribing! Oops! Something went wrong while submitting the f"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Thank you! You'll be hearing from us. Oops! Something went wrong while submitting the form. Start with 3,000 free minutes per month or book a live demo with our engineers Try for free Contact Our Team / Sign up for news Thanks for subscribing! Oops! Something went wrong while submitting the form. / Product Pricing Docs Security ■ Status / Resources Support Cust"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "untimeModuleIds\":[81551]}); (self.__next_f=self.__next_f||[]).push([0]) self.__next_f.push([1,\"1:\"$Sreact.fragment\" 2:\"/_next/static/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 1b:\"ViewportBoundary\" 1c:I[89244,[\"$2\"],\"$1b\"] 1e:\"MetadataBoundary\" 1f:I[89244,[\"$2\"],\"$1e\"] 20:\"$Sreact.suspense\" 22:\"/_next/static/immu"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "(self.__next_f=self.__next_f||[]).push([0]) self.__next_f.push([1,\"1:\"$Sreact.fragment\" 2:\"/_next/static/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 1b:\"ViewportBoundary\" 1c:I[89244,[\"$2\"],\"$1b\"] 1e:\"MetadataBoundary\" 1f:I[89244,[\"$2\"],\"$1e\"] 20:\"$Sreact.suspense\" 22:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.j"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "next_f.push([1,\"1:\"$Sreact.fragment\" 2:\"/_next/static/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 1b:\"ViewportBoundary\" 1c:I[89244,[\"$2\"],\"$1b\"] 1e:\"MetadataBoundary\" 1f:I[89244,[\"$2\"],\"$1e\"] 20:\"$Sreact.suspense\" 22:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 23:I[39348,[\"$22\"],\"default\"] :HL[\"/_next/static"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": ".push([1,\"1:\"$Sreact.fragment\" 2:\"/_next/static/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 1b:\"ViewportBoundary\" 1c:I[89244,[\"$2\"],\"$1b\"] 1e:\"MetadataBoundary\" 1f:I[89244,[\"$2\"],\"$1e\"] 20:\"$Sreact.suspense\" 22:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 23:I[39348,[\"$22\"],\"default\"] :HL[\"/_next/static/immut"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "static/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 1b:\"ViewportBoundary\" 1c:I[89244,[\"$2\"],\"$1b\"] 1e:\"MetadataBoundary\" 1f:I[89244,[\"$2\"],\"$1e\"] 20:\"$Sreact.suspense\" 22:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 23:I[39348,[\"$22\"],\"default\"] :HL[\"/_next/static/immutable/chunks/0muxsukte-xtc.css\",\"style\"] :"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 1b:\"ViewportBoundary\" 1c:I[89244,[\"$2\"],\"$1b\"] 1e:\"MetadataBoundary\" 1f:I[89244,[\"$2\"],\"$1e\"] 20:\"$Sreact.suspense\" 22:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 23:I[39348,[\"$22\"],\"default\"] :HL[\"/_next/static/immutable/chunks/0muxsukte-xtc.css\",\"style\"] :HL[\"/_"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$22",
+        "snippet": ":\"ViewportBoundary\" 1c:I[89244,[\"$2\"],\"$1b\"] 1e:\"MetadataBoundary\" 1f:I[89244,[\"$2\"],\"$1e\"] 20:\"$Sreact.suspense\" 22:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 23:I[39348,[\"$22\"],\"default\"] :HL[\"/_next/static/immutable/chunks/0muxsukte-xtc.css\",\"style\"] :HL[\"/_next/static/immutable/chunks/0cxflohzk2v5z.css\",\"style\"] :HL[\"/_next/static/immutable/chunks/0v"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "ks/2sjawzsy78yp2.css\",\"style\"] :HL[\"/_next/static/immutable/chunks/353n0ravae5d6.css\",\"style\"] 5:X \"]) self.__next_f.push([1,\"a:[[\"children\",{\"s\":\"__PAGE__\",\"h\":512,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"div\",null,{\"className\":\"promo_banner_wrap\",\"children\":[\"$\",\"div\",null,{\"className\":\"promo-banner label-01\",\"children\":[\"Announcing our Series C led by Seq"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "ildren\":[[[\"$\",\"div\",null,{\"className\":\"promo_banner_wrap\",\"children\":[\"$\",\"div\",null,{\"className\":\"promo-banner label-01\",\"children\":[\"Announcing our Series C led by Sequoia at a $1B valuation.\",\" \",[\"$\",\"a\",null,{\"href\":\"https://www.blacksmith.sh/blog/series-c\",\"children\":\"Read more\"}]]}]}],[\"$\",\"div\",null,{\"data-animation\":\"default\",\"data-collapse\":\"medium\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": ",\"$L11\",\"$L12\",\"$L13\",\"$L14\",\"$L15\",\"$L16\",\"$L17\"],[\"$L18\",\"$L19\"],\"$L1a\"]}],\"p\":false,\"v\":null}}]] \"]) self.__next_f.push([1,\"9:[[\"children\",{\"s\":\"pricing\",\"h\":512,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$5",
+        "snippet": "\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Qa\"}]] 7:[[\"children\",{\"s\":\"(paper)\",\"h\":528,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/0muxsukte-xtc."
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Qa\"}]] 7:[[\"children\",{\"s\":\"(paper)\",\"h\":528,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/0muxsukte-xtc.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "ext/static/immutable/chunks/39iy4lgz_gx_-.js\",\"async\":true,\"nonce\":\"$undefined\"}]],\"$L8\"]}],\"p\":false,\"v\":null},\"c\":\"$Q9\"}]] 6:[[\"children\",{\"s\":\"(webflow)\",\"h\":528,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0",
+        "snippet": "\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":\"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style\",\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0",
+        "snippet": "a (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":\"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style\",\"children\":404}],[\"$\",\"div\",null,{\"style\":\"$0:t:t:d:r:props:children:1:props:notFound:0:1:"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0",
+        "snippet": "\",null,{\"className\":\"next-error-h1\",\"style\":\"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style\",\"children\":404}],[\"$\",\"div\",null,{\"style\":\"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style\",\"children\":[\"$\",\"h2\",null,{\"style\":\"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:c"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0",
+        "snippet": "s:style\",\"children\":404}],[\"$\",\"div\",null,{\"style\":\"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style\",\"children\":[\"$\",\"h2\",null,{\"style\":\"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style\",\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$unde"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$5",
+        "snippet": "dren:props:children:2:props:children:props:style\",\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Q7\"}]] \"]) self.__next_f.push([1,\"0:{\"P\":null,\"c\":[\"\",\"pricing\"],\"q\":\"\",\"i\":false,\"t\":{\"t\":{\"s\":\"\",\"h\":528,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"paral"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Q7\"}]] \"]) self.__next_f.push([1,\"0:{\"P\":null,\"c\":[\"\",\"pricing\"],\"q\":\"\",\"i\":false,\"t\":{\"t\":{\"s\":\"\",\"h\":528,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$5",
+        "snippet": ",\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Q6\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L1c\",null,{\"children\":\"$L1d\"}],[\"$\",\"$L1f\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$20\",null"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$1",
+        "snippet": "\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Q6\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L1c\",null,{\"children\":\"$L1d\"}],[\"$\",\"$L1f\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$20\",null,{\"name\":\"Next.Metadata\",\"child"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "e,\"v\":\"$5\"},\"c\":\"$Q6\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L1c\",null,{\"children\":\"$L1d\"}],[\"$\",\"$L1f\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$20\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L21\"}]}],null]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}],\"p\":false,\"v\":null}},\"m\":\"$undefined\",\"G\":[\"$23\",[[\"$\",\"l"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$23",
+        "snippet": "en\":[\"$\",\"$20\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L21\"}]}],null]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}],\"p\":false,\"v\":null}},\"m\":\"$undefined\",\"G\":[\"$23\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/2sjawzsy78yp2.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$31",
+        "snippet": "ush([1,\"31:\"/_next/static/immutable/chunks/40dh37uo9ci48.js\" 32:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 33:\"/_next/static/immutable/chunks/0swgqkeqzt-fz.js\" 34:I[60828,[\"$31\",\"$32\",\"$33\"],\"CookieConsent\"] 35:I[97481,[\"$31\",\"$32\",\"$33\"],\"WebflowRuntime\"] 36:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$32",
+        "snippet": ",\"31:\"/_next/static/immutable/chunks/40dh37uo9ci48.js\" 32:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 33:\"/_next/static/immutable/chunks/0swgqkeqzt-fz.js\" 34:I[60828,[\"$31\",\"$32\",\"$33\"],\"CookieConsent\"] 35:I[97481,[\"$31\",\"$32\",\"$33\"],\"WebflowRuntime\"] 36:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$33",
+        "snippet": "/_next/static/immutable/chunks/40dh37uo9ci48.js\" 32:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 33:\"/_next/static/immutable/chunks/0swgqkeqzt-fz.js\" 34:I[60828,[\"$31\",\"$32\",\"$33\"],\"CookieConsent\"] 35:I[97481,[\"$31\",\"$32\",\"$33\"],\"WebflowRuntime\"] 36:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$31",
+        "snippet": "7uo9ci48.js\" 32:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 33:\"/_next/static/immutable/chunks/0swgqkeqzt-fz.js\" 34:I[60828,[\"$31\",\"$32\",\"$33\"],\"CookieConsent\"] 35:I[97481,[\"$31\",\"$32\",\"$33\"],\"WebflowRuntime\"] 36:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/webflow/fonts/I"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$32",
+        "snippet": "48.js\" 32:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 33:\"/_next/static/immutable/chunks/0swgqkeqzt-fz.js\" 34:I[60828,[\"$31\",\"$32\",\"$33\"],\"CookieConsent\"] 35:I[97481,[\"$31\",\"$32\",\"$33\"],\"WebflowRuntime\"] 36:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/webflow/fonts/IBMPlex"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$33",
+        "snippet": "32:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 33:\"/_next/static/immutable/chunks/0swgqkeqzt-fz.js\" 34:I[60828,[\"$31\",\"$32\",\"$33\"],\"CookieConsent\"] 35:I[97481,[\"$31\",\"$32\",\"$33\"],\"WebflowRuntime\"] 36:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/webflow/fonts/IBMPlexSans-5"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$2",
+        "snippet": "9iy4lgz_gx_-.js\" 33:\"/_next/static/immutable/chunks/0swgqkeqzt-fz.js\" 34:I[60828,[\"$31\",\"$32\",\"$33\"],\"CookieConsent\"] 35:I[97481,[\"$31\",\"$32\",\"$33\"],\"WebflowRuntime\"] 36:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/webflow/fonts/IBMPlexSans-500.woff2\",\"font\",{\"crossOrigin\":\"\",\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "ero-try\",\"href\":\"https://app.blacksmith.sh/\",\"target\":\"_blank\",\"className\":\"button-primary-large\",\"children\":[\"$\",\"div\",null,{\"className\":\"primary-action-text\",\"children\":\"Try for free\"}]}],[\"$\",\"div\",null,{\"className\":\"disclaimer\",\"children\":\"No credit card required.\"}]]}],[\"$\",\"a\",null,{\"href\":\"/contact-our-team\",\"className\":\"button-secondary-large\",\"children\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit",
+        "snippet": "ssName\":\"button-primary-large\",\"children\":[\"$\",\"div\",null,{\"className\":\"primary-action-text\",\"children\":\"Try for free\"}]}],[\"$\",\"div\",null,{\"className\":\"disclaimer\",\"children\":\"No credit card required.\"}]]}],[\"$\",\"a\",null,{\"href\":\"/contact-our-team\",\"className\":\"button-secondary-large\",\"children\":\"CONTACT OUR TEAM\"}]]}]]}]]}]}]}] \"]) self.__next_f.push([1,\"e:[\"$\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.004",
+        "snippet": "ren\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switches new\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu\",\"children\":\"vCPU:\"}],[\"$\",\"div\",null,{\"data-win_discount\":\"60%\",\"data-u64\":\" $0.004\",\"data-arm\":\" $0.0025\",\"data-win\":\"$$0.008\",\"data-base_discount\":\"67%\",\"data-arm_discount\":\"75%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_sw"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.0025",
+        "snippet": ",{\"className\":\"vcpu_switches new\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu\",\"children\":\"vCPU:\"}],[\"$\",\"div\",null,{\"data-win_discount\":\"60%\",\"data-u64\":\" $0.004\",\"data-arm\":\" $0.0025\",\"data-win\":\"$$0.008\",\"data-base_discount\":\"67%\",\"data-arm_discount\":\"75%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check checked\"}],"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.008",
+        "snippet": "itches new\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu\",\"children\":\"vCPU:\"}],[\"$\",\"div\",null,{\"data-win_discount\":\"60%\",\"data-u64\":\" $0.004\",\"data-arm\":\" $0.0025\",\"data-win\":\"$$0.008\",\"data-base_discount\":\"67%\",\"data-arm_discount\":\"75%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check checked\"}],[\"$\",\"div\",null,{\"cla"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.008",
+        "snippet": ",{\"className\":\"vcpu_switch_check checked\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"2\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"64%\",\"data-u64\":\"$$0.008\",\"data-arm\":\"$$0.005\",\"data-win\":\"$$0.016\",\"data-base_discount\":\"67%\",\"data-arm_discount\":\"69%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_swi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.005",
+        "snippet": "witch_check checked\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"2\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"64%\",\"data-u64\":\"$$0.008\",\"data-arm\":\"$$0.005\",\"data-win\":\"$$0.016\",\"data-base_discount\":\"67%\",\"data-arm_discount\":\"69%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"di"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.016",
+        "snippet": "],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"2\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"64%\",\"data-u64\":\"$$0.008\",\"data-arm\":\"$$0.005\",\"data-win\":\"$$0.016\",\"data-base_discount\":\"67%\",\"data-arm_discount\":\"69%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.016",
+        "snippet": "iv\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"4\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"62%\",\"data-u64\":\"$$0.016\",\"data-arm\":\" $0.01\",\"data-win\":\"$$0.032\",\"data-base_discount\":\"64%\",\"data-arm_discount\":\"64%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_swit"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.01",
+        "snippet": ":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"4\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"62%\",\"data-u64\":\"$$0.016\",\"data-arm\":\" $0.01\",\"data-win\":\"$$0.032\",\"data-base_discount\":\"64%\",\"data-arm_discount\":\"64%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"di"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.032",
+        "snippet": "}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"4\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"62%\",\"data-u64\":\"$$0.016\",\"data-arm\":\" $0.01\",\"data-win\":\"$$0.032\",\"data-base_discount\":\"64%\",\"data-arm_discount\":\"64%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.032",
+        "snippet": "iv\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"8\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"61%\",\"data-u64\":\" $0.032\",\"data-arm\":\" $0.02\",\"data-win\":\"$$0.064\",\"data-base_discount\":\"62%\",\"data-arm_discount\":\"62%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_swit"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.02",
+        "snippet": ":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"8\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"61%\",\"data-u64\":\" $0.032\",\"data-arm\":\" $0.02\",\"data-win\":\"$$0.064\",\"data-base_discount\":\"62%\",\"data-arm_discount\":\"62%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"di"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.064",
+        "snippet": "}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"8\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"61%\",\"data-u64\":\" $0.032\",\"data-arm\":\" $0.02\",\"data-win\":\"$$0.064\",\"data-base_discount\":\"62%\",\"data-arm_discount\":\"62%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.064",
+        "snippet": "v\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"16\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"60%\",\"data-u64\":\" $0.064\",\"data-arm\":\" $0.04\",\"data-win\":\"$$0.128\",\"data-base_discount\":\"61%\",\"data-arm_discount\":\"60%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_swit"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.04",
+        "snippet": "\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"16\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"60%\",\"data-u64\":\" $0.064\",\"data-arm\":\" $0.04\",\"data-win\":\"$$0.128\",\"data-base_discount\":\"61%\",\"data-arm_discount\":\"60%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"di"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.128",
+        "snippet": "],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"16\"}]]}],[\"$\",\"div\",null,{\"data-win_discount\":\"60%\",\"data-u64\":\" $0.064\",\"data-arm\":\" $0.04\",\"data-win\":\"$$0.128\",\"data-base_discount\":\"61%\",\"data-arm_discount\":\"60%\",\"className\":\"vcpu_switch simple\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.08",
+        "snippet": "v\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"32\"}]]}],[\"$\",\"div\",null,{\"data-mac_discount\":\"35%\",\"data-mac\":\" $0.08\",\"className\":\"vcpu_switch macos\",\"style\":{\"display\":\"none\"},\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.16",
+        "snippet": "iv\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-10\",\"children\":\"6\"}]]}],[\"$\",\"div\",null,{\"data-mac_discount\":\"35%\",\"data-mac\":\" $0.16\",\"className\":\"vcpu_switch macos\",\"style\":{\"display\":\"none\"},\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switch_check\"}],[\"$\",\"div\",null,{\"className\":\"featured-card-description-"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "data-w-tab\":\"ubuntu\",\"className\":\"tab-content w-tab-pane w--tab-active\",\"children\":[\"$\",\"div\",null,{\"className\":\"plans_block stack\",\"children\":[[\"$\",\"div\",null,{\"className\":\"basic-plan nbr\",\"children\":[[\"$\",\"div\",null,{\"className\":\"plan_header dotted\",\"children\":[[\"$\",\"div\",null,{\"className\":\"plan_block_header\",\"children\":[\"$\",\"div\",null,{\"className\":\"heading-06"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.004",
+        "snippet": "\":\"heading-06\",\"children\":\"Ubuntu x64\"}]}],[\"$\",\"div\",null,{\"className\":\"plan_price\",\"children\":[[\"$\",\"div\",null,{\"id\":\"base-price\",\"className\":\"architecture_pricing\",\"children\":\"$$0.004\"}],[\"$\",\"div\",null,{\"className\":\"body-medium-02 per_minute\",\"children\":\"/min\"}]]}],[\"$\",\"div\",null,{\"className\":\"has_tooltip center\",\"children\":[[\"$\",\"div\",null,{\"className\":\"prom"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$50",
+        "snippet": "ark regular icon\",\"src\":\"/webflow/assets/683a087cd1ffce8b3bc1fe94_Icon-check-regular-light.svg\",\"className\":\"check_icon\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Under $50 million raised\"}]]}],[\"$\",\"div\",null,{\"className\":\"frame-921\",\"children\":[[\"$\",\"img\",null,{\"loading\":\"lazy\",\"width\":\"24\",\"height\":\"24\",\"alt\":\"Checkmark regular icon\",\"src\":\"/webfl"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "oss_program_header\",\"children\":[[\"$\",\"div\",null,{\"data-reveal\":\"up\",\"className\":\"heading-04\",\"children\":\"OSS\"}],[\"$\",\"div\",null,{\"className\":\"body-01\",\"children\":[\"We see GitHub's free plan falling short for many OSS projects. We want to help. Currently supporting \",[\"$\",\"a\",null,{\"href\":\"https://github.com/celery/celery\",\"target\":\"_blank\",\"children\":\"Celery\"}],"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "plan",
+        "snippet": "rogram_header\",\"children\":[[\"$\",\"div\",null,{\"data-reveal\":\"up\",\"className\":\"heading-04\",\"children\":\"OSS\"}],[\"$\",\"div\",null,{\"className\":\"body-01\",\"children\":[\"We see GitHub's free plan falling short for many OSS projects. We want to help. Currently supporting \",[\"$\",\"a\",null,{\"href\":\"https://github.com/celery/celery\",\"target\":\"_blank\",\"children\":\"Celery\"}],\", \","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "assName\":\"cta-inner\",\"children\":[[\"$\",\"div\",null,{\"className\":\"footer_cta_wrap\",\"children\":[\"$\",\"h3\",null,{\"data-reveal\":\"up\",\"className\":\"heading-03\",\"children\":\"Start with 3,000 free minutes per month or book a live demo with our engineers\"}]}],[\"$\",\"div\",null,{\"className\":\"buttons-container\",\"children\":[[\"$\",\"a\",null,{\"data-cta\":\"global-cta-try\",\"data-cta-act"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "free",
+        "snippet": "y_free\",\"href\":\"https://app.blacksmith.sh\",\"target\":\"_blank\",\"className\":\"button-primary-large\",\"children\":[\"$\",\"div\",null,{\"className\":\"primary-action-text-5\",\"children\":\"Try for free\"}]}],[\"$\",\"a\",null,{\"data-cta\":\"global-cta-contact\",\"href\":\"/contact-our-team\",\"className\":\"button-secondary-large mobile_hidden\",\"children\":[\"$\",\"div\",null,{\"className\":\"label-01"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$20",
+        "snippet": "once\":\"$undefined\"}] 19:[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/immutable/chunks/0swgqkeqzt-fz.js\",\"async\":true,\"nonce\":\"$undefined\"}] 1a:[\"$\",\"$L36\",null,{\"children\":[\"$\",\"$20\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@37\"}]}] \"]) self.__next_f.push([1,\"24:[\"$\",\"img\",null,{\"width\":\"20\",\"height\":\"20\",\"alt\":\"Information icon\",\"src\":\"/webflow/assets"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/mo",
+        "snippet": "lar icon\",\"src\":\"/webflow/assets/683a087cd1ffce8b3bc1fe94_Icon-check-regular-light.svg\",\"className\":\"check_icon\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"3,000 free min/mo.\"}]]}],[\"$\",\"div\",null,{\"className\":\"plan_check\",\"children\":[[\"$\",\"img\",null,{\"loading\":\"lazy\",\"width\":\"24\",\"height\":\"24\",\"alt\":\"Checkmark regular icon\",\"src\":\"/webflow/assets/683"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "$0.50",
+        "snippet": "src\":\"/webflow/assets/69b019dfdc46b4b90cfbaaaa_Plus_Icon.svg\",\"loading\":\"lazy\",\"className\":\"check_icon\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Docker layer caching (+$0.50/GB/mo.)\"}]]}],[\"$\",\"div\",null,{\"className\":\"plan_check\",\"children\":[[\"$\",\"img\",null,{\"width\":\"24\",\"height\":\"24\",\"alt\":\"\",\"src\":\"/webflow/assets/69b019dfdc46b4b90cfbaaaa_Plus_Icon."
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB/mo",
+        "snippet": "/webflow/assets/69b019dfdc46b4b90cfbaaaa_Plus_Icon.svg\",\"loading\":\"lazy\",\"className\":\"check_icon\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Docker layer caching (+$0.50/GB/mo.)\"}]]}],[\"$\",\"div\",null,{\"className\":\"plan_check\",\"children\":[[\"$\",\"img\",null,{\"width\":\"24\",\"height\":\"24\",\"alt\":\"\",\"src\":\"/webflow/assets/69b019dfdc46b4b90cfbaaaa_Plus_Icon.svg\",\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2w_b-sxr6bxco.js",
+        "match": "$1",
+        "snippet": "get(a);if(void 0===b)throw Error(`Invariant: no direct app page entry found for ${a}`);return b}}function l(a,b,c=j){return k(b,c)(a)}function m(a){return a.replace(/\\.rsc($|\\?)/,\"$1\")}},34980,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0});var d={computeCacheBustingSearchParam:function(){return j},computeLegacyCacheBustingSearchParam:function(){ret"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "credit",
+        "snippet": "MAC address\",cidrv4:\"IPv4 range\",cidrv6:\"IPv6 range\",base64:\"base64-encoded string\",base64url:\"base64url-encoded string\",json_string:\"JSON string\",e164:\"E.164 number\",credit_card:\"credit card number\",iban:\"IBAN\",jwt:\"JWT\",template_literal:\"input\"},c={nan:\"NaN\"};function d(a,b){return\"number\"!==a||\"number\"!=typeof b||Number.isFinite(b)?c[a]??a:String(b)}return c=>{"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$1",
+        "snippet": "return 8!==i(function(){},\"length\",{value:8}).length}),h=String(String).split(\"String\"),p=t.exports=function(t,n,a){\"Symbol(\"===s(o(n),0,7)&&(n=\"[\"+c(o(n),/^Symbol\\(([^)]*)\\).*$/,\"$1\")+\"]\"),a&&a.getter&&(n=\"get \"+n),a&&a.setter&&(n=\"set \"+n),(!ut(t,\"name\")||e&&t.name!==n)&&(u?i(t,\"name\",{value:n,configurable:!0}):t.name=n),l&&a&&ut(a,\"arity\")&&t.length!==a.ari"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$1",
+        "snippet": "\\ufeff\",Li=b(\"\".replace),Ui=RegExp(\"^[\"+Mi+\"]+\"),Ni=RegExp(\"(^|[^\"+Mi+\"])[\"+Mi+\"]+$\"),Ci=function(t){return function(e){var r=Wr(j(e));return 1&t&&(r=Li(r,Ui,\"\")),2&t&&(r=Li(r,Ni,\"$1\")),r}},_i={start:Ci(1),end:Ci(2),trim:Ci(3)},Fi=Oe.f,Bi=Rt.f,Di=Ct.f,zi=_i.trim,Wi=\"Number\",qi=i[Wi],Hi=qi.prototype,$i=i.TypeError,Ki=b(\"\".slice),Gi=b(\"\".charCodeAt),Vi=Ue(Wi,!qi"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$0",
+        "snippet": "d 0===n[l-1]?bc(s,1):n[l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$0",
+        "snippet": "l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$0",
+        "snippet": "===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[functi"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$0",
+        "snippet": "==/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[function(t,r){var n=j(this),o=P(t)?void 0:Q(t,Rc);return o?f(o,t,n,r):f(e,Wr(n),t,r)},function(t,o){var i=kt(this),a=Wr(t);if(\"string\"==typeof o&&-1===Ic(o,n)&&-1===Ic(o,\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$1",
+        "snippet": "^Symbol\\((.*)\\)[^)]+$/,Rh=b(\"\".replace),Ph=b(\"\".slice);so(mh,\"description\",{configurable:!0,get:function(){var t=Eh(this);if(ut(bh,t))return\"\";var e=Oh(t),r=Sh?Ph(e,7,-1):Rh(e,xh,\"$1\");return\"\"===r?void 0:r}}),Ce({global:!0,constructor:!0,forced:!0},{Symbol:wh})}bl(\"hasInstance\"),bl(\"isConcatSpreadable\"),bl(\"iterator\"),bl(\"match\"),bl(\"matchAll\"),bl(\"replace\"),"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "$1",
+        "snippet": "=!1,p=!1,v=!1;for(t=Wr(t),e||(s.scheme=\"\",s.username=\"\",s.password=\"\",s.host=null,s.port=null,s.path=[],s.query=null,s.fragment=null,s.cannotBeABaseURL=!1,t=Pd(t,Hd,\"\"),t=Pd(t,$d,\"$1\")),t=Pd(t,Kd,\"\"),n=Wn(t);f<=n.length;){switch(o=n[f],c){case ng:if(!o||!Sd(Nd,o)){if(e)return Md;c=ig;continue}l+=Id(o),c=og;break;case og:if(o&&(Sd(Cd,o)||\"+\"===o||\"-\"===o||\".\"=="
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "The Fastest Way to Run GitHub Actions | Blacksmith Announcing our Series C led by Sequoia at a $1B valuation. Read more MENU Close Pricing Customers Resources / Resources Documentation How to use Blacksmith Blog Engineering, product, and news Security Can you trust us? Self-ho"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "ing Support Log In LOG IN The fastest way to run your GitHub Actions A dead simple, drop-in replacement that costs 60% less than GitHub runners: - runs-on: ubuntu-latest █ Try for free No credit card required. CONTACT OUR TEAM Trusted by 12,000+ world-class teams Trusted by 12,000+ world-class teams 2x faster hardware We run your GitHub Actions on bare metal gam"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": "ort Log In LOG IN The fastest way to run your GitHub Actions A dead simple, drop-in replacement that costs 60% less than GitHub runners: - runs-on: ubuntu-latest █ Try for free No credit card required. CONTACT OUR TEAM Trusted by 12,000+ world-class teams Trusted by 12,000+ world-class teams 2x faster hardware We run your GitHub Actions on bare metal gaming CPUs w"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.44",
+        "snippet": "Js [GitHub Actions] Posthog [Docker Builds] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ B"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.44",
+        "snippet": "Actions] Posthog [Docker Builds] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.008",
+        "snippet": "ocker Builds] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ De"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.072",
+        "snippet": "] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.012",
+        "snippet": "Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.072",
+        "snippet": "eve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Ou"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.012",
+        "snippet": "GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batte"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.08",
+        "snippet": "ns] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batteries includ"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.02",
+        "snippet": "Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batteries included and costs le"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.072",
+        "snippet": "ilds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batteries included and costs less than Gi"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.024",
+        "snippet": "b Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batteries included and costs less than GitHub, and far less than wh"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.096",
+        "snippet": "0M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batteries included and costs less than GitHub, and far less than what self-host"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "mball, and NFL athlete Kelvin Beachum of the Arizona Cardinals. Meet the team 150M+ Jobs processed weekly 200K+ Happy developers 12,000+ Organizations saving time Start with 3,000 free minutes per month or book a live demo with our engineers Try for free Contact Our Team We use cookies for performance and analytics. Accept or manage in Settings. View Privacy Pol"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "he team 150M+ Jobs processed weekly 200K+ Happy developers 12,000+ Organizations saving time Start with 3,000 free minutes per month or book a live demo with our engineers Try for free Contact Our Team We use cookies for performance and analytics. Accept or manage in Settings. View Privacy Policy . ACCEPT SETTINGS Close Cookie Preference Manager Cookie settings"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$21",
+        "snippet": ".push([1,\"1:\"$Sreact.fragment\" 2:\"/_next/static/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 21:\"ViewportBoundary\" 22:I[89244,[\"$2\"],\"$21\"] 24:\"MetadataBoundary\" 25:I[89244,[\"$2\"],\"$24\"] 26:\"$Sreact.suspense\" 28:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 29:I[39348,[\"$28\"],\"default\"] :HL[\"/_next/static/immuta"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "static/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 21:\"ViewportBoundary\" 22:I[89244,[\"$2\"],\"$21\"] 24:\"MetadataBoundary\" 25:I[89244,[\"$2\"],\"$24\"] 26:\"$Sreact.suspense\" 28:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 29:I[39348,[\"$28\"],\"default\"] :HL[\"/_next/static/immutable/chunks/0muxsukte-xtc.css\",\"style\"] :"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$24",
+        "snippet": "/immutable/chunks/2x_8vzsugziji.js\" 3:I[43565,[\"$2\"],\"default\"] 4:I[55885,[\"$2\"],\"default\"] 21:\"ViewportBoundary\" 22:I[89244,[\"$2\"],\"$21\"] 24:\"MetadataBoundary\" 25:I[89244,[\"$2\"],\"$24\"] 26:\"$Sreact.suspense\" 28:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 29:I[39348,[\"$28\"],\"default\"] :HL[\"/_next/static/immutable/chunks/0muxsukte-xtc.css\",\"style\"] :HL[\"/_n"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$28",
+        "snippet": ":\"ViewportBoundary\" 22:I[89244,[\"$2\"],\"$21\"] 24:\"MetadataBoundary\" 25:I[89244,[\"$2\"],\"$24\"] 26:\"$Sreact.suspense\" 28:\"/_next/static/immutable/chunks/0fyz2vgjgxcsr.js\" 29:I[39348,[\"$28\"],\"default\"] :HL[\"/_next/static/immutable/chunks/0muxsukte-xtc.css\",\"style\"] :HL[\"/_next/static/immutable/chunks/0cxflohzk2v5z.css\",\"style\"] :HL[\"/_next/static/immutable/chunks/0v"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1",
+        "snippet": "ks/2sjawzsy78yp2.css\",\"style\"] :HL[\"/_next/static/immutable/chunks/353n0ravae5d6.css\",\"style\"] 5:X \"]) self.__next_f.push([1,\"9:[[\"children\",{\"s\":\"__PAGE__\",\"h\":512,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"div\",null,{\"className\":\"promo_banner_wrap\",\"children\":[\"$\",\"div\",null,{\"className\":\"promo-banner label-01\",\"children\":[\"Announcing our Series C led by Seq"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1",
+        "snippet": ",\"$L17\",\"$L18\",\"$L19\",\"$L1a\",\"$L1b\",\"$L1c\",\"$L1d\"],[\"$L1e\",\"$L1f\"],\"$L20\"]}],\"p\":false,\"v\":null}}]] \"]) self.__next_f.push([1,\"7:[[\"children\",{\"s\":\"(paper)\",\"h\":528,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/0muxsukte-xtc.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1",
+        "snippet": "ined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$5\"},\"c\":\"$Q7\"}]] \"]) self.__next_f.push([1,\"0:{\"P\":null,\"c\":[\"\",\"\"],\"q\":\"\",\"i\":false,\"t\":{\"t\":{\"s\":\"\",\"h\":528,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$26",
+        "snippet": "e,\"v\":\"$5\"},\"c\":\"$Q6\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L22\",null,{\"children\":\"$L23\"}],[\"$\",\"$L25\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$26\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L27\"}]}],null]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}],\"p\":false,\"v\":null}},\"m\":\"$undefined\",\"G\":[\"$29\",[[\"$\",\"l"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$29",
+        "snippet": "en\":[\"$\",\"$26\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L27\"}]}],null]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}],\"p\":false,\"v\":null}},\"m\":\"$undefined\",\"G\":[\"$29\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/2sjawzsy78yp2.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "/immutable/chunks/40dh37uo9ci48.js\" 2c:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 2d:\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMP"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "able/chunks/40dh37uo9ci48.js\" 2c:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 2d:\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSan"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "hunks/40dh37uo9ci48.js\" 2c:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 2d:\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400."
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "0dh37uo9ci48.js\" 2c:\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 2d:\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\","
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": ":\"/_next/static/immutable/chunks/39iy4lgz_gx_-.js\" 2d:\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigi"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "xt/static/immutable/chunks/39iy4lgz_gx_-.js\" 2d:\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\","
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "tic/immutable/chunks/39iy4lgz_gx_-.js\" 2d:\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "s\" 2d:\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/webflow/fonts/"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/webflow/fonts/IBMPle"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "t/static/immutable/chunks/3axfe9p58k1mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/webflow/fonts/IBMPlexSans-"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "mc.js\" 2e:\"HomeBackgroundVideo\" 2f:I[73391,[\"$2b\",\"$2c\",\"$2d\"],\"$2e\"] 36:I[60828,[\"$2b\",\"$2c\",\"$2d\"],\"CookieConsent\"] 39:I[97481,[\"$2b\",\"$2c\",\"$2d\"],\"WebflowRuntime\"] 3a:I[89244,[\"$2\"],\"OutletBoundary\"] :HL[\"/webflow/fonts/IBMPlexSans-400.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}] :HL[\"/webflow/fonts/IBMPlexSans-500.woff2\",\"font\",{\"crossOrigin\":\"\",\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "credit",
+        "snippet": "n-primary-large\",\"children\":[\"$\",\"div\",null,{\"className\":\"primary-action-text\",\"children\":\"Try for free\"}]}],[\"$\",\"div\",null,{\"className\":\"disclaimer mobile_hidden\",\"children\":\"No credit card required.\"}]]}],[\"$\",\"a\",null,{\"data-cta\":\"home-hero-contact\",\"href\":\"/contact-our-team\",\"className\":\"button-secondary-large w-button\",\"children\":\"CONTACT OUR TEAM\"}]]}]]}]]}"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$26",
+        "snippet": "once\":\"$undefined\"}] 1f:[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/immutable/chunks/3axfe9p58k1mc.js\",\"async\":true,\"nonce\":\"$undefined\"}] 20:[\"$\",\"$L3a\",null,{\"children\":[\"$\",\"$26\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@3b\"}]}] \"]) self.__next_f.push([1,\"3c:\"HeroLogoCarousel\" 3d:I[93792,[\"$2b\",\"$2c\",\"$2d\"],\"$3c\"] 2a:[\"$\",\"$L3d\",null,{}] \"]) self._"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "e\":\"$undefined\"}] 20:[\"$\",\"$L3a\",null,{\"children\":[\"$\",\"$26\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@3b\"}]}] \"]) self.__next_f.push([1,\"3c:\"HeroLogoCarousel\" 3d:I[93792,[\"$2b\",\"$2c\",\"$2d\"],\"$3c\"] 2a:[\"$\",\"$L3d\",null,{}] \"]) self.__next_f.push([1,\"30:[\"$\",\"div\",null,{\"className\":\"compare_stats\",\"children\":[[\"$\",\"div\",null,{\"className\":\"companre_inner\","
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "ndefined\"}] 20:[\"$\",\"$L3a\",null,{\"children\":[\"$\",\"$26\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@3b\"}]}] \"]) self.__next_f.push([1,\"3c:\"HeroLogoCarousel\" 3d:I[93792,[\"$2b\",\"$2c\",\"$2d\"],\"$3c\"] 2a:[\"$\",\"$L3d\",null,{}] \"]) self.__next_f.push([1,\"30:[\"$\",\"div\",null,{\"className\":\"compare_stats\",\"children\":[[\"$\",\"div\",null,{\"className\":\"companre_inner\",\"child"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "ed\"}] 20:[\"$\",\"$L3a\",null,{\"children\":[\"$\",\"$26\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@3b\"}]}] \"]) self.__next_f.push([1,\"3c:\"HeroLogoCarousel\" 3d:I[93792,[\"$2b\",\"$2c\",\"$2d\"],\"$3c\"] 2a:[\"$\",\"$L3d\",null,{}] \"]) self.__next_f.push([1,\"30:[\"$\",\"div\",null,{\"className\":\"compare_stats\",\"children\":[[\"$\",\"div\",null,{\"className\":\"companre_inner\",\"children\":["
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$3",
+        "snippet": "0:[\"$\",\"$L3a\",null,{\"children\":[\"$\",\"$26\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@3b\"}]}] \"]) self.__next_f.push([1,\"3c:\"HeroLogoCarousel\" 3d:I[93792,[\"$2b\",\"$2c\",\"$2d\"],\"$3c\"] 2a:[\"$\",\"$L3d\",null,{}] \"]) self.__next_f.push([1,\"30:[\"$\",\"div\",null,{\"className\":\"compare_stats\",\"children\":[[\"$\",\"div\",null,{\"className\":\"companre_inner\",\"children\":[\"$\",\"di"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$0.44",
+        "snippet": ",{\"className\":\"comparison-metric-measure\",\"children\":[[\"$\",\"div\",null,{\"className\":\"cm_inner gradient_dotted\",\"children\":[[\"$\",\"div\",null,{\"className\":\"mobile_hidden\",\"children\":\"$$0.44\"}],[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"44¢\"}]]}],[\"$\",\"div\",null,{\"className\":\"git_metric\",\"children\":\"$$1.44\"}]]}]]}]}],[\"$\",\"div\",null,{\"data-w-tab\":\"posth"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1.44",
+        "snippet": ",null,{\"className\":\"mobile_hidden\",\"children\":\"$$0.44\"}],[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"44¢\"}]]}],[\"$\",\"div\",null,{\"className\":\"git_metric\",\"children\":\"$$1.44\"}]]}]]}]}],[\"$\",\"div\",null,{\"data-w-tab\":\"posthog\",\"className\":\"w-tab-pane\",\"children\":[\"$\",\"div\",null,{\"className\":\"companre_inner\",\"children\":[[\"$\",\"div\",null,{\"className\":\"comp"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$0.072",
+        "snippet": "e\":\"mobile_hidden\",\"children\":\"$$0.008\"}],[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"0.8¢\"}]]}],[\"$\",\"div\",null,{\"className\":\"git_metric mobile_hidden\",\"children\":\"$$0.072\"}],[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"7.2¢\"}]]}]]}]}],[\"$\",\"div\",null,{\"data-w-tab\":\"android\",\"className\":\"w-tab-pane\",\"children\":[\"$\",\"div\",null,{\"classNam"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$0.072",
+        "snippet": "e\":\"mobile_hidden\",\"children\":\"$$0.012\"}],[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"1.2¢\"}]]}],[\"$\",\"div\",null,{\"className\":\"git_metric mobile_hidden\",\"children\":\"$$0.072\"}],[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"7.2¢\"}]]}]]}]}],[\"$\",\"div\",null,{\"data-w-tab\":\"trieve\",\"className\":\"w-tab-pane\",\"children\":[\"$\",\"div\",null,{\"className"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$1",
+        "snippet": "tFound\":[[[\"$\",\"div\",null,{\"className\":\"promo_banner_wrap\",\"children\":[\"$\",\"div\",null,{\"className\":\"promo-banner label-01\",\"children\":[\"Announcing our Series C led by Sequoia at a $1B valuation.\",\" \",[\"$\",\"a\",null,{\"href\":\"https://www.blacksmith.sh/blog/series-c\",\"children\":\"Read more\"}]]}]}],[\"$\",\"div\",null,{\"data-animation\":\"default\",\"data-collapse\":\"medium\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "$L47\",\"$L48\"]}],\"$L49\"]}]}]}]]}],\"$L4a\",\"$L4b\",\"$L4c\",\"$L4d\"],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}],\"$L4e\",false]}]]}] \"]) self.__next_f.push([1,\"51:I[29383,[\"$2b\",\"$2c\"],\"\"] 52:I[67290,[\"$2b\",\"$2c\"],\"PostHogTracking\"] 3e:[\"$\",\"div\",null,{\"className\":\"mobile_hidden\",\"children\":\"$$0.02\"}] 3f:[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"ch"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "\"$L48\"]}],\"$L49\"]}]}]}]]}],\"$L4a\",\"$L4b\",\"$L4c\",\"$L4d\"],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}],\"$L4e\",false]}]]}] \"]) self.__next_f.push([1,\"51:I[29383,[\"$2b\",\"$2c\"],\"\"] 52:I[67290,[\"$2b\",\"$2c\"],\"PostHogTracking\"] 3e:[\"$\",\"div\",null,{\"className\":\"mobile_hidden\",\"children\":\"$$0.02\"}] 3f:[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "]}],\"$L4a\",\"$L4b\",\"$L4c\",\"$L4d\"],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}],\"$L4e\",false]}]]}] \"]) self.__next_f.push([1,\"51:I[29383,[\"$2b\",\"$2c\"],\"\"] 52:I[67290,[\"$2b\",\"$2c\"],\"PostHogTracking\"] 3e:[\"$\",\"div\",null,{\"className\":\"mobile_hidden\",\"children\":\"$$0.02\"}] 3f:[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"2¢\"}] 40:[\"$\",\"div\","
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "L4a\",\"$L4b\",\"$L4c\",\"$L4d\"],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}],\"$L4e\",false]}]]}] \"]) self.__next_f.push([1,\"51:I[29383,[\"$2b\",\"$2c\"],\"\"] 52:I[67290,[\"$2b\",\"$2c\"],\"PostHogTracking\"] 3e:[\"$\",\"div\",null,{\"className\":\"mobile_hidden\",\"children\":\"$$0.02\"}] 3f:[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"2¢\"}] 40:[\"$\",\"div\",null,{"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$0.02",
+        "snippet": "\"$L4e\",false]}]]}] \"]) self.__next_f.push([1,\"51:I[29383,[\"$2b\",\"$2c\"],\"\"] 52:I[67290,[\"$2b\",\"$2c\"],\"PostHogTracking\"] 3e:[\"$\",\"div\",null,{\"className\":\"mobile_hidden\",\"children\":\"$$0.02\"}] 3f:[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"2¢\"}] 40:[\"$\",\"div\",null,{\"className\":\"git_metric mobile_hidden\",\"children\":\"$$0.072\"}] 41:[\"$\",\"div\",null,{\"classN"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$0.072",
+        "snippet": "e\":\"mobile_hidden\",\"children\":\"$$0.02\"}] 3f:[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"2¢\"}] 40:[\"$\",\"div\",null,{\"className\":\"git_metric mobile_hidden\",\"children\":\"$$0.072\"}] 41:[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"7.2¢\"}] 42:[\"$\",\"div\",null,{\"data-w-tab\":\"quadratic\",\"className\":\"w-tab-pane\",\"children\":[\"$\",\"div\",null,{\"classNam"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$0.096",
+        "snippet": "e\":\"mobile_hidden\",\"children\":\"$$0.024\"}],[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"2.4¢\"}]]}],[\"$\",\"div\",null,{\"className\":\"git_metric mobile_hidden\",\"children\":\"$$0.096\"}],[\"$\",\"div\",null,{\"className\":\"desktop_hidden\",\"children\":\"9.6¢\"}]]}]]}]}] 43:[\"$\",\"div\",null,{\"className\":\"comparison-footer-content\",\"children\":[[\"$\",\"div\",null,{\"className\":\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$2",
+        "snippet": "t_f.push([1,\"23:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]] \"]) self.__next_f.push([1,\"53:I[39930,[\"$2\"],\"IconMark\"] \"]) self.__next_f.push([1,\"27:[[\"$\",\"title\",\"0\",{\"children\":\"The Fastest Way to Run GitHub Actions | Blacksmith\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"S"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "free",
+        "snippet": "cription\",\"content\":\"Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, build Docker images 40x faster, and eliminate queue times. Start free today.\"}],[\"$\",\"meta\",\"2\",{\"property\":\"og:title\",\"content\":\"The Fastest Way to Run GitHub Actions | Blacksmith\"}],[\"$\",\"meta\",\"3\",{\"property\":\"og:description\",\"content\":\"Speed up"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "b's runners. Cut per-minute cost by 33% We are 33% cheaper than GitHub per-minute pricing ic For ubuntu x64 Together: 67% savings 2x faster + 33% per-minute cost savings / Plans ■ vCPU: 2 4 8 16 32 6 12 UBUNTU WINDOWS MACOS Ubuntu x64 $0.004 /min 67% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "nd an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "time on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runti"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "bel-01\",\"children\":\"■\"}]]}],[\"$\",\"div\",null,{\"className\":\"pricing-component\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switches new\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu\",\"children\":\"vCPU:\"}],[\"$\",\"div\",null,{\"data-win_discount\":\"60%\",\"data-u64\":\" $0.004\",\"data-arm\":\" $0.0025\",\"data-win\":\"$$0.008\",\"data-base_discount\":\"67%\",\"data-arm_discount\":\"75"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": ":\"■\"}]]}],[\"$\",\"div\",null,{\"className\":\"pricing-component\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu_switches new\",\"children\":[[\"$\",\"div\",null,{\"className\":\"vcpu\",\"children\":\"vCPU:\"}],[\"$\",\"div\",null,{\"data-win_discount\":\"60%\",\"data-u64\":\" $0.004\",\"data-arm\":\" $0.0025\",\"data-win\":\"$$0.008\",\"data-base_discount\":\"67%\",\"data-arm_discount\":\"75%\",\"className\":\"vc"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "/webflow/assets/69b019dfdc46b4b90cfbaaaa_Plus_Icon.svg\",\"loading\":\"lazy\",\"className\":\"check_icon\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Docker layer caching (+$0.50/GB/mo.)\"}]]}],[\"$\",\"div\",null,{\"className\":\"plan_check\",\"children\":[[\"$\",\"img\",null,{\"width\":\"24\",\"height\":\"24\",\"alt\":\"\",\"src\":\"/webflow/assets/69b019dfdc46b4b90cfbaaaa_Plus_Icon.svg"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": ",\"src\":\"/webflow/assets/69b019dfdc46b4b90cfbaaaa_Plus_Icon.svg\",\"loading\":\"lazy\",\"className\":\"check_icon\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Sticky disks (+$0.50/GB/mo.)\"}]]}],[\"$\",\"div\",null,{\"className\":\"plan_check\",\"children\":[[\"$\",\"img\",null,{\"width\":\"24\",\"height\":\"24\",\"alt\":\"\",\"src\":\"/webflow/assets/69b019dfdc46b4b90cfbaaaa_Plus_Icon.svg"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gB",
+        "snippet": "ing:null,lanes:0,dispatch:null,lastRenderedReducer:fM,lastRenderedState:a},b}function fX(a,b,c,d){return a.baseState=c,fO(a,fo,\"function\"==typeof d?d:fM)}function fY(a,b,c,d,e){if(gB(a))throw Error(i(485));if(null!==(a=b.action)){var f={payload:e,action:a,next:null,isTransition:!0,status:\"pending\",value:null,reason:null,listeners:[],then:function(a){f.listener"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gb",
+        "snippet": ".next=d,b.lastEffect=a),a}function f9(){return fH().memoizedState}function ga(a,b,c,d){var e=fG();fn.flags|=a,e.memoizedState=f8(1|b,{destroy:void 0},c,void 0===d?null:d)}function gb(a,b,c,d){var e=fH();d=void 0===d?null:d;var f=e.memoizedState.inst;null!==fo&&null!==d&&fy(d,fo.memoizedState.deps)?e.memoizedState=f8(b,f,c,d):(fn.flags|=a,e.memoizedState=f8(1|b"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gb",
+        "snippet": "e.inst;null!==fo&&null!==d&&fy(d,fo.memoizedState.deps)?e.memoizedState=f8(b,f,c,d):(fn.flags|=a,e.memoizedState=f8(1|b,f,c,d))}function gc(a,b){ga(8390656,8,a,b)}function gd(a,b){gb(2048,8,a,b)}function ge(a){var b=fH().memoizedState,c={ref:b,nextImpl:a};fn.flags|=4;var d=fn.updateQueue;if(null===d)d=fI(),fn.updateQueue=d,d.events=[c];else{var e=d.events;null"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gb",
+        "snippet": ",d.events=[c];else{var e=d.events;null===e?d.events=[c]:e.push(c)}return function(){if(0!=(2&iH))throw Error(i(440));return b.impl.apply(void 0,arguments)}}function gf(a,b){return gb(4,2,a,b)}function gg(a,b){return gb(4,4,a,b)}function gh(a,b){if(\"function\"==typeof b){var c=b(a=a());return function(){\"function\"==typeof c?c():b(null)}}if(null!=b)return b.curre"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gb",
+        "snippet": "ll===e?d.events=[c]:e.push(c)}return function(){if(0!=(2&iH))throw Error(i(440));return b.impl.apply(void 0,arguments)}}function gf(a,b){return gb(4,2,a,b)}function gg(a,b){return gb(4,4,a,b)}function gh(a,b){if(\"function\"==typeof b){var c=b(a=a());return function(){\"function\"==typeof c?c():b(null)}}if(null!=b)return b.current=a=a(),function(){b.current=null}}"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gb",
+        "snippet": "b){var c=b(a=a());return function(){\"function\"==typeof c?c():b(null)}}if(null!=b)return b.current=a=a(),function(){b.current=null}}function gi(a,b,c){c=null!=c?c.concat([a]):null,gb(4,4,gh.bind(null,b,a),c)}function gj(){}function gk(a,b){var c=fH();b=void 0===b?null:b;var d=c.memoizedState;return null!==b&&fy(b,d[1])?d[0]:(c.memoizedState=[a,b],a)}function g"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gB",
+        "snippet": ",c),e_(d,b,c)),b={cache:eq()},a.payload=b;return}b=b.return}}function gx(a,b,c){var d=jf();c={lane:d,revertLane:0,gesture:null,action:c,hasEagerState:!1,eagerState:null,next:null},gB(a)?gC(b,c):null!==(c=dt(a,b,c,d))&&(ji(c,a,d),gD(c,b,d))}function gy(a,b,c){gz(a,b,c,jf())}function gz(a,b,c,d){var e={lane:d,revertLane:0,gesture:null,action:c,hasEagerState:!1,e"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gB",
+        "snippet": "c,d))&&(ji(c,a,d),gD(c,b,d))}function gy(a,b,c){gz(a,b,c,jf())}function gz(a,b,c,d){var e={lane:d,revertLane:0,gesture:null,action:c,hasEagerState:!1,eagerState:null,next:null};if(gB(a))gC(b,e);else{var f=a.alternate;if(0===a.lanes&&(null===f||0===f.lanes)&&null!==(f=b.lastRenderedReducer))try{var g=b.lastRenderedState,h=f(g,c);if(e.hasEagerState=!0,e.eagerSta"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gB",
+        "snippet": "f(null!==(c=dt(a,b,e,d)))return ji(c,a,d),gD(c,b,d),!0}return!1}function gA(a,b,c,d){if(d={lane:2,revertLane:j2(),gesture:null,action:d,hasEagerState:!1,eagerState:null,next:null},gB(a)){if(b)throw Error(i(479))}else null!==(b=dt(a,c,d,2))&&ji(b,a,2)}function gB(a){var b=a.alternate;return a===fn||null!==b&&b===fn}function gC(a,b){fr=fq=!0;var c=a.pending;null"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "gB",
+        "snippet": "c,d){if(d={lane:2,revertLane:j2(),gesture:null,action:d,hasEagerState:!1,eagerState:null,next:null},gB(a)){if(b)throw Error(i(479))}else null!==(b=dt(a,c,d,2))&&ji(b,a,2)}function gB(a){var b=a.alternate;return a===fn||null!==b&&b===fn}function gC(a,b){fr=fq=!0;var c=a.pending;null===c?b.next=b:(b.next=c.next,c.next=b),a.pending=b}function gD(a,b,c){if(0!=(419"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_40dh37uo9ci48.js",
+        "match": "storage",
+        "snippet": "odule\",{value:!0}),Object.defineProperty(c,\"workAsyncStorageInstance\",{enumerable:!0,get:function(){return d}});let d=(0,a.r(88300).getOrCreateGlobalAsyncLocalStorage)(\"work-async-storage\")},70709,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),Object.defineProperty(c,\"workAsyncStorage\",{enumerable:!0,get:function(){return d.workAsyncStorageInstance}});l"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_40dh37uo9ci48.js",
+        "match": "storage",
+        "snippet": "hParams.set(b,a)),g.href!==b.href&&(c.set(b,e),b.href=g.href)},e=a=>{a.storageArea===localStorage&&(a.key===h||null===a.key)&&null===a.newValue&&(n=null)};window.addEventListener(\"storage\",e);let i=[\"click\",\"auxclick\",\"contextmenu\"];for(let a of i)document.addEventListener(a,d,!0);return()=>{for(let a of(n=null,window.removeEventListener(\"storage\",e),i))document.re"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_40dh37uo9ci48.js",
+        "match": "storage",
+        "snippet": ".addEventListener(\"storage\",e);let i=[\"click\",\"auxclick\",\"contextmenu\"];for(let a of i)document.addEventListener(a,d,!0);return()=>{for(let a of(n=null,window.removeEventListener(\"storage\",e),i))document.removeEventListener(a,d,!0)}})(),[]),null}],67290)}]})(),56639,a=>{a.v(b=>Promise.all([\"static/immutable/chunks/2wwrxian03esx.js\",\"static/immutable/chunks/3z9nazfp"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "gb",
+        "snippet": "h||(self.fetch=hb,self.Headers=tb,self.Request=ub,self.Response=cb);var pb=Object.getOwnPropertySymbols,vb=Object.prototype.hasOwnProperty,db=Object.prototype.propertyIsEnumerable,gb=function(){try{if(!Object.assign)return!1;var t=new String(\"abc\");if(t[5]=\"de\",\"5\"===Object.getOwnPropertyNames(t)[0])return!1;for(var e={},r=0;r<10;r++)e[\"_\"+String.fromCharCode("
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "gb",
+        "snippet": "nts.length;i++){for(var a in r=Object(arguments[i]))vb.call(r,a)&&(o[a]=r[a]);if(pb){n=pb(r);for(var u=0;u<n.length;u++)db.call(r,n[u])&&(o[n[u]]=r[n[u]])}}return o};Object.assign=gb}();"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "NVMe",
+        "snippet": "ds We co-locate your cache artifacts in the same data center where your jobs are running. 40x faster Docker Builds We persist your Docker layers across CI runs on our blazing-fast NVMe drives. / Console ■ GitHub Actions, but actually observable We fill the gap GitHub left: quickly seeing what's happening in your CI pipeline when something goes wrong. Explore con"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Storage",
+        "snippet": "le-core performance Instant provisioning Unlimited concurrency co-located dependency caching Managed Docker pull caching Managed Docker layer cache Cost Compute costs Low High Low Storage costs Low Low Low Operational costs Low Low High / By the Numbers ■ Not just trusted by the best — backed by them too Including angels like Kelsey Hightower, Spencer Kimball, and"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "NVMe",
+        "snippet": "light-blue inline\",\"children\":\"40x faster\"}],\"Docker Builds\"]}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"We persist your Docker layers across CI runs on our blazing-fast NVMe drives.\"}]]}]]}]}] 13:[\"$\",\"div\",null,{\"className\":\"section_wrap\",\"children\":[\"$\",\"div\",null,{\"className\":\"video_full\",\"children\":[\"$\",\"div\",null,{\"className\":\"video_block cover\","
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "cpu",
+        "snippet": "ric_item w-dropdown-link\",\"children\":\"Quadratic [Docker Builds]\"}]]}]]}]]}],[\"$\",\"img\",null,{\"src\":\"/webflow/assets/683a087c25e50243b0b20e8d_7393d09c7bf9c3c3550592c306a6204b_image-cpu-light.webp\",\"loading\":\"lazy\",\"id\":\"w-node-_23f4f0d1-4cbc-f2f7-21cd-9e04eb9357e2-6e288ecd\",\"alt\":\"Blacksmith GPU\",\"className\":\"image-cpu-light\"}]]}],\"$L30\"]}]]}]]}]]}]}] \"]) self._"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "cpu",
+        "snippet": "0e8d_7393d09c7bf9c3c3550592c306a6204b_image-cpu-light.webp\",\"loading\":\"lazy\",\"id\":\"w-node-_23f4f0d1-4cbc-f2f7-21cd-9e04eb9357e2-6e288ecd\",\"alt\":\"Blacksmith GPU\",\"className\":\"image-cpu-light\"}]]}],\"$L30\"]}]]}]]}]]}]}] \"]) self.__next_f.push([1,\"18:[\"$\",\"div\",null,{\"className\":\"section_wrap\",\"children\":[\"$\",\"div\",null,{\"className\":\"compare-list\",\"children\":[[\"$\","
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "Storage",
+        "snippet": "en\":[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Low\"}]}]]}]]}],[\"$\",\"div\",null,{\"className\":\"comparison_row\",\"children\":[[\"$\",\"div\",null,{\"className\":\"label-01\",\"children\":\"Storage costs\"}],[\"$\",\"div\",null,{\"className\":\"comparison_texts\",\"children\":[[\"$\",\"div\",null,{\"className\":\"compare_check\",\"children\":[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Low"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2w_b-sxr6bxco.js",
+        "match": "MAX_LENGTH",
+        "snippet": "ACHE_REVALIDATED_TAGS_HEADER:function(){return x},NEXT_CACHE_REVALIDATE_TAG_TOKEN_HEADER:function(){return y},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return F},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return D},NEXT_CACHE_TAGS_HEADER:function(){return w},NEXT_CACHE_TAG_MAX_ITEMS:function(){return B},NEXT_CACHE_TAG_MAX_LENGTH:function(){return C},NEXT_DATA_SUFFIX:func"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2w_b-sxr6bxco.js",
+        "match": "MAX_ITEMS",
+        "snippet": "nction(){return y},NEXT_CACHE_ROOT_PARAM_TAG_ID:function(){return F},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return D},NEXT_CACHE_TAGS_HEADER:function(){return w},NEXT_CACHE_TAG_MAX_ITEMS:function(){return B},NEXT_CACHE_TAG_MAX_LENGTH:function(){return C},NEXT_DATA_SUFFIX:function(){return r},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return j},NEXT_META_SUFFIX:fun"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2w_b-sxr6bxco.js",
+        "match": "MAX_LENGTH",
+        "snippet": "D:function(){return F},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return D},NEXT_CACHE_TAGS_HEADER:function(){return w},NEXT_CACHE_TAG_MAX_ITEMS:function(){return B},NEXT_CACHE_TAG_MAX_LENGTH:function(){return C},NEXT_DATA_SUFFIX:function(){return r},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return j},NEXT_META_SUFFIX:function(){return s},NEXT_NAV_DEPLOYMENT_ID_HEADER"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2w_b-sxr6bxco.js",
+        "match": "MAX_RECONNECTIONS",
+        "snippet": "E_HEADER:function(){return f},UNSTABLE_REVALIDATE_RENAME_ERROR:function(){return ae},WEBPACK_LAYERS:function(){return am},WEBPACK_RESOURCE_QUERIES:function(){return an},WEB_SOCKET_MAX_RECONNECTIONS:function(){return ak}};for(var e in d)Object.defineProperty(c,e,{enumerable:!0,get:d[e]});let f=\"text/plain\",g=\"text/html; charset=utf-8\",h=\"application/json; charset=utf-8\",i=\"nx"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_2w_b-sxr6bxco.js",
+        "match": "MAX_USER_AGENT_LENGTH",
+        "snippet": ",c)=>{Object.defineProperty(c,\"__esModule\",{value:!0});var d={HTML_LIMITED_BOT_UA_RE:function(){return f.HTML_LIMITED_BOT_UA_RE},HTML_LIMITED_BOT_UA_RE_STRING:function(){return h},MAX_USER_AGENT_LENGTH:function(){return i},getBotType:function(){return o},isBot:function(){return n},isOversizedUserAgent:function(){return k}};for(var e in d)Object.defineProperty(c,e,{enumerable:!0,"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "Pause",
+        "snippet": "\"OS\",Menu:\"ContextMenu\",Apps:\"ContextMenu\",Scroll:\"ScrollLock\",MozPrintableKey:\"Unidentified\"},cg={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowUp\",39:\"ArrowRight\",40:\"ArrowDown\",45:\"Insert\",46:\"Delete\",112:\"F1\",113:\"F2\""
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "pause",
+        "snippet": "screenError gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel t"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "suspend",
+        "snippet": "ut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel\".split(\" \");function dh(a,b){df.set(a,b),bd(b,[a])}dg.push(\"scrollEnd\");var di=0;func"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "pause",
+        "snippet": "update focusout keydown keypress keyup mousedown\".split(\" \"));var j6=\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),j7=new Set(\"beforetoggle cancel close invalid load scroll scroll"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "suspend",
+        "snippet": "\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),j7=new Set(\"beforetoggle cancel close invalid load scroll scrollend toggle\".split(\" \").concat(j6));function j8(a,b){b=0!=(4&b);for(var"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_280sgbb9ns2a0.js",
+        "match": "pause",
+        "snippet": "\"dragend\":case\"dragstart\":case\"drop\":case\"focusin\":case\"focusout\":case\"input\":case\"invalid\":case\"keydown\":case\"keypress\":case\"keyup\":case\"mousedown\":case\"mouseup\":case\"paste\":case\"pause\":case\"play\":case\"pointercancel\":case\"pointerdown\":case\"pointerup\":case\"ratechange\":case\"reset\":case\"seeked\":case\"submit\":case\"toggle\":case\"touchcancel\":case\"touchend\":case\"touchst"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "\"==typeof a?`\"${a}\"`:`${a}`}function ab(a){return Object.keys(a).filter(b=>void 0!==a[b]._zod.optin&&\"optional\"===a[b]._zod.optout)}let ac={safeint:[Number.MIN_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},ad={int64:[BigInt(\"-922337"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "MAX_VALUE",
+        "snippet": "afeint:[Number.MIN_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},ad={int64:[BigInt(\"-9223372036854775808\"),BigInt(\"9223372036854775807\")],uint64:[BigInt(0),BigInt(\"18446744073709551615\")]};function ae(a,b){let c=a._zod.def,d="
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "MAX_VALUE",
+        "snippet": "N_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],int32:[-0x80000000,0x7fffffff],uint32:[0,0xffffffff],float32:[-34028234663852886e22,34028234663852886e22],float64:[-Number.MAX_VALUE,Number.MAX_VALUE]},ad={int64:[BigInt(\"-9223372036854775808\"),BigInt(\"9223372036854775807\")],uint64:[BigInt(0),BigInt(\"18446744073709551615\")]};function ae(a,b){let c=a._zod.def,d=c.checks;if(d&&d."
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": ".push({expected:d,format:b.format,code:\"invalid_type\",continue:!1,input:h,inst:a});if(!Number.isSafeInteger(h))return void(h>0?g.issues.push({input:h,code:\"too_big\",maximum:Number.MAX_SAFE_INTEGER,note:\"Integers must be within the safe integer range.\",inst:a,origin:d,inclusive:!0,continue:!b.abort}):g.issues.push({input:h,code:\"too_small\",minimum:Number.MIN_SAFE_INTEGER,not"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "max_length",
+        "snippet": ",b){return new b0({check:\"greater_than\",...$(b),value:a,inclusive:!0})}function d0(a,b){return new b1({check:\"multiple_of\",...$(b),value:a})}function d1(a,b){return new b7({check:\"max_length\",...$(b),maximum:a})}function d2(a,b){return new b8({check:\"min_length\",...$(b),minimum:a})}function d3(a,b){return new b9({check:\"length_equals\",...$(b),length:a})}function d4(a)"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "max_length",
+        "snippet": "eMinimum\",b.value),less_than:(a,b)=>eA(a,b.inclusive?\"maximum\":\"exclusiveMaximum\",b.value),multiple_of:(a,b)=>eC(a,b.value),number_format:eI(ac),bigint_format:eI(ad),min_length:eG,max_length:eH,length_equals:(a,b)=>eB(a,b.length),min_size:eG,max_size:eH,size_equals:(a,b)=>eB(a,b.size),string_format:(a,b)=>{eF(a,b.format),b.pattern&&eD(a,b.pattern),(\"base64\"===b.format"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "max_size",
+        "snippet": ":\"exclusiveMaximum\",b.value),multiple_of:(a,b)=>eC(a,b.value),number_format:eI(ac),bigint_format:eI(ad),min_length:eG,max_length:eH,length_equals:(a,b)=>eB(a,b.length),min_size:eG,max_size:eH,size_equals:(a,b)=>eB(a,b.size),string_format:(a,b)=>{eF(a,b.format),b.pattern&&eD(a,b.pattern),(\"base64\"===b.format||\"base64url\"===b.format)&&(a.contentEncoding=b.format),(b.l"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "MAX_VALUE",
+        "snippet": "tion(){Ti(e)})?Io(Object(r),this,Yi):r};Yi.prototype=Hi,Vi&&(Hi.constructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\")"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "tructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\"),o=0;n.length>o;o++)ut(e,r=n[o])&&!ut(t,r)&&Di(t,r,Bi(e,r))}(Yn[Wi],qi),Ce("
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "});var Zi=Math.abs;Ce({target:\"Number\",stat:!0},{isSafeInteger:function(t){return Qi(t)&&Zi(t)<=9007199254740991}}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MAX_SAFE_INTEGER:9007199254740991}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MIN_SAFE_INTEGER:-9007199254740991});var ta=_i.trim,ea=b(\"\".charAt),ra=i.parseFloat,na=i.Symbol,"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_3axfe9p58k1mc.js",
+        "match": "pause",
+        "snippet": "if(!b)return;let c=window.matchMedia(\"(prefers-reduced-motion: reduce)\"),d=!1,g=!1,h=!1,i=!1,k=0,l=!1,m=()=>d&&!document.hidden&&!c.matches,n=()=>{if(h)return;if(!m()){k+=1,i=!1,b.pause();return}if(l)return;if(!g){for(let[a,c]of[[e,\"video/mp4\"],[f,\"video/webm\"]]){let d=document.createElement(\"source\");d.src=a,d.type=c,b.appendChild(d)}g=!0,b.load()}if(i||!b.pause"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_3axfe9p58k1mc.js",
+        "match": "pause",
+        "snippet": ")}g=!0,b.load()}if(i||!b.paused)return;i=!0;let a=++k;b.play().catch(b=>{a!==k||h||(l=!(b instanceof DOMException&&\"AbortError\"===b.name))}).finally(()=>{a===k&&(i=!1,(h||!m())&&b.pause())})},o=()=>{clearTimeout(a),a=setTimeout(n,0)},p=()=>{l=!1,m()||n(),o()},q=()=>{k+=1,i=!1,m()&&!l&&o()},r=new IntersectionObserver(a=>{let b=a[a.length-1];b&&(d=b.isIntersecting,"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_3axfe9p58k1mc.js",
+        "match": "pause",
+        "snippet": "},p=()=>{l=!1,m()||n(),o()},q=()=>{k+=1,i=!1,m()&&!l&&o()},r=new IntersectionObserver(a=>{let b=a[a.length-1];b&&(d=b.isIntersecting,p())});return r.observe(b),b.addEventListener(\"pause\",q),document.addEventListener(\"visibilitychange\",p),c.addEventListener(\"change\",p),()=>{h=!0,k+=1,clearTimeout(a),r.disconnect(),b.removeEventListener(\"pause\",q),document.removeEv"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_3axfe9p58k1mc.js",
+        "match": "pause",
+        "snippet": "),b.addEventListener(\"pause\",q),document.addEventListener(\"visibilitychange\",p),c.addEventListener(\"change\",p),()=>{h=!0,k+=1,clearTimeout(a),r.disconnect(),b.removeEventListener(\"pause\",q),document.removeEventListener(\"visibilitychange\",p),c.removeEventListener(\"change\",p),b.pause(),b.replaceChildren(),b.removeAttribute(\"src\"),b.load()}},[e,f]),(0,b.jsx)(\"div\",{"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_3axfe9p58k1mc.js",
+        "match": "pause",
+        "snippet": "r(\"change\",p),()=>{h=!0,k+=1,clearTimeout(a),r.disconnect(),b.removeEventListener(\"pause\",q),document.removeEventListener(\"visibilitychange\",p),c.removeEventListener(\"change\",p),b.pause(),b.replaceChildren(),b.removeAttribute(\"src\"),b.load()}},[e,f]),(0,b.jsx)(\"div\",{className:i?\"bg_video home-background-video featured\":\"bg_video home-background-video\",children:("
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ers Resources / Resources Documentation How to use Blacksmith Blog Engineering, product, and news Security Can you trust us? Self-hosting When to move to managed CI Guides Docker, GitHub Actions, and CI/CD / Company About Meet the team Careers We’re hiring Support Log In LOG IN [ pricing ] Switch to Blacksmith and start saving up to 67% on your GitHub Actions Save"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ides Docker, GitHub Actions, and CI/CD / Company About Meet the team Careers We’re hiring Support Log In LOG IN [ pricing ] Switch to Blacksmith and start saving up to 67% on your GitHub Actions Save time and money with Blacksmith. Built for startups, enterprises, and everyone in between. Try for free No credit card required. CONTACT OUR TEAM / How THe math works"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "itch to Blacksmith and start saving up to 67% on your GitHub Actions Save time and money with Blacksmith. Built for startups, enterprises, and everyone in between. Try for free No credit card required. CONTACT OUR TEAM / How THe math works ■ Cut runtime by 50% We are 2x faster than GitHub's runners. Cut per-minute cost by 33% We are 33% cheaper than GitHub per-minute p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "h. Built for startups, enterprises, and everyone in between. Try for free No credit card required. CONTACT OUR TEAM / How THe math works ■ Cut runtime by 50% We are 2x faster than GitHub's runners. Cut per-minute cost by 33% We are 33% cheaper than GitHub per-minute pricing ic For ubuntu x64 Together: 67% savings 2x faster + 33% per-minute cost savings / Plans ■ v"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "free No credit card required. CONTACT OUR TEAM / How THe math works ■ Cut runtime by 50% We are 2x faster than GitHub's runners. Cut per-minute cost by 33% We are 33% cheaper than GitHub per-minute pricing ic For ubuntu x64 Together: 67% savings 2x faster + 33% per-minute cost savings / Plans ■ vCPU: 2 4 8 16 32 6 12 UBUNTU WINDOWS MACOS Ubuntu x64 $0.004 /min 67%"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "savings 2x faster + 33% per-minute cost savings / Plans ■ vCPU: 2 4 8 16 32 6 12 UBUNTU WINDOWS MACOS Ubuntu x64 $0.004 /min 67% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker la"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "t savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker la"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Windows x64 $0.008 /min 60% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Static IP"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ility than any other provider we tested, with responsive support when we needed it.” Hammad Bashir, CTO █ macOS M4 $0.08 /min 35% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Try for free Custo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "employees Under $50 million raised Under 5 years in business Thank you! You'll be hearing from us. Oops! Something went wrong while submitting the form. / OSS Program ■ OSS We see GitHub's free plan falling short for many OSS projects. We want to help. Currently supporting Celery , Ladybird , Zen and Limbo . Actively maintained public repo Permissive OSS license C"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "device",
+        "snippet": "or manage in Settings. View Privacy Policy . ACCEPT SETTINGS Close Cookie Preference Manager Cookie settings By clicking 'Accept all cookies', you agree to storing cookies on your device to enhance site navigation, analyze site usage and assist in our marketing efforts as outlined in our privacy policy . Strictly necessary (always active) Cookies required to enabl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "region",
+        "snippet": "er advertising that is more relevant to you and your interests. Personalization Cookies allowing the website to remember choices you make (such as your user name, language, or the region you are in). Analytics Cookies helping understand how this website performs, how visitors interact with the site, and whether there may be technical issues. ACCEPT SAVE SETTINGS"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": ":\"submenu_iems w-inline-block\",\"children\":[[\"$\",\"div\",null,{\"className\":\"submenu_link\",\"children\":\"Guides\"}],[\"$\",\"div\",null,{\"className\":\"submenu_description\",\"children\":\"Docker, GitHub Actions, and CI/CD\"}]]}]]}]]}],[\"$\",\"div\",null,{\"className\":\"submenu_list\",\"children\":[[\"$\",\"div\",null,{\"className\":\"submenu_heading\",\"children\":[\"$\",\"div\",null,{\"className\":\"feat"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "\",\"children\":[[\"$\",\"h3\",null,{\"data-w-id\":\"d15c9570-618e-ee23-bbef-f57436cc6fb7\",\"className\":\"heading-03 first\",\"children\":\"Switch to Blacksmith and start saving up to 67% on your GitHub Actions\"}],[\"$\",\"div\",null,{\"className\":\"container-hero-inner\",\"children\":[\"$\",\"div\",null,{\"className\":\"body-medium-01\",\"children\":\"Save time and money with Blacksmith. Built for"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "credit card",
+        "snippet": "ssName\":\"button-primary-large\",\"children\":[\"$\",\"div\",null,{\"className\":\"primary-action-text\",\"children\":\"Try for free\"}]}],[\"$\",\"div\",null,{\"className\":\"disclaimer\",\"children\":\"No credit card required.\"}]]}],[\"$\",\"a\",null,{\"href\":\"/contact-our-team\",\"className\":\"button-secondary-large\",\"children\":\"CONTACT OUR TEAM\"}]]}]]}]]}]}]}] \"]) self.__next_f.push([1,\"e:[\"$\",\"div\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "Name\":\"value-text\",\"children\":[[\"$\",\"div\",null,{\"className\":\"heading-05\",\"children\":\"Cut runtime by 50%\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"We are 2x faster than GitHub's runners.\"}]]}],[\"$\",\"div\",null,{\"className\":\"value-text\",\"children\":[[\"$\",\"div\",null,{\"className\":\"heading-05\",\"children\":\"Cut per-minute cost by 33%\"}],[\"$\",\"div\",null,{\"data-w"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": ",\"className\":\"test_wrap new\",\"children\":[\"$\",\"div\",null,{\"className\":\"custom_holder\",\"children\":[[\"$\",\"div\",null,{\"className\":\"body-02 fl flex\",\"children\":\"We are 33% cheaper than GitHub per-minute pricing \"}],[\"$\",\"div\",null,{\"className\":\"tt_holder\",\"children\":[[\"$\",\"div\",null,{\"className\":\"body-02 fl flex\",\"children\":[\"$\",\"strong\",null,{\"className\":\"icon\",\"child"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "pe\":\"email\",\"id\":\"email\",\"required\":true}]}],[\"$\",\"div\",null,{\"className\":\"form_item_wrap\",\"children\":[\"$\",\"input\",null,{\"className\":\"form-textbox w-input\",\"maxLength\":256,\"name\":\"GitHub-Org-Name\",\"data-name\":\"GitHub Org Name\",\"placeholder\":\"GitHub Org Name*\",\"type\":\"text\",\"id\":\"GitHub-Org-Name\",\"required\":true}]}]]}],[\"$\",\"input\",null,{\"type\":\"submit\",\"data-wait\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "ired\":true}]}],[\"$\",\"div\",null,{\"className\":\"form_item_wrap\",\"children\":[\"$\",\"input\",null,{\"className\":\"form-textbox w-input\",\"maxLength\":256,\"name\":\"GitHub-Org-Name\",\"data-name\":\"GitHub Org Name\",\"placeholder\":\"GitHub Org Name*\",\"type\":\"text\",\"id\":\"GitHub-Org-Name\",\"required\":true}]}]]}],[\"$\",\"input\",null,{\"type\":\"submit\",\"data-wait\":\"Please wait...\",\"className\":"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "\"className\":\"form_item_wrap\",\"children\":[\"$\",\"input\",null,{\"className\":\"form-textbox w-input\",\"maxLength\":256,\"name\":\"GitHub-Org-Name\",\"data-name\":\"GitHub Org Name\",\"placeholder\":\"GitHub Org Name*\",\"type\":\"text\",\"id\":\"GitHub-Org-Name\",\"required\":true}]}]]}],[\"$\",\"input\",null,{\"type\":\"submit\",\"data-wait\":\"Please wait...\",\"className\":\"button-secondary-large w-button"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "\":[\"$\",\"input\",null,{\"className\":\"form-textbox w-input\",\"maxLength\":256,\"name\":\"GitHub-Org-Name\",\"data-name\":\"GitHub Org Name\",\"placeholder\":\"GitHub Org Name*\",\"type\":\"text\",\"id\":\"GitHub-Org-Name\",\"required\":true}]}]]}],[\"$\",\"input\",null,{\"type\":\"submit\",\"data-wait\":\"Please wait...\",\"className\":\"button-secondary-large w-button\",\"value\":\"APPLY\"}],[\"$\",\"div\",null,{\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "ssName\":\"oss_program_header\",\"children\":[[\"$\",\"div\",null,{\"data-reveal\":\"up\",\"className\":\"heading-04\",\"children\":\"OSS\"}],[\"$\",\"div\",null,{\"className\":\"body-01\",\"children\":[\"We see GitHub's free plan falling short for many OSS projects. We want to help. Currently supporting \",[\"$\",\"a\",null,{\"href\":\"https://github.com/celery/celery\",\"target\":\"_blank\",\"children\":\"Cel"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "div\",null,{\"className\":\"body-01\",\"children\":[\"We see GitHub's free plan falling short for many OSS projects. We want to help. Currently supporting \",[\"$\",\"a\",null,{\"href\":\"https://github.com/celery/celery\",\"target\":\"_blank\",\"children\":\"Celery\"}],\", \",[\"$\",\"a\",null,{\"href\":\"https://github.com/LadybirdBrowser/ladybird\",\"target\":\"_blank\",\"children\":\"Ladybird\"}],\", \","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "jects. We want to help. Currently supporting \",[\"$\",\"a\",null,{\"href\":\"https://github.com/celery/celery\",\"target\":\"_blank\",\"children\":\"Celery\"}],\", \",[\"$\",\"a\",null,{\"href\":\"https://github.com/LadybirdBrowser/ladybird\",\"target\":\"_blank\",\"children\":\"Ladybird\"}],\", \",[\"$\",\"a\",null,{\"href\":\"https://github.com/zen-browser/desktop\",\"target\":\"_blank\",\"children\":\"Zen\"}],\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "blank\",\"children\":\"Celery\"}],\", \",[\"$\",\"a\",null,{\"href\":\"https://github.com/LadybirdBrowser/ladybird\",\"target\":\"_blank\",\"children\":\"Ladybird\"}],\", \",[\"$\",\"a\",null,{\"href\":\"https://github.com/zen-browser/desktop\",\"target\":\"_blank\",\"children\":\"Zen\"}],\" and \",[\"$\",\"a\",null,{\"href\":\"https://github.com/tursodatabase/limbo\",\"children\":\"Limbo\"}],\".\"]}]]}],[\"$\",\"div\",null"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "t\":\"_blank\",\"children\":\"Ladybird\"}],\", \",[\"$\",\"a\",null,{\"href\":\"https://github.com/zen-browser/desktop\",\"target\":\"_blank\",\"children\":\"Zen\"}],\" and \",[\"$\",\"a\",null,{\"href\":\"https://github.com/tursodatabase/limbo\",\"children\":\"Limbo\"}],\".\"]}]]}],[\"$\",\"div\",null,{\"className\":\"oss_check_list\",\"children\":[[\"$\",\"div\",null,{\"className\":\"oss_checklist_item\",\"children\":[[\"$"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "ll,{\"className\":\"form_item_wrap\",\"children\":[\"$\",\"input\",null,{\"className\":\"form-textbox w-input\",\"maxLength\":256,\"name\":\"gitHubOrgName\",\"data-name\":\"gitHubOrgName\",\"placeholder\":\"GitHub project url*\",\"type\":\"text\",\"id\":\"gitHubOrgName\",\"required\":true}]}]]}],[\"$\",\"input\",null,{\"type\":\"submit\",\"data-wait\":\"Please wait...\",\"className\":\"button-secondary-large w-butto"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "ormation-light\"}] 25:[\"$\",\"div\",null,{\"style\":{\"display\":\"none\"},\"className\":\"tooltip\",\"children\":[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith.\"}]}] \"]) self.__next_f.push([1,\"26:[\"$\",\"div\",null,{\"className\":\"plan_list bb\",\"children\":[[\"$\",\"div\",null,{\"cl"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "Checkmark regular icon\",\"src\":\"/webflow/assets/683a087cd1ffce8b3bc1fe94_Icon-check-regular-light.svg\",\"className\":\"check_icon\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"GitHub Actions observability\"}]]}],[\"$\",\"div\",null,{\"className\":\"add-on-title\",\"children\":\"Add-ons:\"}],[\"$\",\"div\",null,{\"className\":\"plan_check\",\"children\":[[\"$\",\"img\",null,{\"width\":\"24\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "information-light\"}],[\"$\",\"div\",null,{\"style\":{\"display\":\"none\"},\"className\":\"tooltip\",\"children\":[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith.\"}]}]]}]]}]]}],[\"$\",\"div\",null,{\"className\":\"plan_list bb\",\"children\":[[\"$\",\"div\",null,{\"className\":\"plan_switch"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "icon\",\"src\":\"/webflow/assets/683a087cd1ffce8b3bc1fe94_Icon-check-regular-light.svg\",\"loading\":\"lazy\",\"className\":\"check_icon\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"GitHub Actions observability\"}]]}],[\"$\",\"div\",null,{\"className\":\"add-on-title\",\"children\":\"Add-ons:\"}],[\"$\",\"div\",null,{\"className\":\"plan_check\",\"children\":[[\"$\",\"img\",null,{\"width\":\"24\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "null,{\"data-reveal\":\"up\",\"className\":\"heading-46\",\"children\":\"The page you’re looking for can’t be found\"}],[\"$\",\"div\",null,{\"className\":\"description-29\",\"children\":\"We hammer out GitHub Actions faster than anyone — but looks like you hit a page we haven't forged yet.\"}]]}],[\"$\",\"a\",null,{\"href\":\"/\",\"className\":\"button-primary-large\",\"children\":[\"$\",\"div\",null,{\"c"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "us-west-2",
+        "snippet": "];reb2b[key]=reb2b.factory(key);}reb2b.load=function(){var script=document.createElement(\\\\\"script\\\\\");script.type=\\\\\"text/javascript\\\\\";script.async=true;script.src=\\\\\"https://s3-us-west-2.amazonaws.com/b2bjsstore/b/7N850HQK72N1/7N850HQK72N1.js.gz\\\\\";document.head.appendChild(script);};reb2b.SNIPPET_VERSION=\\\\\"1.0.1\\\\\";reb2b.load();}();\"}],[\"$\",\"$L4e\",null,{\"id\":\"hs"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "rentyear\",\"children\":\"2026\"}],\" Blacksmith Software Inc\"]}] \"]) self.__next_f.push([1,\"1d:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]] \"]) self.__next_f.push([1,\"50:I[39930,[\"$2\"],\"IconMark\"] \"]) self.__next_f.push([1,\"21:[[\"$\",\"title\",\"0\",{\"children\":\"Pricing\"}],[\"$\",\"meta\",\"1\",{\"name\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "self.__next_f.push([1,\"21:[[\"$\",\"title\",\"0\",{\"children\":\"Pricing\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Start for free with plans to help any business speed up their GitHub Actions, save time, and reduce CI/CD costs by up to 75%.\"}],[\"$\",\"meta\",\"2\",{\"property\":\"og:title\",\"content\":\"Pricing\"}],[\"$\",\"meta\",\"3\",{\"property\":\"og:description\",\"content\":\"St"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": ",[\"$\",\"meta\",\"2\",{\"property\":\"og:title\",\"content\":\"Pricing\"}],[\"$\",\"meta\",\"3\",{\"property\":\"og:description\",\"content\":\"Start for free with plans to help any business speed up their GitHub Actions, save time, and reduce CI/CD costs by up to 75%.\"}],[\"$\",\"meta\",\"4\",{\"property\":\"og:image\",\"content\":\"https://www.blacksmith.sh/webflow/assets/684b4a332c1905034fdee368_ebf"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "\"$\",\"meta\",\"7\",{\"name\":\"twitter:title\",\"content\":\"Pricing\"}],[\"$\",\"meta\",\"8\",{\"name\":\"twitter:description\",\"content\":\"Start for free with plans to help any business speed up their GitHub Actions, save time, and reduce CI/CD costs by up to 75%.\"}],[\"$\",\"meta\",\"9\",{\"name\":\"twitter:image\",\"content\":\"https://www.blacksmith.sh/webflow/assets/684b4a332c1905034fdee368_eb"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_39iy4lgz_gx_-.js",
+        "match": "credit card",
+        "snippet": "MAC address\",cidrv4:\"IPv4 range\",cidrv6:\"IPv6 range\",base64:\"base64-encoded string\",base64url:\"base64url-encoded string\",json_string:\"JSON string\",e164:\"E.164 number\",credit_card:\"credit card number\",iban:\"IBAN\",jwt:\"JWT\",template_literal:\"input\"},c={nan:\"NaN\"};function d(a,b){return\"number\"!==a||\"number\"!=typeof b||Number.isFinite(b)?c[a]??a:String(b)}return c=>{switc"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0swgqkeqzt-fz.js",
+        "match": "device",
+        "snippet": "fs-cc_title\",children:\"Cookie settings\"}),(0,b.jsxs)(\"div\",{className:\"fs-cc_description body-02\",children:[\"By clicking 'Accept all cookies', you agree to storing cookies on your device to enhance site navigation, analyze site usage and assist in our marketing efforts as outlined in our \",(0,b.jsx)(\"a\",{href:\"https://docs.blacksmith.sh/about/privacy-policy\",targe"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0swgqkeqzt-fz.js",
+        "match": "region",
+        "snippet": "})]}),(0,b.jsx)(\"div\",{className:\"fs-cc_checkbox-description body-02\",children:\"Cookies allowing the website to remember choices you make (such as your user name, language, or the region you are in).\"})]}),(0,b.jsxs)(\"label\",{className:\"w-checkbox fs-cc_checkbox w-clearfix\",children:[(0,b.jsx)(\"div\",{className:\"w-checkbox-input w-checkbox-input--inputType-custom f"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "github",
+        "snippet": "e-js_shared__\",r=t.exports=i[e]||et(e,{});(r.versions||(r.versions=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))}"
+      },
+      {
+        "source_file": "chunks/_next_static_immutable_chunks_0c0hxoamwjsbw.js",
+        "match": "github",
+        "snippet": "=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))},at=b({}.hasOwnProperty),ut=Object.hasOwn||function(t,e){return at"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "The Fastest Way to Run GitHub Actions | Blacksmith Announcing our Series C led by Sequoia at a $1B valuation. Read more MENU Close Pricing Customers Resources / Resources Documentation How to use Blacksmith Bl"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "lf-hosting When to move to managed CI Guides Docker, GitHub Actions, and CI/CD / Company About Meet the team Careers We’re hiring Support Log In LOG IN The fastest way to run your GitHub Actions A dead simple, drop-in replacement that costs 60% less than GitHub runners: - runs-on: ubuntu-latest █ Try for free No credit card required. CONTACT OUR TEAM Trusted by 12"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "/CD / Company About Meet the team Careers We’re hiring Support Log In LOG IN The fastest way to run your GitHub Actions A dead simple, drop-in replacement that costs 60% less than GitHub runners: - runs-on: ubuntu-latest █ Try for free No credit card required. CONTACT OUR TEAM Trusted by 12,000+ world-class teams Trusted by 12,000+ world-class teams 2x faster hard"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit card",
+        "snippet": "ort Log In LOG IN The fastest way to run your GitHub Actions A dead simple, drop-in replacement that costs 60% less than GitHub runners: - runs-on: ubuntu-latest █ Try for free No credit card required. CONTACT OUR TEAM Trusted by 12,000+ world-class teams Trusted by 12,000+ world-class teams 2x faster hardware We run your GitHub Actions on bare metal gaming CPUs with t"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "on: ubuntu-latest █ Try for free No credit card required. CONTACT OUR TEAM Trusted by 12,000+ world-class teams Trusted by 12,000+ world-class teams 2x faster hardware We run your GitHub Actions on bare metal gaming CPUs with the highest single-core performance. 4x faster cache downloads We co-locate your cache artifacts in the same data center where your jobs are"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "e artifacts in the same data center where your jobs are running. 40x faster Docker Builds We persist your Docker layers across CI runs on our blazing-fast NVMe drives. / Console ■ GitHub Actions, but actually observable We fill the gap GitHub left: quickly seeing what's happening in your CI pipeline when something goes wrong. Explore console Spot failing and slow"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "running. 40x faster Docker Builds We persist your Docker layers across CI runs on our blazing-fast NVMe drives. / Console ■ GitHub Actions, but actually observable We fill the gap GitHub left: quickly seeing what's happening in your CI pipeline when something goes wrong. Explore console Spot failing and slow jobs You’ll be able to spot misconfigurations and fix pe"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "bug flaky tests and bugs You’ll be able to run a global search across all your CI logs. Fix failing tests on your PRs You’ll be able to see inline logs of failed tests posted as a GitHub comment. 12,000+ Organizations TRUST US 150M+ Jobs processed weekly 200K+ Happy developers × ■ Read story Clerk reduces test flakiness and cuts GitHub Actions costs by 70% \"Blacks"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "of failed tests posted as a GitHub comment. 12,000+ Organizations TRUST US 150M+ Jobs processed weekly 200K+ Happy developers × ■ Read story Clerk reduces test flakiness and cuts GitHub Actions costs by 70% \"Blacksmith was such a low-effort way for us to instantly benefit from fast CI, allowing us to ship faster. We love Blacksmith.\" — Hahnbee Lee, Co-founder ■ R"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "w-effort way for us to instantly benefit from fast CI, allowing us to ship faster. We love Blacksmith.\" — Hahnbee Lee, Co-founder ■ Read story VEED deploys 2x faster while cutting GitHub Actions costs by 70% Meet our customers / Tool ■ Blacksmith cuts the time it takes to merge code in half Nobody wants to review a PR that's still waiting for builds and tests to p"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Github",
+        "snippet": ". ■ 03 75% more cost-efficient We built faster CI in a way that doesn't break your bank. We aren't even asking you to spend more. Select your tech and compare Blacksmith. node.js [Github Actions] Node.Js [GitHub Actions] Posthog [Docker Builds] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "cient We built faster CI in a way that doesn't break your bank. We aren't even asking you to spend more. Select your tech and compare Blacksmith. node.js [Github Actions] Node.Js [GitHub Actions] Posthog [Docker Builds] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "eak your bank. We aren't even asking you to spend more. Select your tech and compare Blacksmith. node.js [Github Actions] Node.Js [GitHub Actions] Posthog [Docker Builds] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "pend more. Select your tech and compare Blacksmith. node.js [Github Actions] Node.Js [GitHub Actions] Posthog [Docker Builds] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batteries included and costs less than GitHub, and far less than what self-hosted really costs you. Co"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "72 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batteries included and costs less than GitHub, and far less than what self-hosted really costs you. Compare self-hosted Blacksmith Github Self-hosted Performance Highest single-core performance Instant provisioning Unlimited"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Github",
+        "snippet": "lacksmith versus the rest Our product comes with batteries included and costs less than GitHub, and far less than what self-hosted really costs you. Compare self-hosted Blacksmith Github Self-hosted Performance Highest single-core performance Instant provisioning Unlimited concurrency co-located dependency caching Managed Docker pull caching Managed Docker layer c"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "null,{\"className\":\"hero-left\",\"children\":[[\"$\",\"h3\",null,{\"data-w-id\":\"f025c8d6-6011-1e7b-4779-d3dd9cc3afdb\",\"className\":\"heading-03 first\",\"children\":\"The fastest way to run your GitHub Actions\"}],[\"$\",\"div\",null,{\"className\":\"container-hero-inner\",\"children\":[[\"$\",\"div\",null,{\"className\":\"body-medium-01\",\"children\":[\"A dead simple, drop-in replacement that costs"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "\",\"div\",null,{\"className\":\"container-hero-inner\",\"children\":[[\"$\",\"div\",null,{\"className\":\"body-medium-01\",\"children\":[\"A dead simple, drop-in replacement that costs 60% less than GitHub runners:\",[\"$\",\"br\",null,{}]]}],[\"$\",\"div\",null,{\"className\":\"highlight-blue\",\"children\":[\"$\",\"div\",null,{\"className\":\"body-medium-01 mono\",\"children\":\"- runs-on: ubuntu-latest\"}]"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "credit card",
+        "snippet": "n-primary-large\",\"children\":[\"$\",\"div\",null,{\"className\":\"primary-action-text\",\"children\":\"Try for free\"}]}],[\"$\",\"div\",null,{\"className\":\"disclaimer mobile_hidden\",\"children\":\"No credit card required.\"}]]}],[\"$\",\"a\",null,{\"data-cta\":\"home-hero-contact\",\"href\":\"/contact-our-team\",\"className\":\"button-secondary-large w-button\",\"children\":\"CONTACT OUR TEAM\"}]]}]]}]]}],[\"$"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "ading-05\",\"children\":[[\"$\",\"strong\",null,{\"className\":\"highlight-blue inline\",\"children\":\"2x faster\"}],\"hardware\"]}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"We run your GitHub Actions on bare metal gaming CPUs with the highest single-core performance.\"}]]}],[\"$\",\"div\",null,{\"className\":\"value-text\",\"children\":[[\"$\",\"h4\",null,{\"className\":\"heading-05\",\"c"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "ame\":\"section-header-horizontal\",\"children\":[[\"$\",\"div\",null,{\"className\":\"section-header-text\",\"children\":[[\"$\",\"h4\",null,{\"data-reveal\":\"up\",\"className\":\"heading-04\",\"children\":\"GitHub Actions, but actually observable\"}],[\"$\",\"div\",null,{\"className\":\"body-01\",\"children\":\"We fill the gap GitHub left: quickly seeing what's happening in your CI pipeline when someth"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "$\",\"h4\",null,{\"data-reveal\":\"up\",\"className\":\"heading-04\",\"children\":\"GitHub Actions, but actually observable\"}],[\"$\",\"div\",null,{\"className\":\"body-01\",\"children\":\"We fill the gap GitHub left: quickly seeing what's happening in your CI pipeline when something goes wrong.\"}]]}],[\"$\",\"div\",null,{\"id\":\"w-node-cb2a073f-67d4-409b-d088-2f3dae16e3e7-6e288ecd\",\"className\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "assName\":\"heading-06\",\"children\":\"Fix failing tests on your PRs\"}],[\"$\",\"div\",null,{\"className\":\"body-02\",\"children\":\"You’ll be able to see inline logs of failed tests posted as a GitHub comment.\"}]]}],[\"$\",\"img\",null,{\"loading\":\"lazy\",\"sizes\":\"(max-width: 767px) calc(100vw - 80px), calc((min(100vw, 1920px) - 128px) / 3 - 32px)\",\"height\":\"Auto\",\"alt\":\"\",\"src\":\"/we"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "ainer\",\"children\":[[\"$\",\"div\",null,{\"className\":\"label-01\",\"children\":\"■ Read story\"}],[\"$\",\"div\",null,{\"className\":\"heading-06\",\"children\":[\"Clerk reduces test flakiness and cuts GitHub Actions costs by 70%\",[\"$\",\"br\",null,{}]]}]]}]]}]]}],[\"$\",\"div\",null,{\"className\":\"featured_blocks_simple\",\"children\":[[\"$\",\"a\",null,{\"href\":\"/customer-stories/mintlify\",\"classNam"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "tainer\",\"children\":[[\"$\",\"div\",null,{\"className\":\"label-01\",\"children\":\"■ Read story\"}],[\"$\",\"div\",null,{\"className\":\"heading-06\",\"children\":[\"VEED deploys 2x faster while cutting GitHub Actions costs by 70% \",[\"$\",\"br\",null,{}]]}]]}]]}],[\"$\",\"div\",null,{\"className\":\"block_square_v2-center bt-0\",\"children\":[\"$\",\"a\",null,{\"href\":\"/customers\",\"className\":\"button-sec"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "Github",
+        "snippet": "n-metric w-dropdown\",\"children\":[[\"$\",\"div\",null,{\"className\":\"metric_drop w-dropdown-toggle\",\"children\":[[\"$\",\"div\",null,{\"className\":\"label-01 replace-text\",\"children\":\"node.js [Github Actions]\"}],[\"$\",\"img\",null,{\"loading\":\"lazy\",\"width\":\"14\",\"height\":\"14\",\"alt\":\"Down arrow icon\",\"src\":\"/webflow/assets/683cf7a9713c001dcd09e970_icon-down-light.svg\",\"className\":\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "nav\",null,{\"className\":\"metric_list w-dropdown-list\",\"children\":[[\"$\",\"a\",null,{\"data-dropdown\":\"node-js\",\"href\":\"#\",\"className\":\"metric_item w-dropdown-link\",\"children\":\"Node.Js [GitHub Actions]\"}],[\"$\",\"a\",null,{\"data-dropdown\":\"posthog\",\"href\":\"#\",\"className\":\"metric_item w-dropdown-link\",\"children\":\"Posthog [Docker Builds]\"}],[\"$\",\"a\",null,{\"data-dropdown\":\"an"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "ric_item w-dropdown-link\",\"children\":\"Posthog [Docker Builds]\"}],[\"$\",\"a\",null,{\"data-dropdown\":\"android\",\"href\":\"#\",\"className\":\"metric_item w-dropdown-link\",\"children\":\"Android [GitHub Actions]\"}],[\"$\",\"a\",null,{\"data-dropdown\":\"trieve\",\"href\":\"#\",\"className\":\"metric_item w-dropdown-link\",\"children\":\"Trieve [Docker Builds]\"}],[\"$\",\"a\",null,{\"data-dropdown\":\"rust"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "e\":\"metric_item w-dropdown-link\",\"children\":\"Trieve [Docker Builds]\"}],[\"$\",\"a\",null,{\"data-dropdown\":\"rust\",\"href\":\"#\",\"className\":\"metric_item w-dropdown-link\",\"children\":\"Rust [GitHub Actions]\"}],[\"$\",\"a\",null,{\"data-dropdown\":\"quadratic\",\"href\":\"#\",\"className\":\"metric_item w-dropdown-link\",\"children\":\"Quadratic [Docker Builds]\"}]]}]]}]]}],[\"$\",\"img\",null,{\"src"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "ading-04\",\"children\":\"Deploying with Blacksmith versus the rest\"}],[\"$\",\"div\",null,{\"className\":\"body-01\",\"children\":\"Our product comes with batteries included and costs less than GitHub, and far less than what self-hosted really costs you.\"}]]}],[\"$\",\"div\",null,{\"className\":\"section_header-right\",\"children\":[\"$\",\"a\",null,{\"data-cta\":\"home-compare-self-hosting\",\"h"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "Github",
+        "snippet": "en\":[\"$\",\"div\",null,{\"className\":\"label-01\",\"children\":\"Blacksmith\"}]}],[\"$\",\"div\",null,{\"className\":\"compare_check\",\"children\":[\"$\",\"div\",null,{\"className\":\"label-01\",\"children\":\"Github\"}]}],[\"$\",\"div\",null,{\"className\":\"compare_check\",\"children\":[\"$\",\"div\",null,{\"className\":\"label-01\",\"children\":\"Self-hosted\"}]}]]}]]}],[\"$\",\"div\",null,{\"className\":\"list_comparis"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "lacksmith\"}]]}],[\"$\",\"div\",null,{\"className\":\"comparison-footer-item\",\"children\":[[\"$\",\"div\",null,{\"className\":\"color_legend\"}],[\"$\",\"div\",null,{\"className\":\"label-01\",\"children\":\"GitHub\"}]]}]]}] 44:[\"$\",\"div\",null,{\"className\":\"submenu_link\",\"children\":\"About\"}] 45:[\"$\",\"div\",null,{\"className\":\"submenu_description\",\"children\":\"Meet the team\"}] 46:[\"$\",\"a\",null,{\""
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "device",
+        "snippet": "rentyear\",\"children\":\"2026\"}],\" Blacksmith Software Inc\"]}] \"]) self.__next_f.push([1,\"23:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]] \"]) self.__next_f.push([1,\"53:I[39930,[\"$2\"],\"IconMark\"] \"]) self.__next_f.push([1,\"27:[[\"$\",\"title\",\"0\",{\"children\":\"The Fastest Way to Run GitHub Acti"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "idth=device-width, initial-scale=1\"}]] \"]) self.__next_f.push([1,\"53:I[39930,[\"$2\"],\"IconMark\"] \"]) self.__next_f.push([1,\"27:[[\"$\",\"title\",\"0\",{\"children\":\"The Fastest Way to Run GitHub Actions | Blacksmith\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, build Docker"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "] \"]) self.__next_f.push([1,\"27:[[\"$\",\"title\",\"0\",{\"children\":\"The Fastest Way to Run GitHub Actions | Blacksmith\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, build Docker images 40x faster, and eliminate queue times. Start free today.\"}],[\"$\",\"meta\",\"2\",{\"property"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "download caches 4x faster, build Docker images 40x faster, and eliminate queue times. Start free today.\"}],[\"$\",\"meta\",\"2\",{\"property\":\"og:title\",\"content\":\"The Fastest Way to Run GitHub Actions | Blacksmith\"}],[\"$\",\"meta\",\"3\",{\"property\":\"og:description\",\"content\":\"Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, build"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "y.\"}],[\"$\",\"meta\",\"2\",{\"property\":\"og:title\",\"content\":\"The Fastest Way to Run GitHub Actions | Blacksmith\"}],[\"$\",\"meta\",\"3\",{\"property\":\"og:description\",\"content\":\"Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, build Docker images 40x faster, and eliminate queue times. Start free today.\"}],[\"$\",\"meta\",\"4\",{\"property"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": ":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"6\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"7\",{\"name\":\"twitter:title\",\"content\":\"The Fastest Way to Run GitHub Actions | Blacksmith\"}],[\"$\",\"meta\",\"8\",{\"name\":\"twitter:description\",\"content\":\"Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, buil"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "GitHub",
+        "snippet": "\"}],[\"$\",\"meta\",\"7\",{\"name\":\"twitter:title\",\"content\":\"The Fastest Way to Run GitHub Actions | Blacksmith\"}],[\"$\",\"meta\",\"8\",{\"name\":\"twitter:description\",\"content\":\"Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, build Docker images 40x faster, and eliminate queue times. Start free today.\"}],[\"$\",\"meta\",\"9\",{\"name\":\"t"
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://www.blacksmith.sh/pricing",
+      "text": "Pricing Announcing our Series C led by Sequoia at a $1B valuation. Read more MENU Close Pricing Customers Resources / Resources Documentation How to use Blacksmith Blog Engineering, product, and news Security Can you trust us? Self-hosting When to move to managed CI Guides Docker, GitHub Actions, and CI/CD / Company About Meet the team Careers We’re hiring Support Log In LOG IN [ pricing ] Switch to Blacksmith and start saving up to 67% on your GitHub Actions Save time and money with Blacksmith. Built for startups, enterprises, and everyone in between. Try for free No credit card required. CONTACT OUR TEAM / How THe math works ■ Cut runtime by 50% We are 2x faster than GitHub's runners. Cut per-minute cost by 33% We are 33% cheaper than GitHub per-minute pricing ic For ubuntu x64 Together: 67% savings 2x faster + 33% per-minute cost savings / Plans ■ vCPU: 2 4 8 16 32 6 12 UBUNTU WINDOWS MACOS Ubuntu x64 $0.004 /min 67% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Ubuntu ARM $0.0025 /min 75% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Docker layer caching (+$0.50/GB/mo.) Sticky disks (+$0.50/GB/mo.) Static IPs (+$100/IP/mo.) Try for free Windows x64 $0.008 /min 60% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Add-ons: Static IPs (+$100/IP/mo.) Try for free Customer ”Blacksmith was the clear choice for our CI. It delivered faster builds, lower costs, a great dashboard, and greater reliability than any other provider we tested, with responsive support when we needed it.” Hammad Bashir, CTO █ macOS M4 $0.08 /min 35% total cost savings Total cost savings is based on GitHub's per-minute rate and an estimated 2x faster runtime on Blacksmith. 3,000 free min/mo. 2x faster hardware 4x faster cache downloads GitHub Actions observability Try for free Customer ”We were worried about the resources needed to migrate to a different vendor, but switching to Blacksmith was incredibly easy.” Dylan Staley, Software Engineer █ Enterprise For enterprises that need to scale—premium SLAs and dedicated white-glove support. All Pay-as-you-go features + 99.9% SLA 24/7 priority support Dedicated Slack channel White-glove onboarding CI optimization support Enterprise-grade concurrency CONTACT OUR TEAM Customer “Blacksmith was the clear choice for our CI. It delivered faster builds, lower costs, a great dashboard, and greater reliability than any other provider we tested, with responsive support when we needed it.” Hammad Bashir, CTO, Chroma █ Blacksmith + Upbound “The amount we pay an engineer per minute is far higher than any CI minute. Blacksmith helps us save where it really counts.\" Jean du Plessis, Director of Engineering Blacksmith + Veed “In tech there's almost always a tradeoff. When improving one metric, another one gets worse. Moving to Blacksmith was one of those rare success moments, where I saw no tradeoffs, only wins.” Máté Nagy, Staff Software Engineer Blacksmith + Mintlify “Blacksmith was such a low-effort way for us to instantly benefit from fast CI, allowing us to ship faster. We love Blacksmith.” Hahnbee Lee, Co-founder Blacksmith + Clerk \"We were worried about the resources needed to migrate to a different vendor, but switching to Blacksmith was incredibly easy.\" Dylan Staley, Software Engineer / Startup Program ■ Startup discount We want everyone to benefit from fast CI with Blacksmith. After signing up"
+    },
+    {
+      "url": "https://www.blacksmith.sh/",
+      "text": "The Fastest Way to Run GitHub Actions | Blacksmith Announcing our Series C led by Sequoia at a $1B valuation. Read more MENU Close Pricing Customers Resources / Resources Documentation How to use Blacksmith Blog Engineering, product, and news Security Can you trust us? Self-hosting When to move to managed CI Guides Docker, GitHub Actions, and CI/CD / Company About Meet the team Careers We’re hiring Support Log In LOG IN The fastest way to run your GitHub Actions A dead simple, drop-in replacement that costs 60% less than GitHub runners: - runs-on: ubuntu-latest █ Try for free No credit card required. CONTACT OUR TEAM Trusted by 12,000+ world-class teams Trusted by 12,000+ world-class teams 2x faster hardware We run your GitHub Actions on bare metal gaming CPUs with the highest single-core performance. 4x faster cache downloads We co-locate your cache artifacts in the same data center where your jobs are running. 40x faster Docker Builds We persist your Docker layers across CI runs on our blazing-fast NVMe drives. / Console ■ GitHub Actions, but actually observable We fill the gap GitHub left: quickly seeing what's happening in your CI pipeline when something goes wrong. Explore console Spot failing and slow jobs You’ll be able to spot misconfigurations and fix performance regressions. Debug flaky tests and bugs You’ll be able to run a global search across all your CI logs. Fix failing tests on your PRs You’ll be able to see inline logs of failed tests posted as a GitHub comment. 12,000+ Organizations TRUST US 150M+ Jobs processed weekly 200K+ Happy developers × ■ Read story Clerk reduces test flakiness and cuts GitHub Actions costs by 70% \"Blacksmith was such a low-effort way for us to instantly benefit from fast CI, allowing us to ship faster. We love Blacksmith.\" — Hahnbee Lee, Co-founder ■ Read story VEED deploys 2x faster while cutting GitHub Actions costs by 70% Meet our customers / Tool ■ Blacksmith cuts the time it takes to merge code in half Nobody wants to review a PR that's still waiting for builds and tests to pass. Read docs ■ 01 Instantly provision microVMs We work hard so you never have to see \"Waiting for a runner to pick up this job\" again. ■ 02 Absurdly fast CI We cut your build, test, and deploy time in half, so you get feedback on your PRs right away. ■ 03 75% more cost-efficient We built faster CI in a way that doesn't break your bank. We aren't even asking you to spend more. Select your tech and compare Blacksmith. node.js [Github Actions] Node.Js [GitHub Actions] Posthog [Docker Builds] Android [GitHub Actions] Trieve [Docker Builds] Rust [GitHub Actions] Quadratic [Docker Builds] Tab 4 Tab 2 Tab 3 Tab Tab Tab 100M 180M $0.44 44¢ $1.44 1m 27s 8m 38s $0.008 0.8¢ $0.072 7.2¢ 3m 9m $0.012 1.2¢ $0.072 7.2¢ 2m 22s 9m 32s $0.012 1.2¢ $0.08 8¢ 5m 9m $0.02 2¢ $0.072 7.2¢ 5m 5s 11m 54s $0.024 2.4¢ $0.096 9.6¢ Blacksmith GitHub / Compare ■ Deploying with Blacksmith versus the rest Our product comes with batteries included and costs less than GitHub, and far less than what self-hosted really costs you. Compare self-hosted Blacksmith Github Self-hosted Performance Highest single-core performance Instant provisioning Unlimited concurrency co-located dependency caching Managed Docker pull caching Managed Docker layer cache Cost Compute costs Low High Low Storage costs Low Low Low Operational costs Low Low High / By the Numbers ■ Not just trusted by the best — backed by them too Including angels like Kelsey Hightower, Spencer Kimball, and NFL athlete Kelvin Beachum of the Arizona Cardinals. Meet the team 150M+ Jobs processed weekly 200K+ Happy developers 12,000+ Organizations saving time Start with 3,000 free minutes per month or book a live demo with our engineers Try for free Contact Our Team We use cookies for performance and analytics. Accept or manage in Settings. View Privacy Policy . ACCEPT SETTINGS Close Cookie Preference Manager Cookie settings By clicking 'Accept all cookies', you agree to storing cookies on y"
+    }
+  ]
+}

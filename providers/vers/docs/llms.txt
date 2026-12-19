@@ -1,0 +1,125 @@
+# Vers
+
+- [What is Vers?](https://docs.vers.sh/overview.md): Branchable Linux microVMs for long-running AI agents, multi-service stacks, and stateful workloads.
+- [Installation](https://docs.vers.sh/installation.md): Install the Vers CLI on macOS or Linux and configure an API key.
+- [Get your API key](https://docs.vers.sh/get-api-key.md): Create a Vers account, mint an API key from the dashboard, and authenticate the CLI or /api/v2.
+- [Quickstart](https://docs.vers.sh/quickstart.md): Create a computer, run commands, write a file, and clean up.
+- [Branching quickstart](https://docs.vers.sh/branching-quickstart.md): Start a computer, mutate live state, checkpoint it, branch parallel copies, and sleep idle VMs in 3 minutes.
+- [Python & TypeScript cookbook](https://docs.vers.sh/guides/python-and-typescript.md): Copy-paste /api/v2 workflows in Python (httpx) and TypeScript (fetch): create computers, run commands, transfer files, branch in parallel, and sleep/wake.
+- [Multi-VM project networks & stack branching](https://docs.vers.sh/guides/project-networks.md): Connect KVM computers across cluster nodes on an isolated per-project VXLAN overlay VPC with automatic internal DNS, then branch the entire stack together.
+- [Custom images (OCI & local Docker)](https://docs.vers.sh/guides/custom-images.md): Boot standard public OCI images or push local Docker, OrbStack, and Podman builds directly into KVM microVMs — no proprietary template DSL.
+- [Using Vers with AI agents](https://docs.vers.sh/guides/coding-agents.md): Let Claude Code, Codex, or custom agent loops boot, operate, and branch isolated KVM microVMs via ssh try.vers.sh, /llms.txt, or /api/v2.
+- [Limits & pricing](https://docs.vers.sh/limits-and-pricing.md): Per-computer ceilings, OCI image limits, networking quotas, and pay-per-second usage billing on Vers.
+- [Vers CLI reference](https://docs.vers.sh/cli-reference/overview.md): The complete command, configuration, output, and exit contract for the standalone Vers CLI.
+- [API Overview](https://docs.vers.sh/api-reference/overview.md): Authenticate against the Vers /api/v2 REST API, work with durable operations, stream NDJSON events, and handle errors.
+- [Branch one or more computers from a computer, checkpoint, or tag.](https://docs.vers.sh/api-reference/branches/branch-one-or-more-computers-from-a-computer-checkpoint-or-tag.md)
+- [List checkpoint tags in the organization.](https://docs.vers.sh/api-reference/checkpoints/list-checkpoint-tags-in-the-organization.md)
+- [Create a checkpoint tag.](https://docs.vers.sh/api-reference/checkpoints/create-a-checkpoint-tag.md)
+- [Get a checkpoint tag by name.](https://docs.vers.sh/api-reference/checkpoints/get-a-checkpoint-tag-by-name.md)
+- [Delete a checkpoint tag.](https://docs.vers.sh/api-reference/checkpoints/delete-a-checkpoint-tag.md)
+- [Update a checkpoint tag.](https://docs.vers.sh/api-reference/checkpoints/update-a-checkpoint-tag.md)
+- [List checkpoints and commits visible to the caller.](https://docs.vers.sh/api-reference/checkpoints/list-checkpoints-and-commits-visible-to-the-caller.md): Returns one bounded page newest first. Visibility matches `GET /api/v2/computers`: an organization-wide key sees every snapshot in its organization, and a project-restricted key sees every snapshot in its granted projects, no matter which key created it. The same key may delete every listed snapshot…
+- [Delete a published checkpoint.](https://docs.vers.sh/api-reference/checkpoints/delete-a-published-checkpoint.md): Deletes a published checkpoint after all restored computers have gone. Any key that can list the checkpoint in `GET /api/v2/checkpoints` may delete it, whichever key created it.
+- [Update a checkpoint's name, description, or visibility.](https://docs.vers.sh/api-reference/checkpoints/update-a-checkpoints-name-description-or-visibility.md)
+- [Get a checkpoint's ancestor lineage.](https://docs.vers.sh/api-reference/checkpoints/get-a-checkpoints-ancestor-lineage.md)
+- [Assign projects to a checkpoint.](https://docs.vers.sh/api-reference/checkpoints/assign-projects-to-a-checkpoint.md)
+- [Get the active unlisted fork link for a checkpoint.](https://docs.vers.sh/api-reference/checkpoints/get-the-active-unlisted-fork-link-for-a-checkpoint.md)
+- [Get or create the active unlisted fork link for a checkpoint.](https://docs.vers.sh/api-reference/checkpoints/get-or-create-the-active-unlisted-fork-link-for-a-checkpoint.md): The checkpoint stays private (`is_public = false`) and out of global public catalogs; anyone holding the returned link can fork a private copy into their own Vers workspace until the link is revoked.
+- [Revoke the active unlisted fork link for a checkpoint.](https://docs.vers.sh/api-reference/checkpoints/revoke-the-active-unlisted-fork-link-for-a-checkpoint.md): Idempotent when the checkpoint exists in the caller's scope and has no active link.
+- [List public checkpoints in the catalog.](https://docs.vers.sh/api-reference/checkpoints/list-public-checkpoints-in-the-catalog.md)
+- [List one bounded page of durable computers.](https://docs.vers.sh/api-reference/computers/list-one-bounded-page-of-durable-computers.md): Lists the caller's durable, non-deleted computers. Runtime-owner failures affect only each item's state projection; they can never remove a durable member or fail the complete page.
+- [Start one durable computer creation.](https://docs.vers.sh/api-reference/computers/start-one-durable-computer-creation.md): The response describes an operation; execution continues independently of the request connection.
+- [Read one computer's durable metadata and current runtime state.](https://docs.vers.sh/api-reference/computers/read-one-computers-durable-metadata-and-current-runtime-state.md)
+- [Start one durable computer deletion.](https://docs.vers.sh/api-reference/computers/start-one-durable-computer-deletion.md)
+- [Start one durable whole-computer checkpoint.](https://docs.vers.sh/api-reference/computers/start-one-durable-whole-computer-checkpoint.md): The operation becomes terminal only when the checkpoint is portable across Chelsea nodes.
+- [Grow a computer's root disk.](https://docs.vers.sh/api-reference/computers/grow-a-computers-root-disk.md)
+- [Execute one bounded process inside a computer.](https://docs.vers.sh/api-reference/computers/execute-one-bounded-process-inside-a-computer.md): An admitted checkpoint restore may still be starting: waits up to the configured boot timeout before starting the command.
+- [Execute a process and stream its stdout and stderr.](https://docs.vers.sh/api-reference/computers/execute-a-process-and-stream-its-stdout-and-stderr.md): Streams binary stdout/stderr without buffering the result. Waits for an admitted checkpoint restore, bounded by the configured boot timeout.
+- [Reattach to a retained process stream from a cursor.](https://docs.vers.sh/api-reference/computers/reattach-to-a-retained-process-stream-from-a-cursor.md)
+- [Read a file from a running computer.](https://docs.vers.sh/api-reference/computers/read-a-file-from-a-running-computer.md)
+- [Write a file into a running computer.](https://docs.vers.sh/api-reference/computers/write-a-file-into-a-running-computer.md)
+- [Set whether inactivity-based automatic sleep is disabled for a computer.](https://docs.vers.sh/api-reference/computers/set-whether-inactivity-based-automatic-sleep-is-disabled-for-a-computer.md)
+- [Replace a computer's complete label set.](https://docs.vers.sh/api-reference/computers/replace-a-computers-complete-label-set.md)
+- [Add or update labels without removing labels omitted from the request.](https://docs.vers.sh/api-reference/computers/add-or-update-labels-without-removing-labels-omitted-from-the-request.md)
+- [Delete one label from a computer.](https://docs.vers.sh/api-reference/computers/delete-one-label-from-a-computer.md)
+- [Read retained output from bounded process executions.](https://docs.vers.sh/api-reference/computers/read-retained-output-from-bounded-process-executions.md)
+- [Assign a computer to a project, or move it to Uncategorized.](https://docs.vers.sh/api-reference/computers/assign-a-computer-to-a-project-or-move-it-to-uncategorized.md)
+- [Increase one resource available to a running computer: RAM or vCPUs.](https://docs.vers.sh/api-reference/computers/increase-one-resource-available-to-a-running-computer:-ram-or-vcpus.md)
+- [Start the computer's single interactive terminal session.](https://docs.vers.sh/api-reference/computers/start-the-computers-single-interactive-terminal-session.md)
+- [Stop the computer's running interactive terminal session.](https://docs.vers.sh/api-reference/computers/stop-the-computers-running-interactive-terminal-session.md)
+- [Attach to the computer's running interactive terminal session.](https://docs.vers.sh/api-reference/computers/attach-to-the-computers-running-interactive-terminal-session.md)
+- [Stream input and resize frames to the current terminal attachment.](https://docs.vers.sh/api-reference/computers/stream-input-and-resize-frames-to-the-current-terminal-attachment.md)
+- [Put a running computer to sleep while preserving its execution state.](https://docs.vers.sh/api-reference/computers/put-a-running-computer-to-sleep-while-preserving-its-execution-state.md)
+- [Return the customer-facing SSH key and port for a running computer.](https://docs.vers.sh/api-reference/computers/return-the-customer-facing-ssh-key-and-port-for-a-running-computer.md)
+- [Pause or resume a running computer.](https://docs.vers.sh/api-reference/computers/pause-or-resume-a-running-computer.md)
+- [Return an in-guest resource-usage snapshot for a running computer.](https://docs.vers.sh/api-reference/computers/return-an-in-guest-resource-usage-snapshot-for-a-running-computer.md)
+- [Wake a sleeping computer, preserving its identity and execution state.](https://docs.vers.sh/api-reference/computers/wake-a-sleeping-computer-preserving-its-identity-and-execution-state.md)
+- [Read a finite retained snapshot of the computer's primary workload output.](https://docs.vers.sh/api-reference/computers/read-a-finite-retained-snapshot-of-the-computers-primary-workload-output.md)
+- [Follow the computer's primary workload output as bounded resumable NDJSON.](https://docs.vers.sh/api-reference/computers/follow-the-computers-primary-workload-output-as-bounded-resumable-ndjson.md)
+- [List custom domains, optionally filtered by VM.](https://docs.vers.sh/api-reference/domains/list-custom-domains-optionally-filtered-by-vm.md): - If `vm_id` query param is provided, the API key's org must match the   VM owner's org; returns only domains attached to that VM. - Otherwise, returns all domains whose `owner_id` equals the API key id.
+- [Create a custom domain for a VM.](https://docs.vers.sh/api-reference/domains/create-a-custom-domain-for-a-vm.md)
+- [Fetch a custom domain by ID.](https://docs.vers.sh/api-reference/domains/fetch-a-custom-domain-by-id.md): The requesting API key must own the domain (owner_id == api_key_id).
+- [Delete a custom domain.](https://docs.vers.sh/api-reference/domains/delete-a-custom-domain.md): The caller must be the original owner of the domain (owner_id match).
+- [List the authenticated user's environment variables.](https://docs.vers.sh/api-reference/environment-variables/list-the-authenticated-users-environment-variables.md)
+- [Set (upsert) environment variables for the authenticated user.](https://docs.vers.sh/api-reference/environment-variables/set-upsert-environment-variables-for-the-authenticated-user.md)
+- [Delete a single environment variable by key.](https://docs.vers.sh/api-reference/environment-variables/delete-a-single-environment-variable-by-key.md)
+- [Create a presigned upload session for a local OCI image archive.](https://docs.vers.sh/api-reference/images/create-a-presigned-upload-session-for-a-local-oci-image-archive.md)
+- [Check which content-addressed OCI layer DiffIDs are already cached on Vers.](https://docs.vers.sh/api-reference/images/check-which-content-addressed-oci-layer-diffids-are-already-cached-on-vers.md)
+- [Presign direct-to-S3 PUT URLs for missing OCI layer blobs.](https://docs.vers.sh/api-reference/images/presign-direct-to-s3-put-urls-for-missing-oci-layer-blobs.md)
+- [Complete a multipart OCI image upload.](https://docs.vers.sh/api-reference/images/complete-a-multipart-oci-image-upload.md)
+- [List tenant OCI images.](https://docs.vers.sh/api-reference/images/list-tenant-oci-images.md)
+- [Start an asynchronous OCI image import.](https://docs.vers.sh/api-reference/images/start-an-asynchronous-oci-image-import.md)
+- [Look up a tenant OCI image by exact source digest.](https://docs.vers.sh/api-reference/images/look-up-a-tenant-oci-image-by-exact-source-digest.md)
+- [Get a tenant OCI image by ID.](https://docs.vers.sh/api-reference/images/get-a-tenant-oci-image-by-id.md)
+- [Delete a tenant OCI image.](https://docs.vers.sh/api-reference/images/delete-a-tenant-oci-image.md)
+- [List available kernels.](https://docs.vers.sh/api-reference/images/list-available-kernels.md)
+- [List available system images.](https://docs.vers.sh/api-reference/images/list-available-system-images.md)
+- [Get a system image by ID.](https://docs.vers.sh/api-reference/images/get-a-system-image-by-id.md)
+- [Validate the presented API key.](https://docs.vers.sh/api-reference/account-&-system/validate-the-presented-api-key.md): If we reach the handler, the `AuthApiKey` extractor has already validated the key; an invalid key gets a 401 before this runs.
+- [Health check endpoint](https://docs.vers.sh/api-reference/account-&-system/health-check-endpoint.md)
+- [Return current VM allocations for the authenticated organization.](https://docs.vers.sh/api-reference/account-&-system/return-current-vm-allocations-for-the-authenticated-organization.md)
+- [Get authenticated user/org info.](https://docs.vers.sh/api-reference/account-&-system/get-authenticated-userorg-info.md)
+- [Get the current status of a durable operation.](https://docs.vers.sh/api-reference/operations/get-the-current-status-of-a-durable-operation.md)
+- [Stream progress events for a durable operation.](https://docs.vers.sh/api-reference/operations/stream-progress-events-for-a-durable-operation.md)
+- [List active projects visible to the caller's organization and project grants.](https://docs.vers.sh/api-reference/projects/list-active-projects-visible-to-the-callers-organization-and-project-grants.md)
+- [Create an empty project.](https://docs.vers.sh/api-reference/projects/create-an-empty-project.md)
+- [Read one active project visible to the caller.](https://docs.vers.sh/api-reference/projects/read-one-active-project-visible-to-the-caller.md)
+- [Replace a project's core metadata.](https://docs.vers.sh/api-reference/projects/replace-a-projects-core-metadata.md)
+- [Soft-delete an empty project.](https://docs.vers.sh/api-reference/projects/soft-delete-an-empty-project.md)
+- [Review the exact project tree and resources a cascading delete would remove.](https://docs.vers.sh/api-reference/projects/review-the-exact-project-tree-and-resources-a-cascading-delete-would-remove.md)
+- [Execute a previously reviewed cascading project deletion plan.](https://docs.vers.sh/api-reference/projects/execute-a-previously-reviewed-cascading-project-deletion-plan.md)
+- [Move a project to a new parent, optionally renaming it atomically.](https://docs.vers.sh/api-reference/projects/move-a-project-to-a-new-parent-optionally-renaming-it-atomically.md)
+- [Read a project's private service identities, including sleeping computers.](https://docs.vers.sh/api-reference/projects/read-a-projects-private-service-identities-including-sleeping-computers.md)
+- [Restore a project's checkpoint set together on one node.](https://docs.vers.sh/api-reference/projects/restore-a-projects-checkpoint-set-together-on-one-node.md): Prefers the checkpoint set's source node. If no node can admit the whole set, no computers are created.
+- [List all public repositories.](https://docs.vers.sh/api-reference/repositories/list-all-public-repositories.md)
+- [Get a public repository by organization and name.](https://docs.vers.sh/api-reference/repositories/get-a-public-repository-by-organization-and-name.md): Business logic mirrors the orchestrator's former `GetPublicRepository` action: only repos flagged `is_public = TRUE` in a non-deleted org match.
+- [List tags for a public repository.](https://docs.vers.sh/api-reference/repositories/list-tags-for-a-public-repository.md)
+- [Get a public repository tag by name.](https://docs.vers.sh/api-reference/repositories/get-a-public-repository-tag-by-name.md)
+- [List repositories in the caller's organization.](https://docs.vers.sh/api-reference/repositories/list-repositories-in-the-callers-organization.md)
+- [Create a repository.](https://docs.vers.sh/api-reference/repositories/create-a-repository.md)
+- [Fork a public repository into the caller's organization.](https://docs.vers.sh/api-reference/repositories/fork-a-public-repository-into-the-callers-organization.md): Business logic mirrors the orchestrator's former `ForkRepository` action: resolve the source public ref to a commit, branch a VM from it (a storage CoW clone, so no access check is needed — the public repo layer already authorized it), commit that VM to a snapshot owned by the forker, then create (o…
+- [Get a repository by name.](https://docs.vers.sh/api-reference/repositories/get-a-repository-by-name.md)
+- [Delete a repository.](https://docs.vers.sh/api-reference/repositories/delete-a-repository.md): Business logic mirrors the orchestrator's former `DeleteRepository` action.
+- [List tags for a repository.](https://docs.vers.sh/api-reference/repositories/list-tags-for-a-repository.md): Returns the tags belonging to the caller's org for the named repository.
+- [Create a repository-scoped tag.](https://docs.vers.sh/api-reference/repositories/create-a-repository-scoped-tag.md): Business logic mirrors the orchestrator's former `CreateRepoTag` action: validate the tag name, resolve the repository, verify the caller's org owns the referenced commit, then insert the tag scoped to the repo (so it appears in `list_repo_tags`). A duplicate `(repo_id, tag_name)` is a 409.
+- [Get a repository tag by name.](https://docs.vers.sh/api-reference/repositories/get-a-repository-tag-by-name.md): Authorization: the requesting API key must belong to the org that owns the repository.
+- [Delete a repository tag.](https://docs.vers.sh/api-reference/repositories/delete-a-repository-tag.md): Business logic mirrors the orchestrator's former `DeleteRepoTag` action.
+- [Update a repository tag.](https://docs.vers.sh/api-reference/repositories/update-a-repository-tag.md): Authorization: the requesting API key must belong to the org that owns the repository. If `commit_id` is being updated, the caller's org must also own that commit.
+- [Set repository visibility.](https://docs.vers.sh/api-reference/repositories/set-repository-visibility.md)
+- [Overview](https://docs.vers.sh/shell-auth/overview.md)
+- [Initiate](https://docs.vers.sh/shell-auth/initiate.md)
+- [Verify key](https://docs.vers.sh/shell-auth/verify-key.md)
+- [Verify public key](https://docs.vers.sh/shell-auth/verify-public-key.md)
+- [Api keys](https://docs.vers.sh/shell-auth/api-keys.md)
+
+## OpenAPI Specs
+
+- [openapi](/api-reference/openapi.json)
+
+## Optional
+
+- [GitHub](https://github.com/hdresearch)
+- [Support](mailto:support@vers.sh)
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

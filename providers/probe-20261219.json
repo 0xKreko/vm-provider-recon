@@ -1,0 +1,805 @@
+[
+  {
+    "provider": "Krova Cloud",
+    "url": "https://krova.cloud",
+    "host": "krova.cloud",
+    "http_status": 200,
+    "ttfb_ms": 297.8,
+    "error": null,
+    "dns_ips": [
+      "104.21.36.246",
+      "172.67.201.101"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec  2 14:41:21 2026 GMT",
+      "not_after": "Mar  2 14:41:20 2027 GMT"
+    },
+    "rdap_registered": "2026-03-14T07:16:15.879Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=UTF-8",
+        "saved": "providers\\krova-cloud\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Styne",
+    "url": "https://styne.ai",
+    "host": "styne.ai",
+    "http_status": 200,
+    "ttfb_ms": 894.5,
+    "error": null,
+    "dns_ips": [
+      "104.21.40.103",
+      "172.67.150.183"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec 16 17:36:47 2026 GMT",
+      "not_after": "Mar 16 17:36:46 2027 GMT"
+    },
+    "rdap_registered": "2026-09-23T18:47:11.954Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "application/json"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\styne\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Pilvio",
+    "url": "https://pilvio.com",
+    "host": "pilvio.com",
+    "http_status": 200,
+    "ttfb_ms": 1880.4,
+    "error": null,
+    "dns_ips": [
+      "185.68.209.180"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec 13 21:54:59 2026 GMT",
+      "not_after": "Mar 13 21:54:58 2027 GMT"
+    },
+    "rdap_registered": "2017-10-29T18:07:18Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "RuVDS",
+    "url": "https://ruvds.com",
+    "host": "ruvds.com",
+    "http_status": 200,
+    "ttfb_ms": 1681.1,
+    "error": null,
+    "dns_ips": [
+      "186.2.163.33"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Oct 21 12:16:20 2026 GMT",
+      "not_after": "Jan 19 12:16:19 2027 GMT"
+    },
+    "rdap_registered": "2015-09-18T15:58:28Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 403,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "text/xml"
+      }
+    }
+  },
+  {
+    "provider": "Leap0",
+    "url": "https://leap0.dev",
+    "host": "leap0.dev",
+    "http_status": 200,
+    "ttfb_ms": 316.8,
+    "error": null,
+    "dns_ips": [
+      "104.21.81.24",
+      "172.67.156.117"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Nov  6 16:45:39 2026 GMT",
+      "not_after": "Feb  4 17:45:01 2027 GMT"
+    },
+    "rdap_registered": "unknown (The read operation timed out)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/sitemap.xml": {
+        "status": 404,
+        "content_type": ""
+      }
+    }
+  },
+  {
+    "provider": "Briq",
+    "url": "https://briq.cloud",
+    "host": "briq.cloud",
+    "http_status": 200,
+    "ttfb_ms": 345.8,
+    "error": null,
+    "dns_ips": [
+      "153.52.255.34"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Nov 25 08:30:34 2026 GMT",
+      "not_after": "Feb 23 08:30:33 2027 GMT"
+    },
+    "rdap_registered": "2026-09-22T13:46:12.742Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\briq\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Depot",
+    "url": "https://depot.dev",
+    "host": "depot.dev",
+    "http_status": 200,
+    "ttfb_ms": 1105.6,
+    "error": null,
+    "dns_ips": [
+      "3.168.203.117",
+      "3.168.203.36",
+      "3.168.203.42",
+      "3.168.203.69"
+    ],
+    "tls": {
+      "issuer_o": "Amazon",
+      "not_before": "Dec  6 15:25:45 2026 GMT",
+      "not_after": "Jun 22 16:25:45 2027 GMT"
+    },
+    "rdap_registered": "2020-12-12T13:29:39.840Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 301,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\depot\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Blacksmith",
+    "url": "https://www.blacksmith.sh",
+    "host": "www.blacksmith.sh",
+    "http_status": 200,
+    "ttfb_ms": 173.4,
+    "error": null,
+    "dns_ips": [
+      "66.33.60.130",
+      "76.76.21.61"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec 11 20:21:31 2026 GMT",
+      "not_after": "Mar 11 20:21:30 2027 GMT"
+    },
+    "rdap_registered": "unknown (HTTP 404)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Runzivo",
+    "url": "https://runzivo.dev",
+    "host": "runzivo.dev",
+    "http_status": 200,
+    "ttfb_ms": 1068.9,
+    "error": null,
+    "dns_ips": [
+      "23.229.49.94"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Nov 17 05:00:47 2026 GMT",
+      "not_after": "Feb 15 05:00:46 2027 GMT"
+    },
+    "rdap_registered": "2026-09-12T21:01:36.595Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\runzivo\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "text/xml; charset=utf-8"
+      }
+    }
+  },
+  {
+    "provider": "Promigence",
+    "url": "https://promigence.ai",
+    "host": "promigence.ai",
+    "http_status": 200,
+    "ttfb_ms": 1073.4,
+    "error": null,
+    "dns_ips": [
+      "18.154.7.116",
+      "18.154.7.24",
+      "18.154.7.75",
+      "18.154.7.92"
+    ],
+    "tls": {
+      "issuer_o": "Amazon",
+      "not_before": "Nov  8 11:14:39 2026 GMT",
+      "not_after": "May 25 12:14:39 2027 GMT"
+    },
+    "rdap_registered": "2025-06-09T10:03:07.853Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "application/json"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain",
+        "saved": "providers\\promigence\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "is*hosting",
+    "url": "https://ishosting.com",
+    "host": "ishosting.com",
+    "http_status": 200,
+    "ttfb_ms": 1348.8,
+    "error": null,
+    "dns_ips": [
+      "172.66.41.13",
+      "172.66.42.243"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Oct 22 14:32:20 2026 GMT",
+      "not_after": "Jan 20 15:32:15 2027 GMT"
+    },
+    "rdap_registered": "2004-12-19T19:15:38Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/markdown; charset=UTF-8",
+        "saved": "providers\\is-hosting\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": ""
+      }
+    }
+  },
+  {
+    "provider": "PrivateByte",
+    "url": "https://privatebyte.com",
+    "host": "privatebyte.com",
+    "http_status": 200,
+    "ttfb_ms": 161.7,
+    "error": null,
+    "dns_ips": [
+      "104.21.82.106",
+      "172.67.156.95"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Nov  3 04:49:12 2026 GMT",
+      "not_after": "Feb  1 05:47:37 2027 GMT"
+    },
+    "rdap_registered": "2015-07-25T01:29:13Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 403,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain",
+        "saved": "providers\\privatebyte\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "text/xml"
+      }
+    }
+  },
+  {
+    "provider": "InstaBox",
+    "url": "https://instabox.sh",
+    "host": "instabox.sh",
+    "http_status": 200,
+    "ttfb_ms": 467.2,
+    "error": null,
+    "dns_ips": [
+      "76.76.21.21"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec 13 07:01:11 2026 GMT",
+      "not_after": "Mar 13 07:01:10 2027 GMT"
+    },
+    "rdap_registered": "unknown (HTTP 404)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "application/json"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\instabox\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml; charset=utf-8"
+      }
+    }
+  },
+  {
+    "provider": "Vers",
+    "url": "https://vers.sh",
+    "host": "vers.sh",
+    "http_status": 200,
+    "ttfb_ms": 980.9,
+    "error": null,
+    "dns_ips": [
+      "216.198.79.193"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec 17 21:40:54 2026 GMT",
+      "not_after": "Mar 17 21:40:53 2027 GMT"
+    },
+    "rdap_registered": "unknown (HTTP 404)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\vers\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 404,
+        "content_type": ""
+      }
+    }
+  },
+  {
+    "provider": "Box by Simular",
+    "url": "https://box.simular.ai",
+    "host": "box.simular.ai",
+    "http_status": 200,
+    "ttfb_ms": 376.1,
+    "error": null,
+    "dns_ips": [
+      "130.211.45.202"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Oct 31 11:14:57 2026 GMT",
+      "not_after": "Jan 29 12:03:48 2027 GMT"
+    },
+    "rdap_registered": "2021-03-29T06:23:09Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\box-by-simular\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "text/xml"
+      }
+    }
+  },
+  {
+    "provider": "Isorun",
+    "url": "https://isorun.ai",
+    "host": "isorun.ai",
+    "http_status": 200,
+    "ttfb_ms": 190.7,
+    "error": null,
+    "dns_ips": [
+      "172.66.40.221",
+      "172.66.43.35"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Dec  6 06:53:39 2026 GMT",
+      "not_after": "Mar  6 07:53:36 2027 GMT"
+    },
+    "rdap_registered": "2026-04-05T06:12:46.345Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Namespace",
+    "url": "https://namespace.so",
+    "host": "namespace.so",
+    "http_status": 200,
+    "ttfb_ms": 206.3,
+    "error": null,
+    "dns_ips": [
+      "76.76.21.21"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Nov  1 01:23:47 2026 GMT",
+      "not_after": "Jan 30 01:23:46 2027 GMT"
+    },
+    "rdap_registered": "unknown (HTTP 404)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\namespace\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Novita AI Sandbox",
+    "url": "https://novita.ai/sandbox",
+    "host": "novita.ai",
+    "http_status": 200,
+    "ttfb_ms": 1113.0,
+    "error": null,
+    "dns_ips": [
+      "76.76.21.21"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Nov 24 00:12:58 2026 GMT",
+      "not_after": "Feb 22 00:12:57 2027 GMT"
+    },
+    "rdap_registered": "2023-09-18T06:06:47Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "application/openapi+json; charset=utf-8"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/markdown; charset=utf-8",
+        "saved": "providers\\novita-ai-sandbox\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml; charset=utf-8"
+      }
+    }
+  },
+  {
+    "provider": "VoidRun",
+    "url": "https://void-run.com",
+    "host": "void-run.com",
+    "http_status": 200,
+    "ttfb_ms": 764.2,
+    "error": null,
+    "dns_ips": [
+      "104.21.21.46",
+      "172.67.196.103"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Dec  6 15:28:07 2026 GMT",
+      "not_after": "Mar  6 16:26:42 2027 GMT"
+    },
+    "rdap_registered": "2026-02-14T12:29:42Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=UTF-8",
+        "saved": "providers\\voidrun\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Smol Machines",
+    "url": "https://smolmachines.com",
+    "host": "smolmachines.com",
+    "http_status": 200,
+    "ttfb_ms": 380.5,
+    "error": null,
+    "dns_ips": [
+      "104.21.76.162",
+      "172.67.197.119"
+    ],
+    "tls": {
+      "issuer_o": "Google Trust Services",
+      "not_before": "Dec  7 15:33:48 2026 GMT",
+      "not_after": "Mar  7 16:31:25 2027 GMT"
+    },
+    "rdap_registered": "2025-12-18T11:00:40Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "application/json"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\smol-machines\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "text/xml; charset=utf-8"
+      }
+    }
+  },
+  {
+    "provider": "Boxes.dev",
+    "url": "https://boxes.dev",
+    "host": "boxes.dev",
+    "http_status": 200,
+    "ttfb_ms": 195.1,
+    "error": null,
+    "dns_ips": [
+      "216.150.1.1"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Dec 16 13:34:27 2026 GMT",
+      "not_after": "Mar 16 13:34:26 2027 GMT"
+    },
+    "rdap_registered": "2026-01-14T22:18:21.666Z",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "/openapi.json": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\boxes-dev\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  },
+  {
+    "provider": "Zo Computer",
+    "url": "https://zo.computer",
+    "host": "zo.computer",
+    "http_status": 200,
+    "ttfb_ms": 868.7,
+    "error": null,
+    "dns_ips": [
+      "64.239.109.1",
+      "64.239.123.1"
+    ],
+    "tls": {
+      "issuer_o": "Let's Encrypt",
+      "not_before": "Oct 25 10:19:42 2026 GMT",
+      "not_after": "Jan 23 10:19:41 2027 GMT"
+    },
+    "rdap_registered": "unknown (The read operation timed out)",
+    "endpoints": {
+      "/.well-known/": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/openapi.json": {
+        "status": 404,
+        "content_type": ""
+      },
+      "/llms.txt": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "saved": "providers\\zo-computer\\llms-20261219.md"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "content_type": "application/xml"
+      }
+    }
+  }
+]

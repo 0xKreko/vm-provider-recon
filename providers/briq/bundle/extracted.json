@@ -1,0 +1,202 @@
+{
+  "provider": "Briq",
+  "slug": "briq",
+  "pages_fetched": [
+    {
+      "url": "https://briq.cloud/",
+      "file": "page_1.html",
+      "bytes": 2203
+    },
+    {
+      "url": "https://briq.cloud/pricing",
+      "file": "page_2.html",
+      "bytes": 1512
+    },
+    {
+      "url": "https://briq.cloud/docs",
+      "file": "page_3.html",
+      "bytes": 2750
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://briq.cloud/llms.txt",
+      "file": "providers\\briq\\docs\\llms.txt",
+      "bytes": 17549
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 8,
+    "specs": 13,
+    "limits": 1,
+    "card_kyc_auth": 3,
+    "api_endpoints": 3
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "q.cloud/ > Cloud sandboxes and services for builders and agents. Run code, databases and apps on isolated microVMs, hosted in the EU by default through the CLI, API or MCP. Billed per second. ## Connect - CLI: `npm install -g @briq-cloud/cli`, then `briq login` and `briq run sandbox`. Sign in through the browser; MCP setup is not required - API keys: sign in at https:"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": ".json - MCP server (streamable HTTP): https://api.briq.cloud/mcp. Connect an MCP client and sign in through the browser, or use an API key ## Plans Every new team starts on Hobby, free, with credits to try briq. Usage is billed per second; a sleeping briq is not billed. The numbers below are the live plan limits. | | Hobby | Pro | Team | | --- | --- | --- | ---"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "i.briq.cloud/mcp. Connect an MCP client and sign in through the browser, or use an API key ## Plans Every new team starts on Hobby, free, with credits to try briq. Usage is billed per second; a sleeping briq is not billed. The numbers below are the live plan limits. | | Hobby | Pro | Team | | --- | --- | --- | --- | | Price | Free | €20 / month | €100 / month | | Incl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "r use an API key ## Plans Every new team starts on Hobby, free, with credits to try briq. Usage is billed per second; a sleeping briq is not billed. The numbers below are the live plan limits. | | Hobby | Pro | Team | | --- | --- | --- | --- | | Price | Free | €20 / month | €100 / month | | Included | No monthly fee | €20 of usage included every month | €100 of"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ts to try briq. Usage is billed per second; a sleeping briq is not billed. The numbers below are the live plan limits. | | Hobby | Pro | Team | | --- | --- | --- | --- | | Price | Free | €20 / month | €100 / month | | Included | No monthly fee | €20 of usage included every month | €100 of usage included every month | | Sandboxes & services at once | 5 | 50 | 200"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "# Pricing URL: https://briq.cloud/pricing > Per-second pricing for sandboxes and services, three plans, and free credits for every new account. Every new account starts on Hobby with €10 of credits, no card. Usage is billed per second in euro. A sleeping briq is not billed for compute. Paid"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "per second",
+        "snippet": "Per-second pricing for sandboxes and services, three plans, and free credits for every new account. Every new account starts on Hobby with €10 of credits, no card. Usage is billed per second in euro. A sleeping briq is not billed for compute. Paid plans include their monthly price in usage. Prices exclude VAT. ## Plans | | Hobby | Pro | Team | | --- | --- | --- | ---"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "sleeping briq is not billed for compute. Paid plans include their monthly price in usage. Prices exclude VAT. ## Plans | | Hobby | Pro | Team | | --- | --- | --- | --- | | Price | Free | €20 / month | €100 / month | | Included | No monthly fee | €20 of usage included every month | €100 of usage included every month | | Sandboxes & services at once | 5 | 50 | 200"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "0 / month | €100 / month | | Included | No monthly fee | €20 of usage included every month | €100 of usage included every month | | Sandboxes & services at once | 5 | 50 | 200 | | Memory across live briqs | 16 GB | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | |"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ncluded | No monthly fee | €20 of usage included every month | €100 of usage included every month | | Sandboxes & services at once | 5 | 50 | 200 | | Memory across live briqs | 16 GB | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | | Disk held | 10 GB | 250 G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "| No monthly fee | €20 of usage included every month | €100 of usage included every month | | Sandboxes & services at once | 5 | 50 | 200 | | Memory across live briqs | 16 GB | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | | Disk held | 10 GB | 250 GB | 5 TB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "hly fee | €20 of usage included every month | €100 of usage included every month | | Sandboxes & services at once | 5 | 50 | 200 | | Memory across live briqs | 16 GB | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | | Disk held | 10 GB | 250 GB | 5 TB | | Alwa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Disk",
+        "snippet": "across live briqs | 16 GB | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | | Disk held | 10 GB | 250 GB | 5 TB | | Always-on briqs | no | yes | yes | | Pay as you go | With a card | yes | yes | ## Read more - [What is briq](https://briq.cloud/docs.md): what you"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "qs | 16 GB | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | | Disk held | 10 GB | 250 GB | 5 TB | | Always-on briqs | no | yes | yes | | Pay as you go | With a card | yes | yes | ## Read more - [What is briq](https://briq.cloud/docs.md): what you get and how"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "B | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | | Disk held | 10 GB | 250 GB | 5 TB | | Always-on briqs | no | yes | yes | | Pay as you go | With a card | yes | yes | ## Read more - [What is briq](https://briq.cloud/docs.md): what you get and how to start"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "size | Every briq size | | Disk held | 10 GB | 250 GB | 5 TB | | Always-on briqs | no | yes | yes | | Pay as you go | With a card | yes | yes | ## Price per hour by size | Size | vCPU | RAM | Per hour | | --- | --- | --- | --- | | `pico` | shared 0.25 | 128 MB | €0.003 | | `micro` | shared 0.5 | 256 MB | €0.004 | | `nano` | shared 1 | 512 MB | €0.006 | | `small"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "Every briq size | | Disk held | 10 GB | 250 GB | 5 TB | | Always-on briqs | no | yes | yes | | Pay as you go | With a card | yes | yes | ## Price per hour by size | Size | vCPU | RAM | Per hour | | --- | --- | --- | --- | | `pico` | shared 0.25 | 128 MB | €0.003 | | `micro` | shared 0.5 | 256 MB | €0.004 | | `nano` | shared 1 | 512 MB | €0.006 | | `small` | sh"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "| | --- | --- | --- | --- | | `pico` | shared 0.25 | 128 MB | €0.003 | | `micro` | shared 0.5 | 256 MB | €0.004 | | `nano` | shared 1 | 512 MB | €0.006 | | `small` | shared 1 | 2 GB | €0.016 | | `medium` | shared 2 | 4 GB | €0.03 | | `large` | shared 4 | 8 GB | €0.058 | | `xlarge` (Pro) | shared 8 | 16 GB | €0.12 | Size availability depends on the environment"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "shared 0.25 | 128 MB | €0.003 | | `micro` | shared 0.5 | 256 MB | €0.004 | | `nano` | shared 1 | 512 MB | €0.006 | | `small` | shared 1 | 2 GB | €0.016 | | `medium` | shared 2 | 4 GB | €0.03 | | `large` | shared 4 | 8 GB | €0.058 | | `xlarge` (Pro) | shared 8 | 16 GB | €0.12 | Size availability depends on the environment. Read `briq_quota` before choosing pico"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "ro` | shared 0.5 | 256 MB | €0.004 | | `nano` | shared 1 | 512 MB | €0.006 | | `small` | shared 1 | 2 GB | €0.016 | | `medium` | shared 2 | 4 GB | €0.03 | | `large` | shared 4 | 8 GB | €0.058 | | `xlarge` (Pro) | shared 8 | 16 GB | €0.12 | Size availability depends on the environment. Read `briq_quota` before choosing pico or micro. More: [Cost](https://briq.c"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "shared 1 | 512 MB | €0.006 | | `small` | shared 1 | 2 GB | €0.016 | | `medium` | shared 2 | 4 GB | €0.03 | | `large` | shared 4 | 8 GB | €0.058 | | `xlarge` (Pro) | shared 8 | 16 GB | €0.12 | Size availability depends on the environment. Read `briq_quota` before choosing pico or micro. More: [Cost](https://briq.cloud/docs/cost.md) covers credits, pay as you g"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_3.html:plain",
+        "match": "sleep",
+        "snippet": "region a team prefers. See [regions](https://briq.cloud/docs/regions). A private network per [stack](https://briq.cloud/docs/concepts/stack). * **Per-second billing**: briqs go to sleep when nothing uses them and wake on the next use, and a sleeping briq is not billed. See [Cost](https://briq.cloud/docs/cost). ## Get started Follow the [Quickstart](https://briq.c"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_2.html:plain",
+        "match": "no card",
+        "snippet": "s://briq.cloud/pricing > Per-second pricing for sandboxes and services, three plans, and free credits for every new account. Every new account starts on Hobby with €10 of credits, no card. Usage is billed per second in euro. A sleeping briq is not billed for compute. Paid plans include their monthly price in usage. Prices exclude VAT. ## Plans | | Hobby | Pro | Tea"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "region",
+        "snippet": ", concurrency limits, allowed sizes and registries per agent. Every response carries `costCentsSoFar` and `sleepsAt`. * **Regions**: Firecracker microVMs in Paris by default, in a region a team prefers. See [regions](https://briq.cloud/docs/regions). A private network per [stack](https://briq.cloud/docs/concepts/stack). * **Per-second billing**: briqs go to sleep"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "billing",
+        "snippet": "Paris by default, in a region a team prefers. See [regions](https://briq.cloud/docs/regions). A private network per [stack](https://briq.cloud/docs/concepts/stack). * **Per-second billing**: briqs go to sleep when nothing uses them and wake on the next use, and a sleeping briq is not billed. See [Cost](https://briq.cloud/docs/cost). ## Get started Follow the [Quick"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "https://api.briq.cloud/v1,",
+        "snippet": "n at https://briq.cloud/sign-in?next=%2Fkeys and create a key on the dashboard's API keys page. Set `BRIQ_API_KEY` for scripts and CI, or send `Authorization: Bearer ` - REST API: https://api.briq.cloud/v1, OpenAPI document at https://api.briq.cloud/v1/openapi.json - MCP server (streamable HTTP): https://api.briq.cloud/mcp. Connect an MCP client and sign in through the browser, or us"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "https://api.briq.cloud/v1/openapi.json",
+        "snippet": "d create a key on the dashboard's API keys page. Set `BRIQ_API_KEY` for scripts and CI, or send `Authorization: Bearer ` - REST API: https://api.briq.cloud/v1, OpenAPI document at https://api.briq.cloud/v1/openapi.json - MCP server (streamable HTTP): https://api.briq.cloud/mcp. Connect an MCP client and sign in through the browser, or use an API key ## Plans Every new team starts on Hobby, free,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "https://api.briq.cloud/mcp.",
+        "snippet": "scripts and CI, or send `Authorization: Bearer ` - REST API: https://api.briq.cloud/v1, OpenAPI document at https://api.briq.cloud/v1/openapi.json - MCP server (streamable HTTP): https://api.briq.cloud/mcp. Connect an MCP client and sign in through the browser, or use an API key ## Plans Every new team starts on Hobby, free, with credits to try briq. Usage is billed per second; a sle"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://briq.cloud/",
+      "text": "# Cloud sandboxes for your agents URL: https://briq.cloud/ > Cloud sandboxes and services for builders and agents. Run code, databases and apps on isolated microVMs, hosted in the EU by default through the CLI, API or MCP. Billed per second. ## Connect - CLI: `npm install -g @briq-cloud/cli`, then `briq login` and `briq run sandbox`. Sign in through the browser; MCP setup is not required - API keys: sign in at https://briq.cloud/sign-in?next=%2Fkeys and create a key on the dashboard's API keys page. Set `BRIQ_API_KEY` for scripts and CI, or send `Authorization: Bearer ` - REST API: https://api.briq.cloud/v1, OpenAPI document at https://api.briq.cloud/v1/openapi.json - MCP server (streamable HTTP): https://api.briq.cloud/mcp. Connect an MCP client and sign in through the browser, or use an API key ## Plans Every new team starts on Hobby, free, with credits to try briq. Usage is billed per second; a sleeping briq is not billed. The numbers below are the live plan limits. | | Hobby | Pro | Team | | --- | --- | --- | --- | | Price | Free | €20 / month | €100 / month | | Included | No monthly fee | €20 of usage included every month | €100 of usage included every month | | Sandboxes & services at once | 5 | 50 | 200 | | Memory across live briqs | 16 GB | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | | Disk held | 10 GB | 250 GB | 5 TB | | Always-on briqs | no | yes | yes | | Pay as you go | With a card | yes | yes | ## Read more - [What is briq](https://briq.cloud/docs.md): what you get and how to start - [Quickstart](https://briq.cloud/docs/getting-started.md): a sandbox, an API key or an MCP connection - [Cost](https://briq.cloud/docs/cost.md): per-second pricing, credits and pay as you go - [Cookbook](https://briq.cloud/cookbook.md): every recipe, with its fields and outputs - [Security](https://briq.cloud/docs/security.md): isolation, what briq stores, disclosure - [llms.txt](https://briq.cloud/llms.txt): every page as Markdown; the whole site in one file is [llms-full.txt](https://briq.cloud/llms-full.txt) Contact: hello@briq.cloud"
+    },
+    {
+      "url": "https://briq.cloud/pricing",
+      "text": "# Pricing URL: https://briq.cloud/pricing > Per-second pricing for sandboxes and services, three plans, and free credits for every new account. Every new account starts on Hobby with €10 of credits, no card. Usage is billed per second in euro. A sleeping briq is not billed for compute. Paid plans include their monthly price in usage. Prices exclude VAT. ## Plans | | Hobby | Pro | Team | | --- | --- | --- | --- | | Price | Free | €20 / month | €100 / month | | Included | No monthly fee | €20 of usage included every month | €100 of usage included every month | | Sandboxes & services at once | 5 | 50 | 200 | | Memory across live briqs | 16 GB | 80 GB | 256 GB | | Members per team | Just you | 5 | 20 | | Briq sizes | pico, micro, nano, small, medium briqs | Every briq size | Every briq size | | Disk held | 10 GB | 250 GB | 5 TB | | Always-on briqs | no | yes | yes | | Pay as you go | With a card | yes | yes | ## Price per hour by size | Size | vCPU | RAM | Per hour | | --- | --- | --- | --- | | `pico` | shared 0.25 | 128 MB | €0.003 | | `micro` | shared 0.5 | 256 MB | €0.004 | | `nano` | shared 1 | 512 MB | €0.006 | | `small` | shared 1 | 2 GB | €0.016 | | `medium` | shared 2 | 4 GB | €0.03 | | `large` | shared 4 | 8 GB | €0.058 | | `xlarge` (Pro) | shared 8 | 16 GB | €0.12 | Size availability depends on the environment. Read `briq_quota` before choosing pico or micro. More: [Cost](https://briq.cloud/docs/cost.md) covers credits, pay as you go and currency."
+    },
+    {
+      "url": "https://briq.cloud/docs",
+      "text": "# What is briq URL: https://briq.cloud/docs > Isolated cloud sandboxes and services, from your terminal, application or MCP client. briq runs sandboxes and services on isolated cloud microVMs. Start a Linux sandbox for code, tests, and builds, or run a database and any OCI image beside it. Use the CLI, REST API, or MCP. ```bash npm install -g @briq-cloud/cli briq login briq run sandbox ``` ## What you get * **Any OCI image** from a public registry: `postgres:16`, `redis:7-alpine`, `ghcr.io/you/api:sha-abc`. * **Recipes**: ready-made stacks (`postgres`, `redis`, more in the [cookbook](https://briq.cloud/cookbook)) that return connection strings. * **A sandbox**: a microVM with Python, Node, git and a shell, where the agent runs scripts, tests and builds, and reads the output ([sandbox](https://briq.cloud/cookbook/sandbox), [guide](https://briq.cloud/docs/guides/run-code-in-a-sandbox)). * **CLI, REST API, and MCP**: sign in with `briq login`, create an API key in the dashboard, or connect Claude Code, Cursor, VS Code, Codex, Claude, Gemini CLI, or OpenCode through MCP. * **Guardrails**: spend caps, concurrency limits, allowed sizes and registries per agent. Every response carries `costCentsSoFar` and `sleepsAt`. * **Regions**: Firecracker microVMs in Paris by default, in a region a team prefers. See [regions](https://briq.cloud/docs/regions). A private network per [stack](https://briq.cloud/docs/concepts/stack). * **Per-second billing**: briqs go to sleep when nothing uses them and wake on the next use, and a sleeping briq is not billed. See [Cost](https://briq.cloud/docs/cost). ## Get started Follow the [Quickstart](https://briq.cloud/docs/getting-started) for a sandbox, an API key, or an MCP connection. The [CLI reference](https://briq.cloud/docs/cli) covers terminal commands. [Clients](https://briq.cloud/docs/setup/clients) covers MCP setup. ## Next * [Concepts](https://briq.cloud/docs/concepts/briq): briqs, stacks, recipes, [secrets](https://briq.cloud/docs/concepts/secrets), agents, lifecycle. * [Cost](https://briq.cloud/docs/cost): what a briq costs, and how the bill follows what runs. * [MCP tools](https://briq.cloud/docs/mcp/tools): every tool, with an example. * [Cookbook](https://briq.cloud/cookbook): every recipe, with its fields, outputs and calls. * [Security](https://briq.cloud/docs/security): isolation, what briq stores, disclosure. ## For agents Every page here and in the cookbook is also Markdown: add `.md` to its URL ([`/docs/concepts/fork.md`](https://briq.cloud/docs/concepts/fork.md)) or send `Accept: text/markdown`. [`/llms.txt`](https://briq.cloud/llms.txt) indexes them; [`/llms-full.txt`](https://briq.cloud/llms-full.txt) is the whole site in one file."
+    }
+  ]
+}

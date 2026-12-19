@@ -1,0 +1,353 @@
+# Namespace Documentation
+
+- [Namespace Documentation](https://namespace.so/docs/index.md)
+- [Accelerate your GitHub Actions with Namespace](https://namespace.so/docs/solutions/github-actions/index.md)
+- [Caching in GitHub Actions](https://namespace.so/docs/solutions/github-actions/caching/index.md)
+- [Container Images](https://namespace.so/docs/solutions/github-actions/caching/container-images.md)
+- [Git Checkouts](https://namespace.so/docs/solutions/github-actions/caching/git-checkouts.md)
+- [Toolchains](https://namespace.so/docs/solutions/github-actions/caching/toolchains.md)
+- [Actions](https://namespace.so/docs/solutions/github-actions/caching/actions.md)
+- [Build System Integrations](https://namespace.so/docs/solutions/github-actions/caching/build-systems.md)
+- [Troubleshooting cache volumes](https://namespace.so/docs/solutions/github-actions/caching/troubleshooting.md)
+- [Fast repository checkouts with Git snapshots](https://namespace.so/docs/solutions/github-actions/git-snapshots.md)
+- [Optimizing Docker build performance](https://namespace.so/docs/solutions/github-actions/docker-builds.md)
+- [Custom base images for GitHub Actions](https://namespace.so/docs/solutions/github-actions/custom-base-images/index.md)
+- [Debugging GitHub Actions](https://namespace.so/docs/solutions/github-actions/debugging/index.md)
+- [Interactive Access](https://namespace.so/docs/solutions/github-actions/debugging/interactive-access.md)
+- [Remote Display](https://namespace.so/docs/solutions/github-actions/debugging/remote-display.md)
+- [Performance Metrics](https://namespace.so/docs/solutions/github-actions/debugging/performance-metrics.md)
+- [Advanced Logging](https://namespace.so/docs/solutions/github-actions/debugging/logging.md)
+- [Out of memory (OOM) detection](https://namespace.so/docs/solutions/github-actions/debugging/oom-detection.md)
+- [Crash Dumps](https://namespace.so/docs/solutions/github-actions/debugging/crash-dumps.md)
+- [Queue Time](https://namespace.so/docs/solutions/github-actions/debugging/queue-time.md)
+- [Runner Controls](https://namespace.so/docs/solutions/github-actions/runner-controls.md)
+- [Concurrent runners](https://namespace.so/docs/solutions/github-actions/runner-controls/concurrent-runners.md)
+- [Job Ordering & Priority](https://namespace.so/docs/solutions/github-actions/runner-controls/job-ordering.md)
+- [Privileged Workflows](https://namespace.so/docs/solutions/github-actions/runner-controls/privileged-workflows.md)
+- [Landlock](https://namespace.so/docs/solutions/github-actions/runner-controls/landlock.md)
+- [Swap Space](https://namespace.so/docs/solutions/github-actions/runner-controls/swap.md)
+- [Tailscale](https://namespace.so/docs/solutions/github-actions/runner-controls/tailscale.md)
+- [Access Levels](https://namespace.so/docs/solutions/github-actions/runner-controls/access-levels.md)
+- [Running jobs in containers](https://namespace.so/docs/solutions/github-actions/runner-controls/containerized-jobs.md)
+- [Optimizing Usage](https://namespace.so/docs/solutions/github-actions/optimizing-usage.md)
+- [Runner Labels](https://namespace.so/docs/reference/github-actions/runner-configuration.md)
+- [nscloud-setup](https://namespace.so/docs/reference/github-actions/nscloud-setup.md)
+- [nscloud-setup-buildx-action](https://namespace.so/docs/reference/github-actions/nscloud-setup-buildx-action.md)
+- [nscloud-cluster-action](https://namespace.so/docs/reference/github-actions/nscloud-cluster-action.md)
+- [nscloud-cache-action](https://namespace.so/docs/reference/github-actions/nscloud-cache-action.md)
+- [nscloud-checkout-action](https://namespace.so/docs/reference/github-actions/nscloud-checkout-action.md)
+- [nscloud-expose-kubernetes-action](https://namespace.so/docs/reference/github-actions/nscloud-expose-kubernetes-action.md)
+- [breakpoint-action](https://namespace.so/docs/reference/github-actions/breakpoint.md)
+- [upload-artifact](https://namespace.so/docs/reference/github-actions/upload-artifact.md)
+- [download-artifact](https://namespace.so/docs/reference/github-actions/download-artifact.md)
+- [setup-turbocache](https://namespace.so/docs/reference/github-actions/setup-turbocache.md)
+- [Spin up your first Devbox](https://namespace.so/docs/devbox/index.md): Devboxes are Linux, macOS, and Windows machines in the cloud, built for coding agents.
+- [Devbox lifecycle](https://namespace.so/docs/devbox/lifecycle.md): Create, stop, and delete the cloud machine your agent works in.
+- [Persistence](https://namespace.so/docs/devbox/persistence.md): What a Devbox keeps when it stops, its snapshots, and ephemeral Devboxes.
+- [Run commands](https://namespace.so/docs/devbox/exec.md): Run commands in a Devbox, wait for the result or run them in the background, and read their output later.
+- [Filesystem](https://namespace.so/docs/devbox/files.md): Copy files to and from a Devbox, and work with them in place.
+- [Sessions](https://namespace.so/docs/devbox/sessions.md): Keep a shell running on a Devbox after you disconnect, and come back to it later.
+- [Services](https://namespace.so/docs/devbox/services.md): Run a process that starts with the Devbox and restarts when it fails.
+- [Long running tasks](https://namespace.so/docs/devbox/long-running-tasks.md): Keep a Devbox awake while your agent works through a long task.
+- [Shareable URLs](https://namespace.so/docs/devbox/url.md): Open an HTTP server running on a Devbox in your browser through a devbox.so URL.
+- [Labels](https://namespace.so/docs/devbox/labels.md): Label Devboxes by agent run, team, or task, and find them again later.
+- [Pools](https://namespace.so/docs/devbox/pools.md): Let your agent reuse a Devbox from an earlier task instead of starting a fresh one each time.
+- [Remote desktop](https://namespace.so/docs/devbox/remote-desktop.md): Open the desktop of a macOS or Windows Devbox and use it from your machine.
+- [Computer use](https://namespace.so/docs/devbox/computer-use.md): Let your agent see and use the desktop of a Devbox: capture the screen, click, and type.
+- [Open IDE](https://namespace.so/docs/devbox/ides.md): Open a Devbox in VS Code, Cursor, Zed, JetBrains, or another editor over SSH.
+- [Blueprints](https://namespace.so/docs/devbox/blueprint.md): Save a Devbox setup once, so every Devbox you or your agent create starts the same way.
+- [Custom images](https://namespace.so/docs/devbox/images.md): Build your toolchain into an image once, so every Devbox starts with it installed.
+- [Repositories](https://namespace.so/docs/devbox/repositories.md): Check out your code when a Devbox is created, so your agent starts with the repository in place.
+- [Secrets](https://namespace.so/docs/devbox/secrets.md): Give a Devbox API keys and tokens without putting them in code, prompts, or spec files.
+- [Federated access](https://namespace.so/docs/devbox/federated-access.md): Let a Devbox reach AWS, GCP, or any OIDC service with short-lived credentials instead of stored keys.
+- [Caching](https://namespace.so/docs/devbox/caching.md): Share build caches across Devboxes so your agent doesn't rebuild from scratch.
+- [SSH](https://namespace.so/docs/devbox/ssh.md): Step inside a Devbox to check your agent's work or debug by hand.
+- [Metrics](https://namespace.so/docs/devbox/metrics.md): Check the CPU, memory, I/O, and disk usage of a running Devbox.
+- [Logs](https://namespace.so/docs/devbox/logs.md): See what your agent's commands printed, why a service failed, and what the machine logged around it.
+- [Amp Orbs](https://namespace.so/docs/integrations/amp.md): Run Amp self-hosted orbs on Namespace Devboxes.
+- [Claude Managed Agents](https://namespace.so/docs/integrations/claude.md)
+- [Cursor Cloud Agents](https://namespace.so/docs/integrations/cursor.md)
+- [Devin on Devboxes](https://namespace.so/docs/integrations/devin.md)
+- [Build your own Devbox integration](https://namespace.so/docs/integrations/custom.md): Create and manage Devboxes from your own service with workload identity federation.
+- [Speed up your Bazel builds with Namespace](https://namespace.so/docs/bazel/index.md)
+- [Bazel cache](https://namespace.so/docs/bazel/cache.md)
+- [Bazel Remote Execution](https://namespace.so/docs/bazel/execution.md)
+- [Bazel observability](https://namespace.so/docs/bazel/observability.md)
+- [Speed up your Docker Builds with Namespace](https://namespace.so/docs/solutions/docker-builders/index.md)
+- [Named Builders](https://namespace.so/docs/solutions/docker-builders/named-builders.md): Select a named remote Docker builder and configure its CPU and memory.
+- [Container Registry](https://namespace.so/docs/solutions/docker-builders/registry.md)
+- [Docker Build Observability](https://namespace.so/docs/solutions/docker-builders/tracing-and-logs.md)
+- [Run Buildkite Jobs on Namespace](https://namespace.so/docs/solutions/buildkite-agents/index.md)
+- [Managing Buildkite Queues](https://namespace.so/docs/solutions/buildkite-agents/managing-queues.md)
+- [Configure Buildkite Agents](https://namespace.so/docs/solutions/buildkite-agents/configuration.md)
+- [Fast repository checkouts with Git snapshots](https://namespace.so/docs/solutions/buildkite-agents/git-snapshots.md)
+- [Compute Platform](https://namespace.so/docs/architecture/compute/index.md)
+- [Linux](https://namespace.so/docs/architecture/compute/linux.md)
+- [macOS](https://namespace.so/docs/architecture/compute/macos.md)
+- [Windows](https://namespace.so/docs/architecture/compute/windows.md)
+- [Observability](https://namespace.so/docs/architecture/compute/observability.md)
+- [SSH / Remote Display with Namespace Compute](https://namespace.so/docs/architecture/compute/ssh-remote-display.md)
+- [Machine Shapes](https://namespace.so/docs/architecture/compute/machine-shapes.md)
+- [Resource Limits](https://namespace.so/docs/architecture/compute/resource-limits.md)
+- [Storage](https://namespace.so/docs/architecture/storage/index.md)
+- [Cache Volumes](https://namespace.so/docs/architecture/storage/cache-volumes.md)
+- [Container Registry](https://namespace.so/docs/architecture/storage/container-registry.md)
+- [Artifact Storage](https://namespace.so/docs/architecture/storage/artifact-storage.md)
+- [Secrets](https://namespace.so/docs/architecture/storage/secrets.md)
+- [Networking](https://namespace.so/docs/architecture/networking/index.md)
+- [Ingress](https://namespace.so/docs/architecture/networking/ingress.md)
+- [Network Performance Optimizations](https://namespace.so/docs/architecture/networking/performance.md)
+- [Network Security](https://namespace.so/docs/architecture/networking/security.md)
+- [Egress policies](https://namespace.so/docs/security/egress-policy.md)
+- [Workspaces](https://namespace.so/docs/workspaces/index.md)
+- [Workspace Access Controls](https://namespace.so/docs/workspaces/access.md)
+- [Billing & Included Amounts](https://namespace.so/docs/workspaces/billing-and-limits.md)
+- [Data Residency for Workspaces](https://namespace.so/docs/workspaces/data-residency.md)
+- [Security & Compliance](https://namespace.so/docs/workspaces/security.md)
+- [Audit Logs](https://namespace.so/docs/security/auditlog.md)
+- [Permissions](https://namespace.so/docs/security/permissions.md)
+- [Workload identity](https://namespace.so/docs/security/workload-identity.md): Short-lived, post-quantum credentials that prove which instance a request came from.
+- [Workload Federation](https://namespace.so/docs/federation/index.md)
+- [Workload Federation with AWS](https://namespace.so/docs/federation/aws.md)
+- [Workload Federation with GCP](https://namespace.so/docs/federation/gcp.md)
+- [Workload Federation with OpenID Connect](https://namespace.so/docs/federation/openid.md)
+- [Identity Federation with GitHub Actions](https://namespace.so/docs/federation/github-actions.md)
+- [Identity Federation with CircleCI](https://namespace.so/docs/federation/circleci.md)
+- [Identity Federation with RWX](https://namespace.so/docs/federation/rwx.md)
+- [GitHub Actions Overview](https://namespace.so/docs/dashboard/github-actions.md)
+- [Builds UI](https://namespace.so/docs/dashboard/builds.md)
+- [Registry UI](https://namespace.so/docs/dashboard/registry.md)
+- [Usage Explorer](https://namespace.so/docs/dashboard/usage-explorer.md)
+- [Turborepo caching](https://namespace.so/docs/integrations/turborepo.md)
+- [Playwright](https://namespace.so/docs/integrations/playwright.md)
+- [Android Emulators](https://namespace.so/docs/integrations/android-emulators.md)
+- [Gradle integration](https://namespace.so/docs/integrations/gradle.md)
+- [sccache integration](https://namespace.so/docs/integrations/sccache.md)
+- [Optimizing Docker Build Performance in Circle CI](https://namespace.so/docs/solutions/circle-ci/docker-builds.md)
+- [Pants integration](https://namespace.so/docs/integrations/pants.md)
+- [Moonrepo support](https://namespace.so/docs/integrations/moonrepo.md)
+- [Nix](https://namespace.so/docs/integrations/nix.md): Share Nix build outputs across runners with nixcache and cache public packages on demand.
+- [Go](https://namespace.so/docs/integrations/go.md): Cache Go modules and build outputs on Cache Volumes, with early-access remote caching for incremental builds across machines.
+- [Git Checkouts](https://namespace.so/docs/integrations/git-checkouts.md)
+- [Docker Images](https://namespace.so/docs/integrations/docker-images.md)
+- [Tailscale](https://namespace.so/docs/integrations/tailscale.md)
+- [Integrating any framework](https://namespace.so/docs/integrations/any-framework.md)
+- [Namespace Command Line Tools](https://namespace.so/docs/reference/cli/index.md)
+- [Installation](https://namespace.so/docs/reference/cli/installation.md)
+- [nsc install](https://namespace.so/docs/reference/cli/install.md)
+- [nsc completion](https://namespace.so/docs/reference/cli/completion.md)
+- [nsc login](https://namespace.so/docs/reference/cli/login.md)
+- [nsc logout](https://namespace.so/docs/reference/cli/logout.md)
+- [nsc workspace describe](https://namespace.so/docs/reference/cli/workspace-describe.md)
+- [nsc workspace concurrency](https://namespace.so/docs/reference/cli/workspace-concurrency.md)
+- [nsc create](https://namespace.so/docs/reference/cli/create.md)
+- [nsc list](https://namespace.so/docs/reference/cli/list.md)
+- [nsc describe](https://namespace.so/docs/reference/cli/describe.md)
+- [nsc extend](https://namespace.so/docs/reference/cli/extend.md)
+- [nsc destroy](https://namespace.so/docs/reference/cli/destroy.md)
+- [nsc scratch ssh](https://namespace.so/docs/reference/cli/scratch-ssh.md)
+- [nsc ssh](https://namespace.so/docs/reference/cli/ssh.md)
+- [nsc proxy](https://namespace.so/docs/reference/cli/proxy.md)
+- [nsc rdp](https://namespace.so/docs/reference/cli/rdp.md)
+- [nsc vnc](https://namespace.so/docs/reference/cli/vnc.md)
+- [nsc logs](https://namespace.so/docs/reference/cli/logs.md)
+- [nsc top](https://namespace.so/docs/reference/cli/top.md)
+- [nsc run](https://namespace.so/docs/reference/cli/run.md)
+- [nsc exec-scoped](https://namespace.so/docs/reference/cli/exec-scoped.md)
+- [nsc kubectl](https://namespace.so/docs/reference/cli/kubectl.md)
+- [nsc artifact list](https://namespace.so/docs/reference/cli/artifact-list.md)
+- [nsc artifact upload](https://namespace.so/docs/reference/cli/artifact-upload.md)
+- [nsc artifact download](https://namespace.so/docs/reference/cli/artifact-download.md)
+- [nsc artifact describe](https://namespace.so/docs/reference/cli/artifact-describe.md)
+- [nsc artifact extend](https://namespace.so/docs/reference/cli/artifact-extend.md)
+- [nsc artifact expire](https://namespace.so/docs/reference/cli/artifact-expire.md)
+- [nsc artifact cache-url](https://namespace.so/docs/reference/cli/artifact-cache-url.md)
+- [nsc auth check-login](https://namespace.so/docs/reference/cli/auth-check-login.md)
+- [nsc auth generate-dev-token](https://namespace.so/docs/reference/cli/auth-generate-dev-token.md)
+- [nsc auth issue-id-token](https://namespace.so/docs/reference/cli/auth-issue-id-token.md)
+- [nsc auth issue-client-cert](https://namespace.so/docs/reference/cli/auth-issue-client-cert.md)
+- [nsc auth exchange-oidc-token](https://namespace.so/docs/reference/cli/auth-exchange-oidc-token.md)
+- [nsc auth exchange-aws-cognito-token](https://namespace.so/docs/reference/cli/auth-exchange-aws-cognito-token.md)
+- [nsc auth exchange-circleci-token](https://namespace.so/docs/reference/cli/auth-exchange-circleci-token.md)
+- [nsc auth trust-aws-cognito-identity-pool](https://namespace.so/docs/reference/cli/auth-trust-aws-cognito-identity-pool.md)
+- [nsc auth trust-relationships](https://namespace.so/docs/reference/cli/auth-trust-relationships.md)
+- [nsc auth trust-relationships list](https://namespace.so/docs/reference/cli/auth-trust-relationships-list.md)
+- [nsc auth trust-relationships add](https://namespace.so/docs/reference/cli/auth-trust-relationships-add.md)
+- [nsc auth trust-relationships update](https://namespace.so/docs/reference/cli/auth-trust-relationships-update.md)
+- [nsc auth trust-relationships remove](https://namespace.so/docs/reference/cli/auth-trust-relationships-remove.md)
+- [nsc aws assume-role](https://namespace.so/docs/reference/cli/aws-assume-role.md)
+- [nsc base-image upload](https://namespace.so/docs/reference/cli/base-image-upload.md)
+- [nsc base-image optimize](https://namespace.so/docs/reference/cli/base-image-optimize.md)
+- [nsc base-image build-github-image](https://namespace.so/docs/reference/cli/base-image-build-github-image.md)
+- [nsc bazel create-token](https://namespace.so/docs/reference/cli/bazel-create-token.md)
+- [nsc bazel invocation list](https://namespace.so/docs/reference/cli/bazel-invocation-list.md)
+- [nsc bazel invocation report](https://namespace.so/docs/reference/cli/bazel-invocation-report.md)
+- [nsc bazel setup](https://namespace.so/docs/reference/cli/bazel-setup.md)
+- [nsc build](https://namespace.so/docs/reference/cli/build.md)
+- [nsc build logs](https://namespace.so/docs/reference/cli/build-logs.md)
+- [nsc build resolve](https://namespace.so/docs/reference/cli/build-resolve.md)
+- [nsc buildkite queue](https://namespace.so/docs/reference/cli/buildkite-queue.md)
+- [nsc buildkite queue list](https://namespace.so/docs/reference/cli/buildkite-queue-list.md)
+- [nsc buildkite queue describe](https://namespace.so/docs/reference/cli/buildkite-queue-describe.md)
+- [nsc buildkite queue update](https://namespace.so/docs/reference/cli/buildkite-queue-update.md)
+- [nsc cache bazel setup](https://namespace.so/docs/reference/cli/bazel-cache-setup.md)
+- [nsc cache buck2 setup](https://namespace.so/docs/reference/cli/cache-buck2-setup.md)
+- [nsc cache gradle setup](https://namespace.so/docs/reference/cli/gradle-cache-setup.md)
+- [nsc cache gradle create-token](https://namespace.so/docs/reference/cli/cache-gradle-create-token.md)
+- [nsc cache pants setup](https://namespace.so/docs/reference/cli/pants-cache-setup.md)
+- [nsc cache sccache setup](https://namespace.so/docs/reference/cli/sccache-setup.md)
+- [nsc cache sccache create-token](https://namespace.so/docs/reference/cli/cache-sccache-create-token.md)
+- [nsc cache turborepo setup](https://namespace.so/docs/reference/cli/cache-turborepo-setup.md)
+- [nsc cache turborepo list](https://namespace.so/docs/reference/cli/cache-turborepo-list.md)
+- [nsc docker login](https://namespace.so/docs/reference/cli/docker-login.md)
+- [nsc docker attach-context](https://namespace.so/docs/reference/cli/docker-attach.md)
+- [nsc docker remote](https://namespace.so/docs/reference/cli/docker-remote.md)
+- [nsc docker buildx setup](https://namespace.so/docs/reference/cli/docker-buildx-setup.md)
+- [nsc docker buildx status](https://namespace.so/docs/reference/cli/docker-buildx-status.md)
+- [nsc docker buildx cleanup](https://namespace.so/docs/reference/cli/docker-buildx-cleanup.md)
+- [nsc egress policy list](https://namespace.so/docs/reference/cli/egress-policy-list.md)
+- [nsc egress policy describe](https://namespace.so/docs/reference/cli/egress-policy-describe.md)
+- [nsc egress policy create](https://namespace.so/docs/reference/cli/egress-policy-create.md)
+- [nsc egress policy update](https://namespace.so/docs/reference/cli/egress-policy-update.md)
+- [nsc egress logs](https://namespace.so/docs/reference/cli/egress-logs.md)
+- [nsc expose container](https://namespace.so/docs/reference/cli/expose.md)
+- [nsc expose kubernetes](https://namespace.so/docs/reference/cli/expose-kubernetes.md)
+- [nsc git-checkout update-submodules](https://namespace.so/docs/reference/cli/update-submodules.md)
+- [nsc github profile](https://namespace.so/docs/reference/cli/github-profile.md)
+- [nsc github profile create](https://namespace.so/docs/reference/cli/github-profile-create.md)
+- [nsc github profile list](https://namespace.so/docs/reference/cli/github-profile-list.md)
+- [nsc github profile describe](https://namespace.so/docs/reference/cli/github-profile-describe.md)
+- [nsc github profile update](https://namespace.so/docs/reference/cli/github-profile-update.md)
+- [nsc github profile delete](https://namespace.so/docs/reference/cli/github-profile-delete.md)
+- [nsc github profile test-build-base-image](https://namespace.so/docs/reference/cli/github-profile-test-build-base-image.md)
+- [nsc github profile rebuild-base-image](https://namespace.so/docs/reference/cli/github-profile-rebuild-base-image.md)
+- [nsc github base-image list](https://namespace.so/docs/reference/cli/github-base-image-list.md)
+- [nsc github base-image describe](https://namespace.so/docs/reference/cli/github-base-image-describe.md)
+- [nsc github job list](https://namespace.so/docs/reference/cli/github-job-list.md)
+- [nsc github job describe](https://namespace.so/docs/reference/cli/github-job-describe.md)
+- [nsc ingress list](https://namespace.so/docs/reference/cli/ingress-list.md)
+- [nsc ingress generate-access-token](https://namespace.so/docs/reference/cli/ingress-generate-access-token.md)
+- [nsc instance history](https://namespace.so/docs/reference/cli/instance-history.md)
+- [nsc instance report](https://namespace.so/docs/reference/cli/instance-report.md)
+- [nsc instance metadata read](https://namespace.so/docs/reference/cli/instance-metadata.md)
+- [nsc instance port-forward](https://namespace.so/docs/reference/cli/instance-port-forward.md)
+- [nsc instance download](https://namespace.so/docs/reference/cli/instance-download.md)
+- [nsc instance upload](https://namespace.so/docs/reference/cli/instance-upload.md)
+- [nsc integrations tailscale list](https://namespace.so/docs/reference/cli/integrations-tailscale-list.md)
+- [nsc integrations tailscale set](https://namespace.so/docs/reference/cli/integrations-tailscale-set.md)
+- [nsc integrations tailscale remove](https://namespace.so/docs/reference/cli/integrations-tailscale-remove.md)
+- [nsc kubeconfig write](https://namespace.so/docs/reference/cli/kubeconfig-write.md)
+- [nsc registry list](https://namespace.so/docs/reference/cli/registry-list.md)
+- [nsc registry describe](https://namespace.so/docs/reference/cli/registry-describe.md)
+- [nsc registry share](https://namespace.so/docs/reference/cli/registry-share.md)
+- [nsc registry update-image-expiration](https://namespace.so/docs/reference/cli/registry-update-image-expiration.md)
+- [nsc registry default-expiration](https://namespace.so/docs/reference/cli/registry-default-expiration.md)
+- [nsc registry policy](https://namespace.so/docs/reference/cli/registry-policy.md)
+- [nsc registry policy get](https://namespace.so/docs/reference/cli/registry-policy-get.md)
+- [nsc registry policy set](https://namespace.so/docs/reference/cli/registry-policy-set.md)
+- [nsc reservation list](https://namespace.so/docs/reference/cli/reservation-list.md)
+- [nsc reservation describe](https://namespace.so/docs/reference/cli/reservation-describe.md)
+- [nsc reservation wait](https://namespace.so/docs/reference/cli/reservation-wait.md)
+- [nsc reservation cancel](https://namespace.so/docs/reference/cli/reservation-cancel.md)
+- [nsc token create](https://namespace.so/docs/reference/cli/token-create.md)
+- [nsc token list](https://namespace.so/docs/reference/cli/token-list.md)
+- [nsc token refresh](https://namespace.so/docs/reference/cli/token-refresh.md)
+- [nsc token revoke](https://namespace.so/docs/reference/cli/token-revoke.md)
+- [nsc vault list](https://namespace.so/docs/reference/cli/vault-list.md)
+- [nsc vault add](https://namespace.so/docs/reference/cli/vault-add.md)
+- [nsc vault set](https://namespace.so/docs/reference/cli/vault-set.md)
+- [nsc vault delete](https://namespace.so/docs/reference/cli/vault-delete.md)
+- [nsc vault export](https://namespace.so/docs/reference/cli/vault-export.md)
+- [nsc version](https://namespace.so/docs/reference/cli/version.md)
+- [nsc version check](https://namespace.so/docs/reference/cli/version-check.md)
+- [nsc version ensure](https://namespace.so/docs/reference/cli/version-ensure.md)
+- [nsc version update](https://namespace.so/docs/reference/cli/version-update.md)
+- [nsc volume list](https://namespace.so/docs/reference/cli/volume-list.md)
+- [nsc volume release](https://namespace.so/docs/reference/cli/volume-release.md)
+- [Installation](https://namespace.so/docs/reference/devbox-cli/installation.md): Install and update the Devbox CLI on macOS, Linux, or Windows.
+- [Agent Skills](https://namespace.so/docs/reference/devbox-cli/agent-skills.md): Install the Namespace Devbox agent skill so a coding agent can create, use, and clean up Devboxes.
+- [devbox auth](https://namespace.so/docs/reference/devbox-cli/auth.md): Log in, log out, and check authentication with the Devbox CLI.
+- [devbox update](https://namespace.so/docs/reference/devbox-cli/update.md): Update the Devbox CLI.
+- [devbox version](https://namespace.so/docs/reference/devbox-cli/version.md): Print Devbox CLI version information.
+- [devbox completion](https://namespace.so/docs/reference/devbox-cli/completion.md): Generate shell completion scripts for the Devbox CLI.
+- [devbox site-latency](https://namespace.so/docs/reference/devbox-cli/site-latency.md): Measure latency from the local machine to Devbox sites.
+- [devbox create](https://namespace.so/docs/reference/devbox-cli/create.md): Create and configure a Devbox.
+- [Devbox spec file](https://namespace.so/docs/reference/devbox-cli/spec-file.md): Field reference for the JSON, YAML, or TOML specification consumed by devbox create --from.
+- [devbox list](https://namespace.so/docs/reference/devbox-cli/list.md): List the Devboxes available to the current user.
+- [devbox stop](https://namespace.so/docs/reference/devbox-cli/stop.md): Stop a running Devbox.
+- [devbox delete](https://namespace.so/docs/reference/devbox-cli/delete.md): Delete a Devbox.
+- [devbox desktop](https://namespace.so/docs/reference/devbox-cli/desktop.md): View and control the desktop of a macOS or Windows Devbox.
+- [devbox configure-ssh](https://namespace.so/docs/reference/devbox-cli/configure-ssh.md): Configure local SSH access to a Devbox.
+- [devbox ssh](https://namespace.so/docs/reference/devbox-cli/ssh.md): Open an SSH session or run an SSH command on a Devbox.
+- [devbox session](https://namespace.so/docs/reference/devbox-cli/session.md): List and connect to terminal sessions on a Devbox.
+- [devbox exec](https://namespace.so/docs/reference/devbox-cli/exec.md): Execute a command on a Devbox.
+- [devbox logs](https://namespace.so/docs/reference/devbox-cli/logs.md): List Devbox executions and stream their retained or live logs.
+- [devbox service](https://namespace.so/docs/reference/devbox-cli/service.md): Create, inspect, and control supervised services on a Devbox.
+- [devbox open-ide](https://namespace.so/docs/reference/devbox-cli/open-ide.md): Open a Devbox in a supported IDE.
+- [devbox port-forward](https://namespace.so/docs/reference/devbox-cli/port-forward.md): Forward ports from a Devbox to the local machine.
+- [devbox url](https://namespace.so/docs/reference/devbox-cli/url.md): Expose Devbox ports through devbox.so URLs and manage their access.
+- [devbox image build](https://namespace.so/docs/reference/devbox-cli/image-build.md): Build and register a Devbox base image from a Dockerfile.
+- [devbox image wire](https://namespace.so/docs/reference/devbox-cli/image-wire.md): Register an existing image as a Devbox base image.
+- [devbox image list](https://namespace.so/docs/reference/devbox-cli/image-list.md): List available Devbox base images.
+- [devbox image describe](https://namespace.so/docs/reference/devbox-cli/image-describe.md): Display details about a Devbox base image.
+- [devbox image optimize](https://namespace.so/docs/reference/devbox-cli/image-optimize.md): Optimize a Devbox base image for a site.
+- [devbox image expire](https://namespace.so/docs/reference/devbox-cli/image-expire.md): Expire a Devbox base image.
+- [devbox upload](https://namespace.so/docs/reference/devbox-cli/upload.md): Upload a file to a Devbox.
+- [devbox download](https://namespace.so/docs/reference/devbox-cli/download.md): Download a file from a Devbox.
+- [devbox acquire](https://namespace.so/docs/reference/devbox-cli/acquire.md): Acquire a reusable Devbox by tag.
+- [devbox release](https://namespace.so/docs/reference/devbox-cli/release.md): Release an acquired Devbox so it can be reused.
+- [devbox setup-github](https://namespace.so/docs/reference/devbox-cli/setup-github.md): Configure GitHub CLI and Git authentication on a Devbox.
+- [devbox claude managed-agents](https://namespace.so/docs/reference/devbox-cli/claude.md): Configure and inspect the Claude Managed Agents integration for Devboxes.
+- [Namespace SDKs and API](https://namespace.so/docs/reference/sdk.md)
+- [Public API](https://namespace.so/docs/reference/api.md): Call the Namespace API directly over gRPC or Connect, from any language.
+- [Get started](https://namespace.so/docs/reference/typescript-sdk/index.md): Install the Namespace TypeScript SDK and choose an API for Devboxes or compute instances.
+- [Get started](https://namespace.so/docs/reference/typescript-sdk/devbox/index.md): Create a client and get started with Namespace Devboxes using the TypeScript SDK.
+- [Devbox Client](https://namespace.so/docs/reference/typescript-sdk/devbox/devbox-client.md): Create and configure a TypeScript SDK client for Namespace Devboxes.
+- [Authenticate with Namespace](https://namespace.so/docs/reference/typescript-sdk/devbox/authentication.md): Use workload identity federation, local credentials, and explicit token sources with the TypeScript Devbox SDK.
+- [Create and manage Devboxes](https://namespace.so/docs/reference/typescript-sdk/devbox/manage.md): Create, inspect, update, start, stop, and delete Devboxes with the TypeScript SDK.
+- [Run commands](https://namespace.so/docs/reference/typescript-sdk/devbox/commands.md): Execute structured commands and shell scripts in a Devbox.
+- [Run services](https://namespace.so/docs/reference/typescript-sdk/devbox/services.md): Create, start, stop, and read logs from supervised services in a Devbox.
+- [Expose ports](https://namespace.so/docs/reference/typescript-sdk/devbox/exposed-ports.md): Publish HTTP ports of a running Devbox on shareable devbox.so URLs.
+- [Use interactive terminals](https://namespace.so/docs/reference/typescript-sdk/devbox/terminals.md): Open and control interactive terminal sessions in a Devbox.
+- [Work with files](https://namespace.so/docs/reference/typescript-sdk/devbox/files.md): Transfer and manage files and directories in a Devbox with the TypeScript SDK.
+- [Interact with the display](https://namespace.so/docs/reference/typescript-sdk/devbox/display.md): Capture screenshots and send pointer input to Devboxes with graphical displays.
+- [Use blueprints](https://namespace.so/docs/reference/typescript-sdk/devbox/blueprints.md): Create and manage reusable Devbox configurations with the TypeScript SDK.
+- [Manage images](https://namespace.so/docs/reference/typescript-sdk/devbox/images.md): Register, inspect, optimize, and manage images used by Devboxes and blueprints.
+- [Handle errors and timeouts](https://namespace.so/docs/reference/typescript-sdk/devbox/errors.md): Cancel operations, configure timeouts, and handle command, RPC, and SDK errors.
+- [Get started](https://namespace.so/docs/reference/typescript-sdk/compute/index.md): Create your first Namespace compute instance with the TypeScript SDK.
+- [Compute Client](https://namespace.so/docs/reference/typescript-sdk/compute/compute-client.md): Create and configure a TypeScript SDK client for Namespace compute instances.
+- [Authenticate with Namespace](https://namespace.so/docs/reference/typescript-sdk/compute/authentication.md): Use workload identity federation, local credentials, and explicit token sources with the TypeScript Compute SDK.
+- [Create and manage compute instances](https://namespace.so/docs/reference/typescript-sdk/compute/manage.md): Create, inspect, list, extend, and destroy Namespace compute instances with the TypeScript SDK.
+- [Access and networking](https://namespace.so/docs/reference/typescript-sdk/compute/access.md): Expose ingresses and read SSH, VNC, Kubernetes, and network configuration for Namespace compute instances with the TypeScript SDK.
+- [Run commands on an instance](https://namespace.so/docs/reference/typescript-sdk/compute/command.md): Run commands on a running Namespace compute instance with the TypeScript SDK.
+- [Inspect and release volumes](https://namespace.so/docs/reference/typescript-sdk/compute/storage.md): List, describe, and destroy cache volumes, persistent volumes, and snapshots with the TypeScript SDK.
+- [Report on usage](https://namespace.so/docs/reference/typescript-sdk/compute/usage.md): Query compute, volume, and artifact usage, time series, concurrency, and instance reports with the TypeScript SDK.
+- [Read logs and egress records](https://namespace.so/docs/reference/typescript-sdk/compute/observability.md): Stream and fetch instance logs, inspect out-of-memory diagnostics, and read egress records with the TypeScript SDK.
+- [Namespace MCP server](https://namespace.so/docs/reference/mcp/index.md): Connect AI agents such as Claude Code, Codex, Cursor, and VS Code to Namespace with the hosted MCP server.
+- [Create your first instance](https://namespace.so/docs/platform/instances/index.md): Instances are temporary Linux, macOS, and Windows virtual machines you create from code. Each one is deleted at its deadline.
+- [Instance lifecycle](https://namespace.so/docs/platform/instances/lifecycle.md): Manage an instance from creation to deletion: wait until it's ready, keep it running while work continues, and get a callback when its status changes.
+- [Machines](https://namespace.so/docs/platform/instances/machines.md): Size each instance for its job: Linux, Windows, or macOS, the vCPUs and memory it needs, and the continent or datacenter it runs in.
+- [Containers](https://namespace.so/docs/platform/instances/containers.md): Run your OCI images on a Linux instance: at boot, added later, or with access to the instance's Docker engine.
+- [macOS applications](https://namespace.so/docs/platform/instances/macos-applications.md): Ship a program to a macOS instance as an image and run it at boot, for builds and tests that need macOS or Xcode.
+- [Run commands](https://namespace.so/docs/platform/instances/run-commands.md): Run commands on an instance or in one of its containers, stream their output, and start background processes.
+- [Expose ports](https://namespace.so/docs/platform/instances/ports.md): Give a server on an instance or container a public address, and control who can call it.
+- [Computer use](https://namespace.so/docs/platform/instances/computer-use.md): Let your agent see and click the desktop of a macOS instance.
+- [Unique tags](https://namespace.so/docs/platform/instances/unique-tags.md): Make instance creation idempotent with a unique tag, so retries and parallel callers get the same instance.
+- [Concurrency](https://namespace.so/docs/platform/instances/concurrency.md): Run many instances at once within your workspace's limits, and clean them up when you're done.
+- [Volumes](https://namespace.so/docs/platform/instances/volumes.md): Mount a cache volume on an instance or a container, so later instances start with its files.
+- [Secrets](https://namespace.so/docs/platform/instances/secrets.md): Pass API keys and tokens from Namespace Secrets to an instance's containers, macOS applications, and commands, without putting them in code or images.
+- [Egress policy](https://namespace.so/docs/platform/instances/egress-policy.md): Limit which domains an instance can reach, and add credentials to its requests without exposing them.
+- [Permissions and registries](https://namespace.so/docs/platform/instances/permissions.md): Let code on an instance call Namespace, limit what it can do, and pull images from private registries.
+- [SSH](https://namespace.so/docs/platform/instances/ssh.md): Open an interactive shell on an instance or in one of its containers.
+- [Logs](https://namespace.so/docs/platform/instances/logs.md): Read what an instance's containers and macOS applications print, even after the instance is deleted.
+- [Metrics](https://namespace.so/docs/platform/instances/metrics.md): Check the CPU, memory, disk wait, and disk space of an instance.
+
+## Optional
+
+- [Changelog](https://namespace.so/changelog)
+- [Trust Center (SOC2)](https://trust.namespace.so/)
+- [Status](https://namespace-status.com/)
+- [Support](https://namespace.so/support)
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

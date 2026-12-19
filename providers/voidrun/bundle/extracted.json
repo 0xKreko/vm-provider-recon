@@ -1,0 +1,1072 @@
+{
+  "provider": "VoidRun",
+  "slug": "voidrun",
+  "pages_fetched": [
+    {
+      "url": "https://void-run.com/",
+      "file": "page_1.html",
+      "bytes": 60593
+    },
+    {
+      "url": "https://void-run.com/pricing",
+      "file": "page_2.html",
+      "bytes": 45022
+    },
+    {
+      "url": "https://docs.void-run.com/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://void-run.com/llms.txt",
+      "file": "providers\\voidrun\\docs\\llms.txt",
+      "bytes": 604
+    },
+    {
+      "url": "https://docs.void-run.com/llms.txt",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://void-run.com/_next/static/chunks/fd9d1056-178cd770d5c957a8.js",
+      "file": "_next_static_chunks_fd9d1056-178cd770d5c957a8.js",
+      "bytes": 172837
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/2117-dd94d9515cd4f6e9.js",
+      "file": "_next_static_chunks_2117-dd94d9515cd4f6e9.js",
+      "bytes": 124727
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/main-app-5294d1645fe5526e.js",
+      "file": "_next_static_chunks_main-app-5294d1645fe5526e.js",
+      "bytes": 471
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/3810-233585d050ddf1e1.js",
+      "file": "_next_static_chunks_3810-233585d050ddf1e1.js",
+      "bytes": 109912
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/3335-3191fa8fe233a469.js",
+      "file": "_next_static_chunks_3335-3191fa8fe233a469.js",
+      "bytes": 24992
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/7648-8b6f28c3daaa1f20.js",
+      "file": "_next_static_chunks_7648-8b6f28c3daaa1f20.js",
+      "bytes": 26207
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/5187-43e1a70ddf4274af.js",
+      "file": "_next_static_chunks_5187-43e1a70ddf4274af.js",
+      "bytes": 15085
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/8182-38c5f94a13ff0e0f.js",
+      "file": "_next_static_chunks_8182-38c5f94a13ff0e0f.js",
+      "bytes": 16541
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/app/(public)/page-0a0adb140955985b.js",
+      "file": "_next_static_chunks_app__public__page-0a0adb140955985b.js",
+      "bytes": 28463
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/app/(public)/layout-48a516dcfcfbde73.js",
+      "file": "_next_static_chunks_app__public__layout-48a516dcfcfbde73.js",
+      "bytes": 9332
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/6819-560b4f4c5de23d7b.js",
+      "file": "_next_static_chunks_6819-560b4f4c5de23d7b.js",
+      "bytes": 50891
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/app/layout-a3e741befabcc815.js",
+      "file": "_next_static_chunks_app_layout-a3e741befabcc815.js",
+      "bytes": 8876
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/app/not-found-474cf664bb0525fc.js",
+      "file": "_next_static_chunks_app_not-found-474cf664bb0525fc.js",
+      "bytes": 2377
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "file": "_next_static_chunks_polyfills-42372ed130431b0a.js",
+      "bytes": 112594
+    },
+    {
+      "url": "https://void-run.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "file": "cdn-cgi_scripts_5c5dd728_cloudflare-static_email-decode.min.js",
+      "bytes": 1239
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/webpack-c852451781522b4a.js",
+      "file": "_next_static_chunks_webpack-c852451781522b4a.js",
+      "bytes": 4285
+    },
+    {
+      "url": "https://void-run.com/_next/static/chunks/app/(public)/pricing/page-1441c132f6246f01.js",
+      "file": "_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+      "bytes": 29560
+    }
+  ],
+  "match_counts": {
+    "pricing": 35,
+    "specs": 101,
+    "limits": 27,
+    "card_kyc_auth": 18,
+    "api_endpoints": 4
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "chunks/_next_static_chunks_2117-dd94d9515cd4f6e9.js",
+        "match": "$1",
+        "snippet": "ash)(e.split(\"/\").reduce((e,t,n,r)=>!t||(0,o.isGroupSegment)(t)||\"@\"===t[0]||(\"page\"===t||\"route\"===t)&&n===r.length-1?e:e+\"/\"+t,\"\"))}function l(e){return e.replace(/\\.rsc($|\\?)/,\"$1\")}},7092:function(e,t){\"use strict\";function n(e,t){if(void 0===t&&(t={}),t.onlyHashChange){e();return}let n=document.documentElement,r=n.style.scrollBehavior;n.style.scrollBehavi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "$1",
+        "snippet": "n tl(t,e){return new ta(t,e)}let tu=t=>!!(t&&t.getVelocity);function th(t,e){let i=t.getValue(\"willChange\");if(tu(i)&&i.add)return i.add(e)}let td=t=>t.replace(/([a-z])([A-Z])/gu,\"$1-$2\").toLowerCase(),tc=\"data-\"+td(\"framerAppearId\"),tp={current:!1},tm=(t,e,i)=>(((1-3*i+3*e)*t+(3*i-6*e))*t+3*e)*t;function tf(t,e,i,s){if(t===e&&i===s)return $;let n=e=>(function"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "$2",
+        "snippet": "l(t,e){return new ta(t,e)}let tu=t=>!!(t&&t.getVelocity);function th(t,e){let i=t.getValue(\"willChange\");if(tu(i)&&i.add)return i.add(e)}let td=t=>t.replace(/([a-z])([A-Z])/gu,\"$1-$2\").toLowerCase(),tc=\"data-\"+td(\"framerAppearId\"),tp={current:!1},tm=(t,e,i)=>(((1-3*i+3*e)*t+(3*i-6*e))*t+3*e)*t;function tf(t,e,i,s){if(t===e&&i===s)return $;let n=e=>(function(t,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_5187-43e1a70ddf4274af.js",
+        "match": "$1",
+        "snippet": "t._pendingUpdate&&(t._pendingUpdate(),t._pendingUpdate=null)})),null}},96471:function(e,t,r){r.d(t,{Z:function(){return u}});var n=r(2265);let i=e=>e.replace(/([a-z0-9])([A-Z])/g,\"$1-$2\").toLowerCase(),o=function(){for(var e=arguments.length,t=Array(e),r=0;r<e;r++)t[r]=arguments[r];return t.filter((e,t,r)=>!!e&&\"\"!==e.trim()&&r.indexOf(e)===t).join(\" \").trim()"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_5187-43e1a70ddf4274af.js",
+        "match": "$2",
+        "snippet": "pendingUpdate&&(t._pendingUpdate(),t._pendingUpdate=null)})),null}},96471:function(e,t,r){r.d(t,{Z:function(){return u}});var n=r(2265);let i=e=>e.replace(/([a-z0-9])([A-Z])/g,\"$1-$2\").toLowerCase(),o=function(){for(var e=arguments.length,t=Array(e),r=0;r<e;r++)t[r]=arguments[r];return t.filter((e,t,r)=>!!e&&\"\"!==e.trim()&&r.indexOf(e)===t).join(\" \").trim()};v"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__layout-48a516dcfcfbde73.js",
+        "match": "$1",
+        "snippet": "&(n+=\" \"),n+=r);return n}t.d(r,{W:function(){return n}})},96471:function(e,r,t){\"use strict\";t.d(r,{Z:function(){return s}});var n=t(2265);let l=e=>e.replace(/([a-z0-9])([A-Z])/g,\"$1-$2\").toLowerCase(),a=function(){for(var e=arguments.length,r=Array(e),t=0;t<e;t++)r[t]=arguments[t];return r.filter((e,r,t)=>!!e&&\"\"!==e.trim()&&t.indexOf(e)===r).join(\" \").trim()"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__layout-48a516dcfcfbde73.js",
+        "match": "$2",
+        "snippet": "+=\" \"),n+=r);return n}t.d(r,{W:function(){return n}})},96471:function(e,r,t){\"use strict\";t.d(r,{Z:function(){return s}});var n=t(2265);let l=e=>e.replace(/([a-z0-9])([A-Z])/g,\"$1-$2\").toLowerCase(),a=function(){for(var e=arguments.length,r=Array(e),t=0;t<e;t++)r[t]=arguments[t];return r.filter((e,r,t)=>!!e&&\"\"!==e.trim()&&t.indexOf(e)===r).join(\" \").trim()};v"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$1",
+        "snippet": "return 8!==i(function(){},\"length\",{value:8}).length}),h=String(String).split(\"String\"),p=t.exports=function(t,n,a){\"Symbol(\"===s(o(n),0,7)&&(n=\"[\"+c(o(n),/^Symbol\\(([^)]*)\\).*$/,\"$1\")+\"]\"),a&&a.getter&&(n=\"get \"+n),a&&a.setter&&(n=\"set \"+n),(!ut(t,\"name\")||e&&t.name!==n)&&(u?i(t,\"name\",{value:n,configurable:!0}):t.name=n),l&&a&&ut(a,\"arity\")&&t.length!==a.ari"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$1",
+        "snippet": "\\ufeff\",Li=b(\"\".replace),Ui=RegExp(\"^[\"+Mi+\"]+\"),Ni=RegExp(\"(^|[^\"+Mi+\"])[\"+Mi+\"]+$\"),Ci=function(t){return function(e){var r=Wr(j(e));return 1&t&&(r=Li(r,Ui,\"\")),2&t&&(r=Li(r,Ni,\"$1\")),r}},_i={start:Ci(1),end:Ci(2),trim:Ci(3)},Fi=Oe.f,Bi=Rt.f,Di=Ct.f,zi=_i.trim,Wi=\"Number\",qi=i[Wi],Hi=qi.prototype,$i=i.TypeError,Ki=b(\"\".slice),Gi=b(\"\".charCodeAt),Vi=Ue(Wi,!qi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$0",
+        "snippet": "d 0===n[l-1]?bc(s,1):n[l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$0",
+        "snippet": "l-1]+bc(s,1):i}c=n[f-1]}return void 0===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$0",
+        "snippet": "===c?\"\":c})},Rc=dt(\"replace\"),Pc=Math.max,Ac=Math.min,jc=b([].concat),kc=b([].push),Ic=b(\"\".indexOf),Tc=b(\"\".slice),Mc=\"$0\"===\"a\".replace(/./,\"$0\"),Lc=!!/./[Rc]&&\"\"===/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[functi"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$0",
+        "snippet": "==/./[Rc](\"a\",\"$0\"),Uc=!a(function(){var t=/./;return t.exec=function(){var t=[];return t.groups={a:\"7\"},t},\"7\"!==\"\".replace(t,\"$<a>\")});pc(\"replace\",function(t,e,r){var n=Lc?\"$\":\"$0\";return[function(t,r){var n=j(this),o=P(t)?void 0:Q(t,Rc);return o?f(o,t,n,r):f(e,Wr(n),t,r)},function(t,o){var i=kt(this),a=Wr(t);if(\"string\"==typeof o&&-1===Ic(o,n)&&-1===Ic(o,\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$1",
+        "snippet": "^Symbol\\((.*)\\)[^)]+$/,Rh=b(\"\".replace),Ph=b(\"\".slice);so(mh,\"description\",{configurable:!0,get:function(){var t=Eh(this);if(ut(bh,t))return\"\";var e=Oh(t),r=Sh?Ph(e,7,-1):Rh(e,xh,\"$1\");return\"\"===r?void 0:r}}),Ce({global:!0,constructor:!0,forced:!0},{Symbol:wh})}bl(\"hasInstance\"),bl(\"isConcatSpreadable\"),bl(\"iterator\"),bl(\"match\"),bl(\"matchAll\"),bl(\"replace\"),"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "$1",
+        "snippet": "=!1,p=!1,v=!1;for(t=Wr(t),e||(s.scheme=\"\",s.username=\"\",s.password=\"\",s.host=null,s.port=null,s.path=[],s.query=null,s.fragment=null,s.cannotBeABaseURL=!1,t=Pd(t,Hd,\"\"),t=Pd(t,$d,\"$1\")),t=Pd(t,Kd,\"\"),n=Wn(t);f<=n.length;){switch(o=n[f],c){case ng:if(!o||!Sd(Nd,o)){if(e)return Md;c=ig;continue}l+=Id(o),c=og;break;case og:if(o&&(Sd(Cd,o)||\"+\"===o||\"-\"===o||\".\"=="
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "VoidRun VoidRun Beta Use Cases Pricing Docs Blog Sign Up Pricing Transparent pricing for real workloads No base subscription. Fully usage-based. ₹ INR $ USD Exchange rate: $1 = ₹92.00 (fallback) Billing flow Three steps from trial to scale. 01 Launch trial Get started with free credits and run real workloads without adding a card. 02 Enable billing Att"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "trial",
+        "snippet": "log Sign Up Pricing Transparent pricing for real workloads No base subscription. Fully usage-based. ₹ INR $ USD Exchange rate: $1 = ₹92.00 (fallback) Billing flow Three steps from trial to scale. 01 Launch trial Get started with free credits and run real workloads without adding a card. 02 Enable billing Attach payment only when you need higher limits. No forced"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "trial",
+        "snippet": "arent pricing for real workloads No base subscription. Fully usage-based. ₹ INR $ USD Exchange rate: $1 = ₹92.00 (fallback) Billing flow Three steps from trial to scale. 01 Launch trial Get started with free credits and run real workloads without adding a card. 02 Enable billing Attach payment only when you need higher limits. No forced upgrade wall. 03 Grow usag"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "workloads No base subscription. Fully usage-based. ₹ INR $ USD Exchange rate: $1 = ₹92.00 (fallback) Billing flow Three steps from trial to scale. 01 Launch trial Get started with free credits and run real workloads without adding a card. 02 Enable billing Attach payment only when you need higher limits. No forced upgrade wall. 03 Grow usage Charges map directly"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Per second",
+        "snippet": "forced upgrade wall. 03 Grow usage Charges map directly to usage: compute, memory, and storage. Pricing telemetry Live usage meters Unit-based billing you can audit line by line. Per second Per hour Compute meter ₹0.00030912 /second Covers CPU execution time across active workloads 1 compute unit / day ₹26.71 1 compute unit / month ₹801.24 Example: 4 compute units fo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "ent lanes Choose your operating model now, then graduate lanes as reliability and governance needs grow. Compare and choose Lane 1 · Usage-first Launch and iterate Up to ₹4,600.00 free credits, then pay only for consumed compute, memory, and storage. Best for Startups, MVPs Billing Usage-metered Fast onboarding with zero upfront commitment Real-time logs, traces"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "Fast onboarding with zero upfront commitment Real-time logs, traces, and usage visibility Burst-ready shared capacity across workloads Unlimited workspaces and team members Start free Lane 2 · Enterprise scale Operate with control Designed for high-throughput and regulated environments where governance, networking, and support SLAs are mandatory. Best for Large"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "per second",
+        "snippet": "ompliance alignment Defined SLAs with escalation workflows Talk to sales Estimate board Cost simulator Build a scenario, check the split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credit"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "om values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute, memory, and storage. Do I need a card to start? No. You can start with free credits and add payment later. How often are charges calculated? Usage is metered continuously and billed using your selected rates. Can I get custom limits for enterprise workloa"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "$5",
+        "snippet": "true],\"initialSeedData\":[\"\",{\"children\":[\"(public)\",{\"children\":[\"pricing\",{\"children\":[\"__PAGE__\",{},[[\"$L3\",[\"$\",\"$L4\",null,{\"props\":{\"params\":{},\"searchParams\":{}},\"Component\":\"$5\"}],null],null],null]},[null,[\"$\",\"$L6\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"(public)\",\"children\",\"pricing\",\"children\"],\"error\":\"$undefined\",\"errorStyles"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "$1",
+        "snippet": "d-subtle\"),\"aria-pressed\":r===t,\"aria-label\":\"Show pricing in \".concat(n),children:[a,\" \",t]},t)})}),(0,s.jsxs)(\"p\",{className:\"text-sm text-brand-muted\",children:[\"Exchange rate: $1 = \",C,\"fallback\"===p?\" (fallback)\":\" (live)\"]})]})]})})]}),(0,s.jsx)(\"section\",{className:\"pb-10 sm:pb-14\",children:(0,s.jsxs)(\"div\",{className:\"max-w-7xl mx-auto px-6 lg:px-8\",ch"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "trial",
+        "snippet": "s.jsx)(\"h2\",{className:\"text-2xl sm:text-3xl font-black text-brand-text mb-3\",children:\"Billing flow\"}),(0,s.jsx)(\"p\",{className:\"text-brand-muted mb-6\",children:\"Three steps from trial to scale.\"}),(0,s.jsx)(\"div\",{className:\"grid md:grid-cols-3 gap-4\",children:[[\"01\",\"Launch trial\",\"Get started with free credits and run real workloads without adding a card.\"],["
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "trial",
+        "snippet": "ow\"}),(0,s.jsx)(\"p\",{className:\"text-brand-muted mb-6\",children:\"Three steps from trial to scale.\"}),(0,s.jsx)(\"div\",{className:\"grid md:grid-cols-3 gap-4\",children:[[\"01\",\"Launch trial\",\"Get started with free credits and run real workloads without adding a card.\"],[\"02\",\"Enable billing\",\"Attach payment only when you need higher limits. No forced upgrade wall.\"],"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "free",
+        "snippet": "sName:\"text-brand-muted mb-6\",children:\"Three steps from trial to scale.\"}),(0,s.jsx)(\"div\",{className:\"grid md:grid-cols-3 gap-4\",children:[[\"01\",\"Launch trial\",\"Get started with free credits and run real workloads without adding a card.\"],[\"02\",\"Enable billing\",\"Attach payment only when you need higher limits. No forced upgrade wall.\"],[\"03\",\"Grow usage\",\"Char"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Per second",
+        "snippet": "()=>g(\"second\"),className:\"flex-1 sm:flex-none px-4 py-2 text-xs font-bold uppercase rounded-full \".concat(\"second\"===f?\"bg-brand-accent text-white\":\"text-brand-subtle\"),children:\"Per second\"}),(0,s.jsx)(\"button\",{onClick:()=>g(\"hour\"),className:\"flex-1 sm:flex-none px-4 py-2 text-xs font-bold uppercase rounded-full \".concat(\"hour\"===f?\"bg-brand-accent text-white\":\"te"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "free",
+        "snippet": "sPerSecond.storage,unit:\"/GB \".concat(f),coverage:\"Persisted disk volume for artifacts and cache\",sample:\"Example: 120 GB retained build artifacts\",betaNote:\"Beta mode: ₹0 charge (free)\"}].map(e=>{let t=Number(e.value)*(\"second\"===f?1:3600),r=(\"actualValue\"in e?Number(e.actualValue):Number(e.value))*(\"second\"===f?1:3600),a=\"second\"===f?86400:24,n=\"second\"===f?25"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "free",
+        "snippet": "\\xb7 Usage-first\"}),(0,s.jsx)(\"h3\",{className:\"text-3xl font-black\",children:\"Launch and iterate\"}),(0,s.jsxs)(\"p\",{className:\"text-sm text-stone-200 mb-4\",children:[\"Up to \",k,\" free credits, then pay only for consumed compute, memory, and storage.\"]}),(0,s.jsxs)(\"div\",{className:\"grid grid-cols-2 gap-2 mb-5\",children:[(0,s.jsxs)(\"div\",{className:\"rounded-lg b"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "free",
+        "snippet": "sChild:!0,className:\"w-full rounded-full bg-white text-brand-primary hover:bg-stone-100 font-bold uppercase tracking-[0.12em]\",children:(0,s.jsx)(a.default,{href:t,children:\"Start free\"})})]}),(0,s.jsxs)(\"div\",{className:\"rounded-[1.75rem] border border-brand-border bg-white p-7 shadow-[0_14px_34px_rgba(15,23,42,0.08)]\",children:[(0,s.jsx)(\"p\",{className:\"text-x"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "per second",
+        "snippet": "inline-flex w-fit rounded-full border border-brand-border bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-[0.08em] text-brand-subtle\",children:\"second\"===f?\"Rate view: per second\":\"Rate view: per hour\"})]})}),(0,s.jsxs)(\"div\",{className:\"grid lg:grid-cols-[1.35fr_1fr]\",children:[(0,s.jsxs)(\"div\",{className:\"p-6 md:p-8 border-b lg:border-b-0 lg:border-r bor"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "free",
+        "snippet": "ls-2\",children:[{q:\"Is there any base subscription fee?\",a:\"No. Billing is usage-only for compute, memory, and storage.\"},{q:\"Do I need a card to start?\",a:\"No. You can start with free credits and add payment later.\"},{q:\"How often are charges calculated?\",a:\"Usage is metered continuously and billed using your selected rates.\"},{q:\"Can I get custom limits for en"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Ephemeral",
+        "snippet": "consistent − Environment drift breaks workflows − Managing infrastructure steals developer time Fix VoidRun Fixes This + One-click sandbox creation + Strong isolation by default + Ephemeral environments that clean themselves + API-first platform designed for automation Audit to Run to Destroy Sandbox ready in under 1 second . 01 Create Create a sandbox using API or C"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "cpu",
+        "snippet": "thon Node.js import { VoidRun } from \"@voidrun/sdk\" ; // Initialize the SDK const vr = new VoidRun ({}); // Create a sandbox const sandbox = await vr. createSandbox ({ mem: 1024 , cpu: 1 }); // Execute a command const result = await sandbox. exec ({ command: 'echo \"Hello from VoidRun\"' }); console. log (result.data?.stdout); // Clean up await sandbox. remove ()"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Ephemeral",
+        "snippet": "\"Hello from VoidRun\"' }); console. log (result.data?.stdout); // Clean up await sandbox. remove (); Built for Speed & Security Everything you need to run code safely in the cloud. Ephemeral Sandboxes Disposable environments that clean up automatically after use. Secure Isolation Each sandbox runs in complete isolation with no shared resources. Custom Base Images Star"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Ephemeral",
+        "snippet": "Controlled command and network scope Example: Patch generation, refactors, test runs Bots Moltbot Use Run Moltbot-style workflows in disposable environments with safe boundaries. Ephemeral worker lifecycle Execution logs for observability Clean state between workflow runs Example: Automation bots and workflow engines Linux Linux Experiment Use Test Linux commands, p"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "ephemeral",
+        "snippet": "nts.\"}],[\"$\",\"meta\",\"4\",{\"name\":\"application-name\",\"content\":\"VoidRun\"}],[\"$\",\"meta\",\"5\",{\"name\":\"keywords\",\"content\":\"VoidRun,cloud sandbox,secure code execution,AI agent sandbox,ephemeral environments,isolated runtime\"}],[\"$\",\"link\",\"6\",{\"rel\":\"canonical\",\"href\":\"https://void-run.com\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:title\",\"content\":\"VoidRun | Secure Sandboxes fo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3335-3191fa8fe233a469.js",
+        "match": "cpu",
+        "snippet": "\":eb()}],\"scale-z\":[{\"scale-z\":eb()}],\"scale-3d\":[\"scale-3d\"],skew:[{skew:ef()}],\"skew-x\":[{\"skew-x\":ef()}],\"skew-y\":[{\"skew-y\":ef()}],transform:[{transform:[et,X,\"\",\"none\",\"gpu\",\"cpu\"]}],\"transform-origin\":[{origin:y()}],\"transform-style\":[{transform:[\"3d\",\"flat\"]}],translate:[{translate:eg()}],\"translate-x\":[{\"translate-x\":eg()}],\"translate-y\":[{\"translate-y\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_8182-38c5f94a13ff0e0f.js",
+        "match": "Cpu",
+        "snippet": "qp\"}],[\"path\",{d:\"m6 8-4 4 4 4\",key:\"15zrgr\"}],[\"path\",{d:\"m14.5 4-5 16\",key:\"e7oirm\"}]])},86315:function(e,t,n){\"use strict\";n.d(t,{Z:function(){return r}});let r=(0,n(96471).Z)(\"Cpu\",[[\"rect\",{width:\"16\",height:\"16\",x:\"4\",y:\"4\",rx:\"2\",key:\"14l7u7\"}],[\"rect\",{width:\"6\",height:\"6\",x:\"9\",y:\"9\",rx:\"1\",key:\"5aljv4\"}],[\"path\",{d:\"M15 2v2\",key:\"13l42r\"}],[\"path\",{d:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__page-0a0adb140955985b.js",
+        "match": "Ephemeral",
+        "snippet": "x)(i.E.div,{variants:D,initial:\"hidden\",whileInView:\"show\",viewport:{once:!0},className:\"flex flex-col gap-3\",children:[\"One-click sandbox creation\",\"Strong isolation by default\",\"Ephemeral environments that clean themselves\",\"API-first platform designed for automation\"].map((e,t)=>(0,s.jsxs)(i.E.div,{variants:S,transition:{duration:.35},className:\"flex items-center"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__page-0a0adb140955985b.js",
+        "match": "cpu",
+        "snippet": "\"}),code:'import { VoidRun } from \"@voidrun/sdk\";\\n\\n// Initialize the SDK\\nconst vr = new VoidRun({});\\n\\n// Create a sandbox\\nconst sandbox = await vr.createSandbox({ mem: 1024, cpu: 1 });\\n\\n// Execute a command\\nconst result = await sandbox.exec({ command: \\'echo \"Hello from VoidRun\"\\' });\\nconsole.log(result.data?.stdout);\\n\\n// Clean up\\nawait sandbox.rem"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__page-0a0adb140955985b.js",
+        "match": "cpu",
+        "snippet": "thon-original.svg\",alt:\"Python\",width:16,height:16,unoptimized:!0,className:\"h-4 w-4\"}),code:\"from voidrun import VoidRun\\n\\nvr = VoidRun()\\n\\nresp = vr.sandboxes.create(mem=1024, cpu=1)\\nsandbox = resp.data\\n\\nexec_resp = sandbox.exec('echo \\\"Hello from VoidRun\\\"')\\nprint(exec_resp.data.data.stdout)\\n\\nsandbox.delete()\"}]})})]})}),(0,s.jsxs)(\"section\",{classNa"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__page-0a0adb140955985b.js",
+        "match": "Ephemeral",
+        "snippet": ",children:\"Everything you need to run code safely in the cloud.\"})]}),(0,s.jsxs)(\"div\",{className:\"grid md:grid-cols-2 lg:grid-cols-3 gap-6\",children:[(0,s.jsx)(v,{icon:d.Z,title:\"Ephemeral Sandboxes\",description:\"Disposable environments that clean up automatically after use.\",delay:0}),(0,s.jsx)(v,{icon:c.Z,title:\"Secure Isolation\",description:\"Each sandbox runs in"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__page-0a0adb140955985b.js",
+        "match": "Ephemeral",
+        "snippet": "Patch generation, refactors, test runs\",badge:\"LLM Dev\"},{icon:h.Z,title:\"Moltbot Use\",desc:\"Run Moltbot-style workflows in disposable environments with safe boundaries.\",points:[\"Ephemeral worker lifecycle\",\"Execution logs for observability\",\"Clean state between workflow runs\"],example:\"Automation bots and workflow engines\",badge:\"Bots\"},{icon:g.Z,title:\"Linux Exper"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "gb",
+        "snippet": "h||(self.fetch=hb,self.Headers=tb,self.Request=ub,self.Response=cb);var pb=Object.getOwnPropertySymbols,vb=Object.prototype.hasOwnProperty,db=Object.prototype.propertyIsEnumerable,gb=function(){try{if(!Object.assign)return!1;var t=new String(\"abc\");if(t[5]=\"de\",\"5\"===Object.getOwnPropertyNames(t)[0])return!1;for(var e={},r=0;r<10;r++)e[\"_\"+String.fromCharCode("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "gb",
+        "snippet": "nts.length;i++){for(var a in r=Object(arguments[i]))vb.call(r,a)&&(o[a]=r[a]);if(pb){n=pb(r);for(var u=0;u<n.length;u++)db.call(r,n[u])&&(o[n[u]]=r[n[u]])}}return o};Object.assign=gb}();"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "l workloads without adding a card. 02 Enable billing Attach payment only when you need higher limits. No forced upgrade wall. 03 Grow usage Charges map directly to usage: compute, memory, and storage. Pricing telemetry Live usage meters Unit-based billing you can audit line by line. Per second Per hour Compute meter ₹0.00030912 /second Covers CPU execution time ac"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "without adding a card. 02 Enable billing Attach payment only when you need higher limits. No forced upgrade wall. 03 Grow usage Charges map directly to usage: compute, memory, and storage. Pricing telemetry Live usage meters Unit-based billing you can audit line by line. Per second Per hour Compute meter ₹0.00030912 /second Covers CPU execution time across active w"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "CPU",
+        "snippet": "sage: compute, memory, and storage. Pricing telemetry Live usage meters Unit-based billing you can audit line by line. Per second Per hour Compute meter ₹0.00030912 /second Covers CPU execution time across active workloads 1 compute unit / day ₹26.71 1 compute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Cover"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Memory",
+        "snippet": "pute meter ₹0.00030912 /second Covers CPU execution time across active workloads 1 compute unit / day ₹26.71 1 compute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Stora"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "cond Covers CPU execution time across active workloads 1 compute unit / day ₹26.71 1 compute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "ime across active workloads 1 compute unit / day ₹26.71 1 compute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB sec"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "ute unit / day ₹26.71 1 compute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers P"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "unit / day ₹26.71 1 compute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persiste"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "compute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "pute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifa"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / d"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.0"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Storage",
+        "snippet": "emory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.7"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "ed RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts D"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "s stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts Deployment lanes Choos"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts Deployment lanes Choose your operating model now, t"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts Deployment lanes Choose your operating model now, then graduate lanes as reliability an"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "ample: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts Deployment lanes Choose your operating model now, then graduate lanes as reliability and govern"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "ays-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts Deployment lanes Choose your operating model now, then graduate lanes as reliability and governance needs grow. Comp"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts Deployment lanes Choose your operating model now, then graduate lanes as reliability and governance needs grow. Compare and"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": ".0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts Deployment lanes Choose your operating model now, then graduate lanes as reliability and governance needs grow. Compare and choose Lane 1 · Usage-first La"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "aduate lanes as reliability and governance needs grow. Compare and choose Lane 1 · Usage-first Launch and iterate Up to ₹4,600.00 free credits, then pay only for consumed compute, memory, and storage. Best for Startups, MVPs Billing Usage-metered Fast onboarding with zero upfront commitment Real-time logs, traces, and usage visibility Burst-ready shared capacity a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "as reliability and governance needs grow. Compare and choose Lane 1 · Usage-first Launch and iterate Up to ₹4,600.00 free credits, then pay only for consumed compute, memory, and storage. Best for Startups, MVPs Billing Usage-metered Fast onboarding with zero upfront commitment Real-time logs, traces, and usage visibility Burst-ready shared capacity across workloa"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "CPU",
+        "snippet": "on workflows Talk to sales Estimate board Cost simulator Build a scenario, check the split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.000"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Memory",
+        "snippet": "sales Estimate board Cost simulator Build a scenario, check the split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storag"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "stimate board Cost simulator Build a scenario, check the split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "imulator Build a scenario, check the split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0.0000 Scenario library C"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Storage",
+        "snippet": "scenario, check the split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0.0000 Scenario library Custom 1 Starter ap"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "check the split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0.0000 Scenario library Custom 1 Starter app Lo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Persistent",
+        "snippet": "split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0.0000 Scenario library Custom 1 Starter app Low-traffic internal"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0.0000 Scenario library Custom 1 Starter app Low-traffic internal tool"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Memory",
+        "snippet": "ime allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0.0000 Scenario library Custom 1 Starter app Low-traffic internal tool or prototype 2 Production API Steady traffic with autoscaling 3 Nightly batch Heavy compute"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Storage",
+        "snippet": "Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0.0000 Scenario library Custom 1 Starter app Low-traffic internal tool or prototype 2 Production API Steady traffic with autoscaling 3 Nightly batch Heavy compute windows + mediu"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "0.0000 Scenario library Custom 1 Starter app Low-traffic internal tool or prototype 2 Production API Steady traffic with autoscaling 3 Nightly batch Heavy compute windows + medium storage 4 Scale workload High-concurrency multi-team usage Current profile Custom values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "CPU",
+        "snippet": "duction API Steady traffic with autoscaling 3 Nightly batch Heavy compute windows + medium storage 4 Scale workload High-concurrency multi-team usage Current profile Custom values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute, memory, and storage. Do I need a card to start? No. You can start with free credits"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "n API Steady traffic with autoscaling 3 Nightly batch Heavy compute windows + medium storage 4 Scale workload High-concurrency multi-team usage Current profile Custom values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute, memory, and storage. Do I need a card to start? No. You can start with free credits and ad"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Disk",
+        "snippet": "Steady traffic with autoscaling 3 Nightly batch Heavy compute windows + medium storage 4 Scale workload High-concurrency multi-team usage Current profile Custom values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute, memory, and storage. Do I need a card to start? No. You can start with free credits and add payme"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "4 Scale workload High-concurrency multi-team usage Current profile Custom values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute, memory, and storage. Do I need a card to start? No. You can start with free credits and add payment later. How often are charges calculated? Usage is metered continuously and billed usin"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "load High-concurrency multi-team usage Current profile Custom values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute, memory, and storage. Do I need a card to start? No. You can start with free credits and add payment later. How often are charges calculated? Usage is metered continuously and billed using your select"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "t,{default:function(){return b}});var s=r(57437),a=r(27648),n=r(63810),l=r(2265),d=r(47316),o=r(28529),i=r(68661);let c={freeCreditsUsd:50,baseRatesPerSecond:{compute:.012096/3600,memory:108e-8,storage:72e-10}},m=[\"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json\",\"https://latest.currency-api.pages.dev/v1/currencies/usd.min."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "ction(){return b}});var s=r(57437),a=r(27648),n=r(63810),l=r(2265),d=r(47316),o=r(28529),i=r(68661);let c={freeCreditsUsd:50,baseRatesPerSecond:{compute:.012096/3600,memory:108e-8,storage:72e-10}},m=[\"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json\",\"https://latest.currency-api.pages.dev/v1/currencies/usd.min.json\",\"https://"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "\",currency:\"INR\",minimumFractionDigits:2,maximumFractionDigits:2}).format(b),U=(0,l.useMemo)(()=>{let e=\"second\"===f?1:3600,t=c.baseRatesPerSecond.compute*e,r=c.baseRatesPerSecond.memory*e,s=v.computeUnits*t,a=v.memoryUnits*r,n=v.storageUnits*(0*e);return{compute:s,memory:a,storage:n,total:s+a+n}},[v,!0,f]),_=e=>t=>{let r=Number(t.target.value);N(null),y(t=>({...t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "eMemo)(()=>{let e=\"second\"===f?1:3600,t=c.baseRatesPerSecond.compute*e,r=c.baseRatesPerSecond.memory*e,s=v.computeUnits*t,a=v.memoryUnits*r,n=v.storageUnits*(0*e);return{compute:s,memory:a,storage:n,total:s+a+n}},[v,!0,f]),_=e=>t=>{let r=Number(t.target.value);N(null),y(t=>({...t,[e]:Number.isFinite(r)&&r>=0?r:0}))},S=[{id:\"starter\",label:\"Starter app\",note:\"Low-t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "=>{let e=\"second\"===f?1:3600,t=c.baseRatesPerSecond.compute*e,r=c.baseRatesPerSecond.memory*e,s=v.computeUnits*t,a=v.memoryUnits*r,n=v.storageUnits*(0*e);return{compute:s,memory:a,storage:n,total:s+a+n}},[v,!0,f]),_=e=>t=>{let r=Number(t.target.value);N(null),y(t=>({...t,[e]:Number.isFinite(r)&&r>=0?r:0}))},S=[{id:\"starter\",label:\"Starter app\",note:\"Low-traffic int"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "with autoscaling\",computeUnits:\"second\"===f?72e4:200,memoryUnits:\"second\"===f?1036800:288,storageUnits:120},{id:\"batch\",label:\"Nightly batch\",note:\"Heavy compute windows + medium storage\",computeUnits:\"second\"===f?432e3:120,memoryUnits:\"second\"===f?518400:144,storageUnits:200},{id:\"scale\",label:\"Scale workload\",note:\"High-concurrency multi-team usage\",computeUnits"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "Units:\"second\"===f?2592e3:720,memoryUnits:\"second\"===f?3110400:864,storageUnits:500}],R=null!==(e=S.find(e=>e.id===j))&&void 0!==e?e:null,P=(0,l.useMemo)(()=>U.total<=0?{compute:0,memory:0,storage:0}:{compute:U.compute/U.total*100,memory:U.memory/U.total*100,storage:U.storage/U.total*100},[U.compute,U.memory,U.storage,U.total]);return(0,s.jsxs)(\"div\",{className:\"b"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "cond\"===f?2592e3:720,memoryUnits:\"second\"===f?3110400:864,storageUnits:500}],R=null!==(e=S.find(e=>e.id===j))&&void 0!==e?e:null,P=(0,l.useMemo)(()=>U.total<=0?{compute:0,memory:0,storage:0}:{compute:U.compute/U.total*100,memory:U.memory/U.total*100,storage:U.storage/U.total*100},[U.compute,U.memory,U.storage,U.total]);return(0,s.jsxs)(\"div\",{className:\"bg-[linear-"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "==f?3110400:864,storageUnits:500}],R=null!==(e=S.find(e=>e.id===j))&&void 0!==e?e:null,P=(0,l.useMemo)(()=>U.total<=0?{compute:0,memory:0,storage:0}:{compute:U.compute/U.total*100,memory:U.memory/U.total*100,storage:U.storage/U.total*100},[U.compute,U.memory,U.storage,U.total]);return(0,s.jsxs)(\"div\",{className:\"bg-[linear-gradient(180deg,#f8f6f3_0%,#f2efea_100%)]"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "00:864,storageUnits:500}],R=null!==(e=S.find(e=>e.id===j))&&void 0!==e?e:null,P=(0,l.useMemo)(()=>U.total<=0?{compute:0,memory:0,storage:0}:{compute:U.compute/U.total*100,memory:U.memory/U.total*100,storage:U.storage/U.total*100},[U.compute,U.memory,U.storage,U.total]);return(0,s.jsxs)(\"div\",{className:\"bg-[linear-gradient(180deg,#f8f6f3_0%,#f2efea_100%)]\",childre"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": ":500}],R=null!==(e=S.find(e=>e.id===j))&&void 0!==e?e:null,P=(0,l.useMemo)(()=>U.total<=0?{compute:0,memory:0,storage:0}:{compute:U.compute/U.total*100,memory:U.memory/U.total*100,storage:U.storage/U.total*100},[U.compute,U.memory,U.storage,U.total]);return(0,s.jsxs)(\"div\",{className:\"bg-[linear-gradient(180deg,#f8f6f3_0%,#f2efea_100%)]\",children:[(0,s.jsxs)(\"secti"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "ull!==(e=S.find(e=>e.id===j))&&void 0!==e?e:null,P=(0,l.useMemo)(()=>U.total<=0?{compute:0,memory:0,storage:0}:{compute:U.compute/U.total*100,memory:U.memory/U.total*100,storage:U.storage/U.total*100},[U.compute,U.memory,U.storage,U.total]);return(0,s.jsxs)(\"div\",{className:\"bg-[linear-gradient(180deg,#f8f6f3_0%,#f2efea_100%)]\",children:[(0,s.jsxs)(\"section\",{class"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "d 0!==e?e:null,P=(0,l.useMemo)(()=>U.total<=0?{compute:0,memory:0,storage:0}:{compute:U.compute/U.total*100,memory:U.memory/U.total*100,storage:U.storage/U.total*100},[U.compute,U.memory,U.storage,U.total]);return(0,s.jsxs)(\"div\",{className:\"bg-[linear-gradient(180deg,#f8f6f3_0%,#f2efea_100%)]\",children:[(0,s.jsxs)(\"section\",{className:\"relative py-16 sm:py-24 lg:"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": ":null,P=(0,l.useMemo)(()=>U.total<=0?{compute:0,memory:0,storage:0}:{compute:U.compute/U.total*100,memory:U.memory/U.total*100,storage:U.storage/U.total*100},[U.compute,U.memory,U.storage,U.total]);return(0,s.jsxs)(\"div\",{className:\"bg-[linear-gradient(180deg,#f8f6f3_0%,#f2efea_100%)]\",children:[(0,s.jsxs)(\"section\",{className:\"relative py-16 sm:py-24 lg:py-28 over"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "out adding a card.\"],[\"02\",\"Enable billing\",\"Attach payment only when you need higher limits. No forced upgrade wall.\"],[\"03\",\"Grow usage\",\"Charges map directly to usage: compute, memory, and storage.\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"div\",{className:\"rounded-2xl border border-brand-border bg-white p-6 relative overflow-hidden shadow-[0_10px_30px_rgba(15,2"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "card.\"],[\"02\",\"Enable billing\",\"Attach payment only when you need higher limits. No forced upgrade wall.\"],[\"03\",\"Grow usage\",\"Charges map directly to usage: compute, memory, and storage.\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"div\",{className:\"rounded-2xl border border-brand-border bg-white p-6 relative overflow-hidden shadow-[0_10px_30px_rgba(15,23,42,0.06)]\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "CPU",
+        "snippet": "tle\"),children:\"Per hour\"})]})]}),(0,s.jsx)(\"div\",{className:\"grid md:grid-cols-3 gap-4\",children:[{label:\"Compute\",value:c.baseRatesPerSecond.compute,unit:\"/\".concat(f),coverage:\"CPU execution time across active workloads\",sample:\"Example: 4 compute units for batch jobs\"},{label:\"Memory\",value:c.baseRatesPerSecond.memory,unit:\"/GB \".concat(f),coverage:\"Allocat"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Memory",
+        "snippet": "bel:\"Compute\",value:c.baseRatesPerSecond.compute,unit:\"/\".concat(f),coverage:\"CPU execution time across active workloads\",sample:\"Example: 4 compute units for batch jobs\"},{label:\"Memory\",value:c.baseRatesPerSecond.memory,unit:\"/GB \".concat(f),coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "econd.compute,unit:\"/\".concat(f),coverage:\"CPU execution time across active workloads\",sample:\"Example: 4 compute units for batch jobs\"},{label:\"Memory\",value:c.baseRatesPerSecond.memory,unit:\"/GB \".concat(f),coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPe"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "GB",
+        "snippet": "unit:\"/\".concat(f),coverage:\"CPU execution time across active workloads\",sample:\"Example: 4 compute units for batch jobs\"},{label:\"Memory\",value:c.baseRatesPerSecond.memory,unit:\"/GB \".concat(f),coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.st"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "RAM",
+        "snippet": "ecution time across active workloads\",sample:\"Example: 4 compute units for batch jobs\"},{label:\"Memory\",value:c.baseRatesPerSecond.memory,unit:\"/GB \".concat(f),coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.storage,unit:\"/GB \".concat(f),coverage"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "GB",
+        "snippet": "e: 4 compute units for batch jobs\"},{label:\"Memory\",value:c.baseRatesPerSecond.memory,unit:\"/GB \".concat(f),coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.storage,unit:\"/GB \".concat(f),coverage:\"Persisted disk volume for artifacts and cache\",sa"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "4 compute units for batch jobs\"},{label:\"Memory\",value:c.baseRatesPerSecond.memory,unit:\"/GB \".concat(f),coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.storage,unit:\"/GB \".concat(f),coverage:\"Persisted disk volume for artifacts and cache\",sample:\"E"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Storage",
+        "snippet": "\"Memory\",value:c.baseRatesPerSecond.memory,unit:\"/GB \".concat(f),coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.storage,unit:\"/GB \".concat(f),coverage:\"Persisted disk volume for artifacts and cache\",sample:\"Example: 120 GB retained build artifacts\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "GB \".concat(f),coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.storage,unit:\"/GB \".concat(f),coverage:\"Persisted disk volume for artifacts and cache\",sample:\"Example: 120 GB retained build artifacts\",betaNote:\"Beta mode: ₹0 charge (free)\"}].map(e=>{l"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "GB",
+        "snippet": "coverage:\"Allocated RAM while workloads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.storage,unit:\"/GB \".concat(f),coverage:\"Persisted disk volume for artifacts and cache\",sample:\"Example: 120 GB retained build artifacts\",betaNote:\"Beta mode: ₹0 charge (free)\"}].map(e=>{let t=Numbe"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "disk",
+        "snippet": "oads stay online\",sample:\"Example: 8 GB memory for always-on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.storage,unit:\"/GB \".concat(f),coverage:\"Persisted disk volume for artifacts and cache\",sample:\"Example: 120 GB retained build artifacts\",betaNote:\"Beta mode: ₹0 charge (free)\"}].map(e=>{let t=Number(e.value)*(\"second\"===f?1:3600),r=(\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "GB",
+        "snippet": "on services\"},{label:\"Storage\",value:0,actualValue:c.baseRatesPerSecond.storage,unit:\"/GB \".concat(f),coverage:\"Persisted disk volume for artifacts and cache\",sample:\"Example: 120 GB retained build artifacts\",betaNote:\"Beta mode: ₹0 charge (free)\"}].map(e=>{let t=Number(e.value)*(\"second\"===f?1:3600),r=(\"actualValue\"in e?Number(e.actualValue):Number(e.value))*"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "GB",
+        "snippet": "3600),r=(\"actualValue\"in e?Number(e.actualValue):Number(e.value))*(\"second\"===f?1:3600),a=\"second\"===f?86400:24,n=\"second\"===f?2592e3:720,l=\"Compute\"===e.label?\"1 compute unit\":\"1 GB \".concat(e.label.toLowerCase()),d=!!e.betaNote,o=d?r:t;return(0,s.jsxs)(\"div\",{className:\"rounded-2xl border border-brand-border bg-white p-5 shadow-[0_8px_24px_rgba(15,23,42,0.06"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "xt-3xl font-black\",children:\"Launch and iterate\"}),(0,s.jsxs)(\"p\",{className:\"text-sm text-stone-200 mb-4\",children:[\"Up to \",k,\" free credits, then pay only for consumed compute, memory, and storage.\"]}),(0,s.jsxs)(\"div\",{className:\"grid grid-cols-2 gap-2 mb-5\",children:[(0,s.jsxs)(\"div\",{className:\"rounded-lg border border-white/20 bg-white/10 p-2\",children:[(0,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "black\",children:\"Launch and iterate\"}),(0,s.jsxs)(\"p\",{className:\"text-sm text-stone-200 mb-4\",children:[\"Up to \",k,\" free credits, then pay only for consumed compute, memory, and storage.\"]}),(0,s.jsxs)(\"div\",{className:\"grid grid-cols-2 gap-2 mb-5\",children:[(0,s.jsxs)(\"div\",{className:\"rounded-lg border border-white/20 bg-white/10 p-2\",children:[(0,s.jsx)(\"p\",{c"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "CPU",
+        "snippet": "bold uppercase tracking-[0.12em] text-brand-subtle mb-4\",children:\"Input panel\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute units (\".concat(f,\")\"),\"computeUnits\",\"CPU time allocation\"],[\"Memory (GB-\".concat(f,\")\"),\"memoryUnits\",\"Resident memory footprint\"],[\"Storage (GB-\".concat(f,\")\"),\"storageUnits\",\"Persistent disk usage\"]].map(e=>{let[t,r,a]"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Memory",
+        "snippet": "[0.12em] text-brand-subtle mb-4\",children:\"Input panel\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute units (\".concat(f,\")\"),\"computeUnits\",\"CPU time allocation\"],[\"Memory (GB-\".concat(f,\")\"),\"memoryUnits\",\"Resident memory footprint\"],[\"Storage (GB-\".concat(f,\")\"),\"storageUnits\",\"Persistent disk usage\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"label\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "GB",
+        "snippet": "text-brand-subtle mb-4\",children:\"Input panel\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute units (\".concat(f,\")\"),\"computeUnits\",\"CPU time allocation\"],[\"Memory (GB-\".concat(f,\")\"),\"memoryUnits\",\"Resident memory footprint\"],[\"Storage (GB-\".concat(f,\")\"),\"storageUnits\",\"Persistent disk usage\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"label\",{cl"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "nel\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute units (\".concat(f,\")\"),\"computeUnits\",\"CPU time allocation\"],[\"Memory (GB-\".concat(f,\")\"),\"memoryUnits\",\"Resident memory footprint\"],[\"Storage (GB-\".concat(f,\")\"),\"storageUnits\",\"Persistent disk usage\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"label\",{className:\"block rounded-xl border border-brand-b"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Storage",
+        "snippet": "\",{className:\"space-y-3\",children:[[\"Compute units (\".concat(f,\")\"),\"computeUnits\",\"CPU time allocation\"],[\"Memory (GB-\".concat(f,\")\"),\"memoryUnits\",\"Resident memory footprint\"],[\"Storage (GB-\".concat(f,\")\"),\"storageUnits\",\"Persistent disk usage\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"label\",{className:\"block rounded-xl border border-brand-border bg-white p-3\",ch"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "GB",
+        "snippet": "ame:\"space-y-3\",children:[[\"Compute units (\".concat(f,\")\"),\"computeUnits\",\"CPU time allocation\"],[\"Memory (GB-\".concat(f,\")\"),\"memoryUnits\",\"Resident memory footprint\"],[\"Storage (GB-\".concat(f,\")\"),\"storageUnits\",\"Persistent disk usage\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"label\",{className:\"block rounded-xl border border-brand-border bg-white p-3\",childr"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Persistent",
+        "snippet": "units (\".concat(f,\")\"),\"computeUnits\",\"CPU time allocation\"],[\"Memory (GB-\".concat(f,\")\"),\"memoryUnits\",\"Resident memory footprint\"],[\"Storage (GB-\".concat(f,\")\"),\"storageUnits\",\"Persistent disk usage\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"label\",{className:\"block rounded-xl border border-brand-border bg-white p-3\",children:[(0,s.jsxs)(\"div\",{className:\"flex items"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "disk",
+        "snippet": "oncat(f,\")\"),\"computeUnits\",\"CPU time allocation\"],[\"Memory (GB-\".concat(f,\")\"),\"memoryUnits\",\"Resident memory footprint\"],[\"Storage (GB-\".concat(f,\")\"),\"storageUnits\",\"Persistent disk usage\"]].map(e=>{let[t,r,a]=e;return(0,s.jsxs)(\"label\",{className:\"block rounded-xl border border-brand-border bg-white p-3\",children:[(0,s.jsxs)(\"div\",{className:\"flex items-cent"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Memory",
+        "snippet": "d uppercase tracking-[0.08em] text-brand-subtle mb-3\",children:\"Cost split\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute\",U.compute,P.compute,\"bg-brand-primary\"],[\"Memory\",U.memory,P.memory,\"bg-brand-accent\"],[\"Storage\",U.storage,P.storage,\"bg-brand-soft\"]].map(e=>{let[t,r,a,n]=e;return(0,s.jsxs)(\"div\",{children:[(0,s.jsxs)(\"div\",{className:\"flex i"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "e tracking-[0.08em] text-brand-subtle mb-3\",children:\"Cost split\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute\",U.compute,P.compute,\"bg-brand-primary\"],[\"Memory\",U.memory,P.memory,\"bg-brand-accent\"],[\"Storage\",U.storage,P.storage,\"bg-brand-soft\"]].map(e=>{let[t,r,a,n]=e;return(0,s.jsxs)(\"div\",{children:[(0,s.jsxs)(\"div\",{className:\"flex items-cente"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "g-[0.08em] text-brand-subtle mb-3\",children:\"Cost split\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute\",U.compute,P.compute,\"bg-brand-primary\"],[\"Memory\",U.memory,P.memory,\"bg-brand-accent\"],[\"Storage\",U.storage,P.storage,\"bg-brand-soft\"]].map(e=>{let[t,r,a,n]=e;return(0,s.jsxs)(\"div\",{children:[(0,s.jsxs)(\"div\",{className:\"flex items-center justify"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Storage",
+        "snippet": "mb-3\",children:\"Cost split\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute\",U.compute,P.compute,\"bg-brand-primary\"],[\"Memory\",U.memory,P.memory,\"bg-brand-accent\"],[\"Storage\",U.storage,P.storage,\"bg-brand-soft\"]].map(e=>{let[t,r,a,n]=e;return(0,s.jsxs)(\"div\",{children:[(0,s.jsxs)(\"div\",{className:\"flex items-center justify-between text-xs mb-1\",childr"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "dren:\"Cost split\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute\",U.compute,P.compute,\"bg-brand-primary\"],[\"Memory\",U.memory,P.memory,\"bg-brand-accent\"],[\"Storage\",U.storage,P.storage,\"bg-brand-soft\"]].map(e=>{let[t,r,a,n]=e;return(0,s.jsxs)(\"div\",{children:[(0,s.jsxs)(\"div\",{className:\"flex items-center justify-between text-xs mb-1\",children:[(0,s.js"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "split\"}),(0,s.jsx)(\"div\",{className:\"space-y-3\",children:[[\"Compute\",U.compute,P.compute,\"bg-brand-primary\"],[\"Memory\",U.memory,P.memory,\"bg-brand-accent\"],[\"Storage\",U.storage,P.storage,\"bg-brand-soft\"]].map(e=>{let[t,r,a,n]=e;return(0,s.jsxs)(\"div\",{children:[(0,s.jsxs)(\"div\",{className:\"flex items-center justify-between text-xs mb-1\",children:[(0,s.jsx)(\"span\","
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "CPU",
+        "snippet": ":\"rounded-lg border border-brand-border bg-brand-soft-bg/20 p-2\",children:[(0,s.jsx)(\"p\",{className:\"text-[10px] font-bold uppercase tracking-[0.08em] text-brand-subtle\",children:\"CPU\"}),(0,s.jsx)(\"p\",{className:\"text-xs font-bold text-brand-text mt-1\",children:v.computeUnits})]}),(0,s.jsxs)(\"div\",{className:\"rounded-lg border border-brand-border bg-brand-soft-"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "memory",
+        "snippet": "text-center\",children:\"FAQs\"}),(0,s.jsx)(\"div\",{className:\"grid gap-4 md:grid-cols-2\",children:[{q:\"Is there any base subscription fee?\",a:\"No. Billing is usage-only for compute, memory, and storage.\"},{q:\"Do I need a card to start?\",a:\"No. You can start with free credits and add payment later.\"},{q:\"How often are charges calculated?\",a:\"Usage is metered continuo"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "storage",
+        "snippet": "\",children:\"FAQs\"}),(0,s.jsx)(\"div\",{className:\"grid gap-4 md:grid-cols-2\",children:[{q:\"Is there any base subscription fee?\",a:\"No. Billing is usage-only for compute, memory, and storage.\"},{q:\"Do I need a card to start?\",a:\"No. You can start with free credits and add payment later.\"},{q:\"How often are charges calculated?\",a:\"Usage is metered continuously and bill"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "chunks/_next_static_chunks_fd9d1056-178cd770d5c957a8.js",
+        "match": "Pause",
+        "snippet": "\"OS\",Menu:\"ContextMenu\",Apps:\"ContextMenu\",Scroll:\"ScrollLock\",MozPrintableKey:\"Unidentified\"},ul={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowUp\",39:\"ArrowRight\",40:\"ArrowDown\",45:\"Insert\",46:\"Delete\",112:\"F1\",113:\"F2\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_fd9d1056-178cd770d5c957a8.js",
+        "match": "pause",
+        "snippet": "\"dragend\":case\"dragstart\":case\"drop\":case\"focusin\":case\"focusout\":case\"input\":case\"invalid\":case\"keydown\":case\"keypress\":case\"keyup\":case\"mousedown\":case\"mouseup\":case\"paste\":case\"pause\":case\"play\":case\"pointercancel\":case\"pointerdown\":case\"pointerup\":case\"ratechange\":case\"reset\":case\"resize\":case\"seeked\":case\"submit\":case\"touchcancel\":case\"touchend\":case\"touchst"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_fd9d1056-178cd770d5c957a8.js",
+        "match": "pause",
+        "snippet": "ended error gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel t"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_fd9d1056-178cd770d5c957a8.js",
+        "match": "suspend",
+        "snippet": "ut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll scrollEnd toggle touchMove waiting wheel\".split(\" \");function sP(e,t){sx.set(e,t),eV(t,[e])}for(var sN=0;sN<sz.lengt"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_fd9d1056-178cd770d5c957a8.js",
+        "match": "pause",
+        "snippet": "update focusout keydown keypress keyup mousedown\".split(\" \"));var sL=\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),sT=new Set(\"cancel close invalid load scroll scrollend toggle\".s"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_fd9d1056-178cd770d5c957a8.js",
+        "match": "suspend",
+        "snippet": "\"abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),sT=new Set(\"cancel close invalid load scroll scrollend toggle\".split(\" \").concat(sL));function sF(e,t,n){var r=e.type||\"unknown-event\";"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "pause",
+        "snippet": "s.animations.length;e++)t=Math.max(t,this.animations[e].duration);return t}runAll(t){this.animations.forEach(e=>e[t]())}flatten(){this.runAll(\"flatten\")}play(){this.runAll(\"play\")}pause(){this.runAll(\"pause\")}cancel(){this.runAll(\"cancel\")}complete(){this.runAll(\"complete\")}}class v extends f{then(t,e){return Promise.all(this.animations).then(t).catch(e)}}functio"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "pause",
+        "snippet": "++)t=Math.max(t,this.animations[e].duration);return t}runAll(t){this.animations.forEach(e=>e[t]())}flatten(){this.runAll(\"flatten\")}play(){this.runAll(\"play\")}pause(){this.runAll(\"pause\")}cancel(){this.runAll(\"cancel\")}complete(){this.runAll(\"complete\")}}class v extends f{then(t,e){return Promise.all(this.animations).then(t).catch(e)}}function g(t,e){return t?t[e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "idle",
+        "snippet": "extends eD{constructor(t){super(t),this.holdTime=null,this.cancelTime=null,this.currentTime=0,this.playbackSpeed=1,this.pendingPlayState=\"running\",this.startTime=null,this.state=\"idle\",this.stop=()=>{if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.teardown();let{onStop:t}=this.options;t&&t()};let{name:e,motionValue:i,element:s,keyfra"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "idle",
+        "snippet": "Time=null,this.currentTime=0,this.playbackSpeed=1,this.pendingPlayState=\"running\",this.startTime=null,this.state=\"idle\",this.stop=()=>{if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.teardown();let{onStop:t}=this.options;t&&t()};let{name:e,motionValue:i,element:s,keyframes:n}=this.options,r=(null==s?void 0:s.KeyframeResolver)||em;this"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "pause",
+        "snippet": ",resolvedDuration:d,totalDuration:d*(n+1)-r}}onPostResolved(){let{autoplay:t=!0}=this.options;this.play(),\"paused\"!==this.pendingPlayState&&t?this.state=this.pendingPlayState:this.pause()}tick(t,e=!1){let{resolved:i}=this;if(!i){let{keyframes:t}=this.options;return{done:!0,value:t[t.length-1]}}let{finalKeyframe:s,generator:n,mirroredGenerator:r,mapPercentToKeyfra"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "pause",
+        "snippet": "ime=null!=i?i:this.calcStartTime(),\"finished\"===this.state&&this.updateFinishedPromise(),this.cancelTime=this.startTime,this.holdTime=null,this.state=\"running\",this.driver.start()}pause(){var t;if(!this._resolved){this.pendingPlayState=\"paused\";return}this.state=\"paused\",this.holdTime=null!==(t=this.currentTime)&&void 0!==t?t:0}complete(){\"running\"!==this.state&&"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "idle",
+        "snippet": "te=\"finished\";let{onComplete:t}=this.options;t&&t()}cancel(){null!==this.cancelTime&&this.tick(this.cancelTime),this.teardown(),this.updateFinishedPromise()}teardown(){this.state=\"idle\",this.stopDriver(),this.resolveFinishedPromise(),this.updateFinishedPromise(),this.startTime=this.cancelTime=null,this.resolver.cancel()}stopDriver(){this.driver&&(this.driver.sto"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "idle",
+        "snippet": ")return 1;let{animation:e}=t;return e.playbackRate}set speed(t){let{resolved:e}=this;if(!e)return;let{animation:i}=e;i.playbackRate=t}get state(){let{resolved:t}=this;if(!t)return\"idle\";let{animation:e}=t;return e.playState}get startTime(){let{resolved:t}=this;if(!t)return null;let{animation:e}=t;return e.startTime}attachTimeline(t){if(this._resolved){let{resolv"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "pause",
+        "snippet": "his.pendingTimeline=t;return $}play(){if(this.isStopped)return;let{resolved:t}=this;if(!t)return;let{animation:e}=t;\"finished\"===e.playState&&this.updateFinishedPromise(),e.play()}pause(){let{resolved:t}=this;if(!t)return;let{animation:e}=t;e.pause()}stop(){if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.resolveFinishedPromise(),this.u"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "pause",
+        "snippet": "let{resolved:t}=this;if(!t)return;let{animation:e}=t;\"finished\"===e.playState&&this.updateFinishedPromise(),e.play()}pause(){let{resolved:t}=this;if(!t)return;let{animation:e}=t;e.pause()}stop(){if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.resolveFinishedPromise(),this.updateFinishedPromise();let{resolved:t}=this;if(!t)return;let{an"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "idle",
+        "snippet": "ed\"===e.playState&&this.updateFinishedPromise(),e.play()}pause(){let{resolved:t}=this;if(!t)return;let{animation:e}=t;e.pause()}stop(){if(this.resolver.cancel(),this.isStopped=!0,\"idle\"===this.state)return;this.resolveFinishedPromise(),this.updateFinishedPromise();let{resolved:t}=this;if(!t)return;let{animation:e,keyframes:i,duration:s,type:n,ease:r,times:o}=t;i"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "idle",
+        "snippet": "=this.state)return;this.resolveFinishedPromise(),this.updateFinishedPromise();let{resolved:t}=this;if(!t)return;let{animation:e,keyframes:i,duration:s,type:n,ease:r,times:o}=t;if(\"idle\"===e.playState||\"finished\"===e.playState)return;if(this.time){let{motionValue:t,onUpdate:e,onComplete:a,element:l,...u}=this.options,h=new ie({...u,keyframes:i,duration:s,type:n,e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_3810-233585d050ddf1e1.js",
+        "match": "pause",
+        "snippet": "sualElement,!1))}stopAnimation(){iZ(t=>this.getAxisMotionValue(t).stop())}pauseAnimation(){iZ(t=>{var e;return null===(e=this.getAxisMotionValue(t).animation)||void 0===e?void 0:e.pause()})}getAnimationState(t){var e;return null===(e=this.getAxisMotionValue(t).animation)||void 0===e?void 0:e.state}getAxisMotionValue(t){let e=`_drag${t.toUpperCase()}`,i=this.visua"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_7648-8b6f28c3daaa1f20.js",
+        "match": "MAX_LENGTH",
+        "snippet": "CACHE_REVALIDATED_TAGS_HEADER:function(){return h},NEXT_CACHE_REVALIDATE_TAG_TOKEN_HEADER:function(){return _},NEXT_CACHE_SOFT_TAGS_HEADER:function(){return p},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return E},NEXT_CACHE_TAGS_HEADER:function(){return d},NEXT_CACHE_TAG_MAX_ITEMS:function(){return g},NEXT_CACHE_TAG_MAX_LENGTH:function(){return m},NEXT_DATA_SUFFIX:func"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_7648-8b6f28c3daaa1f20.js",
+        "match": "MAX_ITEMS",
+        "snippet": "unction(){return _},NEXT_CACHE_SOFT_TAGS_HEADER:function(){return p},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return E},NEXT_CACHE_TAGS_HEADER:function(){return d},NEXT_CACHE_TAG_MAX_ITEMS:function(){return g},NEXT_CACHE_TAG_MAX_LENGTH:function(){return m},NEXT_DATA_SUFFIX:function(){return l},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return r},NEXT_META_SUFFIX:fun"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_7648-8b6f28c3daaa1f20.js",
+        "match": "MAX_LENGTH",
+        "snippet": "R:function(){return p},NEXT_CACHE_SOFT_TAG_MAX_LENGTH:function(){return E},NEXT_CACHE_TAGS_HEADER:function(){return d},NEXT_CACHE_TAG_MAX_ITEMS:function(){return g},NEXT_CACHE_TAG_MAX_LENGTH:function(){return m},NEXT_DATA_SUFFIX:function(){return l},NEXT_INTERCEPTION_MARKER_PREFIX:function(){return r},NEXT_META_SUFFIX:function(){return c},NEXT_QUERY_PARAM_PREFIX:funct"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "MAX_VALUE",
+        "snippet": "tion(){Ti(e)})?Io(Object(r),this,Yi):r};Yi.prototype=Hi,Vi&&(Hi.constructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\")"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "tructor=Yi),Ce({global:!0,constructor:!0,wrap:!0,forced:Vi},{Number:Yi}),Vi&&function(t,e){for(var r,n=u?Fi(e):\"MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,isFinite,isInteger,isNaN,isSafeInteger,parseFloat,parseInt,fromString,range\".split(\",\"),o=0;n.length>o;o++)ut(e,r=n[o])&&!ut(t,r)&&Di(t,r,Bi(e,r))}(Yn[Wi],qi),Ce("
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "MAX_SAFE_INTEGER",
+        "snippet": "});var Zi=Math.abs;Ce({target:\"Number\",stat:!0},{isSafeInteger:function(t){return Qi(t)&&Zi(t)<=9007199254740991}}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MAX_SAFE_INTEGER:9007199254740991}),Ce({target:\"Number\",stat:!0,nonConfigurable:!0,nonWritable:!0},{MIN_SAFE_INTEGER:-9007199254740991});var ta=_i.trim,ea=b(\"\".charAt),ra=i.parseFloat,na=i.Symbol,"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_webpack-c852451781522b4a.js",
+        "match": "timeout",
+        "snippet": "cript\"),a=0;a<f.length;a++){var d=f[a];if(d.getAttribute(\"src\")==e||d.getAttribute(\"data-webpack\")==o+n){i=d;break}}i||(c=!0,(i=document.createElement(\"script\")).charset=\"utf-8\",i.timeout=120,l.nc&&i.setAttribute(\"nonce\",l.nc),i.setAttribute(\"data-webpack\",o+n),i.src=l.tu(e)),r[e]=[t];var s=function(t,n){i.onerror=i.onload=null,clearTimeout(p);var o=r[e];if(delete"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_webpack-c852451781522b4a.js",
+        "match": "timeout",
+        "snippet": "ll,clearTimeout(p);var o=r[e];if(delete r[e],i.parentNode&&i.parentNode.removeChild(i),o&&o.forEach(function(e){return e(n)}),t)return t(n)},p=setTimeout(s.bind(null,void 0,{type:\"timeout\",target:i}),12e4);i.onerror=s.bind(null,i.onerror),i.onload=s.bind(null,i.onload),c&&document.head.appendChild(i)},l.r=function(e){\"undefined\"!=typeof Symbol&&Symbol.toStringTag&&"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "e Cases Pricing Documentation Company About Blog Contact Privacy Policy Terms & Conditions Cancellation & Refund © 2026 SAPPAL CLOUD SERVICES PRIVATE LIMITED. All rights reserved. GitHub Support"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "\"children\":\"© 2026 SAPPAL CLOUD SERVICES PRIVATE LIMITED. All rights reserved.\"}],[\"$\",\"div\",null,{\"className\":\"flex items-center gap-6\",\"children\":[[\"$\",\"a\",null,{\"href\":\"https://github.com/voidrun-ai\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\",\"className\":\"text-brand-soft hover:text-brand-text text-sm transition-colors\",\"children\":\"GitHub\"}],[\"$\",\"a\",null,{\"h"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GitHub",
+        "snippet": "ull,{\"href\":\"https://github.com/voidrun-ai\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\",\"className\":\"text-brand-soft hover:text-brand-text text-sm transition-colors\",\"children\":\"GitHub\"}],[\"$\",\"a\",null,{\"href\":\"mailto:support@void-run.com\",\"className\":\"text-brand-soft hover:text-brand-text text-sm transition-colors\",\"children\":\"Support\"}]]}]]}]]}]}]]}]],null],nu"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "device",
+        "snippet": "eIntercepted\":false,\"initialHead\":[null,\"$Lc\"],\"globalErrorComponent\":\"$d\",\"missingSlots\":\"$We\"}] \"]) self.__next_f.push([1,\"c:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"2\",{\"children\":\"VoidRun | Secure Sandboxes for Developers and AI Agents | VoidRun\"}],[\"$\",\"meta\",\"3\",{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_5187-43e1a70ddf4274af.js",
+        "match": "device",
+        "snippet": "1)),u=r(91436),s=r(48701),d=r(23964);function f(e){void 0===e&&(e=!1);let t=[(0,o.jsx)(\"meta\",{charSet:\"utf-8\"})];return e||t.push((0,o.jsx)(\"meta\",{name:\"viewport\",content:\"width=device-width\"})),t}function c(e,t){return\"string\"==typeof t||\"number\"==typeof t?e:t.type===a.default.Fragment?e.concat(a.default.Children.toArray(t.props.children).reduce((e,t)=>\"string\""
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "github",
+        "snippet": "e-js_shared__\",r=t.exports=i[e]||et(e,{});(r.versions||(r.versions=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))}"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_polyfills-42372ed130431b0a.js",
+        "match": "github",
+        "snippet": "=[])).push({version:\"3.38.1\",mode:\"global\",copyright:\"© 2014-2024 Denis Pushkarev (zloirock.ru)\",license:\"https://github.com/zloirock/core-js/blob/v3.38.1/LICENSE\",source:\"https://github.com/zloirock/core-js\"})}),nt=function(t,e){return rt[t]||(rt[t]=e||{})},ot=Object,it=function(t){return ot(j(t))},at=b({}.hasOwnProperty),ut=Object.hasOwn||function(t,e){return at"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "Beta Use Cases Pricing Docs Blog Sign Up Pricing Transparent pricing for real workloads No base subscription. Fully usage-based. ₹ INR $ USD Exchange rate: $1 = ₹92.00 (fallback) Billing flow Three steps from trial to scale. 01 Launch trial Get started with free credits and run real workloads without adding a card. 02 Enable billing Attach payment only when you ne"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "ge rate: $1 = ₹92.00 (fallback) Billing flow Three steps from trial to scale. 01 Launch trial Get started with free credits and run real workloads without adding a card. 02 Enable billing Attach payment only when you need higher limits. No forced upgrade wall. 03 Grow usage Charges map directly to usage: compute, memory, and storage. Pricing telemetry Live usage me"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "only when you need higher limits. No forced upgrade wall. 03 Grow usage Charges map directly to usage: compute, memory, and storage. Pricing telemetry Live usage meters Unit-based billing you can audit line by line. Per second Per hour Compute meter ₹0.00030912 /second Covers CPU execution time across active workloads 1 compute unit / day ₹26.71 1 compute unit / mo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "eds grow. Compare and choose Lane 1 · Usage-first Launch and iterate Up to ₹4,600.00 free credits, then pay only for consumed compute, memory, and storage. Best for Startups, MVPs Billing Usage-metered Fast onboarding with zero upfront commitment Real-time logs, traces, and usage visibility Burst-ready shared capacity across workloads Unlimited workspaces and team"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "y compute windows + medium storage 4 Scale workload High-concurrency multi-team usage Current profile Custom values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute, memory, and storage. Do I need a card to start? No. You can start with free credits and add payment later. How often are charges calculated? Usage is me"
+      },
+      {
+        "source_file": "page_2.html:inline",
+        "match": "device",
+        "snippet": "eIntercepted\":false,\"initialHead\":[null,\"$Ld\"],\"globalErrorComponent\":\"$e\",\"missingSlots\":\"$Wf\"}] \"]) self.__next_f.push([1,\"d:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"2\",{\"children\":\"VoidRun\"}],[\"$\",\"meta\",\"3\",{\"name\":\"description\",\"content\":\"Secure, disposable cloud s"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Billing",
+        "snippet": "m:pb-14\",children:(0,s.jsxs)(\"div\",{className:\"max-w-7xl mx-auto px-6 lg:px-8\",children:[(0,s.jsx)(\"h2\",{className:\"text-2xl sm:text-3xl font-black text-brand-text mb-3\",children:\"Billing flow\"}),(0,s.jsx)(\"p\",{className:\"text-brand-muted mb-6\",children:\"Three steps from trial to scale.\"}),(0,s.jsx)(\"div\",{className:\"grid md:grid-cols-3 gap-4\",children:[[\"01\",\"Laun"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "billing",
+        "snippet": ",(0,s.jsx)(\"div\",{className:\"grid md:grid-cols-3 gap-4\",children:[[\"01\",\"Launch trial\",\"Get started with free credits and run real workloads without adding a card.\"],[\"02\",\"Enable billing\",\"Attach payment only when you need higher limits. No forced upgrade wall.\"],[\"03\",\"Grow usage\",\"Charges map directly to usage: compute, memory, and storage.\"]].map(e=>{let[t,r,a]"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "billing",
+        "snippet": ",s.jsx)(\"h2\",{className:\"text-2xl sm:text-3xl font-black text-brand-text mt-2\",children:\"Live usage meters\"}),(0,s.jsx)(\"p\",{className:\"text-brand-muted mt-2\",children:\"Unit-based billing you can audit line by line.\"})]}),(0,s.jsxs)(\"div\",{className:\"flex w-full sm:w-auto rounded-full border border-brand-border p-1 bg-white shadow-sm\",children:[(0,s.jsx)(\"button\",{"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Billing",
+        "snippet": ",s.jsxs)(\"div\",{className:\"rounded-lg border border-white/20 bg-white/10 p-2\",children:[(0,s.jsx)(\"p\",{className:\"text-[10px] uppercase tracking-[0.08em] text-stone-200\",children:\"Billing\"}),(0,s.jsx)(\"p\",{className:\"text-xs font-bold text-white mt-1\",children:\"Usage-metered\"})]})]}),(0,s.jsxs)(\"ul\",{className:\"space-y-2 text-sm text-stone-100 mb-6\",children:[(0,s."
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "Billing",
+        "snippet": "3xl font-black text-brand-text mb-6 text-center\",children:\"FAQs\"}),(0,s.jsx)(\"div\",{className:\"grid gap-4 md:grid-cols-2\",children:[{q:\"Is there any base subscription fee?\",a:\"No. Billing is usage-only for compute, memory, and storage.\"},{q:\"Do I need a card to start?\",a:\"No. You can start with free credits and add payment later.\"},{q:\"How often are charges calcula"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "/v1/currencies/usd",
+        "snippet": "28529),i=r(68661);let c={freeCreditsUsd:50,baseRatesPerSecond:{compute:.012096/3600,memory:108e-8,storage:72e-10}},m=[\"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json\",\"https://latest.currency-api.pages.dev/v1/currencies/usd.min.json\",\"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json\",\"https://latest"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "/v1/currencies/usd",
+        "snippet": "ute:.012096/3600,memory:108e-8,storage:72e-10}},m=[\"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json\",\"https://latest.currency-api.pages.dev/v1/currencies/usd.min.json\",\"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json\",\"https://latest.currency-api.pages.dev/v1/currencies/usd.json\"];async function x(e"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "/v1/currencies/usd",
+        "snippet": "d0/currency-api@latest/v1/currencies/usd.min.json\",\"https://latest.currency-api.pages.dev/v1/currencies/usd.min.json\",\"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json\",\"https://latest.currency-api.pages.dev/v1/currencies/usd.json\"];async function x(e){for(let r of m)try{var t;let s=await fetch(r,{method:\"GET\",cache:\"no-store\",signal:e});if"
+      },
+      {
+        "source_file": "chunks/_next_static_chunks_app__public__pricing_page-1441c132f6246f01.js",
+        "match": "/v1/currencies/usd",
+        "snippet": "est.currency-api.pages.dev/v1/currencies/usd.min.json\",\"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json\",\"https://latest.currency-api.pages.dev/v1/currencies/usd.json\"];async function x(e){for(let r of m)try{var t;let s=await fetch(r,{method:\"GET\",cache:\"no-store\",signal:e});if(!s.ok)continue;let a=await s.json(),n=Number(null==a?void 0:nu"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://void-run.com/",
+      "text": "VoidRun | Secure Sandboxes for Developers and AI Agents | VoidRun VoidRun Beta Use Cases Pricing Docs Blog Sign Up Beta: VoidRun + AI Agents = Secure Execution SECURE SANDBOXES FOR DEVELOPERS VoidRun lets developers and AI agents spin up isolated, disposable cloud environments in seconds. Run code, test infrastructure, and execute untrusted workloads without managing servers. Sign Up Read Our Docs Trusted by Top Brands Open-source builders Startup teams AI developers DevOps engineers Enterprise Problem Local Environments Don't Scale − Running untrusted code is risky − Local setup is slow and inconsistent − Environment drift breaks workflows − Managing infrastructure steals developer time Fix VoidRun Fixes This + One-click sandbox creation + Strong isolation by default + Ephemeral environments that clean themselves + API-first platform designed for automation Audit to Run to Destroy Sandbox ready in under 1 second . 01 Create Create a sandbox using API or CLI 02 Run Run code, containers, or AI agents securely 03 Destroy Automatically destroy or shut down on demand Examples Node.js Python Node.js import { VoidRun } from \"@voidrun/sdk\" ; // Initialize the SDK const vr = new VoidRun ({}); // Create a sandbox const sandbox = await vr. createSandbox ({ mem: 1024 , cpu: 1 }); // Execute a command const result = await sandbox. exec ({ command: 'echo \"Hello from VoidRun\"' }); console. log (result.data?.stdout); // Clean up await sandbox. remove (); Built for Speed & Security Everything you need to run code safely in the cloud. Ephemeral Sandboxes Disposable environments that clean up automatically after use. Secure Isolation Each sandbox runs in complete isolation with no shared resources. Custom Base Images Start with pre-configured images or bring your own. AI-Agent Ready Purpose-built for AI agent execution with safety guarantees. Logs & Metrics Full visibility into runtime behavior and performance. API & CLI Access Programmatic control via REST API or command-line tools. Capabilities Built for Real Execution Workloads From agents to infra experiments, run everything in isolated sandboxes. Agents Agent Use Run autonomous agents safely with strict isolation and cleanup. Isolated runtime per task Network and process boundaries by default Automatic teardown after completion Example: Research, planning, and multi-step task agents Execution Code Execution Use Execute untrusted scripts, jobs, and workloads without touching host machines. Run user-submitted code safely Capture stdout, stderr, and exit codes Repeatable environments for debugging Example: Online IDEs, judges, CI validation jobs LLM Dev Claude Code + Codex Use Power coding agents with isolated runtime, I/O, and command execution support. Safe shell command execution Workspace and file-system isolation Controlled command and network scope Example: Patch generation, refactors, test runs Bots Moltbot Use Run Moltbot-style workflows in disposable environments with safe boundaries. Ephemeral worker lifecycle Execution logs for observability Clean state between workflow runs Example: Automation bots and workflow engines Linux Linux Experiment Use Test Linux commands, packages, and configs in throwaway sandboxes. Try packages without polluting local OS Run setup scripts safely Validate command behavior in clean envs Example: Shell experiments, package testing, setup checks Infra Docker + Kubernetes Use Prototype container and Kubernetes workflows in isolated cloud runtimes. Container build and run validation Manifest and deployment flow checks Safer infra experiments before production Example: Dockerfiles, K8s YAML, deployment dry-runs Trusted Partners What builders say about us Hear from industry leaders and innovators who've transformed their infrastructure with our platform. \" NovaLabs VoidRun cut our sandbox spin-up to seconds and made isolation a default, not a feature. The team stopped arguing about security because the guardrails were already built in. 🧑‍💼 Riya Kapoor Head of"
+    },
+    {
+      "url": "https://void-run.com/pricing",
+      "text": "VoidRun VoidRun Beta Use Cases Pricing Docs Blog Sign Up Pricing Transparent pricing for real workloads No base subscription. Fully usage-based. ₹ INR $ USD Exchange rate: $1 = ₹92.00 (fallback) Billing flow Three steps from trial to scale. 01 Launch trial Get started with free credits and run real workloads without adding a card. 02 Enable billing Attach payment only when you need higher limits. No forced upgrade wall. 03 Grow usage Charges map directly to usage: compute, memory, and storage. Pricing telemetry Live usage meters Unit-based billing you can audit line by line. Per second Per hour Compute meter ₹0.00030912 /second Covers CPU execution time across active workloads 1 compute unit / day ₹26.71 1 compute unit / month ₹801.24 Example: 4 compute units for batch jobs Memory meter ₹0.00009936 /GB second Covers Allocated RAM while workloads stay online 1 GB memory / day ₹8.58 1 GB memory / month ₹257.54 Example: 8 GB memory for always-on services Storage meter Beta: ₹0.0000 charge ₹0.000000662 /GB second ₹0.000000 /GB second Covers Persisted disk volume for artifacts and cache 1 GB storage / day ₹0.057231 1 GB storage / month ₹1.72 Example: 120 GB retained build artifacts Deployment lanes Choose your operating model now, then graduate lanes as reliability and governance needs grow. Compare and choose Lane 1 · Usage-first Launch and iterate Up to ₹4,600.00 free credits, then pay only for consumed compute, memory, and storage. Best for Startups, MVPs Billing Usage-metered Fast onboarding with zero upfront commitment Real-time logs, traces, and usage visibility Burst-ready shared capacity across workloads Unlimited workspaces and team members Start free Lane 2 · Enterprise scale Operate with control Designed for high-throughput and regulated environments where governance, networking, and support SLAs are mandatory. Best for Large teams Contract Annual / invoice Dedicated regions and private network design Reserved capacity with higher concurrency ceilings SSO, policy controls, and compliance alignment Defined SLAs with escalation workflows Talk to sales Estimate board Cost simulator Build a scenario, check the split, and tune usage before rollout. Rate view: per second Input panel Compute units (second) CPU time allocation Memory (GB-second) Resident memory footprint Storage (GB-second) Persistent disk usage Estimated monthly cost ₹0.0000 Credits apply first Cost split Compute ₹0.0000 Memory ₹0.0000 Storage ₹0.0000 Scenario library Custom 1 Starter app Low-traffic internal tool or prototype 2 Production API Steady traffic with autoscaling 3 Nightly batch Heavy compute windows + medium storage 4 Scale workload High-concurrency multi-team usage Current profile Custom values CPU 0 RAM 0 Disk 0 FAQs Is there any base subscription fee? No. Billing is usage-only for compute, memory, and storage. Do I need a card to start? No. You can start with free credits and add payment later. How often are charges calculated? Usage is metered continuously and billed using your selected rates. Can I get custom limits for enterprise workloads? Yes. Contact sales for custom limits, regions, and SLAs. Ready to get started? Launch your first workloads in minutes and only pay for what you actually use. Sign Up Contact Sales VOID-RUN Secure, disposable cloud sandboxes for developers and AI agents. Run code safely, without managing infrastructure. Platform Use Cases Pricing Documentation Company About Blog Contact Privacy Policy Terms & Conditions Cancellation & Refund © 2026 SAPPAL CLOUD SERVICES PRIVATE LIMITED. All rights reserved. GitHub Support"
+    }
+  ]
+}

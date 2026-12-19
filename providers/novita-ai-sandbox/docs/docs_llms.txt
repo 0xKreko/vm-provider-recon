@@ -1,0 +1,126 @@
+# Novita AI
+
+> Novita AI provides APIs for LLMs, image/video/audio generation, and agent sandboxes.
+
+Documentation: https://docs.novita.ai/guides/introduction
+API Base URL: https://api.novita.ai
+OpenAI-Compatible Base URL: https://api.novita.ai/openai
+Authentication: Bearer token via `Authorization: Bearer <API_KEY>`
+
+## API Reference
+
+### Authentication & Billing
+- [Authentication](https://docs.novita.ai/api-reference/basic-authentication.md): Authenticate API requests by sending your API key as a Bearer token in the Authorization header.
+- [Error Codes](https://docs.novita.ai/api-reference/basic-error-code.md): Look up error names and HTTP status codes for image, video, audio, LLM, and billing APIs.
+- [Get User Balance](https://docs.novita.ai/api-reference/basic-get-user-balance.md): Get your account balance: available credit, cash balance, credit limit, pending charges, and outstanding invoices.
+- [Query Monthly Bill](https://docs.novita.ai/api-reference/basic-query-monthly-bill.md): Page through monthly bills with original and payable totals, voucher and cash payments, debt, tax, and invoice URL.
+
+### LLM APIs (OpenAI-Compatible)
+- [Create Chat Completion](https://docs.novita.ai/api-reference/model-apis-llm-create-chat-completion.md): Create a chat completion from messages with text, image, video, or audio, with streaming, tools, and JSON schema output.
+- [Create Completion](https://docs.novita.ai/api-reference/model-apis-llm-create-completion.md): Generate a text completion from a prompt, tuning max_tokens, temperature, top_p, penalties, stop, and streaming.
+- [Create Embeddings](https://docs.novita.ai/api-reference/model-apis-llm-create-embeddings.md): Create embedding vectors for strings or token arrays using baai/bge-m3, returned as float or base64 with token usage.
+- [Create Rerank](https://docs.novita.ai/api-reference/model-apis-llm-create-rerank.md): Rerank documents against a query with optional top_n; returns each document's index, relevance score, and token usage.
+- [List Models](https://docs.novita.ai/api-reference/model-apis-llm-list-models.md): List available LLMs with each model's ID, title, description, context size, and input and output token prices.
+- [Retrieve Model](https://docs.novita.ai/api-reference/model-apis-llm-retrieve-model.md): Get one LLM by model ID: title, description, creation time, context size, and input and output token prices.
+
+### LLM Batch Operations
+- [Create Batch](https://docs.novita.ai/api-reference/model-apis-llm-create-batch.md): Start an LLM batch job from an uploaded input file ID for /v1/chat/completions or /v1/completions, with a 48h window.
+- [Retrieve Batch](https://docs.novita.ai/api-reference/model-apis-llm-retrieve-batch.md): Check an LLM batch job by batch_id: status, input, output, and error file IDs, and timestamps for each stage.
+- [Cancel Batch](https://docs.novita.ai/api-reference/model-apis-llm-cancel-batch.md): Cancel an LLM batch job by batch_id and get back the batch object with its status, file IDs, and cancel timestamps.
+- [List Batches](https://docs.novita.ai/api-reference/model-apis-llm-list-batches.md): List your LLM batch jobs with status, endpoint, input, output, and error file IDs, and lifecycle timestamps.
+- [Upload Batch Input File](https://docs.novita.ai/api-reference/model-apis-llm-upload-batch-input-file.md): Upload a .jsonl batch input file with purpose batch; each line is a request with a unique custom_id, all on one model.
+
+### Audio
+- [MiniMax Speech](https://docs.novita.ai/api-reference/model-apis-minimax-speech.md): Speech recognition, synchronous and asynchronous text-to-speech, file management, voice cloning, and voice design on the MiniMax Speech overseas protocol.
+- [Fish Audio Text to Speech](https://docs.novita.ai/api-reference/model-apis-fish-audio-text-to-speech.md): Convert text to speech with the Fish Audio s1 model using a reference voice, prosody, and wav, pcm, mp3, or opus output.
+
+## Guides
+
+### LLM
+- [Getting Started](https://docs.novita.ai/guides/llm-api.md): Call Novita LLMs via OpenAI-compatible ChatCompletion and Completion APIs in Python or curl, with streaming.
+- [Recommended Models](https://docs.novita.ai/guides/llm-recommended.md): Pick open models by use case such as code, agents, long context, vision, or low latency, with IDs and context windows.
+- [Vision](https://docs.novita.ai/guides/llm-vision.md): Send images by URL or Base64 to vision language models via /chat/completions, set detail level, and compare images.
+- [Function Calling](https://docs.novita.ai/guides/llm-function-calling.md): Let models call external tools via the tools parameter: define a function, read the tool call, and return its result.
+- [Structured Outputs](https://docs.novita.ai/guides/llm-structured-outputs.md): Get JSON responses that follow your schema by passing a json_schema response_format, with an expense-tracking example.
+- [Reasoning](https://docs.novita.ai/guides/llm-reasoning.md): Call reasoning models via chat completions, read reasoning_content, and use the recommended temperature and top_p.
+- [Prompt Cache](https://docs.novita.ai/guides/llm-prompt-cache.md): See how Prompt Cache lowers cost and latency for repeated prompts with no code changes, and read cached_tokens.
+- [Batch API](https://docs.novita.ai/guides/llm-batch-api.md): Run asynchronous LLM inference with the Batch API: upload a JSONL file, create a batch, check status, download output.
+- [Dedicated Endpoints](https://docs.novita.ai/guides/llm-dedicated-endpoint.md): Deploy a catalog or Hugging Face model to a dedicated GPU endpoint with autoscaling, Scale-to-Zero, and LoRA adapters.
+
+### Agent Sandbox
+- [Overview](https://docs.novita.ai/guides/sandbox-overview.md): Isolated cloud sandboxes for AI agents: lifecycle, timeouts, commands, files, templates, secrets, snapshots, networking, regions, pricing, and limits.
+- [Installing SDK & CLI](https://docs.novita.ai/guides/sandbox-installation.md): Install the novita-sandbox SDK for Python 3.9+ or Node.js 20+, the novita-sandbox-cli, and the Sandbox agent skill.
+- [Pricing](https://docs.novita.ai/guides/sandbox-pricing.md): Per-second CPU and RAM rates for Novita Sandbox, free Disk, template and snapshot storage sharing a 60 GiB allowance, billing rules, and overdue rules.
+- [Billing Examples](https://docs.novita.ai/guides/sandbox-pricing-billing-examples.md): Worked Agent Sandbox costs for short tasks, development sessions, pause and resume, always-on workloads, shared storage, and billing FAQs.
+- [Your First Sandbox](https://docs.novita.ai/guides/sandbox-your-first-agent-sandbox.md): Create an API key, install the Python or JavaScript SDK, and run code and list files in your first sandbox.
+- [Quota Limits](https://docs.novita.ai/guides/sandbox-quota-limit.md): Concurrency, session duration, vCPU, and memory quotas for Free, Paid, and Enterprise tiers, and how to check usage.
+- [Cross-Region Migration](https://docs.novita.ai/guides/sandbox-migration.md)
+- [Create Sandbox](https://docs.novita.ai/guides/sandbox-create.md): Create a sandbox with the SDK or CLI from a template, setting CPU, memory, disk, timeout, env vars, and metadata.
+- [Resize Sandbox](https://docs.novita.ai/guides/sandbox-resize.md): Increase CPU, memory, and disk to absolute target totals, handle partial success, and check current resources and quotas.
+- [CLI Resource Resize](https://docs.novita.ai/guides/sandbox-cli-memory.md): Use novita sandbox resize with CPU and GiB targets, inspect JSON results, and check current resources and quotas.
+- [List Sandboxes](https://docs.novita.ai/guides/sandbox-list.md): List running and paused sandboxes with the SDK or CLI, filter by state and metadata, and page through with nextToken.
+- [Run Command](https://docs.novita.ai/guides/sandbox-run-command.md): Run terminal commands in a sandbox with commands.run() or the CLI, read stdout, run background processes, stream output.
+- [Pause & Resume](https://docs.novita.ai/guides/sandbox-pause-resume.md): Pause a sandbox and resume it with files and memory intact, or configure pause on timeout and auto-resume.
+- [Timeout Handling](https://docs.novita.ai/guides/sandbox-timeout-handle.md): Set a sandbox's maximum lifetime with timeout (default 5 minutes), extend it, or pause instead of kill on expiry.
+- [Connect to Sandbox](https://docs.novita.ai/guides/sandbox-connect.md): Get a sandbox ID with novita.sandbox.list(), then reconnect to a running or paused sandbox in JS, Python, or the CLI.
+- [Sandbox Events](https://docs.novita.ai/guides/sandbox-events.md): Query sandbox lifecycle events like create, pause, resume, and delete, filtered by sandbox, template, state, and time.
+- [OpenTelemetry](https://docs.novita.ai/guides/opentelemetry.md): Sandbox OpenTelemetry resource metrics, organization quotas and usage, lifecycle events, and filtering attributes.
+- [Internet Access](https://docs.novita.ai/guides/sandbox-internet-access.md): Turn sandbox internet access on or off, set outbound allowlists and denylists, and expose services via the public URL.
+- [Secured Access](https://docs.novita.ai/guides/sandbox-secured-access.md): How secure access authenticates SDK calls to the sandbox controller, when to rebuild templates, and how to turn it off.
+- [SSH Access](https://docs.novita.ai/guides/sandbox-ssh-access.md): Build a template with OpenSSH and websocat, launch a sandbox from it, and SSH in through a WebSocket proxy on port 8081.
+- [Filesystem](https://docs.novita.ai/guides/sandbox-filesystem.md): Overview of the isolated 20 GB sandbox filesystem, with links to read, write, upload, download, watch, and mount guides.
+- [Template Build](https://docs.novita.ai/guides/sandbox-template-build-operations.md): Build a sandbox template with novita.template.build(): base image, user and workdir, tags, build logs, and common fixes.
+- [Template Authoring](https://docs.novita.ai/guides/sandbox-template-authoring.md): Define a sandbox template with the builder: registry base images, run commands, copy files, envs, packages, git clone.
+- [Snapshot](https://docs.novita.ai/guides/sandbox-snapshot.md): Sandbox snapshots capture filesystem and memory state; see how they differ from templates and when to use each.
+- [Secret](https://docs.novita.ai/guides/sandbox-secret.md): How Sandbox Secrets keep credentials out of sandboxes: a proxy swaps placeholders for real values in HTTPS headers.
+- [Git Integration](https://docs.novita.ai/guides/sandbox-git-integration.md): Use sandbox.git helpers to clone, branch, commit, pull, and push repositories, with credentials and identity options.
+- [Interactive Terminal (PTY)](https://docs.novita.ai/guides/sandbox-interactive-terminal.md): Create interactive PTY sessions with sandbox.pty, then send input, resize, reconnect, or kill them while output streams.
+- [Log Streaming](https://docs.novita.ai/guides/sandbox-log-streaming.md): Stream stdout and stderr from sandbox commands in real time with callbacks, or read the full output and exit code after.
+- [Computer Use](https://docs.novita.ai/guides/sandbox-computer-use.md): Create a Novita Desktop sandbox for computer use agents, start the desktop stream, and get an interactive VNC URL.
+- [CLI Authentication](https://docs.novita.ai/guides/sandbox-cli-auth.md): Log in to the Novita Sandbox CLI through the browser, check the current user and team, switch teams, or log out.
+
+### Agent Sandbox Examples
+- [NovitaClaw](https://docs.novita.ai/guides/novitaclaw.md): Install NovitaClaw with pip and launch a persistent OpenClaw agent on Novita Sandbox with Web UI and Web Terminal URLs.
+- [Codex Sandbox](https://docs.novita.ai/guides/sandbox-codex.md): Run OpenAI Codex with codex exec in a sandbox from the codex template, on a cloned repo, with Novita models and resumable sessions.
+- [Claude Code Sandbox](https://docs.novita.ai/guides/sandbox-claude-code.md): Run Claude Code headless in a sandbox from the claude-code template, on a cloned repo, with Novita models and resume.
+- [OpenCode Sandbox](https://docs.novita.ai/guides/sandbox-opencode.md): Build an OpenCode template, point OpenCode at Novita's OpenAI-compatible API, and run coding tasks with opencode run in a sandbox.
+- [OpenClaw Sandbox](https://docs.novita.ai/guides/sandbox-openclaw.md): Build an OpenClaw template with the Novita provider plugin and run headless agent tasks with openclaw agent exec in a sandbox.
+- [Omnara](https://docs.novita.ai/guides/sandbox-integrations-omnara.md): Create a Novita machine pool in Omnara so its hosted agents provision Novita Sandbox machines from a template and release them.
+- [LangChain Deep Agents](https://docs.novita.ai/guides/sandbox-integrations-langchain.md): Give LangChain Deep Agents a Novita Sandbox for shell commands and file operations, using a Novita model over the OpenAI-compatible API.
+- [VNC Desktop](https://docs.novita.ai/guides/sandbox-integrations-desktop.md): Start a Novita Desktop sandbox, enable streaming, and get interactive or view-only VNC URLs to open in a browser.
+- [Browser Use](https://docs.novita.ai/guides/sandbox-integrations-browser-use.md): Run a Browser Use agent against Chromium in a sandbox using the browser-chromium template, saving a screenshot per step.
+- [Tailscale VPN](https://docs.novita.ai/guides/sandbox-vpn-tailscale.md): Join a sandbox to your Tailscale tailnet by browser login or auth key using the tailscale template or the base one.
+- [OpenVPN](https://docs.novita.ai/guides/sandbox-vpn-openvpn.md): Connect a sandbox to OpenVPN: install it, upload a .ovpn profile, run it in the background, and check the tun0 device.
+- [Mount S3 Storage](https://docs.novita.ai/guides/sandbox-mount-cloudstorage.md): Mount an Amazon S3 bucket inside a sandbox with s3fs-fuse to keep data beyond the 20 GB ephemeral disk.
+- [Harbor Registry](https://docs.novita.ai/guides/sandbox-integrations-harbor.md): Run Harbor agent benchmarks on Novita Sandbox with --env novita from the CLI or Python, e.g. the hello-world dataset.
+- [GitHub Actions Runner](https://docs.novita.ai/guides/sandbox-integrations-github-actions-runner.md): Run each GitHub Actions job in a fresh Novita Sandbox with the Actions Runner Controller, using custom runner templates.
+- [Miles (RadixArk)](https://docs.novita.ai/guides/sandbox-integrations-miles.md): Run agent task environments on Novita Sandbox through Miles' Harbor and OpenEnv recipes.
+- [Sandbox Router](https://docs.novita.ai/guides/sandbox-integrations-sandbox-router.md): Use Sandbox Router's Novita backend for Python and shell execution, binary file transfers, reconnection, and protected service access.
+
+### Agent Sandbox FAQ
+- [How much does Novita Sandbox cost?](https://docs.novita.ai/guides/sandbox-faq-pricing.md): Per-second CPU and RAM rates, cost per common sandbox size, and a worked 10-minute example.
+- [How is Novita Sandbox isolated?](https://docs.novita.ai/guides/sandbox-faq-isolation.md): Runtime, SDK token, private URL, egress, and secret isolation layers with a locked-down example.
+- [How long can a Novita Sandbox run?](https://docs.novita.ai/guides/sandbox-faq-max-runtime.md): Default 5-minute timeout, per-tier timeout caps (1/3/4 hours), long-running mode, and pause-on-timeout.
+- [Are paused Novita sandboxes billed?](https://docs.novita.ai/guides/sandbox-faq-paused-sandboxes.md): Paused sandboxes stop CPU and RAM billing; what persistent storage costs, and checking quota usage.
+- [How do I increase my Novita Sandbox concurrency limit?](https://docs.novita.ai/guides/sandbox-faq-concurrency-limit.md): Concurrency per tier (5/100/500), how to upgrade, and checking quota usage.
+- [How much CPU and memory can a Novita Sandbox have?](https://docs.novita.ai/guides/sandbox-faq-cpu-memory.md): Per-sandbox vCPU, memory, and disk limits by tier and the memory-per-vCPU rules.
+- [What happens when my Novita account balance runs out?](https://docs.novita.ai/guides/sandbox-faq-insufficient-balance.md): 402 errors, termination of running sandboxes, and low-balance alerts.
+- [Which regions does Novita Sandbox run in?](https://docs.novita.ai/guides/sandbox-faq-regions.md): us-phx-1 (v2, default) and us-virginia-1 (v1), and selecting a region with NOVITA_DOMAIN.
+- [Can I restrict internet access from a Novita Sandbox?](https://docs.novita.ai/guides/sandbox-faq-internet-access.md): Disable internet access or allow/deny domains and CIDRs, and protect exposed ports.
+- [How do I keep API keys safe inside a Novita Sandbox?](https://docs.novita.ai/guides/sandbox-faq-secrets.md): Secrets versus envs: placeholders in the sandbox, values injected into HTTPS headers.
+
+### Integrations
+- [Novita Connect](https://docs.novita.ai/guides/novita-connect.md): Run Claude Code, Codex, OpenCode, Pi and DeepSeek Harness on Novita models with one command.
+- [Claude Code](https://docs.novita.ai/guides/claude-code.md): Run Claude Code on Novita models by setting ANTHROPIC_BASE_URL and your API key, then build a web game and use Git.
+- [OpenAI Agents SDK](https://docs.novita.ai/guides/openai-agents-sdk.md): Use Novita LLM APIs with the OpenAI Agents SDK, with hello world, handoff, and function tool examples.
+- [LangChain](https://docs.novita.ai/guides/langchain.md): Integrate Novita AI with LangChain to build LLM-driven applications, covering setup, API usage, and function calling.
+- [Cursor](https://docs.novita.ai/guides/cursor.md): Integrate your Novita AI API keys with Cursor to use Novita AI models for programming, with step-by-step setup.
+- [Dify](https://docs.novita.ai/guides/dify.md): Integrate Novita AI's DeepSeek LLMs with Dify to build multi-turn, context-aware AI applications.
+- [LiteLLM](https://docs.novita.ai/guides/litellm.md): Call Novita models through LiteLLM: install it, set the API key, then make basic and streaming completion calls.
+
+## Common Queries
+- "How to authenticate?" → https://docs.novita.ai/api-reference/basic-authentication.md
+- "Create a chatbot" → https://docs.novita.ai/api-reference/model-apis-llm-create-chat-completion.md
+- "Check balance" → https://docs.novita.ai/api-reference/basic-get-user-balance.md
+- "OpenAI compatible" → https://docs.novita.ai/guides/llm-api.md
+- "Deploy an AI agent" → https://docs.novita.ai/guides/novitaclaw.md

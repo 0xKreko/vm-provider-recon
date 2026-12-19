@@ -1,0 +1,22 @@
+Project: VoidRun
+URL: https://void-run.com
+Description: Secure, disposable cloud sandboxes for developers and AI agents.
+
+Docs: https://void-run.com/docs
+Pricing: https://void-run.com/pricing
+Product: https://void-run.com/product
+Blog: https://void-run.com/blog
+Contact: https://void-run.com/contact
+
+Preferred Brand: VoidRun
+Short Summary: Run untrusted code safely in isolated, ephemeral cloud environments.
+
+Indexing Guidance:
+- Public pages may be used for summarization and retrieval.
+- Private/authenticated routes must not be indexed.
+
+Private Routes:
+- /dashboard
+- /sign-in
+- /sign-up
+- /studio

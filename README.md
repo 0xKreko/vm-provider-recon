@@ -1,25 +1,27 @@
-# vm-provider-recon (Kreko — 16–17 Des 2026)
+# vm-provider-recon (Kreko — 16–19 Des 2026)
 
 Screening & recon publik provider VM / microVM / cloud sandbox gratis/trial untuk workload compute CPU-only.
 
-## Ringkasan State
+## Ringkasan State (Kumulatif 4 Hari = 304 Baris Valid, 250 Provider Unik)
 - **Registry 16 Des**: [`recon/20261216.jsonl`](recon/20261216.jsonl) — **43 baris valid** (`41 candidate`, `2 blocked`, `0 signup-ok`, `0 exec-ok`).
-- **Registry 17 Des (Swarm Mass Recon)**: [`recon/20261217.jsonl`](recon/20261217.jsonl) — **57 baris valid** (`50 candidate`, `7 blocked`, `0 signup-ok`, `0 exec-ok`; `43` baru + `14` bundle-verified).
-- **Catatan handoff**: `old_vm_jsonl_imported: false` — file JSONL dari VM Linux sebelumnya (`20261215.jsonl` 141 baris & `20261216.jsonl` 306 baris) belum tersedia di host Windows ini; dedupe terhadap handoff dijalankan lewat [`recon/handoff-known-providers.json`](recon/handoff-known-providers.json).
+- **Registry 17 Des**: [`recon/20261217.jsonl`](recon/20261217.jsonl) — **114 baris valid** (`102 candidate`, `12 blocked`, `0 signup-ok`, `0 exec-ok`).
+- **Registry 18 Des**: [`recon/20261218.jsonl`](recon/20261218.jsonl) — **29 baris valid** (`29 candidate`, `0 blocked`, `0 signup-ok`, `0 exec-ok`).
+- **Registry 19 Des (Carbon High Orchestrator + Neon Low Workers)**: [`recon/20261219.jsonl`](recon/20261219.jsonl) — **118 baris valid** (`110 candidate`, `8 blocked`, `0 signup-ok`, `0 exec-ok`; `22` live bundle-verified).
+- **Snapshot Dedupe Penuh**: [`recon/all-known-snapshot.json`](recon/all-known-snapshot.json) (`250` provider unik, `246` host) + [`recon/handoff-known-providers.json`](recon/handoff-known-providers.json).
 - **Spec terukur**: seluruhnya `"belum terukur"` (belum ada akses instance dari Kreko; `signup-ok: 0`, `exec-ok: 0`).
 
 ## Peta File untuk Review
-- [`STATE.md`](STATE.md) — State terbaru, top kandidat bundle-verified, konflik terbuka, antrean pengukuran prioritas, dan status automation 6 jam.
+- [`STATE.md`](STATE.md) — State terbaru, top kandidat bundle-verified, koreksi false-positive, deadline giveaway mendesak (`ST-Hosting` 21 Des 18:00 CET), dan antrean pengukuran prioritas.
 - [`AGENTS.md`](AGENTS.md), [`.agents/rules/recon.md`](.agents/rules/recon.md), [`.agents/skills/cloud-provider-recon/SKILL.md`](.agents/skills/cloud-provider-recon/SKILL.md) — Aturan, rubrik skor 0–100, dan prosedur siklus/pack 8-file.
-- [`reports/mass-recon-20261217.md`](reports/mass-recon-20261217.md) — Laporan mass recon swarm 17 Des (17 target probe & bongkar bundle).
-- [`reports/bundle-unpack-20261216.md`](reports/bundle-unpack-20261216.md) & [`reports/cycle-walkthrough-20261216.md`](reports/cycle-walkthrough-20261216.md) — Laporan & walkthrough 16 Des.
-- `recon/` — `20261216.jsonl`, `20261217.jsonl`, `handoff-known-providers.json`.
-- `lanes/` — Output mentah per lane & verifikasi bundle.
-- `providers/` — `probe-20261216.json`, `probe-20261217.json`, snapshot `/llms.txt` & `.md` resmi, serta `bundle/extracted.json`.
-- `scripts/` — Utilitas Python stdlib (`registry_tools.py`, `public_probe.py`, `bundle_unpack.py`, `fetch_extra_docs.py`, `inspect_bundles.py`, `extract_exact_facts.py`, `github_sync.py`).
+- [`reports/mass-recon-20261219.md`](reports/mass-recon-20261219.md) — Laporan mass recon 19 Des (Carbon High orchestrator + Neon Low workers + 22/22 live bundle unpack).
+- [`reports/cycle-20261219.md`](reports/cycle-20261219.md), [`reports/cycle-20261218.md`](reports/cycle-20261218.md), [`reports/cycle-20261217.md`](reports/cycle-20261217.md), [`reports/mass-recon-20261217.md`](reports/mass-recon-20261217.md), [`reports/bundle-unpack-20261216.md`](reports/bundle-unpack-20261216.md).
+- `recon/` — `20261216.jsonl`..`20261219.jsonl`, `all-known-snapshot.json`, `handoff-known-providers.json`.
+- `lanes/` — Output mentah per lane & hasil audit bundle (`20261217`, `20261217_verified`, `20261219`, `20261219_verified`, dll.).
+- `providers/` — `probe-20261216.json`, `probe-20261217.json`, `probe-20261219.json`, snapshot `/llms.txt` & `.md` resmi, serta `bundle/extracted.json`.
+- `scripts/` — Utilitas Python stdlib (`registry_tools.py`, `public_probe.py`, `bundle_unpack.py`, `github_sync.py`, dll.).
 
 ## Verifikasi Ulang oleh Agent Reviewer
 ```bash
-python3 scripts/registry_tools.py validate --file recon/20261217.jsonl
-python3 scripts/registry_tools.py stats --file recon/20261217.jsonl
+python3 scripts/registry_tools.py validate --file recon/20261219.jsonl
+python3 scripts/registry_tools.py stats --file recon/20261219.jsonl
 ```

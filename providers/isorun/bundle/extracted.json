@@ -1,0 +1,327 @@
+{
+  "provider": "Isorun",
+  "slug": "isorun",
+  "pages_fetched": [
+    {
+      "url": "https://isorun.ai/",
+      "file": "page_1.html",
+      "bytes": 16824
+    },
+    {
+      "url": "https://isorun.ai/pricing",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://isorun.ai/docs",
+      "error": "HTTP 404"
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://isorun.ai/llms.txt",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://docs.isorun.ai/llms.txt",
+      "file": "providers\\isorun\\docs\\llms.txt",
+      "bytes": 3452
+    }
+  ],
+  "chunks_downloaded": [
+    {
+      "url": "https://isorun.ai/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "file": "cdn-cgi_scripts_5c5dd728_cloudflare-static_email-decode.min.js",
+      "bytes": 1239
+    }
+  ],
+  "match_counts": {
+    "pricing": 7,
+    "specs": 27,
+    "limits": 9,
+    "card_kyc_auth": 9,
+    "api_endpoints": 1
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "Isorun: sandboxes in milliseconds. isorun Runtime Security Network MCP Pricing Docs Sign up → Public beta, $50 free credit. Sandboxes in milliseconds. Fastest, cheapest, globally scalable runtime for AI agents. Fully isolated VMs from any Docker image, ready in 10ms . Sign up → Read docs →"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "edit. Sandboxes in milliseconds. Fastest, cheapest, globally scalable runtime for AI agents. Fully isolated VMs from any Docker image, ready in 10ms . Sign up → Read docs → Billed per second at $0.04 /hour for 1 vCPU + 1 GB RAM. // start a Linux VM, run code, destroy it import { Isorun } from \"isorun\" ; const isorun = new Isorun (); const sb = await isorun. create ();"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.04",
+        "snippet": "s in milliseconds. Fastest, cheapest, globally scalable runtime for AI agents. Fully isolated VMs from any Docker image, ready in 10ms . Sign up → Read docs → Billed per second at $0.04 /hour for 1 vCPU + 1 GB RAM. // start a Linux VM, run code, destroy it import { Isorun } from \"isorun\" ; const isorun = new Isorun (); const sb = await isorun. create (); const r"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/hour",
+        "snippet": "illiseconds. Fastest, cheapest, globally scalable runtime for AI agents. Fully isolated VMs from any Docker image, ready in 10ms . Sign up → Read docs → Billed per second at $0.04 /hour for 1 vCPU + 1 GB RAM. // start a Linux VM, run code, destroy it import { Isorun } from \"isorun\" ; const isorun = new Isorun (); const sb = await isorun. create (); const r = awai"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Public beta. No credit card. $50 in credit when you sign up, about 1,250 hours on a 1 vCPU sandbox. Sign up → Read the docs SDKs: TypeScript · MCP server · Integrations: Claude Managed Agents · OpenAI A"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Public beta. No credit card. $50 in credit when you sign up, about 1,250 hours on a 1 vCPU sandbox. Sign up → Read the docs SDKs: TypeScript · MCP server · Integrations: Claude Managed Agents · OpenAI Agents · La"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "er-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Public beta. No credit card. $50 in credit when you sign up, about 1,250 hours on a 1 vCPU sandbox. Sign up → Read the docs SDKs: TypeScript · MCP server · Integrations: Claude Managed Agents · OpenAI Agents · LangChain ·"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "Fastest, cheapest, globally scalable runtime for AI agents. Fully isolated VMs from any Docker image, ready in 10ms . Sign up → Read docs → Billed per second at $0.04 /hour for 1 vCPU + 1 GB RAM. // start a Linux VM, run code, destroy it import { Isorun } from \"isorun\" ; const isorun = new Isorun (); const sb = await isorun. create (); const r = await sb. exec"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "cheapest, globally scalable runtime for AI agents. Fully isolated VMs from any Docker image, ready in 10ms . Sign up → Read docs → Billed per second at $0.04 /hour for 1 vCPU + 1 GB RAM. // start a Linux VM, run code, destroy it import { Isorun } from \"isorun\" ; const isorun = new Isorun (); const sb = await isorun. create (); const r = await sb. exec ( `node"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "eapest, globally scalable runtime for AI agents. Fully isolated VMs from any Docker image, ready in 10ms . Sign up → Read docs → Billed per second at $0.04 /hour for 1 vCPU + 1 GB RAM. // start a Linux VM, run code, destroy it import { Isorun } from \"isorun\" ; const isorun = new Isorun (); const sb = await isorun. create (); const r = await sb. exec ( `node -e"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "hing with its neighbours. OCI Any image Pull from Docker Hub, ghcr, or your own private registry. fork() Fork running VMs Clone an in-flight sandbox and branch its live state. tty Persistent shells Long-lived bash with signals, scrollback, and detach. preview Public URLs Expose a port and get HTTPS, WebSockets, SSE, H2, and H3. continuation Hibernate / resume Pause to"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "shells Long-lived bash with signals, scrollback, and detach. preview Public URLs Expose a port and get HTTPS, WebSockets, SSE, H2, and H3. continuation Hibernate / resume Pause to disk and restore exactly where you left off. Workloads Any Docker image, any port. Bring any base image. If it runs on Linux, it runs on isorun. If it listens on a port, one call gives"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "njection match base_url ✓ inject header sk-live_… log · hmac chain signed tls egress Upstream api.openai.com authenticated 200 OK allow-list default-deny Four layers of isolation: CPU virtualization (KVM), default-deny egress , an out-of-guest credential proxy , and an HMAC-linked audit log . Code in the guest can't read the key, reach a blocked endpoint, or re"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "sole. log (out.exitCode !== 0); // blocked Pricing Per-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Typ"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "(out.exitCode !== 0); // blocked Pricing Per-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ut.exitCode !== 0); // blocked Pricing Per-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon)"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "ked Pricing Per-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "cing Per-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "r-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Publ"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "d billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Public beta"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "bernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Public beta. No credit card. $50 in credit when you sign up, about 1,250 hours on a 1 vCPU sandbox. Sign up → Read the docs SDKs: TypeScript · MCP server · Integrations: Claude Managed Agents · OpenAI Agents · LangChain · CrewAI © 2026 Isorun, Inc. · the agentic runtime"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "cpu",
+        "snippet": "lausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init() (function(){ var SKUS={\"1\":{cpu:1,ram:1,price:0.04},\"2\":{cpu:2,ram:2,price:0.08},\"4\":{cpu:4,ram:4,price:0.16},\"8\":{cpu:8,ram:8,price:0.32}}; var num=document.querySelector('.price-num'), sub=document.querySele"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "ram",
+        "snippet": "le||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init() (function(){ var SKUS={\"1\":{cpu:1,ram:1,price:0.04},\"2\":{cpu:2,ram:2,price:0.08},\"4\":{cpu:4,ram:4,price:0.16},\"8\":{cpu:8,ram:8,price:0.32}}; var num=document.querySelector('.price-num'), sub=document.querySelector('"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "cpu",
+        "snippet": "le.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init() (function(){ var SKUS={\"1\":{cpu:1,ram:1,price:0.04},\"2\":{cpu:2,ram:2,price:0.08},\"4\":{cpu:4,ram:4,price:0.16},\"8\":{cpu:8,ram:8,price:0.32}}; var num=document.querySelector('.price-num'), sub=document.querySelector('.price-sub'); var btn"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "ram",
+        "snippet": "lausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init() (function(){ var SKUS={\"1\":{cpu:1,ram:1,price:0.04},\"2\":{cpu:2,ram:2,price:0.08},\"4\":{cpu:4,ram:4,price:0.16},\"8\":{cpu:8,ram:8,price:0.32}}; var num=document.querySelector('.price-num'), sub=document.querySelector('.price-sub'); var btns=[].s"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "cpu",
+        "snippet": "guments)},plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init() (function(){ var SKUS={\"1\":{cpu:1,ram:1,price:0.04},\"2\":{cpu:2,ram:2,price:0.08},\"4\":{cpu:4,ram:4,price:0.16},\"8\":{cpu:8,ram:8,price:0.32}}; var num=document.querySelector('.price-num'), sub=document.querySelector('.price-sub'); var btns=[].slice.call(document.quer"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "ram",
+        "snippet": "s)},plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init() (function(){ var SKUS={\"1\":{cpu:1,ram:1,price:0.04},\"2\":{cpu:2,ram:2,price:0.08},\"4\":{cpu:4,ram:4,price:0.16},\"8\":{cpu:8,ram:8,price:0.32}}; var num=document.querySelector('.price-num'), sub=document.querySelector('.price-sub'); var btns=[].slice.call(document.querySelec"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "cpu",
+        "snippet": "sible.init||function(i){plausible.o=i||{}}; plausible.init() (function(){ var SKUS={\"1\":{cpu:1,ram:1,price:0.04},\"2\":{cpu:2,ram:2,price:0.08},\"4\":{cpu:4,ram:4,price:0.16},\"8\":{cpu:8,ram:8,price:0.32}}; var num=document.querySelector('.price-num'), sub=document.querySelector('.price-sub'); var btns=[].slice.call(document.querySelectorAll('.price-sku butt"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "ram",
+        "snippet": "init||function(i){plausible.o=i||{}}; plausible.init() (function(){ var SKUS={\"1\":{cpu:1,ram:1,price:0.04},\"2\":{cpu:2,ram:2,price:0.08},\"4\":{cpu:4,ram:4,price:0.16},\"8\":{cpu:8,ram:8,price:0.32}}; var num=document.querySelector('.price-num'), sub=document.querySelector('.price-sub'); var btns=[].slice.call(document.querySelectorAll('.price-sku button'));"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "cpu",
+        "snippet": "h)return; function render(k){var s=SKUS[k];if(!s)return; num.innerHTML='<span class=\"c\">$</span>'+s.price.toFixed(2)+'<span class=\"per\">/ hour</span>'; sub.textContent=s.cpu+' vCPU \\u00b7 '+s.ram+' GB RAM \\u00b7 per-second billing'; btns.forEach(function(b){var bk=(b.textContent.trim().match(/^(\\d+)/)||[])[1];b.setAttribute('data-on',bk===k?'true'"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "vCPU",
+        "snippet": "rn; function render(k){var s=SKUS[k];if(!s)return; num.innerHTML='<span class=\"c\">$</span>'+s.price.toFixed(2)+'<span class=\"per\">/ hour</span>'; sub.textContent=s.cpu+' vCPU \\u00b7 '+s.ram+' GB RAM \\u00b7 per-second billing'; btns.forEach(function(b){var bk=(b.textContent.trim().match(/^(\\d+)/)||[])[1];b.setAttribute('data-on',bk===k?'true':'false"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "ram",
+        "snippet": "ender(k){var s=SKUS[k];if(!s)return; num.innerHTML='<span class=\"c\">$</span>'+s.price.toFixed(2)+'<span class=\"per\">/ hour</span>'; sub.textContent=s.cpu+' vCPU \\u00b7 '+s.ram+' GB RAM \\u00b7 per-second billing'; btns.forEach(function(b){var bk=(b.textContent.trim().match(/^(\\d+)/)||[])[1];b.setAttribute('data-on',bk===k?'true':'false');});} btns."
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "GB",
+        "snippet": "k){var s=SKUS[k];if(!s)return; num.innerHTML='<span class=\"c\">$</span>'+s.price.toFixed(2)+'<span class=\"per\">/ hour</span>'; sub.textContent=s.cpu+' vCPU \\u00b7 '+s.ram+' GB RAM \\u00b7 per-second billing'; btns.forEach(function(b){var bk=(b.textContent.trim().match(/^(\\d+)/)||[])[1];b.setAttribute('data-on',bk===k?'true':'false');});} btns.forEa"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "RAM",
+        "snippet": "var s=SKUS[k];if(!s)return; num.innerHTML='<span class=\"c\">$</span>'+s.price.toFixed(2)+'<span class=\"per\">/ hour</span>'; sub.textContent=s.cpu+' vCPU \\u00b7 '+s.ram+' GB RAM \\u00b7 per-second billing'; btns.forEach(function(b){var bk=(b.textContent.trim().match(/^(\\d+)/)||[])[1];b.setAttribute('data-on',bk===k?'true':'false');});} btns.forEach(f"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Hibernate",
+        "snippet": "live state. tty Persistent shells Long-lived bash with signals, scrollback, and detach. preview Public URLs Expose a port and get HTTPS, WebSockets, SSE, H2, and H3. continuation Hibernate / resume Pause to disk and restore exactly where you left off. Workloads Any Docker image, any port. Bring any base image. If it runs on Linux, it runs on isorun. If it listens on"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Pause",
+        "snippet": "rsistent shells Long-lived bash with signals, scrollback, and detach. preview Public URLs Expose a port and get HTTPS, WebSockets, SSE, H2, and H3. continuation Hibernate / resume Pause to disk and restore exactly where you left off. Workloads Any Docker image, any port. Bring any base image. If it runs on Linux, it runs on isorun. If it listens on a port, one ca"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Hibernate",
+        "snippet": "lf-hosted sandbox runtime for Anthropic's orchestrator. One microVM per session, isolated for its life. ▢ Parallel by default Spin up 30 siblings from one prompt. Each isolated. ◈ Hibernate / resume Pause a session and come back later to the same scrollback, FDs, and processes. Security Your secrets never enter the sandbox. API keys are injected at the network bounda"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Pause",
+        "snippet": "untime for Anthropic's orchestrator. One microVM per session, isolated for its life. ▢ Parallel by default Spin up 30 siblings from one prompt. Each isolated. ◈ Hibernate / resume Pause a session and come back later to the same scrollback, FDs, and processes. Security Your secrets never enter the sandbox. API keys are injected at the network boundary, never insid"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "EY sk-placeholder OPENAI_BASE_URL 10.0.0.1:443 /proc/*/environ (empty) request Host proxy credential injection match base_url ✓ inject header sk-live_… log · hmac chain signed tls egress Upstream api.openai.com authenticated 200 OK allow-list default-deny Four layers of isolation: CPU virtualization (KVM), default-deny egress , an out-of-guest credential proxy , a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "sk-live_… log · hmac chain signed tls egress Upstream api.openai.com authenticated 200 OK allow-list default-deny Four layers of isolation: CPU virtualization (KVM), default-deny egress , an out-of-guest credential proxy , and an HMAC-linked audit log . Code in the guest can't read the key, reach a blocked endpoint, or rewrite the log. Network Egress policy, befo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Egress",
+        "snippet": "default-deny egress , an out-of-guest credential proxy , and an HMAC-linked audit log . Code in the guest can't read the key, reach a blocked endpoint, or rewrite the log. Network Egress policy, before the packet leaves. Pick a profile or write your own rules. Enforcement lives in the host kernel, so code in the guest can't turn it off. unrestricted No filtering,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "egress",
+        "snippet": "= await sandbox. exec ( \"curl -m 2 https://example.com\" ); console. log (out.exitCode !== 0); // blocked Pricing Per-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TL"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Hibernate",
+        "snippet": "latform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Public beta. No credit card. $50 in credit when you sign up, about 1,250 hours on a 1 vCPU sa"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "t turn it off. unrestricted No filtering, sandbox can reach any host allow-all locked-down Air-gapped, no external network at all deny-all claude-code Anthropic API + PyPI + npm + GitHub + crates.io allow-list openai OpenAI API + PyPI + npm + GitHub allow-list data-science HuggingFace + PyPI + GitHub + S3 + GCS + conda allow-list allowlist.ts import { Isorun } fro"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "host allow-all locked-down Air-gapped, no external network at all deny-all claude-code Anthropic API + PyPI + npm + GitHub + crates.io allow-list openai OpenAI API + PyPI + npm + GitHub allow-list data-science HuggingFace + PyPI + GitHub + S3 + GCS + conda allow-list allowlist.ts import { Isorun } from \"isorun\" ; const isorun = new Isorun(); const sandbox = await"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "network at all deny-all claude-code Anthropic API + PyPI + npm + GitHub + crates.io allow-list openai OpenAI API + PyPI + npm + GitHub allow-list data-science HuggingFace + PyPI + GitHub + S3 + GCS + conda allow-list allowlist.ts import { Isorun } from \"isorun\" ; const isorun = new Isorun(); const sandbox = await isorun. create ({ image: \"python:3.12-slim\" , netwo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "https://api.openai.com/v1/models\" ); // works const out = await sandbox. exec ( \"curl -m 2 https://example.com\" ); console. log (out.exitCode !== 0); // blocked Pricing Per-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "); // blocked Pricing Per-second billing, no minimums. Simple pricing: pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "pay for compute, egress traffic and platform fees are included. $ 0.04 / hour 1 vCPU · 1 GB RAM · per-second billing 1 vCPU 2 vCPU 4 vCPU 8 vCPU Sign up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Public beta. No credit card. $50 in credit when you s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit card",
+        "snippet": "up → Talk to us → Per-second billing Any OCI image TLS, WS, HTTP/3 Hibernate / resume Hardware isolation SOC 2 Type II (soon) Spin up your first sandbox in 10 ms. Public beta. No credit card. $50 in credit when you sign up, about 1,250 hours on a 1 vCPU sandbox. Sign up → Read the docs SDKs: TypeScript · MCP server · Integrations: Claude Managed Agents · OpenAI Agents"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ox. Sign up → Read the docs SDKs: TypeScript · MCP server · Integrations: Claude Managed Agents · OpenAI Agents · LangChain · CrewAI © 2026 Isorun, Inc. · the agentic runtime Docs GitHub [email protected]"
+      },
+      {
+        "source_file": "page_1.html:inline",
+        "match": "billing",
+        "snippet": "turn; num.innerHTML='<span class=\"c\">$</span>'+s.price.toFixed(2)+'<span class=\"per\">/ hour</span>'; sub.textContent=s.cpu+' vCPU \\u00b7 '+s.ram+' GB RAM \\u00b7 per-second billing'; btns.forEach(function(b){var bk=(b.textContent.trim().match(/^(\\d+)/)||[])[1];b.setAttribute('data-on',bk===k?'true':'false');});} btns.forEach(function(b){b.addEventListe"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "https://api.openai.com/v1/models",
+        "snippet": "0.0.0/0\" ], // block everything allow: [ \"api.openai.com\" , \"pypi.org\" ], // except these }, }); await sandbox. exec ( \"pip install openai\" ); // works await sandbox. exec ( \"curl https://api.openai.com/v1/models\" ); // works const out = await sandbox. exec ( \"curl -m 2 https://example.com\" ); console. log (out.exitCode !== 0); // blocked Pricing Per-second billing, no minimums. Simple pri"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://isorun.ai/",
+      "text": "Isorun: sandboxes in milliseconds. isorun Runtime Security Network MCP Pricing Docs Sign up → Public beta, $50 free credit. Sandboxes in milliseconds. Fastest, cheapest, globally scalable runtime for AI agents. Fully isolated VMs from any Docker image, ready in 10ms . Sign up → Read docs → Billed per second at $0.04 /hour for 1 vCPU + 1 GB RAM. // start a Linux VM, run code, destroy it import { Isorun } from \"isorun\" ; const isorun = new Isorun (); const sb = await isorun. create (); const r = await sb. exec ( `node -e \"console.log('Hello from Isorun')\"` ); await sb. destroy (); Runtime Six primitives an agent needs. Run real code safely, at the speed of a function call. KVM Hardware isolation Each sandbox boots its own guest kernel, sharing nothing with its neighbours. OCI Any image Pull from Docker Hub, ghcr, or your own private registry. fork() Fork running VMs Clone an in-flight sandbox and branch its live state. tty Persistent shells Long-lived bash with signals, scrollback, and detach. preview Public URLs Expose a port and get HTTPS, WebSockets, SSE, H2, and H3. continuation Hibernate / resume Pause to disk and restore exactly where you left off. Workloads Any Docker image, any port. Bring any base image. If it runs on Linux, it runs on isorun. If it listens on a port, one call gives it a public URL. Any OCI image Pinned tags, digests, and private registries. Pass any OCI reference to isorun.create() . The first pull builds a cache; every boot after is a fast cold-start. python:3.12 node:22 ubuntu:24.04 ghcr.io/you/agent:1.0 playwright/python:v1.48 Public URLs Every port, one TLS hop from the internet. Call sb.url(port) for a signed HTTPS URL to whatever you're running. Full WebSocket, SSE, and every HTTP method. https:// run01ab….isorun.ai /sb/p/5173/ MCP Give Claude a real computer. Hand Claude a full Linux box per session, on your own infrastructure. // start a Linux VM, run code, destroy it import { Isorun } from \"isorun\" ; const isorun = new Isorun (); const sb = await isorun. create (); const r = await sb. exec ( `node -e \"console.log('Hello from Isorun')\"` ); await sb. destroy (); ★ Claude Managed Agents Self-hosted sandbox runtime for Anthropic's orchestrator. One microVM per session, isolated for its life. ▢ Parallel by default Spin up 30 siblings from one prompt. Each isolated. ◈ Hibernate / resume Pause a session and come back later to the same scrollback, FDs, and processes. Security Your secrets never enter the sandbox. API keys are injected at the network boundary, never inside the VM. If an agent breaks out, it has the in-flight request, not your keys. Guest VM agent code OPENAI_API_KEY sk-placeholder OPENAI_BASE_URL 10.0.0.1:443 /proc/*/environ (empty) request Host proxy credential injection match base_url ✓ inject header sk-live_… log · hmac chain signed tls egress Upstream api.openai.com authenticated 200 OK allow-list default-deny Four layers of isolation: CPU virtualization (KVM), default-deny egress , an out-of-guest credential proxy , and an HMAC-linked audit log . Code in the guest can't read the key, reach a blocked endpoint, or rewrite the log. Network Egress policy, before the packet leaves. Pick a profile or write your own rules. Enforcement lives in the host kernel, so code in the guest can't turn it off. unrestricted No filtering, sandbox can reach any host allow-all locked-down Air-gapped, no external network at all deny-all claude-code Anthropic API + PyPI + npm + GitHub + crates.io allow-list openai OpenAI API + PyPI + npm + GitHub allow-list data-science HuggingFace + PyPI + GitHub + S3 + GCS + conda allow-list allowlist.ts import { Isorun } from \"isorun\" ; const isorun = new Isorun(); const sandbox = await isorun. create ({ image: \"python:3.12-slim\" , network: { deny: [ \"0.0.0.0/0\" ], // block everything allow: [ \"api.openai.com\" , \"pypi.org\" ], // except these }, }); await sandbox. exec ( \"pip install openai\" ); // works await sandbox. exec ( \"curl https://api.openai.com/v1/models\" ); /"
+    }
+  ]
+}

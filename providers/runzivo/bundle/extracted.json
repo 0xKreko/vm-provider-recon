@@ -1,0 +1,975 @@
+{
+  "provider": "Runzivo",
+  "slug": "runzivo",
+  "pages_fetched": [
+    {
+      "url": "https://runzivo.dev/",
+      "file": "page_1.html",
+      "bytes": 9056
+    },
+    {
+      "url": "https://runzivo.dev/pricing",
+      "file": "page_2.html",
+      "bytes": 12790
+    },
+    {
+      "url": "https://runzivo.dev/docs",
+      "file": "page_3.html",
+      "bytes": 1589
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://runzivo.dev/llms.txt",
+      "file": "providers\\runzivo\\docs\\llms.txt",
+      "bytes": 54347
+    },
+    {
+      "url": "https://docs.runzivo.dev/llms.txt",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 66,
+    "specs": 63,
+    "limits": 16,
+    "card_kyc_auth": 37,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "t capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and capacity-aware fair queueing, without arbitrary plan-based concurrency caps. Host headroom and resource pressure still limit admission. Current service limits remain in effect until rollout. [Read the approved runner profile design]"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "is available. ## Linux x64 runners from 2 to 16 vCPU. Runzivo currently offers these labels for GitHub Actions, running in Ottawa (YOW) and Montreal (YUL), Canada. Run up to your plan's concurrent job limit. Jobs may queue when runner capacity is unavailable. - `rzv-ubuntu-24.04-x64-2vcpu-8gb` - `rzv-ubuntu-24.04-x64-4vcpu-16gb` - `rzv-ubuntu-24.04-x64-6vcpu-24"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "Hub for that job only. - Ephemeral runners - MicroVM isolation - Single-use environments - Short-lived credentials [Read security approach](https://runzivo.dev/security/) ## 3,000 free equivalent minutes per workspace. The free allowance resets monthly in UTC. After it, buy prepaid credit packs by card in Canada and the United States, or by bank transfer. ### Mo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "- MicroVM isolation - Single-use environments - Short-lived credentials [Read security approach](https://runzivo.dev/security/) ## 3,000 free equivalent minutes per workspace. The free allowance resets monthly in UTC. After it, buy prepaid credit packs by card in Canada and the United States, or by bank transfer. ### Monthly allowance Early Access 0 of 3,000 equ"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "credentials [Read security approach](https://runzivo.dev/security/) ## 3,000 free equivalent minutes per workspace. The free allowance resets monthly in UTC. After it, buy prepaid credit packs by card in Canada and the United States, or by bank transfer. ### Monthly allowance Early Access 0 of 3,000 equivalent minutes 0% 3,000 equivalent minutes left - Run up to y"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "ks by card in Canada and the United States, or by bank transfer. ### Monthly allowance Early Access 0 of 3,000 equivalent minutes 0% 3,000 equivalent minutes left - Run up to your plan's concurrent job limit. Jobs may queue when runner capacity is unavailable. - See CAD, USD, EUR and GBP prices and future programs [Explore pricing](https://runzivo.dev/pricing/)"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "# 3,000 free unit-minutes. Fixed prices in CAD One workspace balance for CI runners and Agent Sandboxes. ## Choose a workspace plan. Developer CA$0 /month For individual developers [Sign Up](h"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$140",
+        "snippet": "orkspace plan. Developer CA$0 /month For individual developers [Sign Up](https://app.runzivo.dev/) - 3,000 unit-minutes/month (included) - Public & private repos (included) Team CA$140 /month For growing teams [Subscribe](https://app.runzivo.dev/billing) - 100,000 unit-minutes/month (included) - Shared workspace usage (included) Business CA$350 /month For larger"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$350",
+        "snippet": "(included) Team CA$140 /month For growing teams [Subscribe](https://app.runzivo.dev/billing) - 100,000 unit-minutes/month (included) - Shared workspace usage (included) Business CA$350 /month For larger workloads [Subscribe](https://app.runzivo.dev/billing) - 250,000 unit-minutes/month (included) - Shared workspace usage (included) - Optional dedicated capacity,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": "/app.runzivo.dev/billing) - 250,000 unit-minutes/month (included) - Shared workspace usage (included) - Optional dedicated capacity, priced separately on request (not included) No credit card required to create a Developer workspace. Paid allowances replace the Developer allowance. CI runners and Agent Sandboxes draw from the same balance. Compare workspace plans"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0",
+        "snippet": "the Developer allowance. CI runners and Agent Sandboxes draw from the same balance. Compare workspace plans | | Developer | Team | Business | | --- | --- | --- | --- | | Price | CA$0/month | CA$140/month | CA$350/month | | Included unit-minutes per month | 3,000 | 100,000 | 250,000 | | Allowance | 3,000 for every new workspace | Replaces the 3,000, not added t"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$140",
+        "snippet": "allowance. CI runners and Agent Sandboxes draw from the same balance. Compare workspace plans | | Developer | Team | Business | | --- | --- | --- | --- | | Price | CA$0/month | CA$140/month | CA$350/month | | Included unit-minutes per month | 3,000 | 100,000 | 250,000 | | Allowance | 3,000 for every new workspace | Replaces the 3,000, not added to it | Replaces"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$350",
+        "snippet": "runners and Agent Sandboxes draw from the same balance. Compare workspace plans | | Developer | Team | Business | | --- | --- | --- | --- | | Price | CA$0/month | CA$140/month | CA$350/month | | Included unit-minutes per month | 3,000 | 100,000 | 250,000 | | Allowance | 3,000 for every new workspace | Replaces the 3,000, not added to it | Replaces the 3,000, not"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "ed unit-minutes per month | 3,000 | 100,000 | 250,000 | | Allowance | 3,000 for every new workspace | Replaces the 3,000, not added to it | Replaces the 3,000, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when off"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0021",
+        "snippet": "th | 3,000 | 100,000 | 250,000 | | Allowance | 3,000 for every new workspace | Replaces the 3,000, not added to it | Replaces the 3,000, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0021",
+        "snippet": "00 | | Allowance | 3,000 for every new workspace | Replaces the 3,000, not added to it | Replaces the 3,000, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | U"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "Replaces the 3,000, not added to it | Replaces the 3,000, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new cus"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Credit",
+        "snippet": "Repositories | Public and private | Public and private | Public and private | | Usage | Shared across the workspace | Shared across the workspace | Shared across the workspace | | Credit card to sign up | Not required | Required | Required | | Plan becomes active | When you sign up | When you subscribe | When you subscribe | | When credits run out | New jobs pause"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "and private | | Usage | Shared across the workspace | Shared across the workspace | Shared across the workspace | | Credit card to sign up | Not required | Required | Required | | Plan becomes active | When you sign up | When you subscribe | When you subscribe | | When credits run out | New jobs pause until you add credits or the allowance renews | Overage is bi"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "dard label names and prices are unchanged. CI size requirements are enforced for every workspace, with no size-admission grace period or grandfathering. Supported sizes above your plan stay visible with an Upgrade to Team or Upgrade to Business action. Plan prices in every currency | Plan | Included unit-minutes | CAD | USD | EUR | GBP | | --- | --- | --- | ---"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "ced for every workspace, with no size-admission grace period or grandfathering. Supported sizes above your plan stay visible with an Upgrade to Team or Upgrade to Business action. Plan prices in every currency | Plan | Included unit-minutes | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "size-admission grace period or grandfathering. Supported sizes above your plan stay visible with an Upgrade to Team or Upgrade to Business action. Plan prices in every currency | Plan | Included unit-minutes | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £7"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0",
+        "snippet": "or Upgrade to Business action. Plan prices in every currency | Plan | Included unit-minutes | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | ---"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0",
+        "snippet": "ade to Business action. Plan prices in every currency | Plan | Included unit-minutes | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | ---"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$140",
+        "snippet": "in every currency | Plan | Included unit-minutes | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$100",
+        "snippet": "currency | Plan | Included unit-minutes | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$350",
+        "snippet": "D | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$250",
+        "snippet": "EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month)"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "| Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212."
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$119",
+        "snippet": "0 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,29"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,295/year (€191.2"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$85",
+        "snippet": "| | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,295/year (€191.25/month) | £1,93"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$3",
+        "snippet": "| GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,295/year (€191.25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$297.50",
+        "snippet": "| --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,295/year (€191.25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2",
+        "snippet": "--- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,295/year (€191.25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minut"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$212.50",
+        "snippet": "CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,295/year (€191.25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minutes per minute: 4 vCP"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "and 16 vCPU uses 8. The 32-vCPU rate below is a reference for a size not offered today. **Current service limits.** Jobs may queue when compatible runner capacity is unavailable. Plan size eligibility is separate from capacity. Optional dedicated capacity is priced separately on request; contact sales. On Developer, new jobs pause when credits run out until you"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "renews. On Team and Business, overage continues up to the overage cap. The allowance resets at the start of each UTC month. No current service-level agreement applies. ### Monthly free allowance Free · resets each UTC month 0 of 3,000 unit-minutes 0% 3,000 unit-minutes left [Book a product call](https://calendar.app.google/MHx9yPmWJmw3Gcbc8) ## GitHub Actions ru"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "and Business, overage continues up to the overage cap. The allowance resets at the start of each UTC month. No current service-level agreement applies. ### Monthly free allowance Free · resets each UTC month 0 of 3,000 unit-minutes 0% 3,000 unit-minutes left [Book a product call](https://calendar.app.google/MHx9yPmWJmw3Gcbc8) ## GitHub Actions runners Ubuntu x6"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "m 2 to 16 vCPU are available now in Ottawa (YOW) and Montreal (YUL), Canada; Windows and macOS are provisioned on request. Wine runners use the ordinary rate and the same approved plan requirements for their size. They run compatible Windows tooling on Linux, not native Windows. ### Current standard runner prices Available now Hosted Ubuntu 24.04 x64 runners for"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "# Current standard runner prices Available now Hosted Ubuntu 24.04 x64 runners for GitHub Actions in Canada. Change runs-on to a Runzivo label. **Pricing:** Unit-minutes from your plan allowance or prepaid credit. [Read about GitHub Actions runners](https://runzivo.dev/docs/runners/) ## Plan overage Choose a runner size. Team includes 100,000 and Business includ"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": "prices Available now Hosted Ubuntu 24.04 x64 runners for GitHub Actions in Canada. Change runs-on to a Runzivo label. **Pricing:** Unit-minutes from your plan allowance or prepaid credit. [Read about GitHub Actions runners](https://runzivo.dev/docs/runners/) ## Plan overage Choose a runner size. Team includes 100,000 and Business includes 250,000 unit-minutes each"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "Change runs-on to a Runzivo label. **Pricing:** Unit-minutes from your plan allowance or prepaid credit. [Read about GitHub Actions runners](https://runzivo.dev/docs/runners/) ## Plan overage Choose a runner size. Team includes 100,000 and Business includes 250,000 unit-minutes each month, replacing the Developer allowance. Usage draws on the plan allowance fir"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "/runners/) ## Plan overage Choose a runner size. Team includes 100,000 and Business includes 250,000 unit-minutes each month, replacing the Developer allowance. Usage draws on the plan allowance first, then prepaid credit, then overage up to the monthly cap. CA$ 0.0021 Plan overage per runner minute for 2 vCPU Required plan: Free / Developer **3,000** minutes on"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": "runner size. Team includes 100,000 and Business includes 250,000 unit-minutes each month, replacing the Developer allowance. Usage draws on the plan allowance first, then prepaid credit, then overage up to the monthly cap. CA$ 0.0021 Plan overage per runner minute for 2 vCPU Required plan: Free / Developer **3,000** minutes on a 2-vCPU runner from an illustrative"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "es 250,000 unit-minutes each month, replacing the Developer allowance. Usage draws on the plan allowance first, then prepaid credit, then overage up to the monthly cap. CA$ 0.0021 Plan overage per runner minute for 2 vCPU Required plan: Free / Developer **3,000** minutes on a 2-vCPU runner from an illustrative 3,000-unit-minute balance Character labels are avail"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "eveloper allowance. Usage draws on the plan allowance first, then prepaid credit, then overage up to the monthly cap. CA$ 0.0021 Plan overage per runner minute for 2 vCPU Required plan: Free / Developer **3,000** minutes on a 2-vCPU runner from an illustrative 3,000-unit-minute balance Character labels are available. Same sizes, same prices. [Meet the Literary R"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "er allowance. Usage draws on the plan allowance first, then prepaid credit, then overage up to the monthly cap. CA$ 0.0021 Plan overage per runner minute for 2 vCPU Required plan: Free / Developer **3,000** minutes on a 2-vCPU runner from an illustrative 3,000-unit-minute balance Character labels are available. Same sizes, same prices. [Meet the Literary Runners"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "minute balance Character labels are available. Same sizes, same prices. [Meet the Literary Runners](https://runzivo.dev/literary-runners/) Runner rates and requested platforms ### Plan overage Overage rates apply to Team and Business subscriptions. | CAD | USD | EUR | GBP | | --- | --- | --- | --- | | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | Runner | Availa"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0021",
+        "snippet": "ary-runners/) Runner rates and requested platforms ### Plan overage Overage rates apply to Team and Business subscriptions. | CAD | USD | EUR | GBP | | --- | --- | --- | --- | | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | Runner | Availability | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.001"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0015",
+        "snippet": ") Runner rates and requested platforms ### Plan overage Overage rates apply to Team and Business subscriptions. | CAD | USD | EUR | GBP | | --- | --- | --- | --- | | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | Runner | Availability | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0021",
+        "snippet": "-- | --- | --- | | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | Runner | Availability | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0015",
+        "snippet": "-- | | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | Runner | Availability | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Avail"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0042",
+        "snippet": "| Availability | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.003",
+        "snippet": "ity | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Avai"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0063",
+        "snippet": "- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0045",
+        "snippet": "2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Comi"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0084",
+        "snippet": "£0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024 | €0.0208 | £0.0176 | | Wind"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.006",
+        "snippet": "4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024 | €0.0208 | £0.0176 | | Windows | Custo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0168",
+        "snippet": "0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024 | €0.0208 | £0.0176 | | Windows | Custom / Provisioned on Request | Contact us for pricing | | | |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.012",
+        "snippet": "vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024 | €0.0208 | £0.0176 | | Windows | Custom / Provisioned on Request | Contact us for pricing | | | | | macOS | C"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0336",
+        "snippet": "£0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024 | €0.0208 | £0.0176 | | Windows | Custom / Provisioned on Request | Contact us for pricing | | | | | macOS | Custom / Provisioned on Request | Contact us for pricing |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.024",
+        "snippet": "8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024 | €0.0208 | £0.0176 | | Windows | Custom / Provisioned on Request | Contact us for pricing | | | | | macOS | Custom / Provisioned on Request | Contact us for pricing | | | | Windo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": "harges are on. Disk charges are currently off. [Read about Agent Sandboxes](https://runzivo.dev/docs/sandboxes/) Sandbox compute draws from the same workspace allowance or prepaid credit as CI runners, at the runner rate for its size. There is no separate sandbox subscription. New sandboxes run in Montréal (YUL). Choose 8 hours by default, or 12 or 24 hours where"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "es-limits/) ## Tools, integrations and upcoming features Available now ### rzv CLI Sign in, connect GitHub and inspect your workspace, jobs and usage from a terminal. **Pricing:** Free. [Read about rzv CLI](https://runzivo.dev/docs/cli/) Available now ### AI Chat and Pipeline Builder AI Chat and pipeline drafts with your own provider key. Repository writes are o"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "not available in production. Its intended role is to propose CI-file changes for human review after a workflow failure. [Explore AI on Runzivo](https://runzivo.dev/ai/) ## Choose CPU, RAM and disk independently. Flexible runner profiles are approved and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - v"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "available in production. Its intended role is to propose CI-file changes for human review after a workflow failure. [Explore AI on Runzivo](https://runzivo.dev/ai/) ## Choose CPU, RAM and disk independently. Flexible runner profiles are approved and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - vCPU:"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "e in production. Its intended role is to propose CI-file changes for human review after a workflow failure. [Explore AI on Runzivo](https://runzivo.dev/ai/) ## Choose CPU, RAM and disk independently. Flexible runner profiles are approved and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "U, RAM and disk independently. Flexible runner profiles are approved and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "tly. Flexible runner profiles are approved and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "le runner profiles are approved and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk w"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "es are approved and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer hav"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ed and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow to"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "r selection. Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ting runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and capacity-aw"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "nue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and capacity-aware fair que"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and capacity-aware fair queuein"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "CPU",
+        "snippet": "or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and capacity-aware fair queueing, without arbitrary plan-based concurrency caps."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "- RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and capacity-aware fair queueing, without arbitrary plan-based concurrency caps. Host hea"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "28 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and capacity-aware fair queueing, without arbitrary plan-based concurrency caps. Host headroom and"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "o runs the three middle layers: admission, one isolated runner per job, and the hosts they run on. This describes the V1 design. Early Access offers Linux x64 runners from 2 to 16 vCPU today. macOS and Windows are provisioned on request; the security page and runner docs state what is available. ## Linux x64 runners from 2 to 16 vCPU. Runzivo currently offers th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "nux x64 runners from 2 to 16 vCPU today. macOS and Windows are provisioned on request; the security page and runner docs state what is available. ## Linux x64 runners from 2 to 16 vCPU. Runzivo currently offers these labels for GitHub Actions, running in Ottawa (YOW) and Montreal (YUL), Canada. Run up to your plan's concurrent job limit. Jobs may queue when runn"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Ephemeral",
+        "snippet": "ign. Runzivo runs each eligible job in a fresh Firecracker microVM and destroys it when the job ends. Each job gets a single-use runner registered with GitHub for that job only. - Ephemeral runners - MicroVM isolation - Single-use environments - Short-lived credentials [Read security approach](https://runzivo.dev/security/) ## 3,000 free equivalent minutes per worksp"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "t added to it | Replaces the 3,000, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "Replaces the 3,000, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollou"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "00, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCP"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "o it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCPU | Up to 16 vC"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "A$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCPU | Up to 16 vCPU | Up to 32 vCPU | | Repositories | Public and private |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "t-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCPU | Up to 16 vCPU | Up to 32 vCPU | | Repositories | Public and private | Public and priva"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "gest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCPU | Up to 16 vCPU | Up to 32 vCPU | | Repositories | Public and private | Public and private | Public and"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "CPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCPU | Up to 16 vCPU | Up to 32 vCPU | | Repositories | Public and private | Public and private | Public and private | | Usage | Shared across the workspace | Shared across the workspa"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "PU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCPU | Up to 16 vCPU | Up to 32 vCPU | | Repositories | Public and private | Public and private | Public and private | | Usage | Shared across the workspace | Shared across the workspace | Shared acro"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "| | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCPU | Up to 16 vCPU | Up to 32 vCPU | | Repositories | Public and private | Public and private | Public and private | | Usage | Shared across the workspace | Shared across the workspace | Shared across the workspace"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "invoice stops new overage immediately. A failed renewal stops new overage when renewal grace ends | Enterprise sizes are custom, by hardware and contract. Business allows up to 32 vCPU, with standard runners currently offered up to 16 vCPU. Standard label names and prices are unchanged. CI size requirements are enforced for every workspace, with no size-admissio"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "stops new overage when renewal grace ends | Enterprise sizes are custom, by hardware and contract. Business allows up to 32 vCPU, with standard runners currently offered up to 16 vCPU. Standard label names and prices are unchanged. CI size requirements are enforced for every workspace, with no size-admission grace period or grandfathering. Supported sizes above"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": ") | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,295/year (€191.25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minutes per minute: 4 vCPU uses 2, 6 vCPU uses 3, 8 vCPU uses 4 and 16 vCPU uses 8. The 32-vCPU rate below is a reference for a size n"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": ".50/month) | €2,295/year (€191.25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minutes per minute: 4 vCPU uses 2, 6 vCPU uses 3, 8 vCPU uses 4 and 16 vCPU uses 8. The 32-vCPU rate below is a reference for a size not offered today. **Current service limits.** Jobs may queue when compat"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": ",295/year (€191.25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minutes per minute: 4 vCPU uses 2, 6 vCPU uses 3, 8 vCPU uses 4 and 16 vCPU uses 8. The 32-vCPU rate below is a reference for a size not offered today. **Current service limits.** Jobs may queue when compatible runner cap"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": ".25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minutes per minute: 4 vCPU uses 2, 6 vCPU uses 3, 8 vCPU uses 4 and 16 vCPU uses 8. The 32-vCPU rate below is a reference for a size not offered today. **Current service limits.** Jobs may queue when compatible runner capacity is unavai"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minutes per minute: 4 vCPU uses 2, 6 vCPU uses 3, 8 vCPU uses 4 and 16 vCPU uses 8. The 32-vCPU rate below is a reference for a size not offered today. **Current service limits.** Jobs may queue when compatible runner capacity is unavailable. Plan size el"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": ") | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minutes per minute: 4 vCPU uses 2, 6 vCPU uses 3, 8 vCPU uses 4 and 16 vCPU uses 8. The 32-vCPU rate below is a reference for a size not offered today. **Current service limits.** Jobs may queue when compatible runner capacity is unavailable. Plan size eligibility is separat"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "h 0 of 3,000 unit-minutes 0% 3,000 unit-minutes left [Book a product call](https://calendar.app.google/MHx9yPmWJmw3Gcbc8) ## GitHub Actions runners Ubuntu x64 runners from 2 to 16 vCPU are available now in Ottawa (YOW) and Montreal (YUL), Canada; Windows and macOS are provisioned on request. Wine runners use the ordinary rate and the same approved plan requireme"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "eplacing the Developer allowance. Usage draws on the plan allowance first, then prepaid credit, then overage up to the monthly cap. CA$ 0.0021 Plan overage per runner minute for 2 vCPU Required plan: Free / Developer **3,000** minutes on a 2-vCPU runner from an illustrative 3,000-unit-minute balance Character labels are available. Same sizes, same prices. [Meet"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "wance first, then prepaid credit, then overage up to the monthly cap. CA$ 0.0021 Plan overage per runner minute for 2 vCPU Required plan: Free / Developer **3,000** minutes on a 2-vCPU runner from an illustrative 3,000-unit-minute balance Character labels are available. Same sizes, same prices. [Meet the Literary Runners](https://runzivo.dev/literary-runners/) R"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "D | EUR | GBP | | --- | --- | --- | --- | | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | Runner | Availability | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.004"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "0013 | £0.0011 | | Runner | Availability | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "-- | --- | --- | --- | --- | --- | | 2 vCPU | Available now | CA$0.0021 | US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.01"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "| US$0.0015 | €0.0013 | £0.0011 | | 4 vCPU | Available now | CA$0.0042 | US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "| US$0.003 | €0.0026 | £0.0022 | | 6 vCPU | Available now | CA$0.0063 | US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024 | €0.0208 | £0.0176 | | Windows | Custom / Provisioned on Request | Con"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "| US$0.0045 | €0.0039 | £0.0033 | | 8 vCPU | Available now | CA$0.0084 | US$0.006 | €0.0052 | £0.0044 | | 16 vCPU | Available now | CA$0.0168 | US$0.012 | €0.0104 | £0.0088 | | 32 vCPU | Coming soon | CA$0.0336 | US$0.024 | €0.0208 | £0.0176 | | Windows | Custom / Provisioned on Request | Contact us for pricing | | | | | macOS | Custom / Provisioned on Request |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "I, API or portal. Choose 8 hours by default, or 12 or 24 hours where host capacity allows; the timer starts at first running. **Pricing:** Unit-minutes while the VM runs: 1x for 2 vCPU, 2x for 4, 4x for 8 and 8x for 16, as capacity allows. A stopped sandbox stops compute charges and may keep storage charges when disk charges are on. Disk charges are currently of"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "rst running. **Pricing:** Unit-minutes while the VM runs: 1x for 2 vCPU, 2x for 4, 4x for 8 and 8x for 16, as capacity allows. A stopped sandbox stops compute charges and may keep storage charges when disk charges are on. Disk charges are currently off. [Read about Agent Sandboxes](https://runzivo.dev/docs/sandboxes/) Sandbox compute draws from the same workspace a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "g:** Unit-minutes while the VM runs: 1x for 2 vCPU, 2x for 4, 4x for 8 and 8x for 16, as capacity allows. A stopped sandbox stops compute charges and may keep storage charges when disk charges are on. Disk charges are currently off. [Read about Agent Sandboxes](https://runzivo.dev/docs/sandboxes/) Sandbox compute draws from the same workspace allowance or prepai"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Disk",
+        "snippet": "le the VM runs: 1x for 2 vCPU, 2x for 4, 4x for 8 and 8x for 16, as capacity allows. A stopped sandbox stops compute charges and may keep storage charges when disk charges are on. Disk charges are currently off. [Read about Agent Sandboxes](https://runzivo.dev/docs/sandboxes/) Sandbox compute draws from the same workspace allowance or prepaid credit as CI runner"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "CPU",
+        "snippet": "unner labels and published pricing stay unchanged. [Read about Personal GitHub repositories](https://runzivo.dev/docs/github-app/) Coming soon ### Custom CI runner profiles Choose CPU, RAM and temporary disk independently. CLI commands and their reference are published, but production availability is not confirmed. Published commands do not confirm API or porta"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "labels and published pricing stay unchanged. [Read about Personal GitHub repositories](https://runzivo.dev/docs/github-app/) Coming soon ### Custom CI runner profiles Choose CPU, RAM and temporary disk independently. CLI commands and their reference are published, but production availability is not confirmed. Published commands do not confirm API or portal act"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "hed pricing stay unchanged. [Read about Personal GitHub repositories](https://runzivo.dev/docs/github-app/) Coming soon ### Custom CI runner profiles Choose CPU, RAM and temporary disk independently. CLI commands and their reference are published, but production availability is not confirmed. Published commands do not confirm API or portal activation. **Pricing:"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Persistent",
+        "snippet": "ent-minute balance after activation. No new resource prices are published here. [Read about Custom CI runner profiles](https://runzivo.dev/docs/flexible-runner-profiles/) Beta ### Persistent disks Limited to Montréal (YUL) workspaces with a staff-granted disk quota. Disks are separate resources and survive sandbox expiry. They are not open to every workspace. **Pricin"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "ere. [Read about Custom CI runner profiles](https://runzivo.dev/docs/flexible-runner-profiles/) Beta ### Persistent disks Limited to Montréal (YUL) workspaces with a staff-granted disk quota. Disks are separate resources and survive sandbox expiry. They are not open to every workspace. **Pricing:** Disk charges are currently off. Applicable storage charges, once"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Disk",
+        "snippet": "s Limited to Montréal (YUL) workspaces with a staff-granted disk quota. Disks are separate resources and survive sandbox expiry. They are not open to every workspace. **Pricing:** Disk charges are currently off. Applicable storage charges, once enabled, continue until confirmed disk deletion. [Read about Persistent disks](https://runzivo.dev/docs/sandboxes-persi"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "a staff-granted disk quota. Disks are separate resources and survive sandbox expiry. They are not open to every workspace. **Pricing:** Disk charges are currently off. Applicable storage charges, once enabled, continue until confirmed disk deletion. [Read about Persistent disks](https://runzivo.dev/docs/sandboxes-persistent-disks/) ## For specialized workloads and"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "s and survive sandbox expiry. They are not open to every workspace. **Pricing:** Disk charges are currently off. Applicable storage charges, once enabled, continue until confirmed disk deletion. [Read about Persistent disks](https://runzivo.dev/docs/sandboxes-persistent-disks/) ## For specialized workloads and eligible teams. Enterprise: Custom concurrency, rese"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Persistent",
+        "snippet": "y. They are not open to every workspace. **Pricing:** Disk charges are currently off. Applicable storage charges, once enabled, continue until confirmed disk deletion. [Read about Persistent disks](https://runzivo.dev/docs/sandboxes-persistent-disks/) ## For specialized workloads and eligible teams. Enterprise: Custom concurrency, reserved infrastructure, and capacity"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "persistent",
+        "snippet": "Disk charges are currently off. Applicable storage charges, once enabled, continue until confirmed disk deletion. [Read about Persistent disks](https://runzivo.dev/docs/sandboxes-persistent-disks/) ## For specialized workloads and eligible teams. Enterprise: Custom concurrency, reserved infrastructure, and capacity commitments tailored to your workloads. [Contact Sal"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Persistent",
+        "snippet": "ow%20the%20community%20uses%20it%3A%0AWhy%20CI%20matters%3A) ## Check what is available before adding it. Docker layer caching is a free workspace opt-in; follow the Buildx guide. Persistent disks are available only to workspaces granted a quota, in Montréal (YUL). Disk charges are currently off. The regional capacity cap is shared, not a per-workspace entitlement. -"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Disk",
+        "snippet": "e before adding it. Docker layer caching is a free workspace opt-in; follow the Buildx guide. Persistent disks are available only to workspaces granted a quota, in Montréal (YUL). Disk charges are currently off. The regional capacity cap is shared, not a per-workspace entitlement. - Static egress IPs Static outbound IPs remain planned. Follow the public roadmap"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "row together. The approved design uses reusable profiles and capacity-aware fair queueing, without arbitrary plan-based concurrency caps. Host headroom and resource pressure still limit admission. Current service limits remain in effect until rollout. [Read the approved runner profile design](https://runzivo.dev/docs/flexible-runner-profiles/) ## From workspace t"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "ilable. ## Linux x64 runners from 2 to 16 vCPU. Runzivo currently offers these labels for GitHub Actions, running in Ottawa (YOW) and Montreal (YUL), Canada. Run up to your plan's concurrent job limit. Jobs may queue when runner capacity is unavailable. - `rzv-ubuntu-24.04-x64-2vcpu-8gb` - `rzv-ubuntu-24.04-x64-4vcpu-16gb` - `rzv-ubuntu-24.04-x64-6vcpu-24gb` - `rzv-ub"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "x x64 runners from 2 to 16 vCPU. Runzivo currently offers these labels for GitHub Actions, running in Ottawa (YOW) and Montreal (YUL), Canada. Run up to your plan's concurrent job limit. Jobs may queue when runner capacity is unavailable. - `rzv-ubuntu-24.04-x64-2vcpu-8gb` - `rzv-ubuntu-24.04-x64-4vcpu-16gb` - `rzv-ubuntu-24.04-x64-6vcpu-24gb` - `rzv-ubuntu-24.04"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "transfer",
+        "snippet": "/) ## 3,000 free equivalent minutes per workspace. The free allowance resets monthly in UTC. After it, buy prepaid credit packs by card in Canada and the United States, or by bank transfer. ### Monthly allowance Early Access 0 of 3,000 equivalent minutes 0% 3,000 equivalent minutes left - Run up to your plan's concurrent job limit. Jobs may queue when runner capacit"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "ard in Canada and the United States, or by bank transfer. ### Monthly allowance Early Access 0 of 3,000 equivalent minutes 0% 3,000 equivalent minutes left - Run up to your plan's concurrent job limit. Jobs may queue when runner capacity is unavailable. - See CAD, USD, EUR and GBP prices and future programs [Explore pricing](https://runzivo.dev/pricing/) ## Built on p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "nd the United States, or by bank transfer. ### Monthly allowance Early Access 0 of 3,000 equivalent minutes 0% 3,000 equivalent minutes left - Run up to your plan's concurrent job limit. Jobs may queue when runner capacity is unavailable. - See CAD, USD, EUR and GBP prices and future programs [Explore pricing](https://runzivo.dev/pricing/) ## Built on proven infr"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "limit",
+        "snippet": "ces the 3,000, not added to it | Replaces the 3,000, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "pause",
+        "snippet": "redit card to sign up | Not required | Required | Required | | Plan becomes active | When you sign up | When you subscribe | When you subscribe | | When credits run out | New jobs pause until you add credits or the allowance renews | Overage is billed monthly, up to the overage cap. An unpaid overage invoice stops new overage immediately. A failed renewal stops n"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "pause",
+        "snippet": "runner capacity is unavailable. Plan size eligibility is separate from capacity. Optional dedicated capacity is priced separately on request; contact sales. On Developer, new jobs pause when credits run out until you add credits or your allowance renews. On Team and Business, overage continues up to the overage cap. The allowance resets at the start of each UTC m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "quota",
+        "snippet": "[Read about Custom CI runner profiles](https://runzivo.dev/docs/flexible-runner-profiles/) Beta ### Persistent disks Limited to Montréal (YUL) workspaces with a staff-granted disk quota. Disks are separate resources and survive sandbox expiry. They are not open to every workspace. **Pricing:** Disk charges are currently off. Applicable storage charges, once enabl"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "quota",
+        "snippet": "## Check what is available before adding it. Docker layer caching is a free workspace opt-in; follow the Buildx guide. Persistent disks are available only to workspaces granted a quota, in Montréal (YUL). Disk charges are currently off. The regional capacity cap is shared, not a per-workspace entitlement. - Static egress IPs Static outbound IPs remain planned. F"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "egress",
+        "snippet": "are available only to workspaces granted a quota, in Montréal (YUL). Disk charges are currently off. The regional capacity cap is shared, not a per-workspace entitlement. - Static egress IPs Static outbound IPs remain planned. Follow the public roadmap for upcoming integrations and compute improvements. ## Prices in CAD, USD, EUR and GBP. Runzivo is a Canadian com"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "transfer",
+        "snippet": "card Card checkout is available only for workspaces billed in Canada and the United States. Buy prepaid credit packs in Billing & Credits. Stripe handles checkout. ### Pay by bank transfer Choose CAD or USD in Billing & Credits. Credit is added after the deposit is matched. Transfer instructions and fallback start it in the portal under Billing & Credits. Choose CAD"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Transfer",
+        "snippet": "prepaid credit packs in Billing & Credits. Stripe handles checkout. ### Pay by bank transfer Choose CAD or USD in Billing & Credits. Credit is added after the deposit is matched. Transfer instructions and fallback start it in the portal under Billing & Credits. Choose CAD or USD, then get payment instructions. The portal gives you a payment reference and our bank d"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "transfer",
+        "snippet": "it in the portal under Billing & Credits. Choose CAD or USD, then get payment instructions. The portal gives you a payment reference and our bank details. Put the reference in the transfer memo. If Pay by bank transfer isn't available in your workspace, email [run@runzivo.dev](mailto:run@runzivo.dev?subject=Runzivo%20bank%20transfer). Credit is added after we match"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "transfer",
+        "snippet": "& Credits. Choose CAD or USD, then get payment instructions. The portal gives you a payment reference and our bank details. Put the reference in the transfer memo. If Pay by bank transfer isn't available in your workspace, email [run@runzivo.dev](mailto:run@runzivo.dev?subject=Runzivo%20bank%20transfer). Credit is added after we match the deposit, and you get a rec"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "# Build your product. Not your runner fleet. Runzivo combines managed GitHub Actions runners, Agent Sandboxes and AI tools to help teams understand CI and draft workflows. [Open portal](https://app.runzivo.dev/) [Read the docs](https://runzivo.dev/docs/) O"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ne workflow label. Your existing steps stay put. workflow.yml your workflow Workflow file: jobs, test, runs-on rzv-ubuntu-24.04-x64-2vcpu-8gb. The steps are unchanged. 1. 2. 3. 4. GitHub Actions and GitLab.com on Linux x64 today. GitLab Self-Managed is planned separately. ## Talk through your CI. Draft your next pipeline. Ask AI Chat about jobs, runners and usage."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "s and GitLab.com on Linux x64 today. GitLab Self-Managed is planned separately. ## Talk through your CI. Draft your next pipeline. Ask AI Chat about jobs, runners and usage. Draft GitHub Actions workflows with Pipeline Builder, using your own Anthropic or OpenAI key. You review and apply the changes. Available ### AI chat Ask about your jobs, runners, usage and th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "ide to connect a personal or organization repository and run a Linux x64 job. [Explore CI providers and availability](https://runzivo.dev/ci/) ### Your first job - - - ### Connect GitHub From Dashboard or Settings → Integrations, connect your personal GitHub account or an organization you own and select a repository. The App returns you to Runzivo after installati"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "job. [Explore CI providers and availability](https://runzivo.dev/ci/) ### Your first job - - - ### Connect GitHub From Dashboard or Settings → Integrations, connect your personal GitHub account or an organization you own and select a repository. The App returns you to Runzivo after installation. [Read setup guidance](https://runzivo.dev/docs/github-app/) ## Perfo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "github",
+        "snippet": "your personal GitHub account or an organization you own and select a repository. The App returns you to Runzivo after installation. [Read setup guidance](https://runzivo.dev/docs/github-app/) ## Performance claims come after repeatable measurements. Runzivo plans to publish comparisons after measuring the same workloads with documented capacity and methods. Compa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "and minutes by runner size. 04 ### No lock-in Start with one line: change runs-on. Leave with one line: change runs-on back, then uninstall the App. ## One layer of your CI stack. GitHub Actions stays yours. Runzivo runs the three middle layers: admission, one isolated runner per job, and the hosts they run on. This describes the V1 design. Early Access offers Lin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "nd Windows are provisioned on request; the security page and runner docs state what is available. ## Linux x64 runners from 2 to 16 vCPU. Runzivo currently offers these labels for GitHub Actions, running in Ottawa (YOW) and Montreal (YUL), Canada. Run up to your plan's concurrent job limit. Jobs may queue when runner capacity is unavailable. - `rzv-ubuntu-24.04-x6"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "pu-16gb` - `rzv-ubuntu-24.04-x64-6vcpu-24gb` - `rzv-ubuntu-24.04-x64-8vcpu-32gb` - `rzv-ubuntu-24.04-x64-16vcpu-64gb` Runzivo Linux x64 Managed, single-use execution for connected GitHub Actions repositories. [Read runner details](https://runzivo.dev/docs/runners/) ## One job. One isolated environment. Torn down by design. Runzivo runs each eligible job in a fresh"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "nvironment. Torn down by design. Runzivo runs each eligible job in a fresh Firecracker microVM and destroys it when the job ends. Each job gets a single-use runner registered with GitHub for that job only. - Ephemeral runners - MicroVM isolation - Single-use environments - Short-lived credentials [Read security approach](https://runzivo.dev/security/) ## 3,000 fre"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "tructure, with a sponsor. ZSoftly Cloud Platform is a proud sponsor and partner of Runzivo. For partnership inquiries, email [partners@runzivo.dev](mailto:partners@runzivo.dev). - GitHub Actions - Firecracker microVMs - Ubuntu 24.04 - Linux x64 - Go - OpenHands - OpenSSH - Docker BuildKit - PostgreSQL - OpenTelemetry - [ZSoftly Cloud Platform](https://zcp.zsoftly."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "s - Firecracker microVMs - Ubuntu 24.04 - Linux x64 - Go - OpenHands - OpenSSH - Docker BuildKit - PostgreSQL - OpenTelemetry - [ZSoftly Cloud Platform](https://zcp.zsoftly.ca/) - GitHub Actions - Firecracker microVMs - Ubuntu 24.04 - Linux x64 - Go - OpenHands - OpenSSH - Docker BuildKit - PostgreSQL - OpenTelemetry - [ZSoftly Cloud Platform](https://zcp.zsoftly."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "ur PeerPush launch on November 12, 2026. [Read them on PeerPush](https://peerpush.com/p/runzivo) - @jrngwa2000 ★★★★★ Nov 13, 2026 > The detail I love: when you stop a sandbox, the billing stops too, and your files stay put. - @ndikumleonelkubong ★★★★★ Nov 13, 2026 Rated Runzivo 5 stars on PeerPush. - @peterleke64 ★★★★★ Nov 13, 2026 > I had the opportunity to get ha"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "ivo 5 stars on PeerPush. - @hansmbidzenyuy ★★★★★ Nov 12, 2026 Rated Runzivo 5 stars on PeerPush. - @jrngwa2000 ★★★★★ Nov 13, 2026 > The detail I love: when you stop a sandbox, the billing stops too, and your files stay put. - @ndikumleonelkubong ★★★★★ Nov 13, 2026 Rated Runzivo 5 stars on PeerPush. - @peterleke64 ★★★★★ Nov 13, 2026 > I had the opportunity to get ha"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "smbidzenyuy ★★★★★ Nov 12, 2026 Rated Runzivo 5 stars on PeerPush. ## Your workflow already works. Change one label to run it on Runzivo. Our research: teams already pay for faster GitHub Actions runners. That is why services such as Blacksmith, Depot and WarpBuild exist. Runzivo runs each job in a fresh, isolated microVM and will publish speed numbers only after m"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "github",
+        "snippet": "lated microVM and will publish speed numbers only after measuring them. [See how Runzivo compares](https://runzivo.dev/compare/) [Read installation guide](https://runzivo.dev/docs/github-app/)"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "gn Up](https://app.runzivo.dev/) - 3,000 unit-minutes/month (included) - Public & private repos (included) Team CA$140 /month For growing teams [Subscribe](https://app.runzivo.dev/billing) - 100,000 unit-minutes/month (included) - Shared workspace usage (included) Business CA$350 /month For larger workloads [Subscribe](https://app.runzivo.dev/billing) - 250,000 uni"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "pp.runzivo.dev/billing) - 100,000 unit-minutes/month (included) - Shared workspace usage (included) Business CA$350 /month For larger workloads [Subscribe](https://app.runzivo.dev/billing) - 250,000 unit-minutes/month (included) - Shared workspace usage (included) - Optional dedicated capacity, priced separately on request (not included) No credit card required to"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit card",
+        "snippet": "/app.runzivo.dev/billing) - 250,000 unit-minutes/month (included) - Shared workspace usage (included) - Optional dedicated capacity, priced separately on request (not included) No credit card required to create a Developer workspace. Paid allowances replace the Developer allowance. CI runners and Agent Sandboxes draw from the same balance. Compare workspace plans | | D"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Credit card",
+        "snippet": "Repositories | Public and private | Public and private | Public and private | | Usage | Shared across the workspace | Shared across the workspace | Shared across the workspace | | Credit card to sign up | Not required | Required | Required | | Plan becomes active | When you sign up | When you subscribe | When you subscribe | | When credits run out | New jobs pause unti"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "### Monthly free allowance Free · resets each UTC month 0 of 3,000 unit-minutes 0% 3,000 unit-minutes left [Book a product call](https://calendar.app.google/MHx9yPmWJmw3Gcbc8) ## GitHub Actions runners Ubuntu x64 runners from 2 to 16 vCPU are available now in Ottawa (YOW) and Montreal (YUL), Canada; Windows and macOS are provisioned on request. Wine runners use t"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "requirements for their size. They run compatible Windows tooling on Linux, not native Windows. ### Current standard runner prices Available now Hosted Ubuntu 24.04 x64 runners for GitHub Actions in Canada. Change runs-on to a Runzivo label. **Pricing:** Unit-minutes from your plan allowance or prepaid credit. [Read about GitHub Actions runners](https://runzivo.dev"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "Hosted Ubuntu 24.04 x64 runners for GitHub Actions in Canada. Change runs-on to a Runzivo label. **Pricing:** Unit-minutes from your plan allowance or prepaid credit. [Read about GitHub Actions runners](https://runzivo.dev/docs/runners/) ## Plan overage Choose a runner size. Team includes 100,000 and Business includes 250,000 unit-minutes each month, replacing th"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "s run in Montréal (YUL). Choose 8 hours by default, or 12 or 24 hours where host capacity allows. Stopping never pauses or resets the timer from first running. [Sandbox limits and billing](https://runzivo.dev/docs/sandboxes-limits/) ## Tools, integrations and upcoming features Available now ### rzv CLI Sign in, connect GitHub and inspect your workspace, jobs and us"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "rom first running. [Sandbox limits and billing](https://runzivo.dev/docs/sandboxes-limits/) ## Tools, integrations and upcoming features Available now ### rzv CLI Sign in, connect GitHub and inspect your workspace, jobs and usage from a terminal. **Pricing:** Free. [Read about rzv CLI](https://runzivo.dev/docs/cli/) Available now ### AI Chat and Pipeline Builder A"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "nners Run GitLab.com CI jobs tagged runzivo on managed Linux x64 runners in Canada. **Pricing:** One standard runner size today, billed per minute at the same rate as that size on GitHub. [Read about GitLab.com runners](https://runzivo.dev/docs/gitlab-com/) Available now ### Personal GitHub repositories Personal and organization repositories on GitHub.com are supp"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "dard runner size today, billed per minute at the same rate as that size on GitHub. [Read about GitLab.com runners](https://runzivo.dev/docs/gitlab-com/) Available now ### Personal GitHub repositories Personal and organization repositories on GitHub.com are supported. Personal accounts use the runzivo-personal GitHub App; installation and repository changes return"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "that size on GitHub. [Read about GitLab.com runners](https://runzivo.dev/docs/gitlab-com/) Available now ### Personal GitHub repositories Personal and organization repositories on GitHub.com are supported. Personal accounts use the runzivo-personal GitHub App; installation and repository changes return to Runzivo. **Pricing:** Existing runner labels and published"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "dev/docs/gitlab-com/) Available now ### Personal GitHub repositories Personal and organization repositories on GitHub.com are supported. Personal accounts use the runzivo-personal GitHub App; installation and repository changes return to Runzivo. **Pricing:** Existing runner labels and published pricing stay unchanged. [Read about Personal GitHub repositories](htt"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GitHub",
+        "snippet": "runzivo-personal GitHub App; installation and repository changes return to Runzivo. **Pricing:** Existing runner labels and published pricing stay unchanged. [Read about Personal GitHub repositories](https://runzivo.dev/docs/github-app/) Coming soon ### Custom CI runner profiles Choose CPU, RAM and temporary disk independently. CLI commands and their reference ar"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "github",
+        "snippet": "repository changes return to Runzivo. **Pricing:** Existing runner labels and published pricing stay unchanged. [Read about Personal GitHub repositories](https://runzivo.dev/docs/github-app/) Coming soon ### Custom CI runner profiles Choose CPU, RAM and temporary disk independently. CLI commands and their reference are published, but production availability is no"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "credit packs are listed in all four currencies. ### Pay by card Card checkout is available only for workspaces billed in Canada and the United States. Buy prepaid credit packs in Billing & Credits. Stripe handles checkout. ### Pay by bank transfer Choose CAD or USD in Billing & Credits. Credit is added after the deposit is matched. Transfer instructions and fallba"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "e only for workspaces billed in Canada and the United States. Buy prepaid credit packs in Billing & Credits. Stripe handles checkout. ### Pay by bank transfer Choose CAD or USD in Billing & Credits. Credit is added after the deposit is matched. Transfer instructions and fallback start it in the portal under Billing & Credits. Choose CAD or USD, then get payment ins"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "out. ### Pay by bank transfer Choose CAD or USD in Billing & Credits. Credit is added after the deposit is matched. Transfer instructions and fallback start it in the portal under Billing & Credits. Choose CAD or USD, then get payment instructions. The portal gives you a payment reference and our bank details. Put the reference in the transfer memo. If Pay by bank"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "GitHub",
+        "snippet": "# Build on Runzivo. Run GitHub Actions on isolated runners, or give your coding agent a Linux sandbox. Start with a guide, then look up the details as you need them. ## Your first GitHub Actions job Connect a G"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "GitHub",
+        "snippet": "b Actions on isolated runners, or give your coding agent a Linux sandbox. Start with a guide, then look up the details as you need them. ## Your first GitHub Actions job Connect a GitHub organization, choose your repositories and change the runner label. [Runner quickstart](https://runzivo.dev/docs/getting-started/) [Workflow templates](https://runzivo.dev/docs/ru"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "billing",
+        "snippet": "s](https://runzivo.dev/docs/guides/) Step-by-step setup for CI runners, sandboxes and your workspace. ## [Platform](https://runzivo.dev/docs/platform/) Understand compute, limits, billing and workspace controls. ## [Reference](https://runzivo.dev/docs/reference/) Look up CLI commands and the Sandbox customer API. ## [Demos](https://runzivo.dev/docs/demos/) Illustra"
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://runzivo.dev/",
+      "text": "# Build your product. Not your runner fleet. Runzivo combines managed GitHub Actions runners, Agent Sandboxes and AI tools to help teams understand CI and draft workflows. [Open portal](https://app.runzivo.dev/) [Read the docs](https://runzivo.dev/docs/) One workflow label. Your existing steps stay put. workflow.yml your workflow Workflow file: jobs, test, runs-on rzv-ubuntu-24.04-x64-2vcpu-8gb. The steps are unchanged. 1. 2. 3. 4. GitHub Actions and GitLab.com on Linux x64 today. GitLab Self-Managed is planned separately. ## Talk through your CI. Draft your next pipeline. Ask AI Chat about jobs, runners and usage. Draft GitHub Actions workflows with Pipeline Builder, using your own Anthropic or OpenAI key. You review and apply the changes. Available ### AI chat Ask about your jobs, runners, usage and the docs across every workspace you belong to, in one full-screen chat. Available ### Pipeline builder Describe the pipeline you need and review a workflow draft in conversation. Add your key in Settings → AI and enable Pipeline builder. It does not commit, open pull requests or start jobs. In development ### CI fix agent The CI fix agent is in development and is not available in production. Its intended role is to propose CI-file changes for human review after a workflow failure. [Explore AI on Runzivo](https://runzivo.dev/ai/) ## Choose CPU, RAM and disk independently. Flexible runner profiles are approved and are not yet available in runner selection. Existing runner labels continue to work while this rolls out. - vCPU: 2, 4, 8, 16 or 32 - RAM: 4–128 GiB - Temporary disk: 16–256 GiB Approved combinations include 16 vCPU with 16 GiB RAM and 32 vCPU with 16 GiB RAM, where execution-host capacity supports them. CPU, memory and disk will no longer have to grow together. The approved design uses reusable profiles and capacity-aware fair queueing, without arbitrary plan-based concurrency caps. Host headroom and resource pressure still limit admission. Current service limits remain in effect until rollout. [Read the approved runner profile design](https://runzivo.dev/docs/flexible-runner-profiles/) ## From workspace to first job. After signup, start on Dashboard. Use the optional Get started guide to connect a personal or organization repository and run a Linux x64 job. [Explore CI providers and availability](https://runzivo.dev/ci/) ### Your first job - - - ### Connect GitHub From Dashboard or Settings → Integrations, connect your personal GitHub account or an organization you own and select a repository. The App returns you to Runzivo after installation. [Read setup guidance](https://runzivo.dev/docs/github-app/) ## Performance claims come after repeatable measurements. Runzivo plans to publish comparisons after measuring the same workloads with documented capacity and methods. Comparable baselines ## Compare the same workflow before publishing a result. A useful comparison needs the same workflow, a clear baseline, and a documented method for both runs. Real-job evidence ## Early Access will test the service with real CI jobs. We will measure queue time, start time, runtime, reliability, and teardown before making claims about the service. ## Explore the customer portal Explore the customer portal with sample data. No sign-in required. [Preview the portal](https://app.runzivo.dev/accounts) ## CI you can start, isolate, and follow. 01 ### Queue-to-start visibility Short queue-to-start time is a design goal. Every job boots a fresh microVM today, with no pre-booted warm pool yet. Warm capacity to cut setup time is planned. 02 ### Per-job isolation Each eligible job runs in a single-use Firecracker microVM that is destroyed when the job ends. 03 ### Follow the lifecycle See each job's status and logs in the portal and with rzv jobs. Insights shows duration, queue wait and minutes by runner size. 04 ### No lock-in Start with one line: change runs-on. Leave with one line: change runs-on back, then uninstall the App. ## One layer of you"
+    },
+    {
+      "url": "https://runzivo.dev/pricing",
+      "text": "# 3,000 free unit-minutes. Fixed prices in CAD One workspace balance for CI runners and Agent Sandboxes. ## Choose a workspace plan. Developer CA$0 /month For individual developers [Sign Up](https://app.runzivo.dev/) - 3,000 unit-minutes/month (included) - Public & private repos (included) Team CA$140 /month For growing teams [Subscribe](https://app.runzivo.dev/billing) - 100,000 unit-minutes/month (included) - Shared workspace usage (included) Business CA$350 /month For larger workloads [Subscribe](https://app.runzivo.dev/billing) - 250,000 unit-minutes/month (included) - Shared workspace usage (included) - Optional dedicated capacity, priced separately on request (not included) No credit card required to create a Developer workspace. Paid allowances replace the Developer allowance. CI runners and Agent Sandboxes draw from the same balance. Compare workspace plans | | Developer | Team | Business | | --- | --- | --- | --- | | Price | CA$0/month | CA$140/month | CA$350/month | | Included unit-minutes per month | 3,000 | 100,000 | 250,000 | | Allowance | 3,000 for every new workspace | Replaces the 3,000, not added to it | Replaces the 3,000, not added to it | | Plan overage | n/a | CA$0.0021 per unit-minute | CA$0.0021 per unit-minute | | Largest Agent Sandbox (plan limit) | Up to 4 vCPU | Up to 16 vCPU | Up to 16 vCPU today, 32 vCPU when offered | | Largest standard CI runner | Up to 6 vCPU | Up to 16 vCPU | Up to 16 vCPU | | Largest new custom CI runner profile (awaiting rollout) | Up to 4 vCPU | Up to 16 vCPU | Up to 32 vCPU | | Repositories | Public and private | Public and private | Public and private | | Usage | Shared across the workspace | Shared across the workspace | Shared across the workspace | | Credit card to sign up | Not required | Required | Required | | Plan becomes active | When you sign up | When you subscribe | When you subscribe | | When credits run out | New jobs pause until you add credits or the allowance renews | Overage is billed monthly, up to the overage cap. An unpaid overage invoice stops new overage immediately. A failed renewal stops new overage when renewal grace ends | Overage is billed monthly, up to the overage cap. An unpaid overage invoice stops new overage immediately. A failed renewal stops new overage when renewal grace ends | Enterprise sizes are custom, by hardware and contract. Business allows up to 32 vCPU, with standard runners currently offered up to 16 vCPU. Standard label names and prices are unchanged. CI size requirements are enforced for every workspace, with no size-admission grace period or grandfathering. Supported sizes above your plan stay visible with an Upgrade to Team or Upgrade to Business action. Plan prices in every currency | Plan | Included unit-minutes | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | --- | | Developer | 3,000 | CA$0 | US$0 | €0 | £0 | | Team | 100,000 | CA$140 | US$100 | €90 | £75 | | Business | 250,000 | CA$350 | US$250 | €225 | £190 | | Plan | CAD | USD | EUR | GBP | | --- | --- | --- | --- | --- | | Team | CA$1,428/year (CA$119/month) | US$1,020/year (US$85/month) | €918/year (€76.50/month) | £765/year (£63.75/month) | | Business | CA$3,570/year (CA$297.50/month) | US$2,550/year (US$212.50/month) | €2,295/year (€191.25/month) | £1,938/year (£161.50/month) | A unit-minute is one minute on a 2 vCPU runner. Current standard sizes use more unit-minutes per minute: 4 vCPU uses 2, 6 vCPU uses 3, 8 vCPU uses 4 and 16 vCPU uses 8. The 32-vCPU rate below is a reference for a size not offered today. **Current service limits.** Jobs may queue when compatible runner capacity is unavailable. Plan size eligibility is separate from capacity. Optional dedicated capacity is priced separately on request; contact sales. On Developer, new jobs pause when credits run out until you add credits or your allowance renews. On Team and Business, overage continues up to the overage cap. The allowance resets at the start of each UTC month. No current service-lev"
+    },
+    {
+      "url": "https://runzivo.dev/docs",
+      "text": "# Build on Runzivo. Run GitHub Actions on isolated runners, or give your coding agent a Linux sandbox. Start with a guide, then look up the details as you need them. ## Your first GitHub Actions job Connect a GitHub organization, choose your repositories and change the runner label. [Runner quickstart](https://runzivo.dev/docs/getting-started/) [Workflow templates](https://runzivo.dev/docs/runner-templates/) ## Your first sandbox Create an isolated Linux microVM, run commands and open an interactive terminal. [Sandbox quickstart](https://runzivo.dev/docs/sandboxes-quickstart/) [Sandbox API reference](https://runzivo.dev/docs/reference/) ## [Guides](https://runzivo.dev/docs/guides/) Step-by-step setup for CI runners, sandboxes and your workspace. ## [Platform](https://runzivo.dev/docs/platform/) Understand compute, limits, billing and workspace controls. ## [Reference](https://runzivo.dev/docs/reference/) Look up CLI commands and the Sandbox customer API. ## [Demos](https://runzivo.dev/docs/demos/) Illustrative sandbox walkthroughs and copyable runner workflows. ### CLI and AI tools - rzv CLI Sign in, manage your workspace and read jobs from your terminal. [Read guide](https://runzivo.dev/docs/cli/) - llms.txt An index of these docs for AI assistants and agents. [Open file](https://runzivo.dev/llms.txt) - llms-full.txt Every guide in one plain-text file for AI tools. [Open file](https://runzivo.dev/llms-full.txt) - Markdown pages Each guide is also published as Markdown: add .md to its URL. [Open file](https://runzivo.dev/docs.md)"
+    }
+  ]
+}

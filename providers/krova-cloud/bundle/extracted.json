@@ -1,0 +1,902 @@
+{
+  "provider": "Krova Cloud",
+  "slug": "krova-cloud",
+  "pages_fetched": [
+    {
+      "url": "https://krova.cloud/",
+      "file": "page_1.html",
+      "bytes": 7620
+    },
+    {
+      "url": "https://krova.cloud/pricing",
+      "file": "page_2.html",
+      "bytes": 4945
+    },
+    {
+      "url": "https://krova.cloud/docs",
+      "file": "page_3.html",
+      "bytes": 3657
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://krova.cloud/llms.txt",
+      "file": "providers\\krova-cloud\\docs\\llms.txt",
+      "bytes": 35470
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 69,
+    "specs": 77,
+    "limits": 11,
+    "card_kyc_auth": 8,
+    "api_endpoints": 3
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5",
+        "snippet": "sandboxes. Every agent gets a Linux machine of its own: its own kernel, no public IP, no session limit. Billed by the second. At least 92% less than E2B, Daytona and Modal. [Claim $5 in free credit](https://krova.cloud/signup) Compare prices Add a payment card to activate your account and claim $5 in free credit, once per account. Create a sandbox from the com"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "xes. Every agent gets a Linux machine of its own: its own kernel, no public IP, no session limit. Billed by the second. At least 92% less than E2B, Daytona and Modal. [Claim $5 in free credit](https://krova.cloud/signup) Compare prices Add a payment card to activate your account and claim $5 in free credit, once per account. Create a sandbox from the command lin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "Every agent gets a Linux machine of its own: its own kernel, no public IP, no session limit. Billed by the second. At least 92% less than E2B, Daytona and Modal. [Claim $5 in free credit](https://krova.cloud/signup) Compare prices Add a payment card to activate your account and claim $5 in free credit, once per account. Create a sandbox from the command line, wait"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5",
+        "snippet": "e second. At least 92% less than E2B, Daytona and Modal. [Claim $5 in free credit](https://krova.cloud/signup) Compare prices Add a payment card to activate your account and claim $5 in free credit, once per account. Create a sandbox from the command line, wait until it is running, then SSH into it ``` $ krova cubes create --name agent-1 \\ > --image ubuntu-24."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "nd. At least 92% less than E2B, Daytona and Modal. [Claim $5 in free credit](https://krova.cloud/signup) Compare prices Add a payment card to activate your account and claim $5 in free credit, once per account. Create a sandbox from the command line, wait until it is running, then SSH into it ``` $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > -"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "t least 92% less than E2B, Daytona and Modal. [Claim $5 in free credit](https://krova.cloud/signup) Compare prices Add a payment card to activate your account and claim $5 in free credit, once per account. Create a sandbox from the command line, wait until it is running, then SSH into it ``` $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --ssh-ke"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.000068",
+        "snippet": "\\ > --vcpu 1 --ram 1 --disk 5 --wait Created cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1 vCPU, 1 GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0041",
+        "snippet": "8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1 vCPU, 1 GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source on GitHub](https://github.com"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$120.89",
+        "snippet": "fraction of the price. One machine for a month, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal cha"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9.10",
+        "snippet": "machine for a month, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$120.89",
+        "snippet": "th costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Verc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9.10",
+        "snippet": "E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$173.71",
+        "snippet": "a Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB dis"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9.10",
+        "snippet": "ona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank char"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$248.78",
+        "snippet": "s $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$10.15",
+        "snippet": "RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https:/"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$48.00",
+        "snippet": "ercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https://e2b.dev/pricing), [Daytona](https://www.daytona.io/pricing), [Modal](https:/"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$9.10",
+        "snippet": "RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https://e2b.dev/pricing), [Daytona](https://www.daytona.io/pricing), [Modal](https://modal.com/pricing), [Verc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "Modal](https://modal.com/pricing), [Vercel](https://vercel.com/docs/sandbox/pricing), [Northflank](https://northflank.com/pricing)). Krova Cloud's figure includes the disk and the plan that size needs. E2B's $150 a month Pro fee is not counted. Savings are rounded down. [See every comparison](https://krova.cloud/vs) [See the rate card](https://krova.cloud/pricin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$150",
+        "snippet": "cing), [Vercel](https://vercel.com/docs/sandbox/pricing), [Northflank](https://northflank.com/pricing)). Krova Cloud's figure includes the disk and the plan that size needs. E2B's $150 a month Pro fee is not counted. Savings are rounded down. [See every comparison](https://krova.cloud/vs) [See the rate card](https://krova.cloud/pricing/cube) ## The most secure p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$2.99",
+        "snippet": "cloud VMs, 45% to 69% less. The same Cube is a cloud VM that stays up: root access, your own domain over automatic HTTPS, billed by the second. VM size Sandbox Micro Popular Large $2.99 a month No plan fee vCPU 1 of 16 RAM 1 of 32 GB Disk 5 of 100 GB krova.cloud/your-space/cubes/agent-runner-1 45% to 69% less than Lightsail, DigitalOcean, Vultr or Linode, plan fe"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "69% less. The same Cube is a cloud VM that stays up: root access, your own domain over automatic HTTPS, billed by the second. VM size Sandbox Micro Popular Large $2.99 a month No plan fee vCPU 1 of 16 RAM 1 of 32 GB Disk 5 of 100 GB krova.cloud/your-space/cubes/agent-runner-1 45% to 69% less than Lightsail, DigitalOcean, Vultr or Linode, plan fee included. [See"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "e $2.99 a month No plan fee vCPU 1 of 16 RAM 1 of 32 GB Disk 5 of 100 GB krova.cloud/your-space/cubes/agent-runner-1 45% to 69% less than Lightsail, DigitalOcean, Vultr or Linode, plan fee included. [See cloud VMs](https://krova.cloud/cube) ## Managed web hosting, without the terminal. A cPanel-style panel for WordPress, email and everyday sites, set up and mana"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "d limits of your own, all off by default: idle auto-stop (10 minutes to 7 days) and auto-delete with deleteAfter (up to 30 days). sandbox: true deletes a Cube after 24 hours. Your plan still limits how many Cubes run at once. **How do I create and delete sandboxes by API?** Send POST /api/v1/spaces/{spaceId}/cubes with your key in the X-API-KEY header and sandbo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5",
+        "snippet": "/krova.cloud/faq) ## Run what you don't trust. Pay for what you use. Create an account and have a sandbox running in seconds. Add a payment card to activate your account and claim $5 in free credit, once per account. [Create a sandbox](https://krova.cloud/signup) [View pricing](https://krova.cloud/pricing)"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": ".cloud/faq) ## Run what you don't trust. Pay for what you use. Create an account and have a sandbox running in seconds. Add a payment card to activate your account and claim $5 in free credit, once per account. [Create a sandbox](https://krova.cloud/signup) [View pricing](https://krova.cloud/pricing)"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "credit",
+        "snippet": "d/faq) ## Run what you don't trust. Pay for what you use. Create an account and have a sandbox running in seconds. Add a payment card to activate your account and claim $5 in free credit, once per account. [Create a sandbox](https://krova.cloud/signup) [View pricing](https://krova.cloud/pricing)"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.00035",
+        "snippet": "# Affordable AI sandboxes. Billed by the second. A 5-minute run in the smallest sandbox costs about $0.00035, and one prepaid balance pays for sandboxes, cloud VMs and Nest hosting. [Create a sandbox](https://krova.cloud/signup) [See Cube pricing](https://krova.cloud/pricing/cube) Cubes"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2.99",
+        "snippet": "one prepaid balance pays for sandboxes, cloud VMs and Nest hosting. [Create a sandbox](https://krova.cloud/signup) [See Cube pricing](https://krova.cloud/pricing/cube) Cubes from $2.99/mo Cube AI sandboxes and cloud VMs, billed by the second Nest Managed hosting, billed by the term Regions US and India Prepaid balance, one per space $10 Lasts about 3.3 months of"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "prepaid balance pays for sandboxes, cloud VMs and Nest hosting. [Create a sandbox](https://krova.cloud/signup) [See Cube pricing](https://krova.cloud/pricing/cube) Cubes from $2.99/mo Cube AI sandboxes and cloud VMs, billed by the second Nest Managed hosting, billed by the term Regions US and India Prepaid balance, one per space $10 Lasts about 3.3 months of on"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$10",
+        "snippet": "ricing/cube) Cubes from $2.99/mo Cube AI sandboxes and cloud VMs, billed by the second Nest Managed hosting, billed by the term Regions US and India Prepaid balance, one per space $10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCP"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.0041",
+        "snippet": "e, one per space $10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/cube [Nest By the term Managed hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/hr",
+        "snippet": "per space $10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/cube [Nest By the term Managed hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nes"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "illing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/cube [Nest By the term Managed hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a little every second. A Nest plan draws one fixed amount each term. Free has no plan fee. A"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "cloud/pricing/cube [Nest By the term Managed hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a little every second. A Nest plan draws one fixed amount each term. Free has no plan fee. A paid plan adds a usage credit each month, and past it you pay from your balance, billed by the second, with a 60-second m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "naged hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a little every second. A Nest plan draws one fixed amount each term. Free has no plan fee. A paid plan adds a usage credit each month, and past it you pay from your balance, billed by the second, with a 60-second minimum each time a Cube starts. ## A te"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "g on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a little every second. A Nest plan draws one fixed amount each term. Free has no plan fee. A paid plan adds a usage credit each month, and past it you pay from your balance, billed by the second, with a 60-second minimum each time a Cube starts. ## A terminal or a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "hly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a little every second. A Nest plan draws one fixed amount each term. Free has no plan fee. A paid plan adds a usage credit each month, and past it you pay from your balance, billed by the second, with a 60-second minimum each time a Cube starts. ## A terminal or a panel? Cube is a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": "rly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a little every second. A Nest plan draws one fixed amount each term. Free has no plan fee. A paid plan adds a usage credit each month, and past it you pay from your balance, billed by the second, with a 60-second minimum each time a Cube starts. ## A terminal or a panel? Cube is a sandbox or a server"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "``` [Cube pricing](https://krova.cloud/pricing/cube) ### Nest Managed hosting A control panel, one-click WordPress, email accounts, automatic SSL and automated backups, on a fixed plan from $1.50 a month. [Nest pricing](https://krova.cloud/pricing/nest) | Feature | Cube | Nest | | --- | --- | --- | | How you pay | Prepaid, by the second | Monthly or yearly plan"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.50",
+        "snippet": "pricing](https://krova.cloud/pricing/cube) ### Nest Managed hosting A control panel, one-click WordPress, email accounts, automatic SSL and automated backups, on a fixed plan from $1.50 a month. [Nest pricing](https://krova.cloud/pricing/nest) | Feature | Cube | Nest | | --- | --- | --- | | How you pay | Prepaid, by the second | Monthly or yearly plan (10% off ye"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "plan from $1.50 a month. [Nest pricing](https://krova.cloud/pricing/nest) | Feature | Cube | Nest | | --- | --- | --- | | How you pay | Prepaid, by the second | Monthly or yearly plan (10% off yearly) | | How you manage it | Root access, your own kernel | Web control panel, no terminal | | What it runs | Anything you can install on Linux | WordPress, PHP sites,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "mail | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period you paid for | | Typical fit | AI agents and sandboxes, APIs, CI, databases, side projects | Marketing sites, client sites, blogs, email | How you pay Cube Pre"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "al fit | AI agents and sandboxes, APIs, CI, databases, side projects | Marketing sites, client sites, blogs, email | How you pay Cube Prepaid, by the second Nest Monthly or yearly plan (10% off yearly) How you manage it Cube Root access, your own kernel Nest Web control panel, no terminal What it runs Cube Anything you can install on Linux Nest WordPress, PHP si"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the period you paid for Typical fit Cube AI agents and sandboxes, APIs, CI, databases, side projects Nest Marketing sites, client sites, blogs, email ## Frequently asked"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.00035",
+        "snippet": "client sites, blogs, email ## Frequently asked questions **How much does an AI sandbox run cost?** A 5-minute run in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is by the second, with a 60-sec"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.35",
+        "snippet": "y asked questions **How much does an AI sandbox run cost?** A 5-minute run in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is by the second, with a 60-second minimum per start. **What's the"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "un cost?** A 5-minute run in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is by the second, with a 60-second minimum per start. **What's the difference between a Cube and Nest?** A Cube is"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$5",
+        "snippet": "t?** A 5-minute run in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is by the second, with a 60-second minimum per start. **What's the difference between a Cube and Nest?** A Cube is an A"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$6",
+        "snippet": "in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is by the second, with a 60-second minimum per start. **What's the difference between a Cube and Nest?** A Cube is an AI sandbox or cloud V"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": "allest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is by the second, with a 60-second minimum per start. **What's the difference between a Cube and Nest?** A Cube is an AI sandbox or cloud VM you control"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "oot access and its own kernel, billed by the second while it runs. Nest is managed shared hosting with a control panel, one-click WordPress and email, on a fixed monthly or yearly plan. Pick Cube for a terminal or an API, Nest for a panel. **Do I need two accounts or two payment methods?** No. One Krova Cloud account, one prepaid balance. Cube usage draws it dow"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "al or an API, Nest for a panel. **Do I need two accounts or two payment methods?** No. One Krova Cloud account, one prepaid balance. Cube usage draws it down by the second; a Nest plan charges against the same balance when it renews. There is only ever one card on file, and only one place to top up. **Can I use both at the same time?** Yes, and plenty of people"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "people do: a Nest for the marketing site and email, a Cube for the app or API behind it. They live in the same space and share the same balance and team permissions. **Is there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. F"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "le do: a Nest for the marketing site and email, a Cube for the app or API behind it. They live in the same space and share the same balance and team permissions. **Is there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free h"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "eting site and email, a Cube for the app or API behind it. They live in the same space and share the same balance and team permissions. **Is there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn'"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "mail, a Cube for the app or API behind it. They live in the same space and share the same balance and team permissions. **Is there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups o"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$5",
+        "snippet": "behind it. They live in the same space and share the same balance and team permissions. **Is there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups of deleted Cubes. A paid plan r"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": ". They live in the same space and share the same balance and team permissions. **Is there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups of deleted Cubes. A paid plan raises these l"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "he same space and share the same balance and team permissions. **Is there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups of deleted Cubes. A paid plan raises these limits. [Browse"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "e plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups of deleted Cubes. A paid plan raises these limits. [Browse the full FAQ](https://krova.cloud/faq) ## Pay for what you run. Add a payment"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "s a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups of deleted Cubes. A paid plan raises these limits. [Browse the full FAQ](https://krova.cloud/faq) ## Pay for what you run. Add a payment card to activate your account and claim $5 in free credit, once per acco"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$5",
+        "snippet": "ps of deleted Cubes. A paid plan raises these limits. [Browse the full FAQ](https://krova.cloud/faq) ## Pay for what you run. Add a payment card to activate your account and claim $5 in free credit, once per account. [Create a sandbox](https://krova.cloud/signup) [Talk to us](https://krova.cloud/contact)"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "deleted Cubes. A paid plan raises these limits. [Browse the full FAQ](https://krova.cloud/faq) ## Pay for what you run. Add a payment card to activate your account and claim $5 in free credit, once per account. [Create a sandbox](https://krova.cloud/signup) [Talk to us](https://krova.cloud/contact)"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "credit",
+        "snippet": "ed Cubes. A paid plan raises these limits. [Browse the full FAQ](https://krova.cloud/faq) ## Pay for what you run. Add a payment card to activate your account and claim $5 in free credit, once per account. [Create a sandbox](https://krova.cloud/signup) [Talk to us](https://krova.cloud/contact)"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "credit",
+        "snippet": "e output and delete it, over REST or the SDKs, plus a prompt to hand to your coding agent. Link: https://krova.cloud/docs/quickstart ### Launch your first Cube Create a space, add credit, and launch your first Cube in a few minutes. Link: https://krova.cloud/docs/getting-started ## AI sandboxes ### Run code Run commands and move files in a sandbox, set timeouts, a"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "plan",
+        "snippet": "Run code Run commands and move files in a sandbox, set timeouts, and have it delete itself or stop when idle. Link: https://krova.cloud/docs/run-code ### Limits Running Cubes per plan, create rates, sizes and the other limits that apply to sandboxes. Link: https://krova.cloud/docs/limits ### Security How each sandbox is isolated: its own kernel, the jailer, no"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "plan",
+        "snippet": "t loop or a 526. Link: https://krova.cloud/docs/custom-domains ### Nest Managed shared web hosting — WordPress, email, SSL, and backups via a control panel, on a monthly or yearly plan paid from the same credit balance as Cubes. Link: https://krova.cloud/docs/nest ### API keys Create scoped API keys and drive everything programmatically over the REST API. Link:"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "credit",
+        "snippet": "ttps://krova.cloud/docs/custom-domains ### Nest Managed shared web hosting — WordPress, email, SSL, and backups via a control panel, on a monthly or yearly plan paid from the same credit balance as Cubes. Link: https://krova.cloud/docs/nest ### API keys Create scoped API keys and drive everything programmatically over the REST API. Link: https://krova.cloud/docs/a"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vcpu",
+        "snippet": "om the command line, wait until it is running, then SSH into it ``` $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" \\ > --vcpu 1 --ram 1 --disk 5 --wait Created cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "ram",
+        "snippet": "mmand line, wait until it is running, then SSH into it ``` $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" \\ > --vcpu 1 --ram 1 --disk 5 --wait Created cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public I"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "ne, wait until it is running, then SSH into it ``` $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" \\ > --vcpu 1 --ram 1 --disk 5 --wait Created cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "5 --wait Created cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1 vCPU, 1 GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "t Created cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1 vCPU, 1 GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source on Gi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "reated cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1 vCPU, 1 GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source on GitHub"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1 vCPU, 1 GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source on GitHub](http"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "e tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1 vCPU, 1 GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source on GitHub](https://g"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "TypeScript - Python™ ## The same sandbox, for a fraction of the price. One machine for a month, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Mo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ipt - Python™ ## The same sandbox, for a fraction of the price. One machine for a month, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "- Python™ ## The same sandbox, for a fraction of the price. One machine for a month, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "n™ ## The same sandbox, for a fraction of the price. One machine for a month, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "## The same sandbox, for a fraction of the price. One machine for a month, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "h, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Ve"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "h provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandb"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "er's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vC"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "s own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud ch"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - No"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "ess E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northfl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "na charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "ess Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https://e2b.dev/pricing), ["
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "l charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https://e2b.dev/pricing), [Dayton"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "harges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https://e2b.dev/pricing), [Daytona](h"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https://e2b.dev/pricing), [Daytona](https://"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": ".71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https://e2b.dev/pricing), [Daytona](https://www.d"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "o/pricing), [Modal](https://modal.com/pricing), [Vercel](https://vercel.com/docs/sandbox/pricing), [Northflank](https://northflank.com/pricing)). Krova Cloud's figure includes the disk and the plan that size needs. E2B's $150 a month Pro fee is not counted. Savings are rounded down. [See every comparison](https://krova.cloud/vs) [See the rate card](https://krova"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vcpu",
+        "snippet": "l makes a Linux machine with your SSH key already inside. It is ready in seconds.`krova cubes create --name agent-1 --image ubuntu-24.04 --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --vcpu 1 --ram 1 --disk 5 --wait` 2. You get root, systemd and Docker. It keeps running until you stop it. There is no session limit.`krova exec agent-1 -- python agent.py` 3. Delete it"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "ram",
+        "snippet": "Linux machine with your SSH key already inside. It is ready in seconds.`krova cubes create --name agent-1 --image ubuntu-24.04 --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --vcpu 1 --ram 1 --disk 5 --wait` 2. You get root, systemd and Docker. It keeps running until you stop it. There is no session limit.`krova exec agent-1 -- python agent.py` 3. Delete it the mome"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "achine with your SSH key already inside. It is ready in seconds.`krova cubes create --name agent-1 --image ubuntu-24.04 --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --vcpu 1 --ram 1 --disk 5 --wait` 2. You get root, systemd and Docker. It keeps running until you stop it. There is no session limit.`krova exec agent-1 -- python agent.py` 3. Delete it the moment the jo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vcpu",
+        "snippet": "x, run a command in it and delete it ``` $ npm i -g @krovacloud/cli $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" \\ > --vcpu 1 --ram 1 --disk 5 $ krova exec agent-1 -- uname -a $ krova cubes delete agent-1 --yes ``` ## Powerful cloud VMs, 45% to 69% less. The same Cube is a cloud VM that stays up: root"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "ram",
+        "snippet": "command in it and delete it ``` $ npm i -g @krovacloud/cli $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" \\ > --vcpu 1 --ram 1 --disk 5 $ krova exec agent-1 -- uname -a $ krova cubes delete agent-1 --yes ``` ## Powerful cloud VMs, 45% to 69% less. The same Cube is a cloud VM that stays up: root access,"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "disk",
+        "snippet": "in it and delete it ``` $ npm i -g @krovacloud/cli $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" \\ > --vcpu 1 --ram 1 --disk 5 $ krova exec agent-1 -- uname -a $ krova cubes delete agent-1 --yes ``` ## Powerful cloud VMs, 45% to 69% less. The same Cube is a cloud VM that stays up: root access, your own"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": ". The same Cube is a cloud VM that stays up: root access, your own domain over automatic HTTPS, billed by the second. VM size Sandbox Micro Popular Large $2.99 a month No plan fee vCPU 1 of 16 RAM 1 of 32 GB Disk 5 of 100 GB krova.cloud/your-space/cubes/agent-runner-1 45% to 69% less than Lightsail, DigitalOcean, Vultr or Linode, plan fee included. [See cloud VM"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "be is a cloud VM that stays up: root access, your own domain over automatic HTTPS, billed by the second. VM size Sandbox Micro Popular Large $2.99 a month No plan fee vCPU 1 of 16 RAM 1 of 32 GB Disk 5 of 100 GB krova.cloud/your-space/cubes/agent-runner-1 45% to 69% less than Lightsail, DigitalOcean, Vultr or Linode, plan fee included. [See cloud VMs](https://k"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "d VM that stays up: root access, your own domain over automatic HTTPS, billed by the second. VM size Sandbox Micro Popular Large $2.99 a month No plan fee vCPU 1 of 16 RAM 1 of 32 GB Disk 5 of 100 GB krova.cloud/your-space/cubes/agent-runner-1 45% to 69% less than Lightsail, DigitalOcean, Vultr or Linode, plan fee included. [See cloud VMs](https://krova.cloud/"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Disk",
+        "snippet": "M that stays up: root access, your own domain over automatic HTTPS, billed by the second. VM size Sandbox Micro Popular Large $2.99 a month No plan fee vCPU 1 of 16 RAM 1 of 32 GB Disk 5 of 100 GB krova.cloud/your-space/cubes/agent-runner-1 45% to 69% less than Lightsail, DigitalOcean, Vultr or Linode, plan fee included. [See cloud VMs](https://krova.cloud/cube)"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "p: root access, your own domain over automatic HTTPS, billed by the second. VM size Sandbox Micro Popular Large $2.99 a month No plan fee vCPU 1 of 16 RAM 1 of 32 GB Disk 5 of 100 GB krova.cloud/your-space/cubes/agent-runner-1 45% to 69% less than Lightsail, DigitalOcean, Vultr or Linode, plan fee included. [See cloud VMs](https://krova.cloud/cube) ## Managed"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "OpenAPI spec is at /api/v1/openapi.json. **How much less than E2B, Daytona and Modal does Krova Cloud cost?** 92% to 94% less, depending on the provider. That compares the same 2 vCPU and 4 GB shape at each provider's own published rates (the oldest read on 2026-11-29). It compares price at one shape, not features. The arithmetic for each provider is on the com"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ec is at /api/v1/openapi.json. **How much less than E2B, Daytona and Modal does Krova Cloud cost?** 92% to 94% less, depending on the provider. That compares the same 2 vCPU and 4 GB shape at each provider's own published rates (the oldest read on 2026-11-29). It compares price at one shape, not features. The arithmetic for each provider is on the comparison p"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "e AI sandboxes and cloud VMs, billed by the second Nest Managed hosting, billed by the term Regions US and India Prepaid balance, one per space $10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.c"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "boxes and cloud VMs, billed by the second Nest Managed hosting, billed by the term Regions US and India Prepaid balance, one per space $10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pr"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "nd cloud VMs, billed by the second Nest Managed hosting, billed by the term Regions US and India Prepaid balance, one per space $10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/c"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "$10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/cube [Nest By the term Managed hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube d"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/cube [Nest By the term Managed hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/cube [Nest By the term Managed hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a little"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "or a panel? Cube is a sandbox or a server you run from the CLI or the API. Nest is hosting you run from a panel. ### Cube AI sandbox and cloud VM Root access, its own kernel, any vCPU, RAM and disk. Powered off, it pays only for its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --n"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "panel? Cube is a sandbox or a server you run from the CLI or the API. Nest is hosting you run from a panel. ### Cube AI sandbox and cloud VM Root access, its own kernel, any vCPU, RAM and disk. Powered off, it pays only for its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "ube is a sandbox or a server you run from the CLI or the API. Nest is hosting you run from a panel. ### Cube AI sandbox and cloud VM Root access, its own kernel, any vCPU, RAM and disk. Powered off, it pays only for its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "m the CLI or the API. Nest is hosting you run from a panel. ### Cube AI sandbox and cloud VM Root access, its own kernel, any vCPU, RAM and disk. Powered off, it pays only for its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ra"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "I sandbox and cloud VM Root access, its own kernel, any vCPU, RAM and disk. Powered off, it pays only for its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ram 1 --disk 5 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --wait # com"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "x and cloud VM Root access, its own kernel, any vCPU, RAM and disk. Powered off, it pays only for its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ram 1 --disk 5 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --wait # compute b"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "cloud VM Root access, its own kernel, any vCPU, RAM and disk. Powered off, it pays only for its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ram 1 --disk 5 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --wait # compute billing"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vcpu",
+        "snippet": "or its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ram 1 --disk 5 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --wait # compute billing stops when you power it off $ krova cubes power-off agent-1 ``` [Cube pricing](https://kro"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "ram",
+        "snippet": "sk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ram 1 --disk 5 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --wait # compute billing stops when you power it off $ krova cubes power-off agent-1 ``` [Cube pricing](https://krova.cloud"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "te a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ram 1 --disk 5 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --wait # compute billing stops when you power it off $ krova cubes power-off agent-1 ``` [Cube pricing](https://krova.cloud/pricing/"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "w you manage it | Root access, your own kernel | Web control panel, no terminal | | What it runs | Anything you can install on Linux | WordPress, PHP sites, email | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period y"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "anage it | Root access, your own kernel | Web control panel, no terminal | | What it runs | Anything you can install on Linux | WordPress, PHP sites, email | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period you pai"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "it | Root access, your own kernel | Web control panel, no terminal | | What it runs | Anything you can install on Linux | WordPress, PHP sites, email | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period you paid for |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "n kernel | Web control panel, no terminal | | What it runs | Anything you can install on Linux | WordPress, PHP sites, email | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period you paid for | | Typical fit | AI agent"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "anage it Cube Root access, your own kernel Nest Web control panel, no terminal What it runs Cube Anything you can install on Linux Nest WordPress, PHP sites, email Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the per"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "t Cube Root access, your own kernel Nest Web control panel, no terminal What it runs Cube Anything you can install on Linux Nest WordPress, PHP sites, email Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the period yo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "Root access, your own kernel Nest Web control panel, no terminal What it runs Cube Anything you can install on Linux Nest WordPress, PHP sites, email Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the period you paid"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "disk",
+        "snippet": "l Nest Web control panel, no terminal What it runs Cube Anything you can install on Linux Nest WordPress, PHP sites, email Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the period you paid for Typical fit Cube AI agen"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "side projects Nest Marketing sites, client sites, blogs, email ## Frequently asked questions **How much does an AI sandbox run cost?** A 5-minute run in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "jects Nest Marketing sites, client sites, blogs, email ## Frequently asked questions **How much does an AI sandbox run cost?** A 5-minute run in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billi"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "est Marketing sites, client sites, blogs, email ## Frequently asked questions **How much does an AI sandbox run cost?** A 5-minute run in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is b"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "ions. **Is there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups of deleted Cubes. A paid plan raises these limits. [Browse the full FAQ](https://krova.cloud/faq) ## Pay for what y"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "there a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups of deleted Cubes. A paid plan raises these limits. [Browse the full FAQ](https://krova.cloud/faq) ## Pay for what you run. A"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "RAM",
+        "snippet": "a free plan?** Yes, it is called Free. It has no plan fee or term and includes a $5 usage credit, once. A Free space can run up to 2 Cubes at a time, each up to 1 vCPU and 2 GB of RAM. Free has no snapshots and doesn't keep backups of deleted Cubes. A paid plan raises these limits. [Browse the full FAQ](https://krova.cloud/faq) ## Pay for what you run. Add a pa"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "# Affordable AI sandboxes. Every agent gets a Linux machine of its own: its own kernel, no public IP, no session limit. Billed by the second. At least 92% less than E2B, Daytona and Modal. [Claim $5 in free credit](https://krova.cloud/signup) Compare prices Add a payment card to activate your acco"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "buntu-24.04 --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --vcpu 1 --ram 1 --disk 5 --wait` 2. You get root, systemd and Docker. It keeps running until you stop it. There is no session limit.`krova exec agent-1 -- python agent.py` 3. Delete it the moment the job is done, or send deleteAfter, in minutes from 5 to 43,200, and Krova deletes it for you.`krova cubes delete"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "limit",
+        "snippet": "ublic IP and a default-deny firewall. Outbound access is open on every port except 25, so keep your own secrets out of a Cube that runs code you do not trust. **Is there a session limit?** No. A Cube runs until you stop or delete it. You can add limits of your own, all off by default: idle auto-stop (10 minutes to 7 days) and auto-delete with deleteAfter (up to 3"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "crets out of a Cube that runs code you do not trust. **Is there a session limit?** No. A Cube runs until you stop or delete it. You can add limits of your own, all off by default: idle auto-stop (10 minutes to 7 days) and auto-delete with deleteAfter (up to 30 days). sandbox: true deletes a Cube after 24 hours. Your plan still limits how many Cubes run at once."
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "bandwidth",
+        "snippet": "el | Web control panel, no terminal | | What it runs | Anything you can install on Linux | WordPress, PHP sites, email | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period you paid for | | Typical fit | AI agents and sandb"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "idle",
+        "snippet": "it runs | Anything you can install on Linux | WordPress, PHP sites, email | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period you paid for | | Typical fit | AI agents and sandboxes, APIs, CI, databases, side projects"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "idle",
+        "snippet": "x | WordPress, PHP sites, email | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period you paid for | | Typical fit | AI agents and sandboxes, APIs, CI, databases, side projects | Marketing sites, client sites, blogs, e"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "bandwidth",
+        "snippet": "Web control panel, no terminal What it runs Cube Anything you can install on Linux Nest WordPress, PHP sites, email Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the period you paid for Typical fit Cube AI agents and sand"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "idle",
+        "snippet": "uns Cube Anything you can install on Linux Nest WordPress, PHP sites, email Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the period you paid for Typical fit Cube AI agents and sandboxes, APIs, CI, databases, side pro"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "idle",
+        "snippet": "st WordPress, PHP sites, email Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the period you paid for Typical fit Cube AI agents and sandboxes, APIs, CI, databases, side projects Nest Marketing sites, client sites, blo"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "idle",
+        "snippet": "minutes. Link: https://krova.cloud/docs/getting-started ## AI sandboxes ### Run code Run commands and move files in a sandbox, set timeouts, and have it delete itself or stop when idle. Link: https://krova.cloud/docs/run-code ### Limits Running Cubes per plan, create rates, sizes and the other limits that apply to sandboxes. Link: https://krova.cloud/docs/limits"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GitHub",
+        "snippet": "GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source on GitHub](https://github.com/krovacloud) Works with the tools agents are built on - LangChain - CrewAI - OpenAI Agents SDK - Vercel AI SDK - Model Context Protocol - n8n - TypeScript - Pyt"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "github",
+        "snippet": "k: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source on GitHub](https://github.com/krovacloud) Works with the tools agents are built on - LangChain - CrewAI - OpenAI Agents SDK - Vercel AI SDK - Model Context Protocol - n8n - TypeScript - Python™ ## The same"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "ged hosting, billed by the term Regions US and India Prepaid balance, one per space $10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/cube [Nest By the term Managed hosting on a plan,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "B, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ram 1 --disk 5 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --wait # compute billing stops when you power it off $ krova cubes power-off agent-1 ``` [Cube pricing](https://krova.cloud/pricing/cube) ### Nest Managed hosting A control panel, one-click WordPress, ema"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is by the second, with a 60-second minimum per start. **What's the difference between a Cube and Nest?** A Cube is an AI sandbox or cloud VM you control, with root access and its"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "payment method",
+        "snippet": "sting with a control panel, one-click WordPress and email, on a fixed monthly or yearly plan. Pick Cube for a terminal or an API, Nest for a panel. **Do I need two accounts or two payment methods?** No. One Krova Cloud account, one prepaid balance. Cube usage draws it down by the second; a Nest plan charges against the same balance when it renews. There is only ever one c"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "billing",
+        "snippet": "K, MCP, LangChain, the OpenAI Agents SDK and CrewAI. Link: https://krova.cloud/docs/integrations ## Guides ### Cubes Create, size, connect to, and manage Cubes — and how power-off billing works. Link: https://krova.cloud/docs/cubes ### Custom domains Point your own domain at a Cube with automatic HTTPS, add a wildcard domain (*.example.com) for every subdomain at o"
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "verify",
+        "snippet": "cs/cli ### MCP server Let Claude, Cursor, and any MCP client manage your Cubes in natural language via @krovacloud/mcp. Link: https://krova.cloud/docs/mcp ### Webhooks Receive and verify Krova Cloud webhook events with @krovacloud/webhook — HMAC-SHA256, replay protection, any framework. Link: https://krova.cloud/docs/webhooks ### n8n node Drag Krova Cloud into you"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/api/v1/spaces/",
+        "snippet": "teAfter (up to 30 days). sandbox: true deletes a Cube after 24 hours. Your plan still limits how many Cubes run at once. **How do I create and delete sandboxes by API?** Send POST /api/v1/spaces/{spaceId}/cubes with your key in the X-API-KEY header and sandbox: true in the body. A sandbox deletes itself after 24 hours unless you set deleteAfter in minutes (5 to 43,200). To"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/api/v1/spaces/",
+        "snippet": "e X-API-KEY header and sandbox: true in the body. A sandbox deletes itself after 24 hours unless you set deleteAfter in minutes (5 to 43,200). To delete one sooner, send DELETE to /api/v1/spaces/{spaceId}/cubes/{cubeId}. The OpenAPI spec is at /api/v1/openapi.json. **How much less than E2B, Daytona and Modal does Krova Cloud cost?** 92% to 94% less, depending on the provid"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/api/v1/openapi",
+        "snippet": "tes itself after 24 hours unless you set deleteAfter in minutes (5 to 43,200). To delete one sooner, send DELETE to /api/v1/spaces/{spaceId}/cubes/{cubeId}. The OpenAPI spec is at /api/v1/openapi.json. **How much less than E2B, Daytona and Modal does Krova Cloud cost?** 92% to 94% less, depending on the provider. That compares the same 2 vCPU and 4 GB shape at each provide"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://krova.cloud/",
+      "text": "# Affordable AI sandboxes. Every agent gets a Linux machine of its own: its own kernel, no public IP, no session limit. Billed by the second. At least 92% less than E2B, Daytona and Modal. [Claim $5 in free credit](https://krova.cloud/signup) Compare prices Add a payment card to activate your account and claim $5 in free credit, once per account. Create a sandbox from the command line, wait until it is running, then SSH into it ``` $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" \\ > --vcpu 1 --ram 1 --disk 5 --wait Created cube tz4n8c0qf2w6k1r9x5h3m7yb (pending) Cube tz4n8c0qf2w6k1r9x5h3m7yb is running $ krova ssh agent-1 ``` Sandbox running Billed so far $0.000068 Public IP none 1 vCPU, 1 GB RAM, 5 GB disk: $0.0041 an hour, billed every second. [All systems operational](https://stats.uptimerobot.com/dfhNkatAcT) Servers in the United States and India [Open source on GitHub](https://github.com/krovacloud) Works with the tools agents are built on - LangChain - CrewAI - OpenAI Agents SDK - Vercel AI SDK - Model Context Protocol - n8n - TypeScript - Python™ ## The same sandbox, for a fraction of the price. One machine for a month, from each provider's own pricing page. What a month costs Them Krova Cloud - E2B 2 vCPU, 4 GB RAM, 40 GB disk 92% less E2B charges $120.89 Krova Cloud charges $9.10 - Daytona 2 vCPU, 4 GB RAM, 40 GB disk 92% less Daytona charges $120.89 Krova Cloud charges $9.10 - Modal 2 vCPU, 4 GB RAM, 40 GB disk 94% less Modal charges $173.71 Krova Cloud charges $9.10 - Vercel Sandbox 2 vCPU, 4 GB RAM, 64 GB disk 95% less Vercel Sandbox charges $248.78 Krova Cloud charges $10.15 - Northflank 2 vCPU, 4 GB RAM, 40 GB disk 81% less Northflank charges $48.00 Krova Cloud charges $9.10 Last read Nov 29, 2026, from each provider's own pricing page ([E2B](https://e2b.dev/pricing), [Daytona](https://www.daytona.io/pricing), [Modal](https://modal.com/pricing), [Vercel](https://vercel.com/docs/sandbox/pricing), [Northflank](https://northflank.com/pricing)). Krova Cloud's figure includes the disk and the plan that size needs. E2B's $150 a month Pro fee is not counted. Savings are rounded down. [See every comparison](https://krova.cloud/vs) [See the rate card](https://krova.cloud/pricing/cube) ## The most secure place to run code you don't trust. Every sandbox is treated as untrusted. Four protections keep it away from the host and from every other sandbox. - Each sandbox boots its own Linux kernel behind a KVM boundary. A kernel bug stays inside its own machine. - The process running your sandbox sits in a jailer: an unprivileged user, a chroot, a PID namespace and strict seccomp filters. - Nothing reaches a sandbox until you map a port, and every mapping can be locked to an IP allowlist. - Inbound traffic is dropped unless you allow it. Sandboxes cannot reach each other either: the bridge drops it in the kernel. [See how isolation works](https://krova.cloud/security) ## Create it, run code in it, delete it. You pay by the second while it runs, with a 60-second minimum each time it starts. 1. One call makes a Linux machine with your SSH key already inside. It is ready in seconds.`krova cubes create --name agent-1 --image ubuntu-24.04 --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --vcpu 1 --ram 1 --disk 5 --wait` 2. You get root, systemd and Docker. It keeps running until you stop it. There is no session limit.`krova exec agent-1 -- python agent.py` 3. Delete it the moment the job is done, or send deleteAfter, in minutes from 5 to 43,200, and Krova deletes it for you.`krova cubes delete agent-1 --yes` Sandboxes 8 running agent-1 running build-418 running review-7 running user-a3f running eval-02 running scrape-9 running tests-31 running notebook-4 running ## Drive it from your own code. A CLI, a REST API, typed SDKs, an MCP server and an n8n node. All open source. [Explore developer tools](https://krova.cloud/developers) [Read the guide](https://krova.cloud/docs/quickstart) Inst"
+    },
+    {
+      "url": "https://krova.cloud/pricing",
+      "text": "# Affordable AI sandboxes. Billed by the second. A 5-minute run in the smallest sandbox costs about $0.00035, and one prepaid balance pays for sandboxes, cloud VMs and Nest hosting. [Create a sandbox](https://krova.cloud/signup) [See Cube pricing](https://krova.cloud/pricing/cube) Cubes from $2.99/mo Cube AI sandboxes and cloud VMs, billed by the second Nest Managed hosting, billed by the term Regions US and India Prepaid balance, one per space $10 Lasts about 3.3 months of one 1 vCPU · 1 GB · 5 GB Cube, running 24/7. Powered off, compute billing stops. Cube By the second The AI sandbox and the cloud VM. $0.0041/hr for 1 vCPU · 1 GB · 5 GB Link: https://krova.cloud/pricing/cube [Nest By the term Managed hosting on a plan, monthly or yearly. Yearly is 10% off.](https://krova.cloud/pricing/nest) A Cube draws a little every second. A Nest plan draws one fixed amount each term. Free has no plan fee. A paid plan adds a usage credit each month, and past it you pay from your balance, billed by the second, with a 60-second minimum each time a Cube starts. ## A terminal or a panel? Cube is a sandbox or a server you run from the CLI or the API. Nest is hosting you run from a panel. ### Cube AI sandbox and cloud VM Root access, its own kernel, any vCPU, RAM and disk. Powered off, it pays only for its disk. Create a sandbox with the Krova CLI, then power it off. ``` # 1 vCPU, 1 GB, 5 GB: the smallest Cube $ krova cubes create --name agent-1 \\ > --image ubuntu-24.04 \\ > --vcpu 1 --ram 1 --disk 5 \\ > --ssh-key \"$(cat ~/.ssh/id_ed25519.pub)\" --wait # compute billing stops when you power it off $ krova cubes power-off agent-1 ``` [Cube pricing](https://krova.cloud/pricing/cube) ### Nest Managed hosting A control panel, one-click WordPress, email accounts, automatic SSL and automated backups, on a fixed plan from $1.50 a month. [Nest pricing](https://krova.cloud/pricing/nest) | Feature | Cube | Nest | | --- | --- | --- | | How you pay | Prepaid, by the second | Monthly or yearly plan (10% off yearly) | | How you manage it | Root access, your own kernel | Web control panel, no terminal | | What it runs | Anything you can install on Linux | WordPress, PHP sites, email | | Sizing | Any vCPU / RAM / disk combination | Fixed disk, bandwidth and site allowances | | When it is idle | Runs until you power it off, or an idle time you choose | The plan runs for the period you paid for | | Typical fit | AI agents and sandboxes, APIs, CI, databases, side projects | Marketing sites, client sites, blogs, email | How you pay Cube Prepaid, by the second Nest Monthly or yearly plan (10% off yearly) How you manage it Cube Root access, your own kernel Nest Web control panel, no terminal What it runs Cube Anything you can install on Linux Nest WordPress, PHP sites, email Sizing Cube Any vCPU / RAM / disk combination Nest Fixed disk, bandwidth and site allowances When it is idle Cube Runs until you power it off, or an idle time you choose Nest The plan runs for the period you paid for Typical fit Cube AI agents and sandboxes, APIs, CI, databases, side projects Nest Marketing sites, client sites, blogs, email ## Frequently asked questions **How much does an AI sandbox run cost?** A 5-minute run in the smallest sandbox, a 1 vCPU · 1 GB · 5 GB Cube, costs about $0.00035, and 1,000 of them cost about $0.35 of usage. 1,000 runs a month need the Lite plan, $5 a month, and its $6 usage credit covers that usage. Billing is by the second, with a 60-second minimum per start. **What's the difference between a Cube and Nest?** A Cube is an AI sandbox or cloud VM you control, with root access and its own kernel, billed by the second while it runs. Nest is managed shared hosting with a control panel, one-click WordPress and email, on a fixed monthly or yearly plan. Pick Cube for a terminal or an API, Nest for a panel. **Do I need two accounts or two payment methods?** No. One Krova Cloud account, one prepaid balance. Cube usage draws it down by the second; a Nest plan charges a"
+    },
+    {
+      "url": "https://krova.cloud/docs",
+      "text": "# Krova Cloud documentation Create a sandbox for an AI agent on Krova Cloud, run code in it and delete it, then size, secure and scale the Cubes behind it. These are the guides and the full REST API reference. New here? Start with the [Quickstart](https://krova.cloud/docs/quickstart). ## Start here ### Sandbox quickstart Create a sandbox, run code in it, read the output and delete it, over REST or the SDKs, plus a prompt to hand to your coding agent. Link: https://krova.cloud/docs/quickstart ### Launch your first Cube Create a space, add credit, and launch your first Cube in a few minutes. Link: https://krova.cloud/docs/getting-started ## AI sandboxes ### Run code Run commands and move files in a sandbox, set timeouts, and have it delete itself or stop when idle. Link: https://krova.cloud/docs/run-code ### Limits Running Cubes per plan, create rates, sizes and the other limits that apply to sandboxes. Link: https://krova.cloud/docs/limits ### Security How each sandbox is isolated: its own kernel, the jailer, no public IP and a default-deny firewall. Link: https://krova.cloud/docs/security ### Integrations Use Krova sandboxes from the Vercel AI SDK, MCP, LangChain, the OpenAI Agents SDK and CrewAI. Link: https://krova.cloud/docs/integrations ## Guides ### Cubes Create, size, connect to, and manage Cubes — and how power-off billing works. Link: https://krova.cloud/docs/cubes ### Custom domains Point your own domain at a Cube with automatic HTTPS, add a wildcard domain (*.example.com) for every subdomain at once, tune per-domain proxy settings, and use Cloudflare — set SSL/TLS to Full to avoid a redirect loop or a 526. Link: https://krova.cloud/docs/custom-domains ### Nest Managed shared web hosting — WordPress, email, SSL, and backups via a control panel, on a monthly or yearly plan paid from the same credit balance as Cubes. Link: https://krova.cloud/docs/nest ### API keys Create scoped API keys and drive everything programmatically over the REST API. Link: https://krova.cloud/docs/api-keys ## How-to and self-hosting ### How-to guides Step-by-step guides for the common workloads. Link: https://krova.cloud/docs/how-to ### Self-host on a Cube Open-source AI tools you can run on a Cube. Link: https://krova.cloud/docs/self-host ## Reference ### TypeScript SDK The fully-typed @krovacloud/sdk client — provision and manage Cubes, run commands over SSH, the catalog, and every API operation from Node.js. Link: https://krova.cloud/docs/sdk ### Python SDK The krova package for Python — every public REST operation, commands and files over SSH, and an agent's Cube through LangChain, CrewAI or the OpenAI Agents SDK. Link: https://krova.cloud/docs/python-sdk ### CLI Install and use the krova CLI — authenticate, manage Cubes and sandboxes, SSH in, open private tunnels, connect database clients, copy files, set up domains, import backups, and stream webhooks. Link: https://krova.cloud/docs/cli ### MCP server Let Claude, Cursor, and any MCP client manage your Cubes in natural language via @krovacloud/mcp. Link: https://krova.cloud/docs/mcp ### Webhooks Receive and verify Krova Cloud webhook events with @krovacloud/webhook — HMAC-SHA256, replay protection, any framework. Link: https://krova.cloud/docs/webhooks ### n8n node Drag Krova Cloud into your n8n workflows — provision, power off, start, and delete Cubes with no code. Link: https://krova.cloud/docs/n8n-node ### REST API Every v1 endpoint with its parameters, request and response schemas, and the same call as a CLI command, curl and the SDKs. Link: https://krova.cloud/docs/api"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+# briq
+
+> Cloud sandboxes and services for builders and agents. Run code, databases and apps on isolated microVMs, hosted in the EU by default through the CLI, API or MCP. Billed per second.
+
+- CLI: `npm install -g @briq-cloud/cli`, then `briq login` and `briq run sandbox`. Sign in through the browser; MCP setup is not required
+- API keys: sign in at https://briq.cloud/sign-in?next=%2Fkeys and create a key on the dashboard's API keys page. Set `BRIQ_API_KEY` for scripts and CI, or send `Authorization: Bearer <BRIQ_API_KEY>`
+- REST API: https://api.briq.cloud/v1, OpenAPI document at https://api.briq.cloud/v1/openapi.json
+- MCP server (streamable HTTP): https://api.briq.cloud/mcp. Connect an MCP client and sign in through the browser, or use an API key
+- Every page below is Markdown; the whole site in one file is https://briq.cloud/llms-full.txt
+
+## Get started
+
+- [What is briq](https://briq.cloud/docs.md): Isolated cloud sandboxes and services, from your terminal, application or MCP client.
+- [Quickstart](https://briq.cloud/docs/getting-started.md): Start a sandbox from your terminal, create API keys, or connect an MCP client.
+- [Clients](https://briq.cloud/docs/setup/clients.md): Add briq to your MCP client and sign in.
+- [Frameworks](https://briq.cloud/docs/setup/frameworks.md): Connect an agent you build with an SDK to briq's MCP server, with an API key.
+- [For agents](https://briq.cloud/docs/setup/agents.md): For an AI agent setting briq up for its person. Add the server, get them signed in, check it works.
+
+## Learn
+
+- [Briq](https://briq.cloud/docs/concepts/briq.md): One running OCI image on its own microVM.
+- [Stack](https://briq.cloud/docs/concepts/stack.md): A named group of briqs that share a private network.
+- [Recipes](https://briq.cloud/docs/concepts/recipes.md): Ready-made stacks that return connection strings, not Dockerfiles.
+- [Secrets](https://briq.cloud/docs/concepts/secrets.md): Where a credential goes in briq, what each place protects it from, and what never leaves your side.
+- [Volumes](https://briq.cloud/docs/concepts/volumes.md): Named volumes that outlive a briq. A briq starts from a copy of one, and can publish its own volume as the next copy.
+- [Access and policy](https://briq.cloud/docs/concepts/keys-and-policy.md): Sign in from the CLI or MCP, create API keys, and control compute with a policy.
+- [Lifecycle and sleep](https://briq.cloud/docs/concepts/lifecycle-and-sleep.md): States, moves, and the one setting that decides when a briq stops on its own.
+- [Forks](https://briq.cloud/docs/concepts/fork.md): Branch a briq, or a whole stack, before a change you might want to undo.
+- [Give Claude Code a database](https://briq.cloud/docs/guides/give-claude-code-a-database.md): Let the agent run migrations, seed data and test queries against a real Postgres.
+- [Run code in a sandbox](https://briq.cloud/docs/guides/run-code-in-a-sandbox.md): Give the agent a microVM of its own for scripts, tests and builds, so nothing it runs touches your machine.
+- [Create 3D assets](https://briq.cloud/docs/guides/create-3d-assets.md): Create meshes, rendered previews and dimensioned CAD parts in a sandbox with Blender, FreeCAD, CadQuery and OpenSCAD.
+- [Run your own app](https://briq.cloud/docs/guides/run-your-own-app.md): Your code as a running service, with a URL, in one call and no image to build.
+- [Run a GitHub repo](https://briq.cloud/docs/guides/run-a-github-repo.md): An app from a repo, running with a URL. The briq downloads the code itself, and nothing is built on your side.
+- [Run tests against real services](https://briq.cloud/docs/guides/run-tests-against-real-services.md): Replace mocks with a real Postgres and Redis for the duration of a test run.
+- [Run a long command](https://briq.cloud/docs/guides/run-a-long-command.md): Start a build, a test suite or a data load that takes minutes or hours, check it, read its output and stop it.
+- [Start from a large image](https://briq.cloud/docs/guides/start-from-a-large-image.md): Run a build image of many gigabytes, and start new sandboxes from a prepared one.
+- [Run your agent CLIs in the cloud](https://briq.cloud/docs/guides/run-agent-clis-in-the-cloud.md): Claude Code, Codex, Copilot CLI, Cursor, Grok Build and Mistral Vibe (Gemini CLI on an API key) on a computer of your own, signed in with your own plans, working while your laptop is closed.
+- [Run Capy Dock on Briq](https://briq.cloud/docs/guides/run-capy-dock.md): Pair a dedicated Briq sandbox with your Capy account and run threads on its saved home.
+- [Try a migration on a fork](https://briq.cloud/docs/guides/try-a-migration-on-a-fork.md): Let an agent run a risky change on a copy of the database, then keep it or throw it away.
+- [Give each Claude Code worktree its own database](https://briq.cloud/docs/guides/claude-code-worktree-database.md): Parallel agents on one repo, each in a Claude Code or git worktree with its own fork of your database, made with the worktree and destroyed with it.
+- [Expose a preview URL](https://briq.cloud/docs/guides/expose-a-preview-url.md): Give a running service an HTTPS URL, public or private.
+- [Connect to a database from outside](https://briq.cloud/docs/guides/connect-to-a-database-from-outside.md): A briq's database reachable from psql, a BI tool or an app elsewhere, over TLS, with a normal connection string.
+- [Report on a dataset](https://briq.cloud/docs/guides/report-on-a-dataset.md): Load a public dataset into DuckDB, chart it in SQL, and share a link to the dashboard.
+- [Drive a browser](https://briq.cloud/docs/guides/drive-a-browser.md): Open pages, fill forms, take screenshots and PDFs with a headless Chromium, from an agent that can run code or one that cannot.
+- [Run microVMs in a KVM sandbox](https://briq.cloud/docs/guides/run-microvms-in-a-kvm-sandbox.md): Give the agent a sandbox with /dev/kvm, to run a hypervisor of its own such as Firecracker and the microVMs it starts.
+- [Run Docker in a sandbox](https://briq.cloud/docs/guides/run-docker-in-a-sandbox.md): Start dockerd in a standard sandbox, to build images, run containers and use Compose. No /dev/kvm needed.
+- [Limit a sandbox to some hosts](https://briq.cloud/docs/guides/limit-a-sandbox-to-some-hosts.md): Run untrusted or agent-written code in a sandbox that can only reach the HTTPS hosts you list.
+- [Give a client access to one sandbox](https://briq.cloud/docs/guides/give-one-sandbox-to-a-client.md): Mint a key that can run commands and move files in a single sandbox and nothing else in your team.
+- [Run an Android emulator](https://briq.cloud/docs/guides/run-an-android-emulator.md): Give the agent an Android emulator in a sandbox, to install an app, drive it with adb and read the screen.
+- [Automate with n8n](https://briq.cloud/docs/guides/automate-with-n8n.md): Run n8n with a public URL for webhooks, then have the agent build, activate and test workflows through its API.
+- [Run a webhook bot](https://briq.cloud/docs/guides/run-a-webhook-bot.md): A WhatsApp or Messenger bot as your own code, with a public HTTPS URL for Meta's webhooks, its memory in Postgres and its API keys held by the credential gateway.
+- [Budgets](https://briq.cloud/docs/guides/budgets.md): Hand an agent a budget instead of your account.
+
+## Reference
+
+- [MCP tools](https://briq.cloud/docs/mcp/tools.md): Every tool the briq MCP server exposes, with input, output and an example call.
+- [REST API overview](https://briq.cloud/docs/api/overview.md): Base URL, authentication, errors and conventions.
+- [Error recovery](https://briq.cloud/docs/api/errors.md): Capacity and unavailable errors, request limits, safe retries and pending briq outcomes.
+- [REST reference](https://briq.cloud/docs/api/reference.md): Every endpoint an agent uses under /v1.
+- [CLI](https://briq.cloud/docs/cli.md): Install the briq CLI, sign in with a link or an API key, and run the MCP tools from a terminal or a script.
+- [Stack file](https://briq.cloud/docs/stack-file.md): briq.yaml declares a stack in the repo it serves, shaped like GitHub Actions services. briq_up and POST /v1/stacks/up bring it up.
+- [Sandbox reference](https://briq.cloud/docs/sandbox.md): Every tool in a sandbox briq, with its version, and the sandbox's limits.
+
+## Operations
+
+- [Cost](https://briq.cloud/docs/cost.md): Per-second pricing, a size for each job, one currency, and where the numbers show up.
+- [Security](https://briq.cloud/docs/security.md): Isolation model, what briq can see, abuse policy and responsible disclosure.
+- [Regions](https://briq.cloud/docs/regions.md): Where briqs run and how a team picks its region.
+
+## Cookbook
+
+- [All recipes](https://briq.cloud/cookbook.md): the recipe index
+- [PostgreSQL](https://briq.cloud/cookbook/postgres.md): Store and query relational data in a persistent PostgreSQL database.
+- [MySQL](https://briq.cloud/cookbook/mysql.md): Store and query relational data in a persistent MySQL database.
+- [Redis](https://briq.cloud/cookbook/redis.md): Cache data and power queues with a Redis server.
+- [MongoDB](https://briq.cloud/cookbook/mongo.md): Store and query documents in a persistent MongoDB database.
+- [MinIO (S3)](https://briq.cloud/cookbook/minio.md): Store files in S3-compatible object storage with a web console.
+- [Mailpit](https://briq.cloud/cookbook/mailpit.md): Capture test emails in a web inbox with an API.
+- [RabbitMQ](https://briq.cloud/cookbook/rabbitmq.md): Manage message queues with RabbitMQ and its web interface.
+- [Headless Chrome](https://briq.cloud/cookbook/chrome.md): Headless Chromium for browser automation, screenshots and PDF generation.
+- [Desktop](https://briq.cloud/cookbook/desktop.md): A Chromium desktop for browser automation, with a shared screen to watch and control.
+- [Sandbox](https://briq.cloud/cookbook/sandbox.md): An isolated Linux workspace for scripts, builds and tests.
+- [3D sandbox](https://briq.cloud/cookbook/3d-sandbox.md): Blender, FreeCAD, CadQuery and OpenSCAD for creating 3D assets with scripts. Run Blender Python with briq_exec for meshes, materials, GLB and CPU renders; cad-python for dimensioned CAD and STEP/STL; freecad-python for FreeCAD documents; openscad for .scad models. Files stay in /work. CPU only; AutoCAD and native DWG tools are not included.
+- [Nested virtualization](https://briq.cloud/cookbook/kvm-sandbox.md): A sandbox with /dev/kvm, to run a hypervisor of your own, for example Firecracker, and the microVMs it starts. The same as the sandbox recipe: briq_exec for commands, `steps` at boot. Slower to wake: every start is a cold boot, with no memory kept. Default size large (4 CPUs, 8 GB); Pro and Team plans.
+- [Android emulator](https://briq.cloud/cookbook/android-emulator.md): An Android emulator (Pixel 6, Android 14, x86_64) running in a sandbox: it is ready once Android has booted. Use `adb` through briq_exec: `adb install app.apk`, `adb shell input tap 100 200`, `adb exec-out screencap -p > /work/s.png`, then briq_files_get. The first start downloads the Android SDK and system image (5 GB) into /work/sdk, about 2 minutes; later starts take about 30 to 40 seconds. Default size large (4 CPUs, 8 GB); medium works. Pro and Team plans. The first start accepts the Android SDK License Agreement (https://developer.android.com/studio/terms).
+- [Agent home](https://briq.cloud/cookbook/agent-home.md): Agent CLI sessions with Briq orchestration, routing and saved sign-ins.
+- [Capy Dock](https://briq.cloud/cookbook/capy-dock.md): A dedicated Capy device with interactive pairing and a saved home for threads.
+- [T3 Cloud](https://briq.cloud/cookbook/t3-cloud.md): Native T3 with saved CLI connections, Briq MCP and skills in a personal sandbox.
+- [Redis + BullMQ dashboard](https://briq.cloud/cookbook/redis-bullmq.md): Run BullMQ queues on Redis and inspect jobs with Bull Board.
+- [Neo4j](https://briq.cloud/cookbook/neo4j.md): Store connected data and query relationships in a Neo4j graph database.
+- [Pandoc](https://briq.cloud/cookbook/pandoc.md): Convert documents between formats and create PDFs with Pandoc and LaTeX.
+- [Qdrant](https://briq.cloud/cookbook/qdrant.md): Store vectors and search data by meaning with Qdrant.
+- [Wiki.js](https://briq.cloud/cookbook/wiki.md): Write and share wiki pages with Wiki.js and its API.
+- [Grafana](https://briq.cloud/cookbook/grafana.md): Build dashboards to monitor and explore your application data.
+- [DuckDB](https://briq.cloud/cookbook/duckdb.md): Build SQL dashboards from datasets with DuckDB and share reports.
+- [Metabase](https://briq.cloud/cookbook/metabase.md): Explore Postgres data, build dashboards and share reports with Metabase.
+- [Memos](https://briq.cloud/cookbook/memos.md): Store Markdown notes that people and agents can read and update.
+- [SiYuan](https://briq.cloud/cookbook/siyuan.md): Organize notes and knowledge in a SiYuan workspace with an API.
+- [n8n](https://briq.cloud/cookbook/n8n.md): Automate workflows with webhooks, schedules and integrations in n8n.
+- [Python app](https://briq.cloud/cookbook/python.md): Run Python services from files or a GitHub repo.
+- [Node.js app](https://briq.cloud/cookbook/node.md): Run Node.js services from files or a GitHub repo.
+- [Bun app](https://briq.cloud/cookbook/bun.md): Run TypeScript or JavaScript services on Bun from files or a GitHub repo.
+- [Go app](https://briq.cloud/cookbook/go.md): Run Go services from files or a GitHub repo.
+- [Ruby app](https://briq.cloud/cookbook/ruby.md): Run Ruby services from files or a GitHub repo.
+- [Rust app](https://briq.cloud/cookbook/rust.md): Run Rust services from files or a GitHub repo.
+- [PHP app](https://briq.cloud/cookbook/php.md): Serve PHP applications from files or a GitHub repo.
+- [Static site](https://briq.cloud/cookbook/static.md): Serve static websites from files or a GitHub repo.
+- [Nginx gateway](https://briq.cloud/cookbook/nginx.md): Route requests to multiple services through one URL with nginx.
+- [Notte cloud browsers](https://briq.cloud/cookbook/notte.md): A sandbox with the notte-sdk Python package, for an agent that drives Notte cloud browsers instead of running Chromium in the box. Pass NOTTE_API_KEY as a secret in env. Run Python with briq_exec: `from notte_sdk import NotteClient`, then `with NotteClient().Session() as session:`. Files stay in /work.
+
+## Blog
+
+- [All posts](https://briq.cloud/blog.md): the blog index
+- [News](https://briq.cloud/blog/category/news.md): Announcements and notes from the team.
+- [Changelog](https://briq.cloud/blog/category/changelog.md): What is new in briq, week by week.
+- [Faster disks, briqs with a lifetime](https://briq.cloud/blog/changelog-2026-12-02.md): Since 17 November: higher disk limits, CPU that bursts, a maximum lifetime, a crash-loop flag, create timings and a filtered, paged briq list.
+- [New US zone](https://briq.cloud/blog/changelog-2026-11-17.md): Week of 9 November: the us-east zone, Android app tests, 3D assets, and cold boots that keep your files.
+- [Sandboxes for your agents. Persist, pause, fork.](https://briq.cloud/blog/changelog-2026-11-06.md): Week of 2 November: sandboxes for your agents, with persistent disks, pause and resume, forks, and real services alongside them.
+- [A desktop for your agent, resize a briq](https://briq.cloud/blog/changelog-2026-10-30.md): Week of 26 October: a desktop your agent drives and you watch, resize a briq in place, write to a running command, Cursor and VS Code in one click.
+- [The briq CLI, your stack in briq.yaml](https://briq.cloud/blog/changelog-2026-10-23.md): Week of 19 October: the briq CLI, a stack declared in briq.yaml, a database per git branch, reports in DuckDB and n8n automations.
+- [A shared report in 30 seconds, with DuckDB](https://briq.cloud/blog/reports-in-30-seconds-with-duckdb.md): Ask your agent for a report on a dataset. It loads the file into DuckDB, writes the dashboard in SQL and sends you a link.
+- [Connect from Claude, run long commands](https://briq.cloud/blog/changelog-2026-10-17.md): Week of 12 October: briq is in Claude's directory and the MCP Registry, commands can run for hours, and databases can be reached from outside.
+- [Introducing briq](https://briq.cloud/blog/introducing-briq.md): Why we are building a cloud for AI agents, and what comes next.
+
+## Company
+
+- [Pricing](https://briq.cloud/pricing.md): Per-second pricing for sandboxes and services, three plans, and free credits for every new account.
+- [About briq](https://briq.cloud/about.md): What briq is, who publishes it, where it runs and what is open source.
+- [Contact briq](https://briq.cloud/contact.md): How to reach briq for help, security reports, privacy requests and abuse reports.
+
+## Optional
+
+- [Cookies](https://briq.cloud/legal/cookies.md): What briq stores in your browser, and your choice about the analytics cookie.
+- [Data protection](https://briq.cloud/legal/data-protection.md): Where your data is processed, who can reach it, and which providers are involved.
+- [Data processing agreement](https://briq.cloud/legal/dpa.md): The Article 28 terms under which briq processes personal data on your behalf, including sub-processors and security measures.
+- [Legal notice](https://briq.cloud/legal/notice.md): Who publishes briq.cloud and who hosts it.
+- [Privacy notice](https://briq.cloud/legal/privacy.md): What personal data briq collects, why, for how long, and your rights over it.
+- [Terms of service](https://briq.cloud/legal/terms.md): The agreement between you and briq: what we provide, what you are responsible for, and what happens when something goes wrong.

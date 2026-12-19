@@ -1,0 +1,90 @@
+[
+  {
+    "provider": "Krova Cloud",
+    "url": "https://krova.cloud"
+  },
+  {
+    "provider": "Styne",
+    "url": "https://styne.ai"
+  },
+  {
+    "provider": "Pilvio",
+    "url": "https://pilvio.com"
+  },
+  {
+    "provider": "RuVDS",
+    "url": "https://ruvds.com"
+  },
+  {
+    "provider": "Leap0",
+    "url": "https://leap0.dev"
+  },
+  {
+    "provider": "Briq",
+    "url": "https://briq.cloud"
+  },
+  {
+    "provider": "Depot",
+    "url": "https://depot.dev"
+  },
+  {
+    "provider": "Blacksmith",
+    "url": "https://www.blacksmith.sh"
+  },
+  {
+    "provider": "Runzivo",
+    "url": "https://runzivo.dev"
+  },
+  {
+    "provider": "Promigence",
+    "url": "https://promigence.ai"
+  },
+  {
+    "provider": "is*hosting",
+    "url": "https://ishosting.com"
+  },
+  {
+    "provider": "PrivateByte",
+    "url": "https://privatebyte.com"
+  },
+  {
+    "provider": "InstaBox",
+    "url": "https://instabox.sh"
+  },
+  {
+    "provider": "Vers",
+    "url": "https://vers.sh"
+  },
+  {
+    "provider": "Box by Simular",
+    "url": "https://box.simular.ai"
+  },
+  {
+    "provider": "Isorun",
+    "url": "https://isorun.ai"
+  },
+  {
+    "provider": "Namespace",
+    "url": "https://namespace.so"
+  },
+  {
+    "provider": "Novita AI Sandbox",
+    "url": "https://novita.ai/sandbox"
+  },
+  {
+    "provider": "VoidRun",
+    "url": "https://void-run.com"
+  },
+  {
+    "provider": "Smol Machines",
+    "url": "https://smolmachines.com"
+  },
+  {
+    "provider": "Boxes.dev",
+    "url": "https://boxes.dev"
+  },
+  {
+    "provider": "Zo Computer",
+    "url": "https://zo.computer"
+  }
+]

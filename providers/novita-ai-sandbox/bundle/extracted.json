@@ -1,0 +1,882 @@
+{
+  "provider": "Novita AI Sandbox",
+  "slug": "novita-ai-sandbox",
+  "pages_fetched": [
+    {
+      "url": "https://novita.ai/sandbox",
+      "file": "page_1.html",
+      "bytes": 12217
+    },
+    {
+      "url": "https://novita.ai/pricing",
+      "file": "page_2.html",
+      "bytes": 14862
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://novita.ai/docs/llms.txt",
+      "file": "providers\\novita-ai-sandbox\\docs\\docs_llms.txt",
+      "bytes": 18239
+    },
+    {
+      "url": "https://novita.ai/llms.txt",
+      "file": "providers\\novita-ai-sandbox\\docs\\llms.txt",
+      "bytes": 36363
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 92,
+    "specs": 52,
+    "limits": 13,
+    "card_kyc_auth": 8,
+    "api_endpoints": 0
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000098",
+        "snippet": "PU and memory allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000032",
+        "snippet": "earn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00009",
+        "snippet": "r allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measure"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000098",
+        "snippet": "allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0000032",
+        "snippet": "ed daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estima"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.00009",
+        "snippet": "rice$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code ex"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0034",
+        "snippet": "60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0821",
+        "snippet": "Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Es"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.3744",
+        "snippet": "mated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0034",
+        "snippet": "4 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.0821",
+        "snippet": "+ 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to un"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0.3744",
+        "snippet": "RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid T"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "d agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier T"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TI"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Tier",
+        "snippet": "e tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "andboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per Sand"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "xes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "FREE",
+        "snippet": "id tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "TIER",
+        "snippet": "er (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "00 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max sessio"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "TIER",
+        "snippet": "nlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority scheduling Paid tier unlocks automatically once"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "No priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority scheduling Paid tier unlocks automatically once your account balance is above $0. Startup Program ## Up to $10,000 in Sandbox credits for startups Building AI agents, coding tools, or other products o"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$0",
+        "snippet": "andboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority scheduling Paid tier unlocks automatically once your account balance is above $0. Startup Program ## Up to $10,000 in Sandbox credits for startups Building AI agents, coding tools, or other products on sandbox infrastructure? Apply for up to $10,000 in Novita"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$10",
+        "snippet": "lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority scheduling Paid tier unlocks automatically once your account balance is above $0. Startup Program ## Up to $10,000 in Sandbox credits for startups Building AI agents, coding tools, or other products on sandbox infrastructure? Apply for up to $10,000 in Novita Sandbox credits. [See how to a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$10",
+        "snippet": "alance is above $0. Startup Program ## Up to $10,000 in Sandbox credits for startups Building AI agents, coding tools, or other products on sandbox infrastructure? Apply for up to $10,000 in Novita Sandbox credits. [See how to apply](/startups) Built with Novita AI ## Start building with Agent Sandbox Get started with quickstarts, reusable templates, and isolat"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "e and resume long-running agent tasks without losing state, and each sandbox has its own isolated filesystem for code, data, and session files. How is Agent Sandbox priced?You pay per second for the vCPU and memory you allocate, with no upfront commitment. New accounts start on a free tier; top up your balance to unlock the paid tier with more concurrent sandboxes and"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "esystem for code, data, and session files. How is Agent Sandbox priced?You pay per second for the vCPU and memory you allocate, with no upfront commitment. New accounts start on a free tier; top up your balance to unlock the paid tier with more concurrent sandboxes and longer sessions. See the pricing section above for current rates. Everything you need to build"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "em for code, data, and session files. How is Agent Sandbox priced?You pay per second for the vCPU and memory you allocate, with no upfront commitment. New accounts start on a free tier; top up your balance to unlock the paid tier with more concurrent sandboxes and longer sessions. See the pricing section above for current rates. Everything you need to build prod"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "tier",
+        "snippet": "Agent Sandbox priced?You pay per second for the vCPU and memory you allocate, with no upfront commitment. New accounts start on a free tier; top up your balance to unlock the paid tier with more concurrent sandboxes and longer sessions. See the pricing section above for current rates. Everything you need to build production AI. 200+ models and secure agent runti"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "es and longer sessions. See the pricing section above for current rates. Everything you need to build production AI. 200+ models and secure agent runtimes — unified under one API. Free to start, scales as you grow. Get Started Power your AI applications with Novita AI's model APIs and agent sandbox. ![AICPA SOC 2 Certified](/_next/image?url=%2Ffooter%2Fv5%2Fgtrp"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "cing%2Fv5%2Fpricing-hero-bg.png&w=3840&q=75) Pricing # Pricing to seamlessly scale from idea to enterprise Explore pricing for our Model APIs and Sandbox resources. Find the right plan to match your needs with transparent rates and flexible options. ## Explore Pricing by Product ### Serverless Endpoints ### Dedicated Endpoints ### Agent Sandbox Batch inference i"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.3",
+        "snippet": "ions. ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[DeepSeek V4.1 Flash 1214](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)[DeepSeek V4.1 Flash 1017](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pri"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.006",
+        "snippet": "odelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[DeepSeek V4.1 Flash 1214](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)[DeepSeek V4.1 Flash 1017](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)-1M"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.2",
+        "snippet": "rContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[DeepSeek V4.1 Flash 1214](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)[DeepSeek V4.1 Flash 1017](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)-1M $0.3"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.3",
+        "snippet": "$1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)[DeepSeek V4.1 Flash 1017](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)[DeepSeek V4.1 Flash](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)-1M $"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.006",
+        "snippet": "More](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)[DeepSeek V4.1 Flash 1017](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)[DeepSeek V4.1 Flash](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)-1M $0.3 - $0."
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.2",
+        "snippet": "models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)[DeepSeek V4.1 Flash 1017](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)[DeepSeek V4.1 Flash](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)-1M $0.3 - $0.006 $"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.3",
+        "snippet": "3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)[DeepSeek V4.1 Flash](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)[DeepSeek V4 Pro 0813](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)-1M $1.3"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.006",
+        "snippet": "006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)[DeepSeek V4.1 Flash](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)[DeepSeek V4 Pro 0813](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)-1M $1.32 - $0.04"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.2",
+        "snippet": "2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)[DeepSeek V4.1 Flash](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)[DeepSeek V4 Pro 0813](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)-1M $1.32 - $0.044 $3."
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.32",
+        "snippet": "$0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)[DeepSeek V4 Pro 0813](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)-1M $1.32 - $0.044 $3.96 [More](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)[DeepSeek V4 Flash 0731](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)-1"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.044",
+        "snippet": "0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)[DeepSeek V4 Pro 0813](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)-1M $1.32 - $0.044 $3.96 [More](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)[DeepSeek V4 Flash 0731](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)-1M $0.44 -"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$3.96",
+        "snippet": "1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)[DeepSeek V4 Pro 0813](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)-1M $1.32 - $0.044 $3.96 [More](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)[DeepSeek V4 Flash 0731](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)-1M $0.44 - $0.02"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.44",
+        "snippet": "$0.044 $3.96 [More](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)[DeepSeek V4 Flash 0731](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)-1M $0.44 - $0.028 $1.32 [More](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)[DeepSeek V4 Pro](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing)-1M $1.6 - $0."
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.028",
+        "snippet": "$3.96 [More](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)[DeepSeek V4 Flash 0731](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)-1M $0.44 - $0.028 $1.32 [More](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)[DeepSeek V4 Pro](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing)-1M $1.6 - $0.135 $3.2"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.32",
+        "snippet": "More](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)[DeepSeek V4 Flash 0731](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)-1M $0.44 - $0.028 $1.32 [More](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)[DeepSeek V4 Pro](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing)-1M $1.6 - $0.135 $3.2 [More]"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.6",
+        "snippet": ")-1M $0.44 - $0.028 $1.32 [More](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)[DeepSeek V4 Pro](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing)-1M $1.6 - $0.135 $3.2 [More](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing) ![Z.ai](/models/logo/svg/glm-logo.svg)Z.ai GLM series models from Tsinghua University, featuring a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.135",
+        "snippet": ".44 - $0.028 $1.32 [More](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)[DeepSeek V4 Pro](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing)-1M $1.6 - $0.135 $3.2 [More](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing) ![Z.ai](/models/logo/svg/glm-logo.svg)Z.ai GLM series models from Tsinghua University, featuring advanced C"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$3.2",
+        "snippet": "0.028 $1.32 [More](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)[DeepSeek V4 Pro](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing)-1M $1.6 - $0.135 $3.2 [More](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing) ![Z.ai](/models/logo/svg/glm-logo.svg)Z.ai GLM series models from Tsinghua University, featuring advanced Chines"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.4",
+        "snippet": "derstanding and generation capabilities. ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[GLM 5.4](/models/model-detail/zai-org-glm-5.4?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.4?from=pricing)[GLM 5.3 FlashX](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)-1M $0.37 - $0.075 $1.25 [More](/mo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.26",
+        "snippet": "ding and generation capabilities. ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[GLM 5.4](/models/model-detail/zai-org-glm-5.4?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.4?from=pricing)[GLM 5.3 FlashX](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)-1M $0.37 - $0.075 $1.25 [More](/models/mod"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$4.4",
+        "snippet": "nd generation capabilities. ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[GLM 5.4](/models/model-detail/zai-org-glm-5.4?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.4?from=pricing)[GLM 5.3 FlashX](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)-1M $0.37 - $0.075 $1.25 [More](/models/model-de"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.37",
+        "snippet": "g-glm-5.4?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.4?from=pricing)[GLM 5.3 FlashX](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)-1M $0.37 - $0.075 $1.25 [More](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)[GLM 5.3 Flash](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.075",
+        "snippet": "4?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.4?from=pricing)[GLM 5.3 FlashX](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)-1M $0.37 - $0.075 $1.25 [More](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)[GLM 5.3 Flash](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.25",
+        "snippet": "pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.4?from=pricing)[GLM 5.3 FlashX](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)-1M $0.37 - $0.075 $1.25 [More](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)[GLM 5.3 Flash](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models/model"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.15",
+        "snippet": "X?from=pricing)-1M $0.37 - $0.075 $1.25 [More](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)[GLM 5.3 Flash](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)[GLM 5.3](/models/model-detail/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.03",
+        "snippet": "ricing)-1M $0.37 - $0.075 $1.25 [More](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)[GLM 5.3 Flash](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)[GLM 5.3](/models/model-detail/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/z"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.5",
+        "snippet": ")-1M $0.37 - $0.075 $1.25 [More](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)[GLM 5.3 Flash](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)[GLM 5.3](/models/model-detail/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-or"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.4",
+        "snippet": "rg-glm-5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)[GLM 5.3](/models/model-detail/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.3?from=pricing)[GLM 5.2](/models/model-detail/zai-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.26",
+        "snippet": "5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)[GLM 5.3](/models/model-detail/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.3?from=pricing)[GLM 5.2](/models/model-detail/zai-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$4.4",
+        "snippet": "ash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)[GLM 5.3](/models/model-detail/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.3?from=pricing)[GLM 5.2](/models/model-detail/zai-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.4",
+        "snippet": "-detail/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.3?from=pricing)[GLM 5.2](/models/model-detail/zai-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.2?from=pricing)[GLM 5.1](/models/model-detail/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-det"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.26",
+        "snippet": "/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.3?from=pricing)[GLM 5.2](/models/model-detail/zai-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.2?from=pricing)[GLM 5.1](/models/model-detail/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$4.4",
+        "snippet": "rg-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.3?from=pricing)[GLM 5.2](/models/model-detail/zai-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.2?from=pricing)[GLM 5.1](/models/model-detail/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-org-g"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1.38",
+        "snippet": "etail/zai-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.2?from=pricing)[GLM 5.1](/models/model-detail/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.1?from=pricing)[GLM 5](/models/model-detail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.26",
+        "snippet": "i-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.2?from=pricing)[GLM 5.1](/models/model-detail/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.1?from=pricing)[GLM 5](/models/model-detail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$4.4",
+        "snippet": "glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.2?from=pricing)[GLM 5.1](/models/model-detail/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.1?from=pricing)[GLM 5](/models/model-detail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-5?fro"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "detail/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.1?from=pricing)[GLM 5](/models/model-detail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-5?from=pricing)[GLM 4.7](/models/model-detail/zai-org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.2",
+        "snippet": "l/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.1?from=pricing)[GLM 5](/models/model-detail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-5?from=pricing)[GLM 4.7](/models/model-detail/zai-org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$3.2",
+        "snippet": "-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.1?from=pricing)[GLM 5](/models/model-detail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-5?from=pricing)[GLM 4.7](/models/model-detail/zai-org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.6",
+        "snippet": "del-detail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-5?from=pricing)[GLM 4.7](/models/model-detail/zai-org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.7?from=pricing)[GLM 4.6](/models/model-detail/zai-org-glm-4.6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-det"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.11",
+        "snippet": "ail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-5?from=pricing)[GLM 4.7](/models/model-detail/zai-org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.7?from=pricing)[GLM 4.6](/models/model-detail/zai-org-glm-4.6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2.2",
+        "snippet": "i-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-5?from=pricing)[GLM 4.7](/models/model-detail/zai-org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.7?from=pricing)[GLM 4.6](/models/model-detail/zai-org-glm-4.6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-org-g"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.55",
+        "snippet": "ail/zai-org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.7?from=pricing)[GLM 4.6](/models/model-detail/zai-org-glm-4.6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.6?from=pricing)[GLM 4.5 Air](/models/model-detail/zai-org-glm-4.5-air?from=pricing)-131K $0.13 - $0.025 $0.85 [More](/models"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.11",
+        "snippet": "org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.7?from=pricing)[GLM 4.6](/models/model-detail/zai-org-glm-4.6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.6?from=pricing)[GLM 4.5 Air](/models/model-detail/zai-org-glm-4.5-air?from=pricing)-131K $0.13 - $0.025 $0.85 [More](/models/model-d"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2.2",
+        "snippet": "m-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.7?from=pricing)[GLM 4.6](/models/model-detail/zai-org-glm-4.6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.6?from=pricing)[GLM 4.5 Air](/models/model-detail/zai-org-glm-4.5-air?from=pricing)-131K $0.13 - $0.025 $0.85 [More](/models/model-detail"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.13",
+        "snippet": "rg-glm-4.6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.6?from=pricing)[GLM 4.5 Air](/models/model-detail/zai-org-glm-4.5-air?from=pricing)-131K $0.13 - $0.025 $0.85 [More](/models/model-detail/zai-org-glm-4.5-air?from=pricing) Moonshot AI ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[Kimi K3.1 Pro"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.025",
+        "snippet": ".6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.6?from=pricing)[GLM 4.5 Air](/models/model-detail/zai-org-glm-4.5-air?from=pricing)-131K $0.13 - $0.025 $0.85 [More](/models/model-detail/zai-org-glm-4.5-air?from=pricing) Moonshot AI ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[Kimi K3.1 Pro Highspeed"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.85",
+        "snippet": "=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.6?from=pricing)[GLM 4.5 Air](/models/model-detail/zai-org-glm-4.5-air?from=pricing)-131K $0.13 - $0.025 $0.85 [More](/models/model-detail/zai-org-glm-4.5-air?from=pricing) Moonshot AI ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[Kimi K3.1 Pro Highspeed](/mod"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$4",
+        "snippet": "ot AI ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[Kimi K3.1 Pro Highspeed](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)-1M $4 $4(5m)·$8(1h) $0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$4",
+        "snippet": "AI ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[Kimi K3.1 Pro Highspeed](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)-1M $4 $4(5m)·$8(1h) $0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$8",
+        "snippet": "lTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[Kimi K3.1 Pro Highspeed](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)-1M $4 $4(5m)·$8(1h) $0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $2(5m)·$"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.2",
+        "snippet": "ntextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[Kimi K3.1 Pro Highspeed](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)-1M $4 $4(5m)·$8(1h) $0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $2(5m)·$4(1h) $0."
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$20",
+        "snippet": "Input(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[Kimi K3.1 Pro Highspeed](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)-1M $4 $4(5m)·$8(1h) $0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $2(5m)·$4(1h) $0.2 $1"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2",
+        "snippet": "4 $4(5m)·$8(1h) $0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $2(5m)·$4(1h) $0.2 $10 [More](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)[Kimi K3](/models/model-detail/moonshotai-kimi-k3?from=pricing)-1M $3 $3(5m)·$6(1h) $0.3 $"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$2",
+        "snippet": "4(5m)·$8(1h) $0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $2(5m)·$4(1h) $0.2 $10 [More](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)[Kimi K3](/models/model-detail/moonshotai-kimi-k3?from=pricing)-1M $3 $3(5m)·$6(1h) $0.3 $15"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$4",
+        "snippet": "8(1h) $0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $2(5m)·$4(1h) $0.2 $10 [More](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)[Kimi K3](/models/model-detail/moonshotai-kimi-k3?from=pricing)-1M $3 $3(5m)·$6(1h) $0.3 $15 [More]("
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0.2",
+        "snippet": "0.2 $20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $2(5m)·$4(1h) $0.2 $10 [More](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)[Kimi K3](/models/model-detail/moonshotai-kimi-k3?from=pricing)-1M $3 $3(5m)·$6(1h) $0.3 $15 [More](/models/m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$10",
+        "snippet": "20 [More](/models/model-detail/moonshotai-kimi-k3.1-pro-highspeed?from=pricing)[Kimi K3.1 Pro](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)-1M $2 $2(5m)·$4(1h) $0.2 $10 [More](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)[Kimi K3](/models/model-detail/moonshotai-kimi-k3?from=pricing)-1M $3 $3(5m)·$6(1h) $0.3 $15 [More](/models/model"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$3",
+        "snippet": "pro?from=pricing)-1M $2 $2(5m)·$4(1h) $0.2 $10 [More](/models/model-detail/moonshotai-kimi-k3.1-pro?from=pricing)[Kimi K3](/models/model-detail/moonshotai-kimi-k3?from=pricing)-1M $3 $3(5m)·$6(1h) $0.3 $15 [More](/models/model-detail/moonshotai-kimi-k3?from=pricing)[Kimi K2.6](/models/model-detail/moonshotai-kimi-k2.6?from=pricing)-262K $0.8 - $0.16 $3.4 [More"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "box1%2Fpage%2Fcapabilities%2Fcomputer.png&w=256&q=75) ### Computer Use Control full desktop environments for typing, clicking, scrolling, screenshots, and other GUI actions. 005 ![Persistent Sessions](/_next/image?url=%2Fsandbox1%2Fpage%2Fcapabilities%2Fsession.png&w=256&q=75) ### Persistent Sessions Pause and resume long-running agent tasks without losing state. 006"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "ts for typing, clicking, scrolling, screenshots, and other GUI actions. 005 ![Persistent Sessions](/_next/image?url=%2Fsandbox1%2Fpage%2Fcapabilities%2Fsession.png&w=256&q=75) ### Persistent Sessions Pause and resume long-running agent tasks without losing state. 006 ![Live Session View](/_next/image?url=%2Fsandbox1%2Fpage%2Fcapabilities%2Fvisual.png&w=256&q=75) ### L"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "edits code, runs commands, and returns the result. [Codex guide](https://docs.novita.ai/guides/sandbox-codex) Pricing ## Flexible, Usage-Based Pricing Per-second billing based on vCPU and memory allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "de, runs commands, and returns the result. [Codex guide](https://docs.novita.ai/guides/sandbox-codex) Pricing ## Flexible, Usage-Based Pricing Per-second billing based on vCPU and memory allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "sed Pricing Per-second billing based on vCPU and memory allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 6"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "based on vCPU and memory allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-ho"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per al"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-s"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "n costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 /"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calcu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "box=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per alloc"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "alculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-seco"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hou"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "cond $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and ch"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB inclu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "-second $0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ##"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Memory",
+        "snippet": "000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based P"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "ured hourly and charged daily. First 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Config"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "st 60 GB included $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Co"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Storage",
+        "snippet": "cluded $0.00009 / GB-hour vCPU Calculated per allocated vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ted vCPU-second Unit Price$0.0000098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.003"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "098 / vCPU-second Memory Calculated per allocated GiB-second Unit Price$0.0000032 / GiB-second Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code executi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "nd Storage Measured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU +"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ured hourly and charged daily. First 60 GB included Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Sh"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "luded Unit Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "t Price$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU +"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ice$0.00009 / GB-hour ## Usage-Based Pricing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 G"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "ing Examples Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "les Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "Sample Configuration Usage Example Estimated Cost 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 v"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "1 vCPU + 512 MiB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr)"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "iB RAM Short-lived agent task (5 min) ~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "1 GiB RAM Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour ma"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "M Code execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max sessio"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "de execution job (1 hr) ~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. T"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "M Multi-agent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock pa"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GiB",
+        "snippet": "gent or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "or RL workload (1 hr) ~$0.3744 1 vCPU + 512 MiB RAM Short-lived agent task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxS"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "t with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ith the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority sche"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "nt sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority scheduling Paid tier unlocks automatically once your account balance is above $0. Startup Program ## Up to $10,000 in Sandbox"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ession length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority scheduling Paid tier unlocks automatically once your account balance is above $0. Startup Program ## Up to $10,000 in Sandbox credits for startups"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "RAM",
+        "snippet": "ion length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority scheduling Paid tier unlocks automatically once your account balance is above $0. Startup Program ## Up to $10,000 in Sandbox credits for startups Buil"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "storage",
+        "snippet": "ita Sandbox credits. [See how to apply](/startups) Built with Novita AI ## Start building with Agent Sandbox Get started with quickstarts, reusable templates, and isolated sandbox storage. 01 ### Quick Start Launch your first sandbox in minutes. [Learn more](https://docs.novita.ai/guides/sandbox-your-first-agent-sandbox) 02 ### Templates Define reusable sandbox env"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Persistent",
+        "snippet": "ntrol sandboxes with the novita-sandbox SDK for Python 3.9+ and Node.js 20+, or from the terminal with the Novita Sandbox CLI. Can a sandbox keep state for long-running tasks?Yes. Persistent sessions let you pause and resume long-running agent tasks without losing state, and each sandbox has its own isolated filesystem for code, data, and session files. How is Agent S"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "unning agent tasks without losing state, and each sandbox has its own isolated filesystem for code, data, and session files. How is Agent Sandbox priced?You pay per second for the vCPU and memory you allocate, with no upfront commitment. New accounts start on a free tier; top up your balance to unlock the paid tier with more concurrent sandboxes and longer sessi"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "memory",
+        "snippet": "ent tasks without losing state, and each sandbox has its own isolated filesystem for code, data, and session files. How is Agent Sandbox priced?You pay per second for the vCPU and memory you allocate, with no upfront commitment. New accounts start on a free tier; top up your balance to unlock the paid tier with more concurrent sandboxes and longer sessions. See th"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "CPU",
+        "snippet": "itions. Estimate these charges separately from LLM input and output token costs. ### How is Agent Sandbox usage billed? For paid Sandbox usage, compute charges depend on allocated CPU, memory and runtime in seconds. Pausing or stopping a sandbox stops compute charges. Templates and snapshots share a 60 GiB free storage allowance; retained usage above that allow"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "memory",
+        "snippet": "s. Estimate these charges separately from LLM input and output token costs. ### How is Agent Sandbox usage billed? For paid Sandbox usage, compute charges depend on allocated CPU, memory and runtime in seconds. Pausing or stopping a sandbox stops compute charges. Templates and snapshots share a 60 GiB free storage allowance; retained usage above that allowance is"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GiB",
+        "snippet": "paid Sandbox usage, compute charges depend on allocated CPU, memory and runtime in seconds. Pausing or stopping a sandbox stops compute charges. Templates and snapshots share a 60 GiB free storage allowance; retained usage above that allowance is billed separately. [Free-tier limits](/sandbox) follow the current offer. LLM calls made by an agent are billed sepa"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "storage",
+        "snippet": "box usage, compute charges depend on allocated CPU, memory and runtime in seconds. Pausing or stopping a sandbox stops compute charges. Templates and snapshots share a 60 GiB free storage allowance; retained usage above that allowance is billed separately. [Free-tier limits](/sandbox) follow the current offer. LLM calls made by an agent are billed separately. See ["
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "/novita-openclaw-cli) Agent Sandbox ## Fast startup. Strong isolation. Massive concurrency. Launch sandbox instances in milliseconds, isolate every task, and scale to thousands of concurrent executions for real-world agent workloads. ![Sub-second startup under 200ms](/_next/image?url=%2Fsandbox1%2Fpage%2Fwhy-novita%2Flevel-startup.png&w=3840&q=75) ### Sub-second start"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Pause",
+        "snippet": "ing, scrolling, screenshots, and other GUI actions. 005 ![Persistent Sessions](/_next/image?url=%2Fsandbox1%2Fpage%2Fcapabilities%2Fsession.png&w=256&q=75) ### Persistent Sessions Pause and resume long-running agent tasks without losing state. 006 ![Live Session View](/_next/image?url=%2Fsandbox1%2Fpage%2Fcapabilities%2Fvisual.png&w=256&q=75) ### Live Session Vie"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "timeout",
+        "snippet": "andbox import Novita 3 4novita = Novita(api_key=os.environ[\"NOVITA_API_KEY\"]) 5 6# The codex template ships with Codex pre-installed 7sandbox = novita.sandbox.create( 8 \"codex\", 9 timeout=3600, 10 envs={\"CODEX_API_KEY\": os.environ[\"CODEX_API_KEY\"]}, 11) 12 13try: 14 # Run Codex non-interactively: take a prompt, print the result, exit 15 execution = sandbox.commands"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "timeout",
+        "snippet": "exit 15 execution = sandbox.commands.run( 16 'codex exec --full-auto --skip-git-repo-check \"Write a FizzBuzz script and run it\"', 17 on_stdout=lambda data: print(data, end=\"\"), 18 timeout=0, 19 ) 20 print(execution) 21finally: 22 sandbox.kill() 23 ``` PythonJavaScript Coding agentComputer use Copy ``` 1from novita_sandbox import Novita 2 3novita = Novita() # reads"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "quota",
+        "snippet": "nt task (5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "5 min) Est. Cost~$0.0034 2 vCPU + 1 GiB RAM Code execution job (1 hr) Est. Cost~$0.0821 8 vCPU + 8 GiB RAM Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with th"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "Multi-agent or RL workload (1 hr) Est. Cost~$0.3744 * Free tier quota: 5 concurrent sandboxes, 1-hour max session. Top up your balance and use the sandbox to unlock paid tier (100 concurrent, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 c"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "t, 24-hour session) automatically. Free vs Paid Tier Try now Start with the free tier. Top up your balance to unlock production-grade resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vC"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "resources automatically FREE TIER Free usage5 concurrent sandboxes1 hour max session length2 vCPU per Sandbox4 GB RAM per SandboxNo priority scheduling PAID TIER Pay-as-you-go100 concurrent sandboxes24 hours max session lengthUp to 8 vCPU per sandboxUp to 8 GB RAM per sandboxSupport priority scheduling Paid tier unlocks automatically once your account balance is abov"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Concurrent",
+        "snippet": "limits, custom deployment regions, or dedicated infrastructure. [Contact Sales](mailto:support@novita.ai) Uptime SLA99.95% Max vCPUs per SandboxCustom Deployment RegionYour Choice Concurrent InstancesUnlimited FAQ ## Frequently asked questions What is Novita Agent Sandbox?Novita Agent Sandbox is a secure cloud runtime for AI agents. Each sandbox is an isolated environ"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "pause",
+        "snippet": "ita-sandbox SDK for Python 3.9+ and Node.js 20+, or from the terminal with the Novita Sandbox CLI. Can a sandbox keep state for long-running tasks?Yes. Persistent sessions let you pause and resume long-running agent tasks without losing state, and each sandbox has its own isolated filesystem for code, data, and session files. How is Agent Sandbox priced?You pay p"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "concurrent",
+        "snippet": "riced?You pay per second for the vCPU and memory you allocate, with no upfront commitment. New accounts start on a free tier; top up your balance to unlock the paid tier with more concurrent sandboxes and longer sessions. See the pricing section above for current rates. Everything you need to build production AI. 200+ models and secure agent runtimes — unified under o"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "max_tokens",
+        "snippet": "listed platform errors such as 500, 503 or 504, are not charged. A client disconnection after inference begins can be recorded as HTTP 499 and charged for actual token usage. Use max_tokens to control the output budget before sending a request. ### How are image, video and audio APIs priced? Billing units vary by model and task and may include images, tokens, charact"
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "box: it reads and edits code, runs commands, and returns the result. [Codex guide](https://docs.novita.ai/guides/sandbox-codex) Pricing ## Flexible, Usage-Based Pricing Per-second billing based on vCPU and memory allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Billing",
+        "snippet": "ox-codex) Pricing ## Flexible, Usage-Based Pricing Per-second billing based on vCPU and memory allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measur"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Billing",
+        "snippet": "ing ## Flexible, Usage-Based Pricing Per-second billing based on vCPU and memory allocation. No plans, no lock-ins, no hidden costs. [Learn more](/pricing?sandbox=1) Billing Basis Billing Basis Unit Price vCPU Calculated per allocated vCPU-second $0.0000098 / vCPU-second Memory Calculated per allocated GiB-second $0.0000032 / GiB-second Storage Measured hourly and"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "s, divide the relevant usage by 1,000,000 and multiply by that rate. Distinguish cached input from ordinary input when calculating charges, and avoid counting it twice. Check the [billing guide](https://docs.novita.ai/guides/llm-billing) and the selected model’s cache rules. ### Are Novita LLM APIs free to use? Novita LLM API inference is usage-based. If your accou"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "tiply by that rate. Distinguish cached input from ordinary input when calculating charges, and avoid counting it twice. Check the [billing guide](https://docs.novita.ai/guides/llm-billing) and the selected model’s cache rules. ### Are Novita LLM APIs free to use? Novita LLM API inference is usage-based. If your account has eligible trial credits, they can cover usa"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "workload; compare a token-based estimate with the GPU-runtime estimate for the same required performance. ### Are failed or cancelled LLM API requests billed? Under Novita’s [LLM billing rules](https://docs.novita.ai/guides/llm-billing), requests rejected with HTTP 400, 401, 403 or 429, and listed platform errors such as 500, 503 or 504, are not charged. A client"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "e GPU-runtime estimate for the same required performance. ### Are failed or cancelled LLM API requests billed? Under Novita’s [LLM billing rules](https://docs.novita.ai/guides/llm-billing), requests rejected with HTTP 400, 401, 403 or 429, and listed platform errors such as 500, 503 or 504, are not charged. A client disconnection after inference begins can be recor"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "n be recorded as HTTP 499 and charged for actual token usage. Use max_tokens to control the output budget before sending a request. ### How are image, video and audio APIs priced? Billing units vary by model and task and may include images, tokens, characters or media duration. Apply the rate and unit listed for the selected service, including any resolution, durat"
+      }
+    ],
+    "api_endpoints": []
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://novita.ai/sandbox",
+      "text": "# AI Agent Sandbox: Code & Browser Automation | Novita AI > Run AI agents in isolated cloud sandboxes for code execution, browser automation and desktop tasks. Support long-running workflows with Novita AI. > For the complete documentation index, see [llms.txt](/llms.txt). Markdown is available with `Accept: text/markdown` and `.md` URL variants. Source: /sandbox Model APIs [Agent Sandbox](/sandbox) Resources [Pricing](/pricing) Sign in ![](/_next/image?url=%2Fsandbox1%2Fpage%2Fbg.png&w=3840&q=75) AGENT SANDBOX # AI Agent Sandbox for Secure AI Code Execution and Automation Secure, programmable sandboxes for AI-generated code, browser workflows, computer use, and long-running tasks. Start BuildingPricing ![Agent Sandbox — Applications, Sandboxes, Model APIs diagram](/_next/image?url=%2Fsandbox1%2Fpage%2Fhero-main.png&w=1920&q=95) Built for AI-native workloads ## From agent execution to evals and RL Support the full range of AI-native workloads—from coding agents and browser automation to evaluations, reinforcement learning environments, and long-running workflows. 01 ### Coding Agents Run agents that write, execute, and iterate on code in isolated sandbox environments. [Learn more](https://docs.novita.ai/guides/sandbox-your-first-agent-sandbox) 02 ### Browser Automation Power agents that browse the web, complete multi-step tasks, and extract structured results. [Learn more](https://docs.novita.ai/guides/sandbox-integrations-browser-use) 03 ### Computer Use Enable agents to interact with full desktop environments for GUI-based workflows and human-like actions. [Learn more](https://docs.novita.ai/guides/sandbox-integrations-desktop) 04 ### Evaluations & RL Run repeatable evaluation and reinforcement learning workloads in controlled environments for testing, training, and iterative optimization. [Learn more](https://docs.novita.ai/guides/sandbox-your-first-agent-sandbox) 05 ### AI-Powered CI/CD Run code review, test generation, and validation workflows in isolated sandboxes across your CI/CD pipelines. [Learn more](https://docs.novita.ai/guides/sandbox-overview) 06 ### Long-running Workflows Keep multi-step agent tasks running across extended sessions without breaking execution flow. [Learn more](https://docs.novita.ai/guides/novita-openclaw-cli) Agent Sandbox ## Fast startup. Strong isolation. Massive concurrency. Launch sandbox instances in milliseconds, isolate every task, and scale to thousands of concurrent executions for real-world agent workloads. ![Sub-second startup under 200ms](/_next/image?url=%2Fsandbox1%2Fpage%2Fwhy-novita%2Flevel-startup.png&w=3840&q=75) ### Sub-second startup Launch sandbox instances in under 200ms on average, optimized for bursty and high-frequency workloads. ![Secure isolation tasks](/_next/image?url=%2Fsandbox1%2Fpage%2Fwhy-novita%2Fisolation.png&w=3840&q=75) ### Secure isolation Each task runs in an isolated sandbox with system-level separation to reduce data leakage and unauthorized access risks. ![](/_next/image?url=%2Fsandbox1%2Fpage%2Foperation-bg.png&w=3840&q=75) ### High concurrency at scale Run thousands of sandbox instances in parallel with consistently low latency for high-throughput agent workloads. Try Now ![Operating 1,159 instances](/_next/image?url=%2Fsandbox1%2Fpage%2Foperating.png&w=1200&q=75) Sandbox Capabilities ## Core runtime capabilities Everything agents need to execute code, interact with systems, and stay in control across real-world workflows. 001 ![Code Execution](/_next/image?url=%2Fsandbox1%2Fpage%2Fcapabilities%2Fcode.png&w=256&q=75) ### Code Execution Run Python, JavaScript, C++, and other languages in a secure sandbox. 002 ![External APIs](/_next/image?url=%2Fsandbox1%2Fpage%2Fcapabilities%2Fnetwork.png&w=256&q=75) ### External APIs Allow agents to access external APIs and online data as needed. 003 ![Browser Use](/_next/image?url=%2Fsandbox1%2Fpage%2Fcapabilities%2Fbrowser.png&w=256&q=75) ### Browser Use Automate web navigation, form filling, and data extraction i"
+    },
+    {
+      "url": "https://novita.ai/pricing",
+      "text": "# Pricing: AI Model APIs & Sandboxes | Novita AI > Compare pricing for 200+ AI models and agent sandboxes. Get clear, upfront prices and affordable rates for your AI projects. > For the complete documentation index, see [llms.txt](/llms.txt). Markdown is available with `Accept: text/markdown` and `.md` URL variants. Source: /pricing Model APIs [Agent Sandbox](/sandbox) Resources [Pricing](/pricing) Sign in ![](/_next/image?url=%2Fpricing%2Fv5%2Fpricing-hero-bg.png&w=3840&q=75) Pricing # Pricing to seamlessly scale from idea to enterprise Explore pricing for our Model APIs and Sandbox resources. Find the right plan to match your needs with transparent rates and flexible options. ## Explore Pricing by Product ### Serverless Endpoints ### Dedicated Endpoints ### Agent Sandbox Batch inference is available at an introductory 50% discount on input and output tokens for supported models. [Learn More](https://docs.novita.ai/guides/llm-batch-api) AllLLMImageAudioVideoAI SearchCache All ![DeepSeek](/models/logo/svg/deepseek-logo.svg)DeepSeek Advanced AI models from DeepSeek, offering cutting-edge reasoning capabilities and competitive pricing for enterprise and research applications. ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[DeepSeek V4.1 Flash 1214](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1214?from=pricing)[DeepSeek V4.1 Flash 1017](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash-1017?from=pricing)[DeepSeek V4.1 Flash](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)-1M $0.3 - $0.006 $1.2 [More](/models/model-detail/deepseek-deepseek-v4.1-flash?from=pricing)[DeepSeek V4 Pro 0813](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)-1M $1.32 - $0.044 $3.96 [More](/models/model-detail/deepseek-deepseek-v4-pro-0813?from=pricing)[DeepSeek V4 Flash 0731](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)-1M $0.44 - $0.028 $1.32 [More](/models/model-detail/deepseek-deepseek-v4-flash-0731?from=pricing)[DeepSeek V4 Pro](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing)-1M $1.6 - $0.135 $3.2 [More](/models/model-detail/deepseek-deepseek-v4-pro?from=pricing) ![Z.ai](/models/logo/svg/glm-logo.svg)Z.ai GLM series models from Tsinghua University, featuring advanced Chinese language understanding and generation capabilities. ModelTierContextInput(/Mt)Cache Write(/Mt)Cache Read(/Mt)Output(/Mt)Actions[GLM 5.4](/models/model-detail/zai-org-glm-5.4?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.4?from=pricing)[GLM 5.3 FlashX](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)-1M $0.37 - $0.075 $1.25 [More](/models/model-detail/zai-org-glm-5.3-flashX?from=pricing)[GLM 5.3 Flash](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)-1M $0.15 - $0.03 $0.5 [More](/models/model-detail/zai-org-glm-5.3-flash?from=pricing)[GLM 5.3](/models/model-detail/zai-org-glm-5.3?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.3?from=pricing)[GLM 5.2](/models/model-detail/zai-org-glm-5.2?from=pricing)-1M $1.4 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.2?from=pricing)[GLM 5.1](/models/model-detail/zai-org-glm-5.1?from=pricing)-205K $1.38 - $0.26 $4.4 [More](/models/model-detail/zai-org-glm-5.1?from=pricing)[GLM 5](/models/model-detail/zai-org-glm-5?from=pricing)-203K $1 - $0.2 $3.2 [More](/models/model-detail/zai-org-glm-5?from=pricing)[GLM 4.7](/models/model-detail/zai-org-glm-4.7?from=pricing)-205K $0.6 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.7?from=pricing)[GLM 4.6](/models/model-detail/zai-org-glm-4.6?from=pricing)-205K $0.55 - $0.11 $2.2 [More](/models/model-detail/zai-org-glm-4.6?from=pricing)[GLM 4.5 Air](/models/model-detail/zai-org-glm-4.5-air?from=pricing)-131K $0.13 - $0.025 $0.8"
+    }
+  ]
+}

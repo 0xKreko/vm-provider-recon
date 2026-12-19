@@ -187,10 +187,10 @@ def cmd_integrate(args: argparse.Namespace) -> int:
 
     known_names, known_hosts = load_known_sets(known_path)
 
-    # Load last 2 days of recon/*.jsonl (target date + any adjacent jsonl in recon/)
+    # Load ALL recon/*.jsonl files for full multi-day deduplication
     existing_names: set[str] = set()
     existing_hosts: set[str] = set()
-    recon_files = sorted(reg_path.parent.glob("*.jsonl"))[-2:]
+    recon_files = sorted(reg_path.parent.glob("*.jsonl"))
     for rf in recon_files:
         for row in load_jsonl(rf):
             existing_names.add(norm_name(row["provider"]))
@@ -292,6 +292,43 @@ def cmd_stats(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_dump_known(args: argparse.Namespace) -> int:
+    recon_dir = Path(args.recon_dir)
+    known_path = Path(args.known)
+    out_path = Path(args.out)
+
+    display_names: set[str] = set()
+    hosts: set[str] = set()
+
+    if known_path.exists():
+        data = json.loads(known_path.read_text(encoding="utf-8"))
+        for bucket in ("watched_existing", "shortlist_pending_kreko", "already_logged_do_not_repeat", "open_conflicts"):
+            for entry in data.get(bucket, []):
+                if entry.get("provider"):
+                    display_names.add(entry["provider"])
+                for alias in entry.get("aliases", []):
+                    if "." in alias:
+                        hosts.add(norm_host(alias))
+
+    for rf in sorted(recon_dir.glob("*.jsonl")):
+        for row in load_jsonl(rf):
+            display_names.add(row["provider"])
+            h = norm_host(row["url"])
+            if h:
+                hosts.add(h)
+
+    snapshot = {
+        "count_providers": len(display_names),
+        "count_hosts": len(hosts),
+        "providers": sorted(display_names, key=str.lower),
+        "hosts": sorted(hosts),
+    }
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(snapshot, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"OK: wrote {out_path} ({snapshot['count_providers']} providers, {snapshot['count_hosts']} hosts)")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Recon registry helper tools")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -315,6 +352,12 @@ def main() -> int:
     p_st = sub.add_parser("stats", help="Print validated counts and top candidates")
     p_st.add_argument("--file", required=True)
     p_st.set_defaults(func=cmd_stats)
+
+    p_dk = sub.add_parser("dump-known", help="Dump all known providers and hosts across handoff + all recon/*.jsonl")
+    p_dk.add_argument("--recon-dir", required=True)
+    p_dk.add_argument("--known", required=True)
+    p_dk.add_argument("--out", required=True)
+    p_dk.set_defaults(func=cmd_dump_known)
 
     args = parser.parse_args()
     return args.func(args)

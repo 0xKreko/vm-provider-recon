@@ -1,0 +1,502 @@
+{
+  "provider": "Box by Simular",
+  "slug": "box-by-simular",
+  "pages_fetched": [
+    {
+      "url": "https://box.simular.ai/",
+      "file": "page_1.html",
+      "bytes": 8863
+    },
+    {
+      "url": "https://box.simular.ai/pricing",
+      "file": "page_2.html",
+      "bytes": 3984
+    },
+    {
+      "url": "https://box.simular.ai/docs",
+      "file": "page_3.html",
+      "bytes": 1868
+    }
+  ],
+  "docs_saved": [
+    {
+      "url": "https://box.simular.ai/llms.txt",
+      "file": "providers\\box-by-simular\\docs\\llms.txt",
+      "bytes": 8863
+    }
+  ],
+  "chunks_downloaded": [],
+  "match_counts": {
+    "pricing": 51,
+    "specs": 18,
+    "limits": 4,
+    "card_kyc_auth": 14,
+    "api_endpoints": 1
+  },
+  "extracted_matches": {
+    "pricing": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "rks as `Authorization: Bearer cb_...`, made at `https://box.simular.ai/access`. - The computer: one cloud Linux desktop per account. It sleeps when no one uses it (except on the M plan, where it never sleeps) and wakes when your AI connects. A box asleep 14 days in a row is deleted with its files and saves (30 days if the account has ever paid for box or Sai; ne"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "d wakes when your AI connects. A box asleep 14 days in a row is deleted with its files and saves (30 days if the account has ever paid for box or Sai; never while it has an S or M plan); any wake resets the count. - Cost: your own AI keeps using its own plan. 1,000 credits = $1. box credits pay for box time by size, per second while the box is awake (4 vCPU / 8"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "th its files and saves (30 days if the account has ever paid for box or Sai; never while it has an S or M plan); any wake resets the count. - Cost: your own AI keeps using its own plan. 1,000 credits = $1. box credits pay for box time by size, per second while the box is awake (4 vCPU / 8 GB: 200 credits an hour), residential IP on paid plans and Pay as you go ("
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$1",
+        "snippet": "(30 days if the account has ever paid for box or Sai; never while it has an S or M plan); any wake resets the count. - Cost: your own AI keeps using its own plan. 1,000 credits = $1. box credits pay for box time by size, per second while the box is awake (4 vCPU / 8 GB: 200 credits an hour), residential IP on paid plans and Pay as you go (10,000 credits a GB)"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "per second",
+        "snippet": "box or Sai; never while it has an S or M plan); any wake resets the count. - Cost: your own AI keeps using its own plan. 1,000 credits = $1. box credits pay for box time by size, per second while the box is awake (4 vCPU / 8 GB: 200 credits an hour), residential IP on paid plans and Pay as you go (10,000 credits a GB) and box's own model calls. Free: 5,000 credits on"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "me by size, per second while the box is awake (4 vCPU / 8 GB: 200 credits an hour), residential IP on paid plans and Pay as you go (10,000 credits a GB) and box's own model calls. Free: 5,000 credits once, in two parts (3,000 and 2,000; an account claimed from an agent signup gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "d box's own model calls. Free: 5,000 credits once, in two parts (3,000 and 2,000; an account claimed from an agent signup gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$5",
+        "snippet": "two parts (3,000 and 2,000; an account claimed from an agent signup gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$20",
+        "snippet": "and 2,000; an account claimed from an agent signup gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$50",
+        "snippet": "an account claimed from an agent signup gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 1"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$19",
+        "snippet": "p gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own bo"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "$39",
+        "snippet": "ay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the hour; extra boxes are, at the rates above. Annual billing gives"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "plan",
+        "snippet": "onths. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the hour; extra boxes are, at the rates above. Annual billing gives 2 months free. Plans and top-ups: `https://box.simular.ai/billing`. More in [Pricin"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "free",
+        "snippet": "e 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the hour; extra boxes are, at the rates above. Annual billing gives 2 months free. Plans and top-ups: `https://box.simular.ai/billing`. More in [Pricing, credits and limits](https://box.simular.ai/docs/pricing.md). ## Getting started ### Remote MCP server Most"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "Free",
+        "snippet": "box&connectorUrl=https%3A%2F%2Fmcp.box.simular.ai%2Fmcp) Claude opens with box filled in, on your phone or your computer. Tap Continue, then sign in to box and click Allow. Claude Free allows one custom connector. On Team and Enterprise, an Owner adds box for the organization first. Or by hand: 1. In Claude (claude.ai or the desktop app), open Settings → Connect"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "s and set it as `BOX_TOKEN`. Restart dsh. box's tools show up as `mcp__box__*`. ### No account yet: an agent can sign up itself An agent whose person has no box account can make a trial one with no credential: ```bash curl -X POST https://mcp.box.simular.ai/v1/agent-signup ``` It answers with a `key` to use as `Authorization: Bearer ` on `https://mcp.box.simular."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "trial",
+        "snippet": "signup ``` It answers with a `key` to use as `Authorization: Bearer ` on `https://mcp.box.simular.ai/mcp`, and a `message` with a claim link to pass on to the person. An unclaimed trial stops after 72 hours. More in [Sign up as an agent](https://box.simular.ai/docs/agent-signup.md). Or tell your coding agent `Set up box from https://box.simular.ai/install` and it"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "# Pricing, credits and limits The plans, what box credits pay for and when they expire, and when a box sleeps or is deleted. Your own AI keeps using its own plan: box doesn't charge for your AI's calls. What you pay is in dollars (plans and top-ups); what you get and spend is in box credits. **1,000 credits = $1.** You choose a plan or top"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": "wn AI keeps using its own plan: box doesn't charge for your AI's calls. What you pay is in dollars (plans and top-ups); what you get and spend is in box credits. **1,000 credits = $1.** You choose a plan or top up on [Billing](https://box.simular.ai/billing). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "ts own plan: box doesn't charge for your AI's calls. What you pay is in dollars (plans and top-ups); what you get and spend is in box credits. **1,000 credits = $1.** You choose a plan or top up on [Billing](https://box.simular.ai/billing). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Plan",
+        "snippet": "dollars (plans and top-ups); what you get and spend is in box credits. **1,000 credits = $1.** You choose a plan or top up on [Billing](https://box.simular.ai/billing). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "is in box credits. **1,000 credits = $1.** You choose a plan or top up on [Billing](https://box.simular.ai/billing). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$0",
+        "snippet": "ox credits. **1,000 credits = $1.** You choose a plan or top up on [Billing](https://box.simular.ai/billing). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$5",
+        "snippet": "et | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle,"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$5",
+        "snippet": "| --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$20",
+        "snippet": "start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$50",
+        "snippet": ",000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $3"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$19",
+        "snippet": "valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU /"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "lid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 G"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$190",
+        "snippet": "days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$39",
+        "snippet": "50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits a month for add-ons. | | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "/mo",
+        "snippet": "Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits a month for add-ons. | | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and An"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$390",
+        "snippet": "ps are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits a month for add-ons. | | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and Android b"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "free",
+        "snippet": "t never sleeps, plus 10,000 credits a month for add-ons. | | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and Android boxes. | - Annual billing gives 2 months free. - An account claimed from an agent signup gets the Free credits in the other order: 2,000 first, then 3,000. - A top-up is between $5 and $1,000. - Subscriptions may renew automa"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "| | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and Android boxes. | - Annual billing gives 2 months free. - An account claimed from an agent signup gets the Free credits in the other order: 2,000 first, then 3,000. - A top-up is between $5 and $1,000. - Subscriptions may renew automatically unless you cancel before the renewal date, as sho"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$5",
+        "snippet": "d boxes. | - Annual billing gives 2 months free. - An account claimed from an agent signup gets the Free credits in the other order: 2,000 first, then 3,000. - A top-up is between $5 and $1,000. - Subscriptions may renew automatically unless you cancel before the renewal date, as shown at purchase. Subscription fees are billed in advance and are not refundable"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "$1",
+        "snippet": ". | - Annual billing gives 2 months free. - An account claimed from an agent signup gets the Free credits in the other order: 2,000 first, then 3,000. - A top-up is between $5 and $1,000. - Subscriptions may renew automatically unless you cancel before the renewal date, as shown at purchase. Subscription fees are billed in advance and are not refundable, excep"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "per second",
+        "snippet": "e, except as required by law ([Terms §10](https://box.simular.ai/terms)). ## What credits pay for | What | Credits | | --- | --- | | box time, 4 vCPU / 8 GB | 200 credits an hour, per second while the box is awake | | Residential IP (paid plans and Pay as you go) | 1,000 credits per 100 MB (10,000 a GB) | | Computer use | box's own small models, by usage, when your AI"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "al IP (paid plans and Pay as you go) | 1,000 credits per 100 MB (10,000 a GB) | | Computer use | box's own small models, by usage, when your AI hands box a computer-use task | - A plan's own box (S or M) is not charged by the hour. Extra boxes are, at the rate above, only while they are awake. - On Free and Pay as you go, box time comes out of your credits. - Re"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "by usage, when your AI hands box a computer-use task | - A plan's own box (S or M) is not charged by the hour. Extra boxes are, at the rate above, only while they are awake. - On Free and Pay as you go, box time comes out of your credits. - Residential IP needs a paid plan or top-up credits: Free credits alone don't include it. On Pay as you go, a box goes back"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "charged by the hour. Extra boxes are, at the rate above, only while they are awake. - On Free and Pay as you go, box time comes out of your credits. - Residential IP needs a paid plan or top-up credits: Free credits alone don't include it. On Pay as you go, a box goes back to the datacenter IP when the credits run out. - Your AI's own model calls are never paid"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "tra boxes are, at the rate above, only while they are awake. - On Free and Pay as you go, box time comes out of your credits. - Residential IP needs a paid plan or top-up credits: Free credits alone don't include it. On Pay as you go, a box goes back to the datacenter IP when the credits run out. - Your AI's own model calls are never paid from box credits. ## Wh"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "d from box credits. ## When credits run out A sleeping box wakes on connect only while there are credits to run it, and your AI may say its credits are used up. Top up or choose a plan on [Billing](https://box.simular.ai/billing), then connect again. ## How credits expire - Free sign-up, invitation and other promotional credits: 90 days after they are granted, u"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "e credits to run it, and your AI may say its credits are used up. Top up or choose a plan on [Billing](https://box.simular.ai/billing), then connect again. ## How credits expire - Free sign-up, invitation and other promotional credits: 90 days after they are granted, unless a different period is shown when they are granted. - Top-up credits and their bonus: 12 m"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "ther promotional credits: 90 days after they are granted, unless a different period is shown when they are granted. - Top-up credits and their bonus: 12 months after purchase. - A plan's monthly credits: at the end of that billing month. Credits are spent in this order: the plan's monthly credits, then Free credits, then invitation and promotional credits, then"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "en they are granted. - Top-up credits and their bonus: 12 months after purchase. - A plan's monthly credits: at the end of that billing month. Credits are spent in this order: the plan's monthly credits, then Free credits, then invitation and promotional credits, then top-up bonus credits, then the top-up balance. Credits have no cash value, can't be transferred"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Free",
+        "snippet": "credits and their bonus: 12 months after purchase. - A plan's monthly credits: at the end of that billing month. Credits are spent in this order: the plan's monthly credits, then Free credits, then invitation and promotional credits, then top-up bonus credits, then the top-up balance. Credits have no cash value, can't be transferred and aren't refunded, except"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "e transferred and aren't refunded, except as required by law ([Terms §10](https://box.simular.ai/terms)). ## Sleep and deletion - A box sleeps when no one uses it, except on the M plan, and wakes when your AI connects. Files, programs and sign-ins stay while it sleeps. - A box asleep 14 days in a row is deleted with its files and saves; 30 days if the account ha"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "ams and sign-ins stay while it sleeps. - A box asleep 14 days in a row is deleted with its files and saves; 30 days if the account has ever paid for box or Sai. A box on an S or M plan is never deleted for inactivity. Any wake resets the count. - We email you 7 days and 1 day before an inactivity deletion. A deleted box can't be restored. ## Fair use Don't use a"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "plan",
+        "snippet": "oxying or tunneling, or anything else that unreasonably burdens shared resources. Don't use scripts or automated interactions to keep a box awake just to get around sleep or other plan limits. The full rules are in [Terms §4](https://box.simular.ai/terms). ## Questions Email [support@simular.ai](mailto:support@simular.ai)."
+      },
+      {
+        "source_file": "page_3.html:plain",
+        "match": "free",
+        "snippet": "use as one remote MCP server. box gives your AI a computer of its own: a cloud Ubuntu desktop with Chrome and a shell, which your AI drives over MCP while your own computer stays free. You can watch it live at [https://box.simular.ai/box](https://box.simular.ai/box) and take control when you need to. ## Start here - [Install with your AI](/docs/install): paste"
+      }
+    ],
+    "specs": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "or M plan); any wake resets the count. - Cost: your own AI keeps using its own plan. 1,000 credits = $1. box credits pay for box time by size, per second while the box is awake (4 vCPU / 8 GB: 200 credits an hour), residential IP on paid plans and Pay as you go (10,000 credits a GB) and box's own model calls. Free: 5,000 credits once, in two parts (3,000 and 2,0"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "); any wake resets the count. - Cost: your own AI keeps using its own plan. 1,000 credits = $1. box credits pay for box time by size, per second while the box is awake (4 vCPU / 8 GB: 200 credits an hour), residential IP on paid plans and Pay as you go (10,000 credits a GB) and box's own model calls. Free: 5,000 credits once, in two parts (3,000 and 2,000; an"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "$1. box credits pay for box time by size, per second while the box is awake (4 vCPU / 8 GB: 200 credits an hour), residential IP on paid plans and Pay as you go (10,000 credits a GB) and box's own model calls. Free: 5,000 credits once, in two parts (3,000 and 2,000; an account claimed from an agent signup gets them in the other order), each valid 90 days, on"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "model calls. Free: 5,000 credits once, in two parts (3,000 and 2,000; an account claimed from an agent signup gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "ls. Free: 5,000 credits once, in two parts (3,000 and 2,000; an account claimed from an agent signup gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "e other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged b"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "rder), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the h"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "vCPU",
+        "snippet": "up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the hour; extra boxes are, at the rates above. Annual billing gives 2 months free. Pl"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "GB",
+        "snippet": "$5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the hour; extra boxes are, at the rates above. Annual billing gives 2 months free. Plans and"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "ns | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU /"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "/ 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 c"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "| | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits a month for add-ons. | | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and Android boxes. | - Annual billing giv"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "o · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits a month for add-ons. | | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and Android boxes. | - Annual billing gives 2 mo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "vCPU",
+        "snippet": "ed in advance and are not refundable, except as required by law ([Terms §10](https://box.simular.ai/terms)). ## What credits pay for | What | Credits | | --- | --- | | box time, 4 vCPU / 8 GB | 200 credits an hour, per second while the box is awake | | Residential IP (paid plans and Pay as you go) | 1,000 credits per 100 MB (10,000 a GB) | | Computer use | box's"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "ance and are not refundable, except as required by law ([Terms §10](https://box.simular.ai/terms)). ## What credits pay for | What | Credits | | --- | --- | | box time, 4 vCPU / 8 GB | 200 credits an hour, per second while the box is awake | | Residential IP (paid plans and Pay as you go) | 1,000 credits per 100 MB (10,000 a GB) | | Computer use | box's own sm"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "GB",
+        "snippet": "- | --- | | box time, 4 vCPU / 8 GB | 200 credits an hour, per second while the box is awake | | Residential IP (paid plans and Pay as you go) | 1,000 credits per 100 MB (10,000 a GB) | | Computer use | box's own small models, by usage, when your AI hands box a computer-use task | - A plan's own box (S or M) is not charged by the hour. Extra boxes are, at the"
+      }
+    ],
+    "limits": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "idle",
+        "snippet": "s, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the hour; extra boxes are, at t"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "idle",
+        "snippet": "rom $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits a month for add-ons. |"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Sleep",
+        "snippet": "s credits, then the top-up balance. Credits have no cash value, can't be transferred and aren't refunded, except as required by law ([Terms §10](https://box.simular.ai/terms)). ## Sleep and deletion - A box sleeps when no one uses it, except on the M plan, and wakes when your AI connects. Files, programs and sign-ins stay while it sleeps. - A box asleep 14 days i"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "sleep",
+        "snippet": "unauthorized proxying or tunneling, or anything else that unreasonably burdens shared resources. Don't use scripts or automated interactions to keep a box awake just to get around sleep or other plan limits. The full rules are in [Terms §4](https://box.simular.ai/terms). ## Questions Email [support@simular.ai](mailto:support@simular.ai)."
+      }
+    ],
+    "card_kyc_auth": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "OAuth",
+        "snippet": "r.ai](https://box.simular.ai). - Interface: one hosted MCP server, `box` (`https://mcp.box.simular.ai/mcp`). You sign in with your Simular account the first time your AI connects (OAuth); no key to paste. For apps that can't sign in, a personal key works as `Authorization: Bearer cb_...`, made at `https://box.simular.ai/access`. - The computer: one cloud Linux de"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the hour; extra boxes are, at the rates above. Annual billing gives 2 months free. Plans and top-ups: `https://box.simular.ai/billing`. More in [Pricing, credits and limits](https://box.simular.ai/docs/pricing.md). ## Getting started ### Rem"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "billing",
+        "snippet": "0 credits a month. A plan's own box is not charged by the hour; extra boxes are, at the rates above. Annual billing gives 2 months free. Plans and top-ups: `https://box.simular.ai/billing`. More in [Pricing, credits and limits](https://box.simular.ai/docs/pricing.md). ## Getting started ### Remote MCP server Most AI apps and agents add box by its URL, `https://mcp."
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "github",
+        "snippet": "first time it connects. For Claude Desktop it prints the steps. `npx @simular-ai/box@1.4.0 doctor` checks the setup; `npx @simular-ai/box@1.4.0 remove` undoes it. Source: [https://github.com/simular-ai/box-plugin/tree/main/cli](https://github.com/simular-ai/box-plugin/tree/main/cli). Or set box up in your app: ### Claude (claude.ai and the desktop app) [Add to Cla"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "github",
+        "snippet": "steps. `npx @simular-ai/box@1.4.0 doctor` checks the setup; `npx @simular-ai/box@1.4.0 remove` undoes it. Source: [https://github.com/simular-ai/box-plugin/tree/main/cli](https://github.com/simular-ai/box-plugin/tree/main/cli). Or set box up in your app: ### Claude (claude.ai and the desktop app) [Add to Claude](https://claude.ai/customize/connectors?modal=add-cu"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "OAuth",
+        "snippet": "open chatgpt.com/plugins (Plugins in ChatGPT’s sidebar). Click Add, then Add custom MCP server. 2. Name it box. Under Connection, paste the URL below as the Server URL, and choose OAuth as the authentication. 3. Select I understand and want to continue, then Create as a plugin. Install the plugin, then sign in to box and click Allow when asked. 4. In a chat, type"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "github",
+        "snippet": "pServers\": { \"box\": { \"url\": \"https://mcp.box.simular.ai/mcp\" } } } ``` Cursor asks you to sign in to box the first time. ### DeepSeek Harness (dsh) ```bash dsh plugin add https://github.com/simular-ai/box-plugin/releases/download/dsh-v0.3.0/dsh-box.tgz export BOX_TOKEN=cb_your_key ``` dsh can't sign in, so it uses a personal key: make one at https://box.simular.a"
+      },
+      {
+        "source_file": "page_1.html:plain",
+        "match": "OAuth",
+        "snippet": "n problems when adding box to an app, signing in or watching the live view, and how to reach support. - [auth.md](https://box.simular.ai/auth.md): How an agent gets access to box: OAuth with the person's approval, or a personal key. ## For agents and MCP clients - [MCP server card](https://box.simular.ai/.well-known/mcp/server-card.json): box's server name, endpo"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "esn't charge for your AI's calls. What you pay is in dollars (plans and top-ups); what you get and spend is in box credits. **1,000 credits = $1.** You choose a plan or top up on [Billing](https://box.simular.ai/billing). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": ". What you pay is in dollars (plans and top-ups); what you get and spend is in box credits. **1,000 credits = $1.** You choose a plan or top up on [Billing](https://box.simular.ai/billing). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "nux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits a month for add-ons. | | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and Android boxes. | - Annual billing gives 2 months free. - An account claimed from an agent signup gets the Free credits in the other order: 2,000 first, then 3,000. - A top-up is between $5 and $1,000. - Subscripti"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "Billing",
+        "snippet": "x credits. ## When credits run out A sleeping box wakes on connect only while there are credits to run it, and your AI may say its credits are used up. Top up or choose a plan on [Billing](https://box.simular.ai/billing), then connect again. ## How credits expire - Free sign-up, invitation and other promotional credits: 90 days after they are granted, unless a diff"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "ut A sleeping box wakes on connect only while there are credits to run it, and your AI may say its credits are used up. Top up or choose a plan on [Billing](https://box.simular.ai/billing), then connect again. ## How credits expire - Free sign-up, invitation and other promotional credits: 90 days after they are granted, unless a different period is shown when they"
+      },
+      {
+        "source_file": "page_2.html:plain",
+        "match": "billing",
+        "snippet": "y are granted, unless a different period is shown when they are granted. - Top-up credits and their bonus: 12 months after purchase. - A plan's monthly credits: at the end of that billing month. Credits are spent in this order: the plan's monthly credits, then Free credits, then invitation and promotional credits, then top-up bonus credits, then the top-up balance."
+      }
+    ],
+    "api_endpoints": [
+      {
+        "source_file": "page_1.html:plain",
+        "match": "/v1/agent-signup",
+        "snippet": "`. ### No account yet: an agent can sign up itself An agent whose person has no box account can make a trial one with no credential: ```bash curl -X POST https://mcp.box.simular.ai/v1/agent-signup ``` It answers with a `key` to use as `Authorization: Bearer ` on `https://mcp.box.simular.ai/mcp`, and a `message` with a claim link to pass on to the person. An unclaimed trial"
+      }
+    ]
+  },
+  "plain_text_excerpt": [
+    {
+      "url": "https://box.simular.ai/",
+      "text": "# box by Simular > box is a cloud Linux desktop for your AI. Add it to Claude, ChatGPT, Claude Code, Codex, Cursor, OpenCode, Hermes, OpenClaw, VS Code or DeepSeek Harness as a remote MCP server and your AI can use a real computer: open a browser, click, type, read the screen and run commands. ## Key facts - Product: box, from [Simular](https://www.simular.ai/). Portal: [https://box.simular.ai](https://box.simular.ai). - Interface: one hosted MCP server, `box` (`https://mcp.box.simular.ai/mcp`). You sign in with your Simular account the first time your AI connects (OAuth); no key to paste. For apps that can't sign in, a personal key works as `Authorization: Bearer cb_...`, made at `https://box.simular.ai/access`. - The computer: one cloud Linux desktop per account. It sleeps when no one uses it (except on the M plan, where it never sleeps) and wakes when your AI connects. A box asleep 14 days in a row is deleted with its files and saves (30 days if the account has ever paid for box or Sai; never while it has an S or M plan); any wake resets the count. - Cost: your own AI keeps using its own plan. 1,000 credits = $1. box credits pay for box time by size, per second while the box is awake (4 vCPU / 8 GB: 200 credits an hour), residential IP on paid plans and Pay as you go (10,000 credits a GB) and box's own model calls. Free: 5,000 credits once, in two parts (3,000 and 2,000; an account claimed from an agent signup gets them in the other order), each valid 90 days, on the Free box (4 vCPU / 8 GB). Pay as you go: top up from $5 (10% bonus at $20, 20% at $50); top-ups are valid 12 months. S, $19/month: one 4 vCPU / 8 GB box that sleeps when idle, plus 5,000 credits a month. M, $39/month: one 4 vCPU / 8 GB box that never sleeps, plus 10,000 credits a month. A plan's own box is not charged by the hour; extra boxes are, at the rates above. Annual billing gives 2 months free. Plans and top-ups: `https://box.simular.ai/billing`. More in [Pricing, credits and limits](https://box.simular.ai/docs/pricing.md). ## Getting started ### Remote MCP server Most AI apps and agents add box by its URL, `https://mcp.box.simular.ai/mcp`, as a remote MCP server or custom connector; the person then signs in to box and clicks Allow. ### One command, for coding agents on your computer ```bash npx @simular-ai/box@1.4.0 connect ``` It runs on your own computer and finds Claude Code, Codex, Cursor, OpenCode, Hermes, OpenClaw and VS Code there, adds box to the ones you pick and leaves their other settings alone. Each app signs you in to box in the browser the first time it connects. For Claude Desktop it prints the steps. `npx @simular-ai/box@1.4.0 doctor` checks the setup; `npx @simular-ai/box@1.4.0 remove` undoes it. Source: [https://github.com/simular-ai/box-plugin/tree/main/cli](https://github.com/simular-ai/box-plugin/tree/main/cli). Or set box up in your app: ### Claude (claude.ai and the desktop app) [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=box&connectorUrl=https%3A%2F%2Fmcp.box.simular.ai%2Fmcp) Claude opens with box filled in, on your phone or your computer. Tap Continue, then sign in to box and click Allow. Claude Free allows one custom connector. On Team and Enterprise, an Owner adds box for the organization first. Or by hand: 1. In Claude (claude.ai or the desktop app), open Settings → Connectors. 2. Click Add custom connector. Name it box and paste the URL below; leave the advanced settings empty. 3. Click Connect, sign in to box and click Allow. Then turn box on in a chat’s tools menu. The URL: `https://mcp.box.simular.ai/mcp` ### ChatGPT (chatgpt.com) [Add to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af13fd141b48191b8c8fdb9ebd37276) ChatGPT opens box in its plugin directory, on your phone or your computer. Choose Install plugin, then sign in to box and click Allow. In a chat, type @ and pick box, then ask for a task. Or by hand: 1. On a computer, open chatgpt.com/plugins (Plugi"
+    },
+    {
+      "url": "https://box.simular.ai/pricing",
+      "text": "# Pricing, credits and limits The plans, what box credits pay for and when they expire, and when a box sleeps or is deleted. Your own AI keeps using its own plan: box doesn't charge for your AI's calls. What you pay is in dollars (plans and top-ups); what you get and spend is in box credits. **1,000 credits = $1.** You choose a plan or top up on [Billing](https://box.simular.ai/billing). ## Plans | Plan | Price | What you get | | --- | --- | --- | | Free | $0 | 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). | | Pay as you go | From $5 | $5 = 5,000 credits, top up any time. 10% bonus at $20, 20% at $50. Top-ups are valid 12 months. | | S | $19/mo · $190/yr | One box (Linux, 4 vCPU / 8 GB) that sleeps when idle, fair use applies, plus 5,000 credits a month for add-ons. | | M | $39/mo · $390/yr | One box (Linux, 4 vCPU / 8 GB) that never sleeps, plus 10,000 credits a month for add-ons. | | L | Coming soon | Bigger machines, a fixed IP, and Windows, macOS and Android boxes. | - Annual billing gives 2 months free. - An account claimed from an agent signup gets the Free credits in the other order: 2,000 first, then 3,000. - A top-up is between $5 and $1,000. - Subscriptions may renew automatically unless you cancel before the renewal date, as shown at purchase. Subscription fees are billed in advance and are not refundable, except as required by law ([Terms §10](https://box.simular.ai/terms)). ## What credits pay for | What | Credits | | --- | --- | | box time, 4 vCPU / 8 GB | 200 credits an hour, per second while the box is awake | | Residential IP (paid plans and Pay as you go) | 1,000 credits per 100 MB (10,000 a GB) | | Computer use | box's own small models, by usage, when your AI hands box a computer-use task | - A plan's own box (S or M) is not charged by the hour. Extra boxes are, at the rate above, only while they are awake. - On Free and Pay as you go, box time comes out of your credits. - Residential IP needs a paid plan or top-up credits: Free credits alone don't include it. On Pay as you go, a box goes back to the datacenter IP when the credits run out. - Your AI's own model calls are never paid from box credits. ## When credits run out A sleeping box wakes on connect only while there are credits to run it, and your AI may say its credits are used up. Top up or choose a plan on [Billing](https://box.simular.ai/billing), then connect again. ## How credits expire - Free sign-up, invitation and other promotional credits: 90 days after they are granted, unless a different period is shown when they are granted. - Top-up credits and their bonus: 12 months after purchase. - A plan's monthly credits: at the end of that billing month. Credits are spent in this order: the plan's monthly credits, then Free credits, then invitation and promotional credits, then top-up bonus credits, then the top-up balance. Credits have no cash value, can't be transferred and aren't refunded, except as required by law ([Terms §10](https://box.simular.ai/terms)). ## Sleep and deletion - A box sleeps when no one uses it, except on the M plan, and wakes when your AI connects. Files, programs and sign-ins stay while it sleeps. - A box asleep 14 days in a row is deleted with its files and saves; 30 days if the account has ever paid for box or Sai. A box on an S or M plan is never deleted for inactivity. Any wake resets the count. - We email you 7 days and 1 day before an inactivity deletion. A deleted box can't be restored. ## Fair use Don't use a box for cryptocurrency mining, botnets, abusive automated traffic, unauthorized proxying or tunneling, or anything else that unreasonably burdens shared resources. Don't use scripts or automated interactions to keep a box awake just to get around sleep or other plan limits. The full rules are in [Terms §4](https://box.simular.ai/terms). ## Questions Email [support@simular.ai](mailto:support@simular.ai)."
+    },
+    {
+      "url": "https://box.simular.ai/docs",
+      "text": "# Introduction box is a cloud Linux desktop for your AI, added to the app you already use as one remote MCP server. box gives your AI a computer of its own: a cloud Ubuntu desktop with Chrome and a shell, which your AI drives over MCP while your own computer stays free. You can watch it live at [https://box.simular.ai/box](https://box.simular.ai/box) and take control when you need to. ## Start here - [Install with your AI](/docs/install): paste `Set up box from https://box.simular.ai/install` into your coding agent and it adds box for you. - [MCP server](/docs/mcp): the server URL, sign-in, and how to add box to Claude, ChatGPT, Claude Code, Codex, Cursor, DeepSeek Harness or any MCP client. - Or, in a terminal: `npx @simular-ai/box@1.4.0 connect` adds box to Claude Code, Codex, Cursor, OpenCode, Hermes, OpenClaw and VS Code on your computer. - [Troubleshooting](/docs/troubleshooting): fixes for common setup problems, and how to reach us. - [Pricing, credits and limits](/docs/pricing): the plans, what credits pay for, and when a box sleeps or is deleted. ## For agents and LLMs Every page is also plain Markdown: add `.md` to its URL, as in [/docs/mcp.md](/docs/mcp.md). [/llms.txt](/llms.txt) lists the pages, and [/llms-full.txt](/llms-full.txt) has all of them in one file. ## Guides - [Headless agents](/docs/headless): run `codex exec`, `claude -p` and other agents with no one at the keyboard. - [Secrets](/docs/secrets): let commands on a box use your API keys without your AI ever seeing them. ## Recipes - [Copy files](/docs/copy-files): between your computer and your box with rsync, sending only what changed. - [Use one box from several AI apps](/docs/share-a-box): give ChatGPT, Claude, Codex and your other apps the same box, so files and sign-ins carry over. ## Support Email [support@simular.ai](mailto:support@simular.ai)."
+    }
+  ]
+}

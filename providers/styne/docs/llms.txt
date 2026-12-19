@@ -1,0 +1,202 @@
+# Styne docs
+
+- [Overview](https://docs.styne.ai/index.md): Isolated Linux sandboxes for the code your agent runs, and cloud browsers that stay logged in. One account, one API key.
+- [Quickstart](https://docs.styne.ai/quickstart.md): Create a sandbox, run a command, write a file, kill it.
+- [API keys](https://docs.styne.ai/authentication.md): Create an API key and send it in the Authorization header of every request.
+- [Sandboxes](https://docs.styne.ai/sandboxes.md): A sandbox is a Linux microVM that you create from a template, run commands in, pause, fork and kill.
+- [Templates](https://docs.styne.ai/guide-templates.md): A template is the prepared VM a sandbox starts from. Pick one by name, or save your own start state as a snapshot.
+- [Container images](https://docs.styne.ai/images.md): A sandbox can start from a public container image instead of a template.
+- [Pause and timeouts](https://docs.styne.ai/pause-tiers.md): Keep a sandbox's files, processes and memory while you are away, and set how long it lives.
+- [Snapshots, forks and rewind](https://docs.styne.ai/snapshots.md): Save a sandbox under a name, copy it into new ones, or take it back to an earlier step.
+- [Volumes](https://docs.styne.ai/volumes.md): A volume is a fixed-size ext4 disk that outlives sandboxes, kept in one region and mounted when you create a sandbox. It supports every POSIX file operation.
+- [State store](https://docs.styne.ai/state.md): A small key-value store per account, beside your sandboxes: readable while a sandbox is paused, after it is killed, and by the next sandbox with the same name.
+- [Regions](https://docs.styne.ai/regions.md): Sandboxes and browsers run in US East (Ashburn). Amsterdam is closed for now.
+- [Browsers](https://docs.styne.ai/browsers.md): A browser session is Chromium in its own microVM, driven over the Chrome DevTools Protocol (CDP) with Playwright, Puppeteer, Stagehand or Browser Use. It takes the same API key as sandboxes. Browserbase and Steel clients work too: see From Browserbase and From Steel.
+- [Browser profiles](https://docs.styne.ai/profiles.md): A profile keeps one end user's signed-in browser (end_user is your id for the person), so a later session starts with its cookies, storage, open tabs and page state, in the profile's region.
+- [Login vault](https://docs.styne.ai/vault.md): The vault keeps the username, password and two-step (TOTP) secret an end user's profile signs in with, so the profile signs in again on its own and your agent never...
+- [Run commands](https://docs.styne.ai/exec.md): Run a process in a sandbox and read its output as it is produced.
+- [Files](https://docs.styne.ai/files.md): Move files in and out of a sandbox, find and change them in place, and share a file with a link.
+- [Ports and preview URLs](https://docs.styne.ai/ports.md): Run a server in a sandbox and open its port at a URL you can share.
+- [Git workspace](https://docs.styne.ai/guide-git.md): Clone, branch, commit and push inside a sandbox, like on a laptop.
+- [Database in a sandbox](https://docs.styne.ai/guide-databases.md): Run SQLite or Postgres inside a sandbox, and start every run from the same seeded data.
+- [Give your agent sandboxes](https://docs.styne.ai/guide-agents-mcp.md): Let a coding agent run untrusted or heavy work in a sandbox, through the CLI, an SDK or the MCP server.
+- [Coding agents](https://docs.styne.ai/agents.md): Run Claude Code or the Codex CLI in a sandbox: send a prompt, follow its events, steer or interrupt it. A turn is one prompt and its work; a conversation is a run of turns that share memory.
+- [Model keys](https://docs.styne.ai/ai-credentials.md): Store your model-provider keys once; sandboxes call the provider through a proxy and never hold the real key.
+- [Evals and RL fan-out](https://docs.styne.ai/guide-fan-out.md): Prepare one sandbox, then run every eval, test or rollout task from it in parallel, each in a sandbox of its own.
+- [CI runners](https://docs.styne.ai/ci.md): Run GitHub Actions jobs on Styne microVMs by naming a runner label. Each job gets a fresh VM that is destroyed after it. The dashboard's CI tab lists each job's queue time, run time and cost.
+- [Network and egress](https://docs.styne.ai/network.md): Choose what a sandbox may reach on the internet, and change the rules while it runs. By default it reaches everything. The rules are enforced outside the sandbox, so nothing inside it can change them.
+- [SSH and port forwarding](https://docs.styne.ai/ssh.md): Reach a sandbox with stock OpenSSH: ssh, scp, sftp, port forwards and Remote-SSH in VS Code or Cursor. Add your public key to a running sandbox (Quickstart), then connect to ssh.styne.ai:2222 with the sandbox's id as the user name.
+- [Calls between sandboxes](https://docs.styne.ai/calls.md): One sandbox calls a port of another sandbox of your account by name, with no public URL and no API key inside either sandbox.
+- [Wake triggers and schedules](https://docs.styne.ai/wake-triggers.md): Wake a sleeping sandbox when a schedule comes due or a webhook arrives, and hand it the event. Between events it sleeps at its pause tier's rate.
+- [Webhooks](https://docs.styne.ai/webhooks.md): Receive a signed HTTPS POST at your URL when a sandbox changes state or a browser profile signs out or back in. Deliveries follow Standard Webhooks, so its verification libraries work unchanged.
+- [Logs and metrics](https://docs.styne.ai/observability.md): Read what a sandbox's commands wrote and the CPU, memory and disk it used, or send it to your own collector.
+- [Plans and billing](https://docs.styne.ai/billing.md): One subscription covers VMs and browsers.
+- [Limits](https://docs.styne.ai/limits.md): What the API enforces, and its answer. Files, MCP, SSH and AI credentials list their own limits. Browser limits are on browsers, profiles and vault.
+- [Organizations](https://docs.styne.ai/organizations.md): Add members to one account and give each a role. The plan, hours, keys and sandboxes belong to the account.
+- [Agent sign-up](https://docs.styne.ai/agent-signup.md): Let an AI agent create an account with a single call and hand a claim link to a person.
+- [Data retention](https://docs.styne.ai/data-retention.md): Control what Styne keeps about your sandboxes, or delete all your data.
+- [From E2B](https://docs.styne.ai/e2b-drop-in.md): Run your e2b code on Styne unchanged: point the SDK at Styne with three environment variables.
+- [From Daytona](https://docs.styne.ai/migrate-daytona.md): Point the Daytona 0.x SDK at Styne by changing its API URL and key; your code stays as it is.
+- [From Vercel Sandbox or Modal](https://docs.styne.ai/migrate-vercel-modal.md): Move a Vercel Sandbox or Modal Sandbox workload to Styne: the E2B SDK runs the sandboxes, and Styne's snapshot calls replace Vercel and Modal snapshots.
+- [From boat](https://docs.styne.ai/migrate-boat.md): Point a boat HTTP client at Styne by changing its base URL and bearer key.
+- [From Browserbase](https://docs.styne.ai/migrate-browserbase.md): Point the Browserbase SDK at Styne by changing its base URL and key; Playwright or Puppeteer connects to the session's connectUrl as before.
+- [From Steel](https://docs.styne.ai/migrate-steel.md): Point the Steel SDK at Styne by changing its base URL and key; Playwright or Puppeteer connects to the session's websocketUrl as before.
+- [From Namespace, Blacksmith, RunsOn or Depot](https://docs.styne.ai/migrate-namespace.md): Move GitHub Actions jobs from Namespace, Blacksmith, RunsOn, Depot or GitHub's own runners to Styne by changing their runs-on label.
+- [Introduction](https://docs.styne.ai/api-reference.md): The Styne API is a JSON HTTP API for sandboxes and cloud browsers. Each operation has its own page in this tab's sidebar.
+- [Errors](https://docs.styne.ai/errors.md): A failed call of the sandbox API (/sandboxes, /templates, /volumes, the drop-in paths) answers this body, and a stream that fails ends with it. /v1 wraps the same codes in an error object (other shapes). Quote request_id (also the x-request-id header) to support@styne.ai.
+- [v1 API (Styne SDKs, CLI, account)](https://docs.styne.ai/api-v1.md): The routes the Styne SDKs and CLI call, under https://api.styne.ai/v1. Machine-readable spec: https://api.styne.ai/v1/openapi.json. Authentication, errors and pagination: Introduction.
+- [List the account's sandboxes](https://docs.styne.ai/api-reference/sandboxes/list-the-accounts-sandboxes.md)
+- [Create a sandbox from a template](https://docs.styne.ai/api-reference/sandboxes/create-a-sandbox-from-a-template.md)
+- [Read one sandbox](https://docs.styne.ai/api-reference/sandboxes/read-one-sandbox.md)
+- [Kill a sandbox](https://docs.styne.ai/api-reference/sandboxes/kill-a-sandbox.md)
+- [List the templates the key can start](https://docs.styne.ai/api-reference/sandboxes/list-the-templates-the-key-can-start.md)
+- [List the regions and whether each takes new VMs now](https://docs.styne.ai/api-reference/sandboxes/list-the-regions-and-whether-each-takes-new-vms-now.md)
+- [One template by id or alias](https://docs.styne.ai/api-reference/sandboxes/one-template-by-id-or-alias.md)
+- [Pause a sandbox at a tier](https://docs.styne.ai/api-reference/sandboxes/pause-a-sandbox-at-a-tier.md)
+- [Resume a paused sandbox](https://docs.styne.ai/api-reference/sandboxes/resume-a-paused-sandbox.md)
+- [Return a sandbox and resume it if it is paused](https://docs.styne.ai/api-reference/sandboxes/return-a-sandbox-and-resume-it-if-it-is-paused.md)
+- [Set a new lifetime for a running sandbox](https://docs.styne.ai/api-reference/sandboxes/set-a-new-lifetime-for-a-running-sandbox.md)
+- [Extend the lifetime of a running sandbox](https://docs.styne.ai/api-reference/sandboxes/extend-the-lifetime-of-a-running-sandbox.md)
+- [Delete a saved snapshot by its template id, at the path the E2B SDK uses](https://docs.styne.ai/api-reference/templates-and-images/delete-a-saved-snapshot-by-its-template-id-at-the-path-the-e2b-sdk-uses.md): Delete a saved snapshot by its template id, at the path the E2B SDK uses; answers 204
+- [Resolve a template alias to its template id](https://docs.styne.ai/api-reference/templates-and-images/resolve-a-template-alias-to-its-template-id.md)
+- [List the templates the key can start, at the path the E2B SDK reads](https://docs.styne.ai/api-reference/templates-and-images/list-the-templates-the-key-can-start-at-the-path-the-e2b-sdk-reads.md)
+- [List the templates the key can start, at the E2B v2 path](https://docs.styne.ai/api-reference/templates-and-images/list-the-templates-the-key-can-start-at-the-e2b-v2-path.md)
+- [The registered image](https://docs.styne.ai/api-reference/templates-and-images/the-registered-image.md): The registered image: its references, its config and its ready builds
+- [Run a command and stream its output](https://docs.styne.ai/api-reference/run-commands/run-a-command-and-stream-its-output.md)
+- [Run a command to its exit, or start it detached](https://docs.styne.ai/api-reference/run-commands/run-a-command-to-its-exit-or-start-it-detached.md)
+- [Read a command's status by pid](https://docs.styne.ai/api-reference/run-commands/read-a-commands-status-by-pid.md)
+- [Signal a running command](https://docs.styne.ai/api-reference/run-commands/signal-a-running-command.md)
+- [Replay and follow a command's output](https://docs.styne.ai/api-reference/run-commands/replay-and-follow-a-commands-output.md)
+- [Write text to a running command's stdin, and close it with eof](https://docs.styne.ai/api-reference/run-commands/write-text-to-a-running-commands-stdin-and-close-it-with-eof.md)
+- [List the sandbox's commands, newest first](https://docs.styne.ai/api-reference/run-commands/list-the-sandboxs-commands-newest-first.md)
+- [Read one command of the history](https://docs.styne.ai/api-reference/run-commands/read-one-command-of-the-history.md)
+- [Read a command's stdout and stderr, also after it ended](https://docs.styne.ai/api-reference/run-commands/read-a-commands-stdout-and-stderr-also-after-it-ended.md)
+- [Run code in a kernel context](https://docs.styne.ai/api-reference/run-commands/run-code-in-a-kernel-context.md): Run code in a kernel context; answers its output, results and error
+- [Read a file](https://docs.styne.ai/api-reference/files/read-a-file.md): Read a file: the bytes of the file at the path query
+- [Write a file](https://docs.styne.ai/api-reference/files/write-a-file.md): Write a file: the request body is the content; folders on the way are created
+- [Delete a file or folder](https://docs.styne.ai/api-reference/files/delete-a-file-or-folder.md): Delete a file or folder; answers 204
+- [List a directory](https://docs.styne.ai/api-reference/files/list-a-directory.md)
+- [Find files by name under a path](https://docs.styne.ai/api-reference/files/find-files-by-name-under-a-path.md)
+- [Find text in the files under a path](https://docs.styne.ai/api-reference/files/find-text-in-the-files-under-a-path.md)
+- [Replace text across files](https://docs.styne.ai/api-reference/files/replace-text-across-files.md)
+- [Set mode, owner and group of a path](https://docs.styne.ai/api-reference/files/set-mode-owner-and-group-of-a-path.md)
+- [Make a short-lived upload or download URL for one file](https://docs.styne.ai/api-reference/files/make-a-short-lived-upload-or-download-url-for-one-file.md)
+- [Fork a running sandbox into copies](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/fork-a-running-sandbox-into-copies.md)
+- [List the snapshots taken of one sandbox](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/list-the-snapshots-taken-of-one-sandbox.md)
+- [Save a sandbox as a named snapshot](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/save-a-sandbox-as-a-named-snapshot.md)
+- [List the account's saved snapshots](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/list-the-accounts-saved-snapshots.md)
+- [Delete every saved snapshot of the account](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/delete-every-saved-snapshot-of-the-account.md)
+- [Read one saved snapshot](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/read-one-saved-snapshot.md)
+- [Delete a saved snapshot](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/delete-a-saved-snapshot.md)
+- [List the files inside a saved snapshot](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/list-the-files-inside-a-saved-snapshot.md)
+- [Download one file from a saved snapshot](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/download-one-file-from-a-saved-snapshot.md)
+- [Download a file or folder of a saved snapshot as a tar](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/download-a-file-or-folder-of-a-saved-snapshot-as-a-tar.md)
+- [List a sandbox's checkpoints, oldest first](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/list-a-sandboxs-checkpoints-oldest-first.md)
+- [Save a checkpoint of a sandbox as the next step of its timeline](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/save-a-checkpoint-of-a-sandbox-as-the-next-step-of-its-timeline.md)
+- [Go back to a checkpoint or saved snapshot](https://docs.styne.ai/api-reference/snapshots-forks-and-rewind/go-back-to-a-checkpoint-or-saved-snapshot.md): Go back to a checkpoint or saved snapshot; the sandbox keeps its id
+- [List the account's volumes](https://docs.styne.ai/api-reference/volumes/list-the-accounts-volumes.md)
+- [Create a volume](https://docs.styne.ai/api-reference/volumes/create-a-volume.md)
+- [Read one volume by name or id](https://docs.styne.ai/api-reference/volumes/read-one-volume-by-name-or-id.md)
+- [Delete a volume](https://docs.styne.ai/api-reference/volumes/delete-a-volume.md)
+- [Read the output of a sandbox's commands](https://docs.styne.ai/api-reference/logs-and-metrics/read-the-output-of-a-sandboxs-commands.md)
+- [Read a sandbox's CPU, memory and disk over time](https://docs.styne.ai/api-reference/logs-and-metrics/read-a-sandboxs-cpu-memory-and-disk-over-time.md)
+- [Scrape the account's call and sandbox metrics in the Prometheus format](https://docs.styne.ai/api-reference/logs-and-metrics/scrape-the-accounts-call-and-sandbox-metrics-in-the-prometheus-format.md)
+- [Read the plan, hours used and caps of the account](https://docs.styne.ai/api-reference/account/read-the-plan-hours-used-and-caps-of-the-account.md)
+- [Read the dollar balance of the account](https://docs.styne.ai/api-reference/account/read-the-dollar-balance-of-the-account.md)
+- [Create an account and a limited key without a person](https://docs.styne.ai/api-reference/account/create-an-account-and-a-limited-key-without-a-person.md): Create an account and a limited key without a person; returns a claim link
+- [Read whether a claim link is open, claimed or expired](https://docs.styne.ai/api-reference/account/read-whether-a-claim-link-is-open-claimed-or-expired.md)
+- [List the account's browser sessions](https://docs.styne.ai/api-reference/browsers/list-the-accounts-browser-sessions.md)
+- [Start a Chromium session](https://docs.styne.ai/api-reference/browsers/start-a-chromium-session.md)
+- [Read a browser session and its CDP endpoint](https://docs.styne.ai/api-reference/browsers/read-a-browser-session-and-its-cdp-endpoint.md)
+- [Stop a browser session](https://docs.styne.ai/api-reference/browsers/stop-a-browser-session.md)
+- [List the session's steps and whether the run is verified](https://docs.styne.ai/api-reference/browsers/list-the-sessions-steps-and-whether-the-run-is-verified.md)
+- [Record a step and check that the page shows what you expect](https://docs.styne.ai/api-reference/browsers/record-a-step-and-check-that-the-page-shows-what-you-expect.md)
+- [Read one step with the page's HTML and the resources it loaded](https://docs.styne.ai/api-reference/browsers/read-one-step-with-the-pages-html-and-the-resources-it-loaded.md)
+- [The step's screenshot as a JPEG](https://docs.styne.ai/api-reference/browsers/the-steps-screenshot-as-a-jpeg.md)
+- [Show who holds the browser and every takeover with its holder and times](https://docs.styne.ai/api-reference/browsers/show-who-holds-the-browser-and-every-takeover-with-its-holder-and-times.md)
+- [Take control of a browser as a person](https://docs.styne.ai/api-reference/browsers/take-control-of-a-browser-as-a-person.md): Take control of a browser as a person; the answer carries a control_id and a cdp_url
+- [Return control of a browser to your client](https://docs.styne.ai/api-reference/browsers/return-control-of-a-browser-to-your-client.md)
+- [A browser session's timeline](https://docs.styne.ai/api-reference/browsers/a-browser-sessions-timeline.md): A browser session's timeline: navigations, actions, documents, failed requests, console warnings and errors
+- [A browser session's requests with status, type, size and duration](https://docs.styne.ai/api-reference/browsers/a-browser-sessions-requests-with-status-type-size-and-duration.md)
+- [A browser session's console lines and browser log entries](https://docs.styne.ai/api-reference/browsers/a-browser-sessions-console-lines-and-browser-log-entries.md)
+- [A browser session's replay frames (its screenshots, screencast frames and a paced screencast)](https://docs.styne.ai/api-reference/browsers/a-browser-sessions-replay-frames-its-screenshots-screencast-frames-and-a-paced-screencast.md)
+- [A browser session's CPU, memory and requests in flight over time](https://docs.styne.ai/api-reference/browsers/a-browser-sessions-cpu-memory-and-requests-in-flight-over-time.md)
+- [A browser session's unblock mode and its counts of blocked and unblocked pages](https://docs.styne.ai/api-reference/browsers/a-browser-sessions-unblock-mode-and-its-counts-of-blocked-and-unblocked-pages.md)
+- [A browser session's captcha mode and its counts of clicks, passes, solves and failures](https://docs.styne.ai/api-reference/browsers/a-browser-sessions-captcha-mode-and-its-counts-of-clicks-passes-solves-and-failures.md)
+- [The account's browser concurrency](https://docs.styne.ai/api-reference/browsers/the-accounts-browser-concurrency.md): The account's browser concurrency: limit (null when the account has no ceiling), active, queued, and creates the limit refused in the last hour
+- [List the account's extensions](https://docs.styne.ai/api-reference/browsers/list-the-accounts-extensions.md)
+- [Upload a Chrome extension](https://docs.styne.ai/api-reference/browsers/upload-a-chrome-extension.md): Upload a Chrome extension: the zip of an unpacked extension, as a form's file part or the body
+- [Read an extension](https://docs.styne.ai/api-reference/browsers/read-an-extension.md)
+- [Delete an extension](https://docs.styne.ai/api-reference/browsers/delete-an-extension.md)
+- [Extend a browser session's lifetime, with an Idempotency-Key](https://docs.styne.ai/api-reference/browsers/extend-a-browser-sessions-lifetime-with-an-idempotency-key.md)
+- [List the account's profiles, optionally of one end user](https://docs.styne.ai/api-reference/browser-profiles/list-the-accounts-profiles-optionally-of-one-end-user.md)
+- [Create a profile for an end user](https://docs.styne.ai/api-reference/browser-profiles/create-a-profile-for-an-end-user.md)
+- [Read a profile](https://docs.styne.ai/api-reference/browser-profiles/read-a-profile.md)
+- [Delete a profile and its saved browser](https://docs.styne.ai/api-reference/browser-profiles/delete-a-profile-and-its-saved-browser.md)
+- [Save a running browser into the profile](https://docs.styne.ai/api-reference/browser-profiles/save-a-running-browser-into-the-profile.md)
+- [Make a new profile that starts as a copy](https://docs.styne.ai/api-reference/browser-profiles/make-a-new-profile-that-starts-as-a-copy.md)
+- [Test that the saved login still works](https://docs.styne.ai/api-reference/browser-profiles/test-that-the-saved-login-still-works.md)
+- [Create a hosted sign-in link for an end user](https://docs.styne.ai/api-reference/browser-profiles/create-a-hosted-sign-in-link-for-an-end-user.md)
+- [Read a sign-in link](https://docs.styne.ai/api-reference/browser-profiles/read-a-sign-in-link.md): Read a sign-in link: state, profile, and whether the success check passed
+- [Cancel a sign-in link and stop its browser](https://docs.styne.ai/api-reference/browser-profiles/cancel-a-sign-in-link-and-stop-its-browser.md)
+- [Change a profile's label or how it signs in](https://docs.styne.ai/api-reference/login-vault/change-a-profiles-label-or-how-it-signs-in.md): Change a profile's label or how it signs in: vault item, start page, signed-in and signed-out pages
+- [List the account's vault items in this region, newest first, optionally of one profile or host](https://docs.styne.ai/api-reference/login-vault/list-the-accounts-vault-items-in-this-region-newest-first-optionally-of-one-profile-or-host.md)
+- [Store a login (username, password, TOTP secret) for one or more sites](https://docs.styne.ai/api-reference/login-vault/store-a-login-username-password-totp-secret-for-one-or-more-sites.md)
+- [Read a vault item (never a secret)](https://docs.styne.ai/api-reference/login-vault/read-a-vault-item-never-a-secret.md)
+- [Delete a vault item and unlink it from its profiles](https://docs.styne.ai/api-reference/login-vault/delete-a-vault-item-and-unlink-it-from-its-profiles.md)
+- [Change a vault item](https://docs.styne.ai/api-reference/login-vault/change-a-vault-item.md): Change a vault item: label, login URL, linked profiles, or a new password or TOTP secret
+- [List what happened to the account's vault items, newest first](https://docs.styne.ai/api-reference/login-vault/list-what-happened-to-the-accounts-vault-items-newest-first.md)
+- [Sign a profile in with its vault item, in the background (202)](https://docs.styne.ai/api-reference/login-vault/sign-a-profile-in-with-its-vault-item-in-the-background-202.md)
+- [Sign a profile in again with its vault item](https://docs.styne.ai/api-reference/login-vault/sign-a-profile-in-again-with-its-vault-item.md): Sign a profile in again with its vault item (202; 200 when a run is already going)
+- [List the ports a sandbox exposes, with URL and public flag](https://docs.styne.ai/api-reference/networking/list-the-ports-a-sandbox-exposes-with-url-and-public-flag.md)
+- [Expose a port, public (no token) or token-gated](https://docs.styne.ai/api-reference/networking/expose-a-port-public-no-token-or-token-gated.md)
+- [Hide an exposed port again](https://docs.styne.ai/api-reference/networking/hide-an-exposed-port-again.md)
+- [Read the SSH host, port, host-key fingerprint, user and command of a sandbox, and how many keys it holds](https://docs.styne.ai/api-reference/networking/read-the-ssh-host-port-host-key-fingerprint-user-and-command-of-a-sandbox-and-how-many-keys-it-holds.md)
+- [List the SSH public keys authorized on a sandbox](https://docs.styne.ai/api-reference/networking/list-the-ssh-public-keys-authorized-on-a-sandbox.md)
+- [Authorize an OpenSSH public key and get the host, port and user to connect to](https://docs.styne.ai/api-reference/networking/authorize-an-openssh-public-key-and-get-the-host-port-and-user-to-connect-to.md)
+- [Revoke an authorized SSH public key](https://docs.styne.ai/api-reference/networking/revoke-an-authorized-ssh-public-key.md)
+- [List the account's sandbox names](https://docs.styne.ai/api-reference/networking/list-the-accounts-sandbox-names.md)
+- [List the account's CI jobs, newest first](https://docs.styne.ai/api-reference/ci-runners/list-the-accounts-ci-jobs-newest-first.md)
+- [Queue a CI job on a runner](https://docs.styne.ai/api-reference/ci-runners/queue-a-ci-job-on-a-runner.md)
+- [Read a CI job from queue to finish](https://docs.styne.ai/api-reference/ci-runners/read-a-ci-job-from-queue-to-finish.md)
+- [Read a CI job's steps with their timings](https://docs.styne.ai/api-reference/ci-runners/read-a-ci-jobs-steps-with-their-timings.md)
+- [Read a CI job's log as server-sent events](https://docs.styne.ai/api-reference/ci-runners/read-a-ci-jobs-log-as-server-sent-events.md)
+- [Read the account's CI jobs waiting for a runner](https://docs.styne.ai/api-reference/ci-runners/read-the-accounts-ci-jobs-waiting-for-a-runner.md)
+- [Prompt a coding agent (Claude Code, Codex) in a sandbox](https://docs.styne.ai/api-reference/coding-agents/prompt-a-coding-agent-claude-code-codex-in-a-sandbox.md)
+- [Read the status of one prompt](https://docs.styne.ai/api-reference/coding-agents/read-the-status-of-one-prompt.md)
+- [List the agent conversations of a sandbox](https://docs.styne.ai/api-reference/coding-agents/list-the-agent-conversations-of-a-sandbox.md)
+- [Read one agent conversation](https://docs.styne.ai/api-reference/coding-agents/read-one-agent-conversation.md)
+- [Read or follow the agent events of a sandbox](https://docs.styne.ai/api-reference/coding-agents/read-or-follow-the-agent-events-of-a-sandbox.md)
+- [Steer a running agent turn with a new message](https://docs.styne.ai/api-reference/coding-agents/steer-a-running-agent-turn-with-a-new-message.md)
+- [Interrupt the running agent turns of a sandbox](https://docs.styne.ai/api-reference/coding-agents/interrupt-the-running-agent-turns-of-a-sandbox.md)
+- [The account's state usage and ceilings](https://docs.styne.ai/api-reference/state-store/the-accounts-state-usage-and-ceilings.md)
+- [List the keys of a state namespace](https://docs.styne.ai/api-reference/state-store/list-the-keys-of-a-state-namespace.md)
+- [Delete a state namespace](https://docs.styne.ai/api-reference/state-store/delete-a-state-namespace.md)
+- [Read a state value](https://docs.styne.ai/api-reference/state-store/read-a-state-value.md)
+- [Write a state value, optionally at a version](https://docs.styne.ai/api-reference/state-store/write-a-state-value-optionally-at-a-version.md)
+- [Delete a state value](https://docs.styne.ai/api-reference/state-store/delete-a-state-value.md)
+- [List the keys of a sandbox's own state](https://docs.styne.ai/api-reference/state-store/list-the-keys-of-a-sandboxs-own-state.md)
+- [Read a value of a sandbox's own state](https://docs.styne.ai/api-reference/state-store/read-a-value-of-a-sandboxs-own-state.md)
+- [Write a value of a sandbox's own state](https://docs.styne.ai/api-reference/state-store/write-a-value-of-a-sandboxs-own-state.md)
+- [Delete a value of a sandbox's own state](https://docs.styne.ai/api-reference/state-store/delete-a-value-of-a-sandboxs-own-state.md)
+- [List a sandbox's triggers](https://docs.styne.ai/api-reference/wake-triggers-and-schedules/list-a-sandboxs-triggers.md)
+- [Add a schedule or webhook trigger to a sandbox](https://docs.styne.ai/api-reference/wake-triggers-and-schedules/add-a-schedule-or-webhook-trigger-to-a-sandbox.md)
+- [One trigger, with next_fire_at for a schedule](https://docs.styne.ai/api-reference/wake-triggers-and-schedules/one-trigger-with-next_fire_at-for-a-schedule.md)
+- [Delete a trigger](https://docs.styne.ai/api-reference/wake-triggers-and-schedules/delete-a-trigger.md)
+- [Enable or disable a trigger, or change its keep-awake time](https://docs.styne.ai/api-reference/wake-triggers-and-schedules/enable-or-disable-a-trigger-or-change-its-keep-awake-time.md)
+- [List a trigger's events with their delivery status](https://docs.styne.ai/api-reference/wake-triggers-and-schedules/list-a-triggers-events-with-their-delivery-status.md)
+- [Send a dead event again](https://docs.styne.ai/api-reference/wake-triggers-and-schedules/send-a-dead-event-again.md)
+- [Fire a trigger now with the request body, for testing](https://docs.styne.ai/api-reference/wake-triggers-and-schedules/fire-a-trigger-now-with-the-request-body-for-testing.md)
+- [SDKs](https://docs.styne.ai/sdks.md): Styne has Python and TypeScript SDKs and a CLI. The E2B and Daytona SDKs also work after you change a few variables.
+- [TypeScript SDK](https://docs.styne.ai/sdk-typescript.md): styne-sdk runs on Node 20 or later, Bun and Deno, with ESM and CommonJS builds, full types and no runtime dependencies. Keys, retries and error classes: SDKs.
+- [Python SDK](https://docs.styne.ai/sdk-python.md): styne-sdk runs on Python 3.11 to 3.13. styne.Client and styne.AsyncClient have the same methods; the records the API returns are typed classes from styne.models. Install it with pip install styne-sdk. Keys, retries and error classes: SDKs.
+- [CLI](https://docs.styne.ai/cli.md): styne drives VMs and browsers from a terminal or a script: one static binary for Linux and macOS, amd64 and arm64.
+- [MCP server](https://docs.styne.ai/mcp-server.md): Sandbox tools for AI agents over the Model Context Protocol. Your key, limits and billing apply to every tool call.
+- [Changelog](https://docs.styne.ai/changelog.md): Changes to Styne browsers and VMs, newest first, dates in UTC.
+
+## OpenAPI Specs
+
+- [openapi](/openapi.json)
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

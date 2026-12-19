@@ -1,36 +1,41 @@
 # STATE.md — VM/Cloud Provider Recon (Kreko)
 
-- **Last Updated**: 2026-12-17 17:15 WIB
+- **Last Updated**: 2026-12-19 13:45 WIB
 - **Workspace**: `./vm-provider-recon`
 - **GitHub Public Repo**: `https://github.com/0xKreko/vm-provider-recon` (branch `main`)
-- **Old VM JSONL Status**: File `~/workspace/vm-providers/recon/20261215.jsonl` (141 baris) & `20261216.jsonl` (306 baris per 15:59 WIB) belum ada di mesin Windows ini (`old_vm_jsonl_imported: false`). Dedupe terhadap handoff dijalankan lewat `recon/handoff-known-providers.json` + `recon/20261216.jsonl` + `recon/20261217.jsonl`.
-- **Registry Summary (Kumulatif 2 Hari)**:
+- **Old VM JSONL Status**: File `~/workspace/vm-providers/recon/20261215.jsonl` (141 baris) & `20261216.jsonl` (306 baris per 15:59 WIB) belum ada di mesin ini (`old_vm_jsonl_imported: false`). Dedupe penuh lintas hari dijalankan lewat `recon/handoff-known-providers.json` + seluruh `recon/*.jsonl` (`recon/all-known-snapshot.json`: **250 provider unik, 246 host**).
+- **Registry Summary (Kumulatif 4 Hari = 304 Baris Valid, 0 Duplikat)**:
   - `recon/20261216.jsonl`: `43` baris valid (`41 candidate`, `2 blocked`, `0 signup-ok`, `0 exec-ok`)
-  - `recon/20261217.jsonl`: `91` baris valid (`80 candidate`, `11 blocked`, `0 signup-ok`, `0 exec-ok`; terdiri dari `57` baris siklus pagi + `34` baris siklus sore: `28` baru + `6` `[material-change]`/`[conflict-check]`)
-- **Top Bundle-Verified Candidates (Siklus Pagi 17 Des 2026, Terukur = `belum terukur`)**:
-  - **E2B** (`e2b.dev/pricing`): `8/8/10 GiB` (default `2/0.5`), `$100` one-time credit no-card to start, max `1 jam` kontinu, `10` concurrent (`603.9 jam` turunan @ 2/4 `$0.1656/jam`).
-  - **Ghostdock** (`ghostdock.ai`, diverifikasi ulang sore 17 Des): Free `€0` selamanya no-card `2/4/50 GB`, `200 jam/bln`, idle sleep 15 mnt; Team `€39/bln` (`14d` trial, `8/16 GiB`, 24/7) kini terpublikasi resmi.
-  - **Upstash Box** (`upstash.com/docs/box/overall/pricing`): `2/4/10 GB`, Free `$0` (`5 CPU hrs/mo`, `10` concurrent, auto-pause idle); PAYG Small `$0.10/active CPU-hr`.
-  - **Lightning AI Studios** (`lightning.ai/pricing`): `1` Studio free `24/7*`, `16 GB RAM`, no card (vCPU & disk cap `tidak ditemukan di bundle/docs`).
-  - **Runloop** (`runloop.ai/pricing`): `$50` credit no-card, `100 GB` storage, `$0.108/CPU-hr + $0.0252/GB-hr` (`157.8 jam` turunan @ 2/4 `$0.3168/jam`).
-  - **Superserve** (`superserve.ai/pricing/`): start free no-card (nominal kredit `tidak ditemukan di bundle/docs`); Dev `$20/mo` = `4/16` (`120.8 jam` turunan @ 2/4).
-  - **Zode** (`zode.dev`): `2/4/50 GB`, `$10` one-time credit no-card, `$0.0175/jam` (`571.4 jam` turunan), `eu-central`.
-  - **Freestyle** (`freestyle.sh/pricing.md`): `4/8/32 GB`, Persistent VMs = Ya di Free (`200 vCPU-hr + 400 GiB-RAM-hr + 60,000 GiB-disk-hr + 50 GB transfer/bln`).
-- **Top New Leads (Siklus Sore 17 Des 2026, Terukur = `belum terukur`, Menunggu Bundle Unpack / Probe Jaringan)**:
-  - **TierHive** (`tierhive.com`): `2/4/50 GB` NVMe QEMU/KVM NAT VPS, `card_required: false`, free trial + voucher LowEndSpirit.
-  - **Smol Machines** (`smolmachines.com`): `4/8/null` libkrun microVM, `$100` credit no-card (konflik `$5` di `smol.push`), `$0.04/jam + $0.05/vCPU-jam + $0.0162/GB-jam` (`580.0 jam` turunan @ 2/2; `270.6 jam` @ 4/8).
-  - **Boxes.dev** (`boxes.dev`): `4/8/100 GB` cloud devbox, Free `20 box-hours` (konflik launch `10`), `card_required: unknown`.
-  - **Infrawire** (`infrawire.net`): `2/4/40 GB` KVM NVMe, giveaway aktif LowEndTalk `10x` 1 bln gratis (tutup **31 Des 2026**).
-  - **Boxd.sh** (`boxd.sh`): `2/8/100 GB` KVM microVM (`fra`/`nyc`), `$30` credit (`145.6 jam` turunan @ 2/8 `$0.206/jam`), `card_required: true`.
-  - **Oracle Cloud** (`oracle.com/cloud/free/`): `2/12/200 GB` Always Free Ampere A1 (`1500 OCPU-jam / 2 = 750.0 jam/bln`), `card_required: true` (konflik `2/12` terbaru vs `4/24` lama).
-- **Verifikasi Konflik & Koreksi Sore 17 Des**:
-  - **Ghostdock**: Team plan terpublikasi resmi (`€39/bln`, 14d trial, `8/16 GiB`).
-  - **Lizard** (`lizard.build`): Small resmi = `2/4/20 GB` (`$0.0162/jam`, `308.6 jam` turunan dari `$5` trial ber-kartu); `5 GB` adalah Nano.
-  - **Leapcell** (`leapcell.io/pricing`): Hobby `3 vCPU / 4 GB RAM`, `card_required: false`.
-  - **ByteAsk** (`byteask.ai`): spec resmi `4/12` (`$0.40/jam`, `12.5 jam/bln` turunan dari `$5` no-card), tetap `blocked` (khusus C/C++).
-  - **Hetzner Cloud**: `card_required: true` (Visa/MC/AMEX/risk check ID kondisional).
-  - **Tencent Cloud**: Free Tier resmi Lighthouse `2/2` & CVM `2/4` 3 bln (`card_required: unknown`).
-  - *Catatan probe/bundle siklus sore*: `public_probe.py` & `bundle_unpack.py` gagal di sandbox tanpa jaringan (`[Errno 11001] getaddrinfo failed`) dan eksekusi unsandboxed ditolak izin.
-- **Watched Existing (10 provider + ST-Hosting)**: `0` perubahan material per 17 Des 17:15 WIB. ST-Hosting giveaway `2/8/50` tutup **21 Des 18:00 CET / 22 Des 00:00 WIB**.
+  - `recon/20261217.jsonl`: `114` baris valid (`102 candidate`, `12 blocked`, `0 signup-ok`, `0 exec-ok`)
+  - `recon/20261218.jsonl`: `29` baris valid (`29 candidate`, `0 blocked`, `0 signup-ok`, `0 exec-ok`)
+  - `recon/20261219.jsonl`: `118` baris valid (`110 candidate`, `8 blocked`, `0 signup-ok`, `0 exec-ok`; `100` provider unik hari ini, `22` live bundle-verified)
+- **Top Bundle-Verified Candidates (16–19 Des 2026, Terukur = `belum terukur`)**:
+  - **Pilvio** (`pilvio.com`, 19 Des ✓): `2/4/50 GB` SSD (s.d. `4/8/100`), `€30` credit no-card (Estonia), `€0.0286/jam` (`1049.0 jam` turunan @ 2/4/50), root SSH + REST API.
+  - **Zode** (`zode.dev`, 16 Des ✓): `2/4/50 GB`, `$10` one-time credit no-card, `$0.0175/jam` (`571.4 jam` turunan), `eu-central`, disk gratis 48 jam lalu `$0.10/GB-bln`.
+  - **E2B** (`e2b.dev/pricing`, 17 Des ✓): `8/8/10 GiB`, `$100` one-time credit no-card to start, maks `1 jam` kontinu, `10` concurrent (`603.9 jam` turunan @ 2/4 `$0.1656/jam`).
+  - **Isorun** (`isorun.ai`, 19 Des ✓): `$50` signup credit no-card, `2/2` `$0.08/jam` (`625.0 jam` turunan), `4/4` `$0.16/jam` (`312.5 jam` turunan), hibernate `$0` (`disk_gb` tidak ditemukan di bundle).
+  - **Briq** (`briq.cloud`, 19 Des ✓): `2/4/10–20 GB` Firecracker, Hobby `€10` credit no-card, Medium `€0.03/jam` (`333.3 jam` turunan), `$0` sleep.
+  - **Vers** (`vers.sh/pricing`, 19 Des ✓): `32/32/128 GiB` CloudHV KVM, `$5` signup no-card (`41.7 jam` turunan @ 2/4 `$0.12/jam`) + `+$100` saat tambah kartu (`875.0 jam`) + `ssh try.vers.sh` tanpa signup.
+  - **Leap0** (`leap0.dev`, 19 Des ✓): `2–8/2–8/10 GiB` Firecracker, gratis selama public preview, no-card, checkpoint/restore, SSH/VNC/API/MCP.
+  - **RuVDS** (`ruvds.com`, 19 Des ✓): `4/8/90 GB` NVMe KVM, free test `3 hari` (`72.0 jam`) `<3,000 RUB/bln`, no-card, no-KYC.
+  - **PrivateByte** (`privatebyte.com`, 19 Des ✓): `2/4/50 GB` KVM (`Orbit`), program `/startups` free OSS VPS + `$25` `.edu` + `$100–$500` startup credit, no-card/no-KYC.
+  - **Ghostdock** (`ghostdock.ai`): Free `€0` no-card `2/4/50 GB`, `200 jam/bln`, idle sleep 15 mnt; Team `€39/bln` (`14d` trial, `8/16 GiB`).
+  - **Freestyle** (`freestyle.sh/pricing.md`): `4/8/32 GB`, Persistent VMs = Ya di Free (`200 vCPU-hr + 400 GiB-RAM-hr/bln`).
+  - **Runloop** (`runloop.ai/pricing`): `$50` credit no-card, `100 GB` storage (`157.8 jam` turunan @ 2/4).
+  - **Lightning AI Studios** (`lightning.ai/pricing`): `4/16/10 GB` unbilled (dari `50 GB`), `1` Studio free `24/7*` (restart 4 jam), no-card, phone check.
+  - **Depot** (`depot.dev`, 19 Des ✓): `2/4/25 GB`, `7-day` trial no-card, `2,000` sandbox mins (`33.3 jam`), Direct SSH.
+- **Koreksi False-Positive dari Bongkar Bundle 19 Des**:
+  - **Smol Machines** -> `blocked` (`$10` credit hanya cair saat pembayaran pertama, `card_required: true`; `$100`/`$5` no-card tidak berlaku di situs utama).
+  - **Zo Computer** -> `blocked` (Hobby `$0/mo` memiliki `Included usage credit: None` & `Payment: Card`).
+  - **Krova Cloud** -> `card_required: true` (wajib kartu untuk klaim `$5` credit; Free cap `1/2/10`).
+  - **Styne** -> Starter `7d` trial `$5` usage (`312.5 jam` @ 2 vCPU `$0.016/jam`, `card_required: unknown`), menggantikan klaim direktori `$100`.
+- **Watched Existing (10 provider) & Konflik**:
+  - **IDYL**: kini memisahkan **24-hour / `$1` no-card Preview** (`20.0 jam` @ Small `2/4/20`, egress allowlist) vs **7-day trial (`card_required: true`)**; klaim `14d` lama tetap dicatat.
+  - 9 watched provider lainnya (`LightVela, Dedalus, Replicas, Prized, Celesto, DAEX, Ghostdock, Orgo, Qualia`) tidak ada perubahan material baru pada 19 Des.
+- **Deadline Giveaway Aktif**:
+  - **ST-Hosting** (`2/8/50` NVMe Frankfurt gratis 12 bln, no-card): **TUTUP 21 Des 2026 18:00 CET / 22 Des 00:00 WIB** (< 3 hari!).
+  - **Servury** (`10x` `1/2/25` SEV-SNP Amsterdam 1 bln, no-card/no-KYC): tutup **30 Des 2026 23:59 UTC (31 Des 06:59 WIB)**.
+  - **Infrawire** (`10x` `2/4/40` KVM NVMe 1 bln): tutup **31 Des 2026**.
+  - **T Cloud Public** (`€250` voucher OpenStack `2/4`): klaim s.d. **31 Des 2026**.
 - **Prioritas Pengukuran (Menunggu Kredensial Kreko)**: (1) Ghostdock 2/4/50 -> (2) Prized Micro 2/4/80 -> (3) Dedalus + IDYL -> (4) Civo/DO/Vultr/Replicas/Daytona/DAEX 1 baris gabungan.
-- **Jadwal**: Automation Antigravity **`VM Provider Recon (Every 6 Hours)`** (`vm-provider-recon-6h`, `CRON_TZ=Asia/Jakarta 0 */6 * * *`) dibuat 17 Des 2026 (menunggu diaktifkan Kreko di Automations Dashboard). Cron lama `vm-provider-recon-hourly` di VM Linux dapat dinonaktifkan oleh Kreko agar tidak tumpang tindih.
+- **Jadwal**: Automation Antigravity **`VM Provider Recon (Every 6 Hours)`** (`vm-provider-recon-6h`, `CRON_TZ=Asia/Jakarta 0 */6 * * *`) aktif berjalan.

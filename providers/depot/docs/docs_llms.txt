@@ -1,0 +1,78 @@
+# Get started with Depot (https://depot.dev/docs)
+
+
+
+
+Depot accelerates your CI, container builds, and GitHub Actions.
+
+{/* prettier-ignore */}
+
+<TrackedLink href="https://depot.dev/sign-up" buttonId="docs-overview-signup">Sign up</TrackedLink> for a Depot account to get a free trial. No credit card required.
+
+<DocsCardGrid cols="2">
+  <DocsCard
+    title="Depot CI"
+    badge="New"
+    icon="<DepotMonoIcon />"
+    links="[
+  {text: 'Quickstart: Migrate your workflows for faster CI', href: '/docs/ci/quickstart'},
+  {text: 'Learn more about Depot CI', href: '/docs/ci/overview'},
+]"
+  />
+
+  <DocsCard
+    title="Container builds"
+    icon="<CpuIcon />"
+    links="[
+  {text: 'Quickstart: Build Docker images faster', href: '/docs/container-builds/quickstart'},
+  {text: 'Learn more about Depot container builds', href: '/docs/container-builds/overview'},
+]"
+  />
+
+  <DocsCard
+    title="GitHub Actions runners"
+    icon="<GitHubLogoIcon />"
+    links="[
+  {text: 'Quickstart: Use fast runners for your GitHub Actions', href: '/docs/github-actions/quickstart'},
+  {text: 'Learn more about Depot GitHub Actions runners', href: '/docs/github-actions/overview'},
+]"
+  />
+
+  <DocsCard
+    title="Container registry"
+    icon="<ShippingContainerIcon />"
+    links="[
+  {text: 'Quickstart: Use our container image registry', href: '/docs/registry/quickstart'},
+  {text: 'Learn more about the Depot container registry', href: '/docs/registry/overview'},
+]"
+  />
+
+  <DocsCard
+    title="Managed agents"
+    icon="<RobotIcon />"
+    links="[
+  {text: 'Connect your agent provider', href: '/docs/managed-agents/overview#supported-providers'},
+  {text: 'Learn more about Depot managed agents', href: '/docs/managed-agents/overview'},
+]"
+  />
+
+  <DocsCard
+    title="Depot API"
+    icon="<CodeIcon />"
+    links="[
+  {
+    text: &#x22;Reference: Access Depot's underlying architecture programmatically&#x22;,
+    href: '/docs/api/overview',
+  },
+]"
+  />
+</DocsCardGrid>
+
+<CTA href="/docs/managed/overview" button="Learn about Depot Managed" data-ph-capture-attribute-button-id="main-docs-cta-to-managed">
+  Deploy the Depot data plane in your AWS account with Depot Managed.
+</CTA>
+
+
+## Documentation Index
+
+See [llms.txt](https://depot.dev/llms.txt) for the full index of all documentation pages.
